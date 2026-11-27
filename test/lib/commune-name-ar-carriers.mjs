@@ -41,7 +41,7 @@ const csvRows = (text, width) =>
  *
  * `scope` is absent for a carrier that copies the whole registry, and
  * `{ rows, repairs }` for one that quotes a subset of it: the capitals sidecar
- * names the 69 Capital communes and so holds 2 of the 25 repaired names. It is
+ * names the 69 Capital communes and so holds 3 of the 26 repaired names. It is
  * stated rather than derived, so a subset that quietly shrinks still fails.
  */
 export const NAME_AR_CARRIERS = [
@@ -165,6 +165,6 @@ export const NAME_AR_CARRIERS = [
         name_fr: row.commune_name_fr,
         name_ar: row.commune_name_ar,
       })),
-    { rows: 69, repairs: 2 },
+    { rows: 69, repairs: 3 },
   ],
 ];

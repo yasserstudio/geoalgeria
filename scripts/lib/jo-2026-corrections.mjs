@@ -31,10 +31,18 @@
  *  2019 law's commune lists would leave the wilaya and its chef-lieu disagreeing,
  *  so it waits for that audit. Wilaya 11 ("Tamanrasset" here, "Tamenghasset" in
  *  the same table) and wilaya 57 ("El M'Ghair" here, "El Meghaier" there and
- *  "El Megaier" in 2019) are left alone for the same reason. */
+ *  "El Megaier" in 2019) are left alone for the same reason.
+ *
+ *  Wilaya 53 is respelled in Arabic together with its chef-lieu, so the two still
+ *  agree: the Journal officiel's French text names "la wilaya de In Salah", the
+ *  Arabic table of décret exécutif 21-198 prints إن صالح, and the DGPC bulletins
+ *  write ولاية إن صالح. Commune 5301 follows as a seat repair in
+ *  scripts/lib/commune-name-ar-repairs.mjs, and daira 507 in the daira audit
+ *  (the Owner's decision, 27 Nov 2026). */
 export const wilayaNameCorrections = [
   { code: 65, field: "name_fr", from: "Aïn Oussera", former_names: ["Aïn Oussara"], to: "Aïn Ouessara", source: "JORA n° 40 (2026), decree 26-206 art. 1, item 65, p. 5" },
   { code: 28, field: "name_fr", from: "M'sila", to: "M'Sila", source: "JORA n° 25 (2026), law 26-06 art. 32, item 1, p. 7; wilaya table p. 16" },
+  { code: 53, field: "name_ar", from: "عين صالح", to: "إن صالح", source: "JORA n° 38 (2021), decree 21-198 art. 1, wilaya 53 table, p. 10" },
 ];
 
 /** A commune-level name correction, keyed by the stable ONS commune code.

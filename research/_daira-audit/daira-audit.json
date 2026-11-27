@@ -575,15 +575,6 @@
       "decree": "21-198"
     },
     {
-      "id": 507,
-      "wilaya_code": 53,
-      "name_fr": "In Salah",
-      "name_ar": "عين صالح",
-      "seat_commune_code": 5301,
-      "decree_text_ar": "إن صالح",
-      "decree": "21-198"
-    },
-    {
       "id": 508,
       "wilaya_code": 54,
       "name_fr": "In Guezzam",
@@ -602,7 +593,7 @@
       "decree": "21-198"
     }
   ],
-  "name_ar_decree_spelling_note": "Rows whose seat a decree's Arabic table prints differently from the commune record, so name_ar is the commune's own (name_ar_source seat_commune). decree 21-198: decree_table rows, decree_text_ar from the text layer of A2021038.pdf pp. 10-11, null where the text layer did not yield the printed form. decree 91-306: the printed seat read from the page image of A1991041.pdf at the page given, rows 250, 441, 443 and 445 re-read at 3x zoom. By the Owner's decision these keep the seat commune's spelling so daira and commune records stay consistent; any respelling is made at commune level in a follow-up.",
+  "name_ar_decree_spelling_note": "Rows whose seat a decree's Arabic table prints differently from the commune record, so name_ar is the commune's own (name_ar_source seat_commune). decree 21-198: decree_table rows, decree_text_ar from the text layer of A2021038.pdf pp. 10-11, null where the text layer did not yield the printed form. decree 91-306: the printed seat read from the page image of A1991041.pdf at the page given, rows 250, 441, 443 and 445 re-read at 3x zoom. By the Owner's decision these keep the seat commune's spelling so daira and commune records stay consistent; any respelling is made at commune level in a follow-up. In Salah (507) left this list on 27 Nov 2026, when the Owner adopted the decree spelling إن صالح for the wilaya, the daira and its seat commune 5301 together, so its name_ar is now read from 21-198.",
   "dairas": [
     {
       "id": 1,
@@ -9972,8 +9963,8 @@
         "article": "Article 1, liste jointe, tableau de la wilaya 53",
         "page": "10"
       },
-      "name_ar": "عين صالح",
-      "name_ar_source": "seat_commune",
+      "name_ar": "إن صالح",
+      "name_ar_source": "decree_21_198_ar",
       "seat_commune_code": 5301
     },
     {

@@ -1,5 +1,5 @@
-// The 25 reviewed Arabic commune-name repairs: 23 upstreamed from the Web app's own
-// copy of the flagship table (private tracker #239), plus the two wilaya seat names
+// The 26 reviewed Arabic commune-name repairs: 23 upstreamed from the Web app's own
+// copy of the flagship table (private tracker #239), plus the three wilaya seat names
 // below.
 //
 // WHY THEY WERE NOT HERE. The app kept a fork of this table and repaired the
@@ -38,6 +38,11 @@
 //            defect this closes. Found by @geoalgeria/telecom, whose 5G records publish
 //            the registry's Arabic commune name: 22 records carried برج بوعريرج and 3
 //            carried إيليزي.
+//            5301 In Salah moved with its wilaya rather than toward it: wilaya 53 was
+//            respelled إن صالح (scripts/lib/jo-2026-corrections.mjs) by the Owner's
+//            decision of 27 Nov 2026, on the Arabic table of décret exécutif 21-198
+//            (JORA n° 38 of 2021, p. 10), the Journal officiel's French "In Salah" and
+//            the DGPC bulletins' ولاية إن صالح, and its seat follows so the two agree.
 //
 // Shared so the fix script and test/commune-name-ar.test.mjs cannot disagree
 // about which repairs are applied.
@@ -69,6 +74,7 @@ export const NAME_AR_REPAIRS = [
   { code_commune: 3301, wilaya_code: 33, name_fr: "Illizi", from: "إيليزي", to: "إليزي", repair: "seat" },
   { code_commune: 3401, wilaya_code: 34, name_fr: "Bordj Bou Arreridj", from: "برج بوعريرج", to: "برج بوعريريج", repair: "seat" },
   { code_commune: 3613, wilaya_code: 36, name_fr: "Drean", from: "الذرعـان", to: "الذرعان", repair: "tatweel" },
+  { code_commune: 5301, wilaya_code: 53, name_fr: "Ain Salah", from: "عين صالح", to: "إن صالح", repair: "seat" },
 ];
 
 /** code_commune -> repair. */

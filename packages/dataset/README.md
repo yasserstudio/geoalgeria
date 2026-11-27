@@ -157,7 +157,7 @@ Download `data/geojson/communes.geojson` from this repo, standard GeoJSON, works
 | `data/algeria.json` | JSON | 69 wilayas + communes | Single-file usage |
 | `data/wilayas.json` | JSON | 69 | Wilaya list only |
 | `data/dairas.json` | JSON | 551 | Daira list with member communes, seat commune, kind, Arabic names and audit grades |
-| `data/name-history.json` | JSON | 210 | Former spellings of wilaya and commune names, with the text that replaced each |
+| `data/name-history.json` | JSON | 212 | Former spellings of wilaya and commune names, with the text that replaced each |
 | `data/phone-code-provenance.json` | JSON | 11 | Why wilayas 59–69 carry the `phone_code` they carry: the official texts searched and the reason for each `null` |
 | `data/wilaya-lineage.json` | JSON | 69 | Each wilaya's code on the 58-wilaya and 48-wilaya maps, with the article of each law that sets it; communes carry it as `wilaya_code_58` / `wilaya_code_48` |
 | `data/fires/burned-area.json` | JSON | 69 | Burned area: hectares per wilaya and month since 2001, from NASA MODIS MCD64A1 (ODbL) |
