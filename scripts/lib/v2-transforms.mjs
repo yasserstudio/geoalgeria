@@ -32,6 +32,7 @@ import {
 } from "../../packages/schema/index.js";
 import { reconcileCurrentWilayaByCommune } from "./current-wilaya-by-commune.mjs";
 import { relabelCommuneAr } from "./telecom-commune-ar.mjs";
+import { withCommuneByName } from "./commune-by-name.mjs";
 import { foldNameDashes } from "./no-em-dash.mjs";
 import { communeTable, languageFields } from "./language-pass.mjs";
 
@@ -526,6 +527,8 @@ export const MIGRATIONS = {
 
   jeunesse: {
     file: "institutions.json",
+    // A label with no code gets the Commune it names (#490), after the review ledger.
+    afterReview: withCommuneByName,
     map: (r) => clean({
       id: String(r.id).padStart(5, "0"),
       name: r.name, name_ar: r.name_ar,
@@ -543,7 +546,7 @@ export const MIGRATIONS = {
       sources: [{ key: "mjs", name: "Ministry of Youth and Sports: SIG", url: "https://sig.mjs.gov.dz", license: "Factual public listing (Ministry of Youth and Sports)" }],
       license: "Factual public listing (Ministry of Youth and Sports)",
       estimatedUniverse: null,
-      coverageNote: "Youth institutions (auberges & maisons de jeunes, camps) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 129 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value.",
+      coverageNote: "Youth institutions (auberges & maisons de jeunes, camps) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 129 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value. Elsewhere commune_code is the one commune the SIG's commune label names in its wilaya (a small spelling difference allowed only when one commune is that close), kept only when the point is inside that commune's outline; 99 records whose label names no commune, or a commune their point is outside, keep commune_code null (quality/commune-by-name-review.json).",
       titles: { en: "Algeria youth institutions", fr: "Établissements de jeunesse d'Algérie", ar: "مؤسسات الشباب الجزائرية" },
       stats: (rows) => ({ by_type: count(rows, "type"), named_ar: rows.filter((r) => r.name_ar).length }),
     },
@@ -551,6 +554,8 @@ export const MIGRATIONS = {
 
   sports: {
     file: "facilities.json",
+    // A label with no code gets the Commune it names (#490), after the review ledger.
+    afterReview: withCommuneByName,
     map: (r) => clean({
       id: String(r.id).padStart(5, "0"),
       name: r.name,
@@ -568,7 +573,7 @@ export const MIGRATIONS = {
       sources: [{ key: "mjs", name: "Ministry of Youth and Sports: SIG", url: "https://sig.mjs.gov.dz", license: "Factual public listing (Ministry of Youth and Sports)" }],
       license: "Factual public listing (Ministry of Youth and Sports)",
       estimatedUniverse: null,
-      coverageNote: "Sports facilities (stadiums, gyms, fields, pools) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 270 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value.",
+      coverageNote: "Sports facilities (stadiums, gyms, fields, pools) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 270 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value. Elsewhere commune_code is the one commune the SIG's commune label names in its wilaya (a small spelling difference allowed only when one commune is that close), kept only when the point is inside that commune's outline; 180 records whose label names no commune, or a commune their point is outside, keep commune_code null (quality/commune-by-name-review.json).",
       titles: { en: "Algeria sports facilities", fr: "Infrastructures sportives d'Algérie", ar: "المنشآت الرياضية الجزائرية" },
       stats: (rows) => ({ by_type: count(rows, "type"), named: named(rows) }),
     },
@@ -716,7 +721,7 @@ export const MIGRATIONS = {
         source: "mobilis",
         type: r.type, code: r.code, address: r.address, address_ar: r.address_ar,
       }) },
-      { file: "pdv.json", geojson: false, map: (r) => clean({
+      { file: "pdv.json", geojson: false, afterReview: withCommuneByName, map: (r) => clean({
         id: "pdv-" + r.id, name: r.name,
         wilaya_code: r.wilaya_code, commune_code: null, commune: r.commune ?? null,
         ...geoNone,
@@ -728,7 +733,7 @@ export const MIGRATIONS = {
       sources: [{ key: "mobilis", name: "Mobilis: ATM Mobilis (mobilis.dz)", url: "https://www.mobilis.dz", license: "Data © ATM Mobilis; redistributed for reference" }],
       license: "Data © ATM Mobilis; redistributed for reference",
       estimatedUniverse: null,
-      coverageNote: "Mobilis retail network: commercial agencies (geocoded) and points of sale (PDV, listed but not geocoded).",
+      coverageNote: "Mobilis retail network: commercial agencies (geocoded) and points of sale (PDV, listed but not geocoded). A point of sale's commune_code is the one commune its Mobilis commune name names in its wilaya (a small spelling difference allowed only when one commune is that close); 36 names that match no commune keep commune_code null (quality/commune-by-name-review.json). Mobilis still lists some communes under their pre-2026 wilaya; 503 points of sale are moved to the current wilaya, with source_wilaya_code preserving the Mobilis value.",
       titles: { en: "Mobilis stores (Algeria)", fr: "Points de vente Mobilis", ar: "نقاط بيع موبيليس" },
       stats: (rows) => ({ by_type: count(rows, "type") }),
     },
@@ -1033,6 +1038,13 @@ let cachedCommuneTable = null;
  * @returns {{ records: object[], metadata: object, review: object }}
  */
 
+/** The afterReview pass MIGRATIONS declares for one file, from a `files` entry or, for a
+ *  single-file package, from the package itself. */
+export function afterReviewFor(pkg, file) {
+  const spec = MIGRATIONS[pkg];
+  return spec?.files?.find((s) => s.file === file)?.afterReview ?? (spec?.file === file ? spec.afterReview : undefined);
+}
+
 export function writePackageV2({
   pkg,
   dir,
@@ -1128,8 +1140,7 @@ export function writePackageV2({
     // from the caller's `files` entry, because three callers build that entry by hand
     // (the package fetchers, scripts/migrate-to-v2.mjs and scripts/apply-overrides.mjs)
     // and a re-emit that quietly dropped the pass would revert the labels.
-    const afterReview =
-      f.afterReview ?? MIGRATIONS[pkg]?.files?.find((s) => s.file === f.file)?.afterReview;
+    const afterReview = f.afterReview ?? afterReviewFor(pkg, f.file);
     // Then the language pass (ADR 0007, private tracker #489), for every package: it
     // fills each missing language field from the first rung that has it and marks it
     // with `<field>_source`, after afterReview so it sees the reviewed commune.

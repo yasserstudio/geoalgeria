@@ -34,8 +34,8 @@ export interface Institution {
   wilaya_code: string;
   /** Ministry wilaya code when it differs from the reconciled current wilaya. */
   source_wilaya_code?: string;
-  /** Commune (ONS) code where a unique canonical match supports a reconciled
-   *  current wilaya; otherwise null because the SIG supplies only a name. */
+  /** Commune (ONS) code of the one commune the SIG's commune name names in its
+   *  wilaya, where the point does not contradict it; otherwise null. */
   commune_code: string | null;
   /** Commune name (French, uppercase as published), or `null` where the SIG leaves
    *  its commune referential unset (21 records as of 2026-10-27). */

@@ -96,8 +96,10 @@ data/
   "name": "Auberge de jeunes El amir Abdelkader, Sbaa",
   "name_ar": null,
   "wilaya_code": "01",
-  "commune_code": null,
+  "commune_code": "0126",
   "commune": "SEBAA",
+  "commune_ar": "السبع",
+  "commune_ar_source": "derived",
   "lat": 28.2186,
   "lng": -0.173,
   "geo_precision": "exact",
@@ -123,8 +125,13 @@ from the ministry's legacy public map by nearest-neighbour geo-match (≤ 200 m,
 type-checked so a different kind of facility's name is never grafted on), present on ~59% of
 records, `null` where no confident match exists (as above). `name` is `null` for the ~5% the
 source leaves blank; `commune` and `daira` are French (uppercase, as published), or `null` on the 21 and 3 records whose SIG referential is unset. `commune_code`
-is populated for 143 records: 129 whose exact current, former (JORA) or official 2021 ONS commune
-label and point agree, and 14 reviewed corrections; otherwise it is `null`. `refs.mjs` is the
+is populated for 2,235 records: 129 whose exact current, former (JORA) or official 2021 ONS commune
+label and point agree, 14 reviewed corrections, and 2,092 more where the commune label names
+exactly one commune in the wilaya (allowing a small spelling difference) and the point is inside
+that commune's outline. The other 99 keep `null`: 18 have no commune label, and the rest name no
+commune or one their point is outside (listed with a reason in
+`quality/commune-by-name-review.json` in the repository). `commune_ar` is our Communes' Arabic
+name for the code (`commune_ar_source: "derived"`). `refs.mjs` is the
 ministry GIS's own per-record UUID (`properties.id` of the `etablissements_de_jeunes` layer),
 on every establishment since the 2026-10-27 refresh: `id` is carried on it, so an establishment
 the ministry renames, re-addresses or re-places keeps its id. The CSV carries `refs` as a JSON

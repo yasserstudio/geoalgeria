@@ -4,8 +4,8 @@
   "ref": "origin/main",
   "note": "Published records their own geometry contradicts. `kind: commune_outline` is a coordinate outside the OpenStreetMap outline of the commune the record names; `kind: wilaya_polygon` is a record with no commune outline to check whose coordinate is inside a different wilaya's shipped polygon. Every row is a defect, not a tolerance: `rule` names the clause of scripts/lib/commune-resolver.mjs that decides it today, and the group's reason says which two claims disagree and who can settle it. `pre_existing` is recomputed by running the same rule over the same file at origin/main, so a row this batch created cannot hide among the rows it inherited (those are yasserstudio/geoalgeria.com#209). Records with no commune outline whose coordinate is inside NO wilaya polygon are not listed and not failed, because the 69 shipped outlines are display-grade (mapshaper `dp 2% keep-shapes`, a 3.4 km median vertex gap) and cut inside the shoreline. Regenerate with `node scripts/build-wilaya-containment-exceptions.mjs --write`.",
   "files_checked": 46,
-  "count": 281,
-  "pre_existing": 281,
+  "count": 279,
+  "pre_existing": 279,
   "created_by_this_batch": 0,
   "groups": [
     {
@@ -1977,16 +1977,16 @@
     {
       "file": "packages/sports/data/facilities.json",
       "package": "sports",
-      "count": 18,
-      "pre_existing": 18,
+      "count": 16,
+      "pre_existing": 16,
       "created_by_this_batch": 0,
       "kinds": {
         "outside_own_commune_outline": 7,
-        "outside_declared_wilaya_polygon": 11
+        "outside_declared_wilaya_polygon": 9
       },
       "rules": {
-        "kept_low_precision": 2,
-        "commune_outline": 16
+        "kept_low_precision": 1,
+        "commune_outline": 15
       },
       "reason": "the facility's wilaya is the ministry register's own column, its coordinate geocoded from the same row, so a disagreement is a register row to re-check",
       "records": [
@@ -2099,18 +2099,6 @@
           "pre_existing": true
         },
         {
-          "id": "02802",
-          "declared_wilaya": "26",
-          "declared_commune": null,
-          "lng": 3.05,
-          "lat": 35.8538,
-          "rule": "kept_low_precision",
-          "kind": "outside_declared_wilaya_polygon",
-          "containing_commune": null,
-          "containing_wilaya": "67",
-          "pre_existing": true
-        },
-        {
           "id": "03466",
           "declared_wilaya": "34",
           "declared_commune": null,
@@ -2180,18 +2168,6 @@
           "kind": "outside_declared_wilaya_polygon",
           "containing_commune": null,
           "containing_wilaya": "24",
-          "pre_existing": true
-        },
-        {
-          "id": "04493",
-          "declared_wilaya": "44",
-          "declared_commune": null,
-          "lng": 2.5192,
-          "lat": 36.1979,
-          "rule": "commune_outline",
-          "kind": "outside_declared_wilaya_polygon",
-          "containing_commune": null,
-          "containing_wilaya": "26",
           "pre_existing": true
         },
         {

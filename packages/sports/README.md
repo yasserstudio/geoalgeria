@@ -114,8 +114,10 @@ data/
   "id": "00006",
   "name": "Bassin de natation T'sabit",
   "wilaya_code": "01",
-  "commune_code": null,
+  "commune_code": "0108",
   "commune": "TSABIT",
+  "commune_ar": "تسابيت",
+  "commune_ar_source": "derived",
   "lat": 28.3057,
   "lng": -0.2446,
   "geo_precision": "exact",
@@ -138,8 +140,13 @@ data/
 Names, communes and daïras are French (as published by the ministry's GIS). `name`
 is `null` for 1,659 facilities the ministry lists with no name (their `type_label_fr`
 still identifies them). `wilaya_code` is zero-padded to two digits; `commune_code`
-is populated for 284 records: 270 whose exact current, former (JORA) or official 2021 ONS
-commune label and point agree, and 14 reviewed corrections; otherwise it is `null`. Reconciled records use the current Wilaya and preserve a
+is populated for 5,054 records: 270 whose exact current, former (JORA) or official 2021 ONS
+commune label and point agree, 14 reviewed corrections, and 4,770 more where the commune
+label names exactly one commune in the wilaya (allowing a small spelling difference) and
+the point is inside that commune's outline. The other 180 keep `null`: their label matches
+no commune, or their point is outside the commune it names, so label and point disagree
+(listed with a reason in `quality/commune-by-name-review.json` in the repository).
+`commune_ar` is our Communes' Arabic name for the code (`commune_ar_source: "derived"`). Reconciled records use the current Wilaya and preserve a
 differing ministry value in `source_wilaya_code`.
 `geo_precision` is `"exact"` or `"approximate"` (every facility is geocoded, so
 neither is ever `null` here); `geo_method` is always `"sig_mjs"`. `source` is

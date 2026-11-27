@@ -77,6 +77,13 @@ Couvrant **69 wilayas**, chaque infrastructure géolocalisée – 5 106 sur un p
 `exact`, les 128 restantes `approximate`. `wilaya_code` est relié au modèle de
 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
 
+`commune_code` est renseigné sur 5 054 infrastructures : 270 dont le libellé de commune et le point
+concordent, 14 corrections relues, et 4 770 dont le libellé désigne une seule commune de la wilaya
+(à une petite différence d'orthographe près) et dont le point est dans le contour de cette commune.
+Les 180 autres gardent `null` : leur libellé ne correspond à aucune commune, ou leur point est hors de
+la commune nommée (liste avec motif dans `quality/commune-by-name-review.json` du dépôt).
+`commune_ar` est le nom arabe de la commune pour ce code (`commune_ar_source: "derived"`).
+
 `refs.mjs` est l'UUID propre à chaque fiche du SIG du ministère (`properties.id` de la
 couche `infrastructures_sportives`), présent sur chaque infrastructure depuis l'actualisation
 du 27 octobre 2026. L'`id` est reporté d'une version à l'autre sur cet UUID : une

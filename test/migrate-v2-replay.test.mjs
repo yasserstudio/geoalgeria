@@ -32,6 +32,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { MIGRATIONS } from "../scripts/migrate-to-v2.mjs";
+import { afterReviewFor } from "../scripts/lib/v2-transforms.mjs";
 import { sharedPoints } from "../packages/schema/index.js";
 import { foldNameDashes } from "../scripts/lib/no-em-dash.mjs";
 import { communeTable, languageFields } from "../scripts/lib/language-pass.mjs";
@@ -526,7 +527,7 @@ for (const [pkg, file, map] of SPECS) {
       // (scripts/lib/telecom-commune-ar.mjs), so replay that here as the dash fold is
       // replayed above. It runs after CORRECTIONS because a reviewed wilaya is what the
       // commune is resolved against.
-      const afterReview = MIGRATIONS[pkg]?.files?.find((spec) => spec.file === file)?.afterReview;
+      const afterReview = afterReviewFor(pkg, file);
       if (afterReview) Object.assign(produced, afterReview(produced));
       const shipped = committed.get(produced.id);
       // A refreshed source may remove a row sampled at the v2 cutover. Its

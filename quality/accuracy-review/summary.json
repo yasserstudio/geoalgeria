@@ -172,11 +172,11 @@
     },
     {
       "path": "packages/jeunesse/data/institutions.json",
-      "sha256": "5e11d11e5ea7600dcdca1c12a95ce7c5dfa552af77ada363ff58d8b4e3a99bde"
+      "sha256": "7ac035937d08a6f3e326f683a8065990cc1d324a576b1e3bdd15766a4d1c5763"
     },
     {
       "path": "packages/jeunesse/data/metadata.json",
-      "sha256": "1339b69aaeeb577e3e84e1653dc00cade49b73311de9eb789723047dbd2393f4"
+      "sha256": "4e1d4902bb4f5183343eb24c2d1bb3161408eacae04bef71da306089f366391d"
     },
     {
       "path": "packages/livraison/data/carriers.json",
@@ -204,11 +204,11 @@
     },
     {
       "path": "packages/mobilis/data/metadata.json",
-      "sha256": "2ec83c79999860996e90fc733cddf661b9dead1724fcda57bda3dc8116060eed"
+      "sha256": "0a1cf4509404cea2090a41f8f291998be61be3d4ac797e4a88b48f3b5e5b0c47"
     },
     {
       "path": "packages/mobilis/data/pdv.json",
-      "sha256": "3c79e54350fa637696c20d3e9cc4f832c981e77ddbc495b15aeca3f1c8f04b2a"
+      "sha256": "5df79298ed09caccdc211ed4a7f85bacd9a0eb76b16a5974d033c169e8740c71"
     },
     {
       "path": "packages/mosquees/data/metadata.json",
@@ -276,11 +276,11 @@
     },
     {
       "path": "packages/sports/data/facilities.json",
-      "sha256": "137ee1aefce788235a8509ac666de54f8f02210cecebde344a4f6596d4e6a2ec"
+      "sha256": "68af0bf18d5f9e06b305d6cacdc6e1ce929cc40b1472ad52d8df4e12f7ef6078"
     },
     {
       "path": "packages/sports/data/metadata.json",
-      "sha256": "0e76cceb8257560884f5547afc1a80a1fc816f8b981ec5ed601df3b61a82ef08"
+      "sha256": "2a40552a6a1222ee7238cb18735c868a182aeaebf9201d536ba4e3351ae692f7"
     },
     {
       "path": "packages/sports/data/retired-ids.json",
@@ -333,10 +333,10 @@
   "candidates": 17331,
   "reasons": {
     "approximate_coordinate": 16491,
-    "inside_adjacent_wilaya": 191,
+    "inside_adjacent_wilaya": 190,
     "missing_coordinate": 491,
     "outside_all_wilaya_boundaries": 200,
-    "outside_declared_wilaya": 391,
+    "outside_declared_wilaya": 390,
     "shared_coordinate": 1034
   },
   "datasets": [
@@ -1445,7 +1445,7 @@
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "Youth institutions (auberges & maisons de jeunes, camps) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 129 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value.",
+        "coverage_note": "Youth institutions (auberges & maisons de jeunes, camps) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 129 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value. Elsewhere commune_code is the one commune the SIG's commune label names in its wilaya (a small spelling difference allowed only when one commune is that close), kept only when the point is inside that commune's outline; 99 records whose label names no commune, or a commune their point is outside, keep commune_code null (quality/commune-by-name-review.json).",
         "wilayas_covered": 69,
         "bbox": [
           -8.1489,
@@ -1633,8 +1633,8 @@
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "Mobilis retail network: commercial agencies (geocoded) and points of sale (PDV, listed but not geocoded).",
-        "wilayas_covered": 67,
+        "coverage_note": "Mobilis retail network: commercial agencies (geocoded) and points of sale (PDV, listed but not geocoded). A point of sale's commune_code is the one commune its Mobilis commune name names in its wilaya (a small spelling difference allowed only when one commune is that close); 36 names that match no commune keep commune_code null (quality/commune-by-name-review.json). Mobilis still lists some communes under their pre-2026 wilaya; 503 points of sale are moved to the current wilaya, with source_wilaya_code preserving the Mobilis value.",
+        "wilayas_covered": 69,
         "bbox": [
           -8.14066,
           21.318254,
@@ -2059,9 +2059,9 @@
       "candidates": 137,
       "reasons": {
         "approximate_coordinate": 128,
-        "inside_adjacent_wilaya": 11,
+        "inside_adjacent_wilaya": 10,
         "outside_all_wilaya_boundaries": 1,
-        "outside_declared_wilaya": 12,
+        "outside_declared_wilaya": 11,
         "shared_coordinate": 39
       },
       "metadata_path": "packages/sports/data/metadata.json",
@@ -2080,7 +2080,7 @@
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "Sports facilities (stadiums, gyms, fields, pools) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 270 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value.",
+        "coverage_note": "Sports facilities (stadiums, gyms, fields, pools) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 270 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value. Elsewhere commune_code is the one commune the SIG's commune label names in its wilaya (a small spelling difference allowed only when one commune is that close), kept only when the point is inside that commune's outline; 180 records whose label names no commune, or a commune their point is outside, keep commune_code null (quality/commune-by-name-review.json).",
         "wilayas_covered": 69,
         "bbox": [
           -8.4324,
@@ -2685,9 +2685,9 @@
       "candidates": 137,
       "reasons": {
         "approximate_coordinate": 128,
-        "inside_adjacent_wilaya": 11,
+        "inside_adjacent_wilaya": 10,
         "outside_all_wilaya_boundaries": 1,
-        "outside_declared_wilaya": 12,
+        "outside_declared_wilaya": 11,
         "shared_coordinate": 39
       },
       "path": "packages/sports/data/facilities.json"
