@@ -104,7 +104,8 @@ data/
   "class": "CE",
   "postal_code": "01000",
   "postal_code_old": null,
-  "address": "ADRAR CENTRE RUE DES MARYTIM"
+  "address": "ADRAR CENTRE RUE DES MARYTIM",
+  "address_ar": null
 }
 ```
 
@@ -114,11 +115,16 @@ When Algérie Poste publishes a different native value, the optional
 `source_commune_code` preserves it unchanged.
 `geo_precision` is `"exact"` (or `null` alongside `lat`/`lng` when the office
 isn't geocoded); `geo_method` names how the point was obtained.
+`name_ar` is `null` when Algérie Poste gives the office no Arabic name.
+`address_ar` is set only when `address` just repeats the office's name or its
+commune's: it is then that name's `name_ar` or `commune_ar` (739 of 3,907
+offices). Every other office has `null`; no address is transliterated.
 
 **ATM** – same shape, keyed by `id`/`name`/`wilaya_code`/`postal_code` with
 `lat`/`lng`, plus a `status` field (`"OPEN"`, `"CLOSED (OFFLINE)"`, or the
 undocumented source value `"1"`). `commune_code` is populated for 90
 corroborated records and is otherwise `null`; `address` is always `null`.
+ATMs have no `name_ar` and no `address_ar`.
 
 ## Need the administrative divisions too?
 

@@ -104,7 +104,8 @@ data/
   "class": "CE",
   "postal_code": "01000",
   "postal_code_old": null,
-  "address": "ADRAR CENTRE RUE DES MARYTIM"
+  "address": "ADRAR CENTRE RUE DES MARYTIM",
+  "address_ar": null
 }
 ```
 
@@ -114,11 +115,16 @@ GeoAlgeria. عندما ينشر بريد الجزائر قيمة أصلية مخ
 `source_commune_code` دون تغيير. `geo_precision` تكون `"exact"` (أو `null` إلى جانب
 `lat`/`lng` عندما لا يكون المكتب مُرمّزًا جغرافيًا)؛ `geo_method` يحدد كيفية
 الحصول على الإحداثية.
+يكون `name_ar` قيمة `null` عندما لا يعطي بريد الجزائر للمكتب اسمًا بالعربية.
+لا يُملأ `address_ar` إلا عندما يكرر `address` اسم المكتب أو اسم بلديته فقط:
+فيكون عندئذ `name_ar` أو `commune_ar` نفسه (739 مكتبًا من 3907). وتبقى قيمته
+`null` في باقي المكاتب، ولا يُكتب أي عنوان بحروف عربية نقلًا عن اللاتينية.
 
 **جهاز صراف آلي** – نفس الشكل، مُعرّف بـ `id`/`name`/`wilaya_code`/`postal_code`
 مع `lat`/`lng`، بالإضافة إلى حقل `status` (‏`"OPEN"`، ‏`"CLOSED (OFFLINE)"`، أو
 قيمة المصدر غير الموثقة `"1"`)؛ يُملأ `commune_code` في 90 سجلًا مؤكّدًا ويبقى
 `null` في غيرها، بينما يبقى `address` دائمًا `null`.
+لا يحمل جهاز الصراف الآلي `name_ar` ولا `address_ar`.
 
 ## هل تحتاج التقسيمات الإدارية أيضًا؟
 

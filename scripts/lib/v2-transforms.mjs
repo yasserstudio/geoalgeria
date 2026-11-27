@@ -33,6 +33,7 @@ import {
 import { reconcileCurrentWilayaByCommune } from "./current-wilaya-by-commune.mjs";
 import { relabelCommuneAr } from "./telecom-commune-ar.mjs";
 import { foldNameDashes } from "./no-em-dash.mjs";
+import { postOfficeArabicFields } from "./poste-arabic.mjs";
 
 /** Write via a temp sibling + rename so a reader never sees a torn file. Not a
  *  whole-directory transaction; a crash between renames can still leave a mix of
@@ -656,7 +657,9 @@ export const MIGRATIONS = {
         ...geoExact(r, "baridimap"),
         source: "baridimap",
         class: r.class, postal_code: r.postal_code, postal_code_old: r.postal_code_old, address: r.address,
-      }) },
+      }),
+      // name_ar cleaned and address_ar derived from the reviewed values (private tracker #476).
+      afterReview: postOfficeArabicFields },
       { file: "atms.json", map: (r) => clean({
         id: String(r.id), name: r.name,
         ...reconcileCurrentWilayaByCommune(r),

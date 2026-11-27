@@ -70,6 +70,7 @@ import { normalizeRuleErrors } from "./lib/normalize-rules.mjs";
 import { emDashErrors, nameEmDashErrors } from "./lib/no-em-dash.mjs";
 import { rules as normalizeRules } from "../packages/normalize/index.js";
 import { corpus as normalizeCorpus } from "../packages/normalize/fixtures/corpus.js";
+import { postOfficeArabicProblems } from "./lib/poste-arabic.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const errors = [];
@@ -465,6 +466,9 @@ const PACKAGES = {
       csv: "csv/postoffices.csv",
       geojson: "geojson/postoffices.geojson",
       required: ["id", "name", "wilaya_code"],
+      // name_ar has Arabic text or is null; address_ar is one of the record's own
+      // published Arabic names or null, never a transliteration (private tracker #476).
+      rowProblems: postOfficeArabicProblems,
     },
     {
       json: "atms.json",
@@ -1028,6 +1032,8 @@ function validateDataset(pkg, spec) {
   // this check never sees. test/no-em-dash.test.mjs walks every published
   // GeoJSON for that reason, and parses neither the CSV nor the SQL.
   for (const problem of nameEmDashErrors([{ label, json: arr }])) fail(problem);
+  if (spec.rowProblems)
+    for (const row of arr) for (const problem of spec.rowProblems(row)) fail(`${label} id=${row.id}: ${problem}`);
 
   // Every populated commune_code is a foreign key into the flagship commune
   // table. Format-only validation allowed thousands of stale-but-well-formed

@@ -28,8 +28,8 @@ export interface PostOffice {
   id: string;
   /** Office name (French / transliterated). */
   name: string;
-  /** Office name in Arabic. */
-  name_ar: string;
+  /** Office name in Arabic, or null when Algérie Poste gives none. */
+  name_ar: string | null;
   /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
   wilaya_code: string;
   /** Algérie Poste's pre-reform wilaya code when the commune now belongs to a
@@ -63,6 +63,10 @@ export interface PostOffice {
   postal_code_old: string | null;
   /** Street address. */
   address: string;
+  /** Arabic for `address`, only when the address just repeats the office's
+   *  name or its commune's: then it is `name_ar` or `commune_ar`. Null for every
+   *  other office; no address is transliterated. */
+  address_ar: string | null;
   /** Present when a versioned evidence review corrected this record
    *  (quality/overrides/). */
   review_status?: "corrected";
