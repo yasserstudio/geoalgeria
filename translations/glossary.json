@@ -139,7 +139,7 @@
       "fr": "Cité",
       "ar": "حي",
       "status": "approved",
-      "note": "English wording of addresses still open (ADR 0007)"
+      "note": "English keeps \"Cité\" as part of the name (Cité 500 Logements), like street names (owner, 27 Nov 2026)"
     },
     {
       "fr": "Rue",
@@ -149,22 +149,23 @@
     {
       "fr": "Place",
       "ar": "ساحة",
-      "status": "proposed"
+      "status": "approved"
     },
     {
       "fr": "Lotissement",
       "ar": "تجزئة",
-      "status": "proposed"
+      "status": "approved"
     },
     {
       "fr": "Route",
       "ar": "طريق",
-      "status": "proposed"
+      "status": "approved"
     },
     {
       "fr": "Boulevard",
       "ar": "شارع",
-      "status": "proposed"
+      "status": "approved",
+      "note": "Same Arabic as Rue, as in Algerian usage (owner, 27 Nov 2026)"
     },
     {
       "fr": "Centre",
@@ -272,7 +273,11 @@
       "status": "approved",
       "avoid_en": [
         "young people"
-      ]
+      ],
+      "except_fr": [
+        "jeunes talents"
+      ],
+      "note": "Youth as in Maison de jeunes (دار الشباب). In \"jeunes talents\" it means young: المواهب الشابة, Young talent (owner, 27 Nov 2026)"
     },
     {
       "fr": "Culture",

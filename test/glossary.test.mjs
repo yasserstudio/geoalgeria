@@ -72,6 +72,14 @@ test("Arabic is written without tashkeel (CONTRIBUTING.md, Naming)", () => {
   assert.deepEqual(glossaryProblems(t, { terms: [] }), ['jeunesse type_label "Fabricant": ar has tashkeel; write it without']);
 });
 
+test("a term does not apply inside a phrase it lists in except_fr", () => {
+  const glossary = { terms: [{ fr: "jeunes", ar: "شباب", en: "youth", status: "approved", except_fr: ["jeunes talents"] }] };
+  const talents = table([{ text: "École de jeunes talents", ar: "مدرسة المواهب الشابة", en: "Young talent school" }]);
+  assert.deepEqual(glossaryProblems(talents, glossary), []);
+  const house = table([{ text: "Maison de jeunes", ar: "دار الشابة", en: "Young house" }]);
+  assert.equal(glossaryProblems(house, glossary).length, 2);
+});
+
 test("a proposed term is not enforced until it is approved", () => {
   const proposed = { terms: [{ fr: "Place", ar: "ساحة", en: "square", status: "proposed" }] };
   const t = table([{ text: "Place des Martyrs", ar: "مقام الشهيد", en: "Martyrs' Memorial" }]);

@@ -74,7 +74,8 @@ whose table field is missing a language or its `_source`.
 `glossary.json` (the Term list) fixes how a French term is written in Arabic and English, in
 Algerian usage (أوت not أغسطس, GAB not DAB, حي for Cité). Each term has `fr`, `ar`,
 `en`, a `status` (`approved` or `proposed`), optional `avoid_<lang>` lists (forbidden
-renderings, checked only where that term appears) and a `note`. The top-level `avoid`
+renderings, checked only where that term appears), optional `except_fr` (phrases
+where the word means something else, such as "jeunes talents") and a `note`. The top-level `avoid`
 lists words forbidden in every entry.
 
 `test/glossary.test.mjs` checks every entry of every table, pending ones included,

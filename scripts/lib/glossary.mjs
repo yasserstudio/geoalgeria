@@ -52,6 +52,8 @@ export function glossaryProblems(table, glossary) {
     for (const term of glossary.terms) {
       if (term.status === "proposed") continue;
       if (!text.fr || !hasWords(text.fr, term.fr)) continue;
+      // A phrase where the word means something else ("jeunes talents": young, not youth).
+      if ((term.except_fr ?? []).some((phrase) => hasWords(text.fr, phrase))) continue;
       if (term.ar && text.ar && !hasArabic(text.ar, term.ar)) problems.push(`${where}: ar lacks "${term.ar}" (${term.fr})`);
       if (term.en && text.en && !hasWords(text.en, term.en)) problems.push(`${where}: en lacks "${term.en}" (${term.fr})`);
       for (const lang of ["fr", "ar", "en"]) forbidden[lang].push(...(term[`avoid_${lang}`] ?? []));
