@@ -29,6 +29,13 @@ does with `name_ar_source`: `"publisher"`, a named source, `"derived"`, or
 tell what Algérie Poste wrote from what we wrote. A later publisher value replaces
 our translation.
 
+One exception, decided by the Owner on 27 Nov 2026: a free-text label a source
+uses only to say which commune a record is in is an input, not a publisher name.
+The Mobilis and Ooredoo 5G files are the case: the operators rewrite their Arabic
+commune column between pulls, so once a record resolves to one of our Communes,
+`commune_ar` is that Commune's Arabic name, marked `"derived"`. Where nothing
+resolves, the operator's label ships unchanged.
+
 English for proper names and street names is the Latin form as used in Algeria
 ("Rue Larbi Ben M'hidi", "Bordj El Kiffan"), unless an official English name
 exists. Generic words (Cité, Centre, Pharmacie, Lycée) and descriptive fields are
