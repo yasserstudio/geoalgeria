@@ -238,8 +238,12 @@ _Avoid_: officine, drugstore, chemist
 ### Record attributes
 
 **Bilingual**:
-Carrying both a French (`Fr`) and an Arabic (`Ar`) name for a record.
+Carrying both a French (`Fr`) and an Arabic (`Ar`) name for a record. ADR 0007 extends every reader-facing field to French, Arabic and English; a value we filled carries its **Language source**.
 _Avoid_: multilingual, translated, i18n
+
+**Language source**:
+Where one language of a field comes from, published as `<field>_source` right after the field (`commune_ar_source`). The **language pass** fills a missing language from the first rung that has it: `publisher` (the record's own source wrote it, kept as written), a key of `metadata.sources` (a named source with a compatible licence), `derived` (our own data, such as the Commune's Arabic name looked up by `commune_code`), then `translation` (written by us). A higher rung replaces a lower one on the next emit (ADR 0007). Not **Evidence type**, whose `derived` describes a whole Source.
+_Avoid_: provenance (for a language), origin, translated flag
 
 **Geocoded**:
 Carrying real `lat`/`lng` coordinates for a record (as opposed to density-only or wilaya-linked-only).

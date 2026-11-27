@@ -34,10 +34,12 @@ import { dirname, join } from "node:path";
 import { MIGRATIONS } from "../scripts/migrate-to-v2.mjs";
 import { sharedPoints } from "../packages/schema/index.js";
 import { foldNameDashes } from "../scripts/lib/no-em-dash.mjs";
+import { communeTable, languageFields } from "../scripts/lib/language-pass.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf-8"));
 const FIXTURE = read("test/fixtures/migrate-v2-v1-sample.json");
+const COMMUNES_AR = communeTable();
 
 /** [pkg, file, map] for every file the migration writes. */
 const SPECS = Object.entries(MIGRATIONS).flatMap(([pkg, cfg]) =>
@@ -543,7 +545,13 @@ for (const [pkg, file, map] of SPECS) {
           produced.source_commune_code = shipped.source_commune_code;
         else delete produced.source_commune_code;
       }
-      assert.deepEqual(produced, shipped, `${pkg}/${file}: transform output differs from the committed record ${produced.id}`);
+      // The writer's language pass (ADR 0007, #489) fills each missing language field
+      // last, so replay it last: an enriched commune_code above is what it derives from.
+      assert.deepEqual(
+        languageFields(produced, COMMUNES_AR),
+        shipped,
+        `${pkg}/${file}: transform output differs from the committed record ${produced.id}`,
+      );
     }
   });
 }

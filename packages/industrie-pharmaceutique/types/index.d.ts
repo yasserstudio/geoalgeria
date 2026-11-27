@@ -30,6 +30,12 @@ export interface PharmaManufacturer {
   commune_code: string | null;
   /** Commune name (French), when resolved. Null when only the wilaya is known. */
   commune: string | null;
+  /** Commune name (Arabic): the source's own when it publishes one, otherwise
+   *  our Communes' name for `commune_code`. Present whenever `commune_code` is. */
+  commune_ar?: string;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Latitude (commune or wilaya centroid). */
   lat: number;
   /** Longitude (commune or wilaya centroid). */

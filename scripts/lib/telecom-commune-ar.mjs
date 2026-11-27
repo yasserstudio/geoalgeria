@@ -96,5 +96,20 @@ export function communeArForSite(site) {
   return canonicalCommuneForSite(site)?.name_ar ?? site.commune_ar ?? null;
 }
 
-/** Writer hook: one record with its Arabic commune label resolved. */
-export const relabelCommuneAr = (row) => ({ ...row, commune_ar: communeArForSite(row) });
+/** Writer hook: one record with its Arabic commune label resolved. A label taken from
+ *  our Communes is marked `derived` (ADR 0007); the operator's own label is left
+ *  unmarked, and stays so on a record with no `commune_code` (#490), which the
+ *  language pass skips. */
+export const relabelCommuneAr = (row) => {
+  const { commune_ar_source, ...rest } = row;
+  const canonical = canonicalCommuneForSite(rest);
+  if (!canonical) return { ...rest, commune_ar: rest.commune_ar ?? null };
+  // The `_source` sits right after its field, as the language pass places it.
+  const out = {};
+  for (const [key, value] of Object.entries(rest)) {
+    out[key] = key === "commune_ar" ? canonical.name_ar : value;
+    if (key === "commune_ar") out.commune_ar_source = "derived";
+  }
+  if (!("commune_ar" in out)) Object.assign(out, { commune_ar: canonical.name_ar, commune_ar_source: "derived" });
+  return out;
+};

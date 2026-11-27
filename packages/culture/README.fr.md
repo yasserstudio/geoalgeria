@@ -121,6 +121,8 @@ data/
   "wilaya_code": "16",
   "commune_code": "1607",
   "commune": "Casbah",
+  "commune_ar": "القصبة",
+  "commune_ar_source": "derived",
   "lat": 36.777301,
   "lng": 3.057572,
   "geo_precision": "exact",

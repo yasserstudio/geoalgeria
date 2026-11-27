@@ -542,6 +542,9 @@ declare namespace algeriaGeodata {
     commune: string;
     /** Commune name in Arabic. */
     commune_ar: string;
+    /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+     *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+    commune_ar_source: "publisher" | "derived" | "translation" | (string & {});
     /** Latitude, or null when the office is not geocoded. */
     lat: number | null;
     /** Longitude, or null. Both coordinates are set, or both are null. */
@@ -576,6 +579,9 @@ declare namespace algeriaGeodata {
     commune: string;
     /** Commune name in Arabic. */
     commune_ar: string;
+    /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+     *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+    commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
     /** Latitude, or null when the ATM is not geocoded. */
     lat: number | null;
     /** Longitude, or null. Both coordinates are set, or both are null. */

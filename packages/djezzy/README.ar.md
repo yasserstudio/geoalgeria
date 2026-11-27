@@ -86,6 +86,8 @@ data/
   "wilaya_code": "01",
   "commune_code": "0101",
   "commune": "Adrar",
+  "commune_ar": "أدرار",
+  "commune_ar_source": "derived",
   "lat": 27.87194,
   "lng": -0.28569,
   "geo_precision": "exact",

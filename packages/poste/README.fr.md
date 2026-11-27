@@ -97,6 +97,7 @@ data/
   "commune_code": "0101",
   "commune": "ADRAR",
   "commune_ar": "أدرار",
+  "commune_ar_source": "publisher",
   "lat": 27.8708439,
   "lng": -0.2871417,
   "geo_precision": "exact",
@@ -112,7 +113,10 @@ data/
 `class` est la catégorie du bureau (`CE`, `R1`–`R4`, `HC`, `GA`). `commune_code`
 est le code ONS normalisé à 4 chiffres qui se joint au `code_commune` de
 GeoAlgeria. Quand Algérie Poste publie une valeur native différente, le champ
-facultatif `source_commune_code` la conserve sans modification. `geo_precision` vaut `"exact"` (ou `null` avec `lat`/`lng` quand
+facultatif `source_commune_code` la conserve sans modification.
+`commune_ar_source` indique l'origine de `commune_ar` : `"publisher"` est l'arabe
+d'Algérie Poste, conservé tel quel ; `"derived"` est le nom du registre national
+des communes pour `commune_code`, utilisé quand Algérie Poste n'en donne pas. `geo_precision` vaut `"exact"` (ou `null` avec `lat`/`lng` quand
 le bureau n'est pas géocodé) ; `geo_method` indique comment le point a été obtenu.
 
 **DAB** – même structure, identifié par `id`/`name`/`wilaya_code`/`postal_code`

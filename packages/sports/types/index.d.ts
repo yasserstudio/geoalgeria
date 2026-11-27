@@ -44,6 +44,12 @@ export interface Facility {
   commune_code: string | null;
   /** Commune name, as published by the SIG (not necessarily canonical casing). */
   commune: string;
+  /** Commune name (Arabic): the source's own when it publishes one, otherwise
+   *  our Communes' name for `commune_code`. Present whenever `commune_code` is. */
+  commune_ar?: string;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Latitude: every facility in this dataset is geocoded. */
   lat: number;
   /** Longitude: every facility in this dataset is geocoded. */

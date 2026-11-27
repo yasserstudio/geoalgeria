@@ -182,6 +182,8 @@ data/
   "wilaya_code": "02",
   "commune_code": "0207",
   "commune": "Beni Haoua",
+  "commune_ar": "بني حواء",
+  "commune_ar_source": "derived",
   "lat": 36.530021,
   "lng": 1.58226,
   "geo_precision": "exact",

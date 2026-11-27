@@ -122,7 +122,8 @@ commune's **official Arabic name from the national commune registry** wherever a
 record resolves to a canonical commune, 3,013 of 4,093; where nothing resolves,
 the operator's own Arabic label is published unchanged. The operators treat that
 column as free text and rewrite it between pulls, so their spelling of it is not
-what ships. Fields a given operator doesn't provide are `null` (Djezzy publishes
+what ships. `commune_ar_source` is `"derived"` on a registry name and absent
+where the record has no canonical commune. Fields a given operator doesn't provide are `null` (Djezzy publishes
 no commune at all; Mobilis and Ooredoo publish a commune name but no street
 address). For Ooredoo,
 `name` is the covered commune and points are `approximate`

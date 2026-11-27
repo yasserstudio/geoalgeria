@@ -70,6 +70,7 @@ import { normalizeRuleErrors } from "./lib/normalize-rules.mjs";
 import { emDashErrors, nameEmDashErrors } from "./lib/no-em-dash.mjs";
 import { rules as normalizeRules } from "../packages/normalize/index.js";
 import { corpus as normalizeCorpus } from "../packages/normalize/fixtures/corpus.js";
+import { languageProblems } from "./lib/language-pass.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const errors = [];
@@ -1073,6 +1074,13 @@ function validateDataset(pkg, spec) {
   } catch (e) {
     fail(`${pkg}/metadata.json: cannot read: ${e.message}`);
   }
+  // Every enabled language field is filled and says where it came from (ADR 0007).
+  // Enabled per package as each ticket lands its fields; #489 enables commune_ar
+  // everywhere a record carries a commune_code, and a spec can narrow it with
+  // `languages`. A named source must be one of the package's own source keys.
+  const languages = { enabled: spec.languages ?? ["commune_ar"], sources: (meta.sources ?? []).map((s) => s.key) };
+  for (const row of arr) for (const problem of languageProblems(row, languages)) fail(`${label} id=${row.id}: ${problem}`);
+
   // v2 packages carry canonical metadata: multi-file packages track per-file counts in
   // entities[], single-file packages use record_count. v1 uses the package-named key.
   const isV2 = requireV2(pkg, meta);

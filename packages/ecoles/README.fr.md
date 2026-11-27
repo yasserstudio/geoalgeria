@@ -139,6 +139,8 @@ data/
   "wilaya_code": "16",
   "commune_code": "1651",
   "commune": "Ouled Fayet",
+  "commune_ar": "اولاد فايت",
+  "commune_ar_source": "derived",
   "lat": 36.729359,
   "lng": 2.939451,
   "geo_precision": "approximate",

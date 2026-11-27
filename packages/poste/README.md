@@ -96,6 +96,7 @@ data/
   "commune_code": "0101",
   "commune": "ADRAR",
   "commune_ar": "أدرار",
+  "commune_ar_source": "publisher",
   "lat": 27.8708439,
   "lng": -0.2871417,
   "geo_precision": "exact",
@@ -112,6 +113,9 @@ data/
 the normalized 4-digit ONS code that joins to GeoAlgeria's `code_commune`.
 When Algérie Poste publishes a different native value, the optional
 `source_commune_code` preserves it unchanged.
+`commune_ar_source` says where `commune_ar` comes from: `"publisher"` is
+Algérie Poste's own Arabic, kept as written; `"derived"` is the national
+commune registry's name for `commune_code`, used where Algérie Poste gives none.
 `geo_precision` is `"exact"` (or `null` alongside `lat`/`lng` when the office
 isn't geocoded); `geo_method` names how the point was obtained.
 

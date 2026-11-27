@@ -96,6 +96,7 @@ data/
   "commune_code": "0101",
   "commune": "ADRAR",
   "commune_ar": "أدرار",
+  "commune_ar_source": "publisher",
   "lat": 27.8708439,
   "lng": -0.2871417,
   "geo_precision": "exact",
@@ -111,7 +112,10 @@ data/
 `class` هو تصنيف المكتب (`CE`، `R1`–`R4`، `HC`، `GA`). `commune_code` هو
 كود ONS الموحّد المكوّن من 4 أرقام، والذي يرتبط بـ `code_commune` الخاص بـ
 GeoAlgeria. عندما ينشر بريد الجزائر قيمة أصلية مختلفة، يحتفظ بها الحقل الاختياري
-`source_commune_code` دون تغيير. `geo_precision` تكون `"exact"` (أو `null` إلى جانب
+`source_commune_code` دون تغيير. ويبيّن `commune_ar_source` مصدر `commune_ar`:
+القيمة `"publisher"` تعني الاسم العربي كما كتبه بريد الجزائر دون تغيير، والقيمة
+`"derived"` تعني اسم البلدية في السجل الوطني للبلديات حسب `commune_code`، ويُستعمل
+حين لا يذكر بريد الجزائر اسمًا. `geo_precision` تكون `"exact"` (أو `null` إلى جانب
 `lat`/`lng` عندما لا يكون المكتب مُرمّزًا جغرافيًا)؛ `geo_method` يحدد كيفية
 الحصول على الإحداثية.
 

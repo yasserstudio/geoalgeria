@@ -28,6 +28,7 @@ import { RESOLVE_RULES, describeLinkage, resolveCommune } from "../../../scripts
 import { TIFINAGH_LETTER, splitByScript, stripLeadingMarks } from "../../../scripts/lib/name-script.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
 import { looseKey } from "../../../packages/normalize/index.js";
+import { communeTable, languageFields } from "../../../scripts/lib/language-pass.mjs";
 import { mergeDoubleMappings } from "../../../scripts/lib/merge-double-mappings.mjs";
 import https from "node:https";
 
@@ -432,10 +433,9 @@ function readCache() {
   return json.elements;
 }
 
-async function main() {
-  const OFFLINE = process.argv.includes("--cache");
+/** A pull: the OSM elements to published rows, ids carried over and merges forwarded. */
+async function build(OFFLINE, committed, retiredIds, migrations) {
   const osmRaw = OFFLINE ? readCache() : await fetchOSM();
-  const committed = readCommitted(OUT_DIR, "pharmacies.json") ?? [];
   const published = new Map();
   for (const r of committed) {
     if (r.refs?.osm && r.wilaya_code) published.set(`osm:${r.refs.osm}`, r);
@@ -459,8 +459,6 @@ async function main() {
   // `{wilaya_code}-{seq}`, so a pinned id whose prefix the commune join has
   // contradicted is re-issued into its own wilaya's id space instead, and the stale
   // id retires with a forward to the new one (private tracker #255).
-  const retiredIds = readRetiredIds(OUT_DIR);
-  const migrations = readRetiredMigrations(OUT_DIR);
   carryOverIds(rows, committed, (r) => (r.refs?.osm ? `osm:${r.refs.osm}` : null), "pharmacies", retiredIds, {
     prefixOf: (r) => r.wilaya_code,
     migrations,
@@ -496,15 +494,32 @@ async function main() {
     );
   }
 
+  return rows;
+}
+
+async function main() {
+  const OFFLINE = process.argv.includes("--cache");
+  // --reemit runs the emit below over the committed records, with no pull at all: how
+  // a change to the shared rules (the language pass, private tracker #489) lands on a
+  // package whose raw pull is not committed. Every other step is skipped.
+  const REEMIT = process.argv.includes("--reemit");
+  const committed = readCommitted(OUT_DIR, "pharmacies.json") ?? [];
+  const retiredIds = readRetiredIds(OUT_DIR);
+  const migrations = readRetiredMigrations(OUT_DIR);
+  let rows = REEMIT ? committed : await build(OFFLINE, committed, retiredIds, migrations);
+  // Each missing language field from the first rung that has it (ADR 0007).
+  const table = communeTable();
+  rows = rows.map((r) => languageFields(r, table));
+
   const cols = [
     "id", "name", "name_fr", "name_ar", "wilaya_code", "commune_code", "commune",
-    "lat", "lng", "geo_precision", "geo_method", "source", "refs",
+    "commune_ar", "commune_ar_source", "lat", "lng", "geo_precision", "geo_method", "source", "refs",
     "operator", "phone", "opening_hours", "dispensing", "address",
   ];
 
   // A live pull stamps today; a --cache replay reuses the committed dates so it
   // reproduces the committed metadata instead of flipping it to the replay date.
-  const { updated, retrieved } = resolveDates(OUT_DIR, OFFLINE);
+  const { updated, retrieved } = resolveDates(OUT_DIR, OFFLINE || REEMIT);
   const named = rows.filter((r) => r.name).length;
   const metadata = {
     ...buildMetadata({
