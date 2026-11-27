@@ -1,0 +1,23 @@
+# Language audit (ADR 0007), 2026-11-27
+
+`node research/_language-audit/audit.mjs .` counts, per published data file, the
+rows whose reader-facing text is missing a language. Measured on `main` 7adb2844,
+before #476 (post office `address_ar` then covers 739 of 3,907).
+
+| Gap | Rows | Largest files | Rung that fills it |
+|---|---:|---|---|
+| `commune` with no Arabic | 65,379 | mosquees 20,759, pdv 12,180, ecoles 11,849, sports 5,234, pharmacies 3,811 | derived: Communes by `commune_code` (46k now; 19,303 rows in pdv, sports, jeunesse have no `commune_code` yet) |
+| `name` with no Arabic | 43,078 | pdv 12,180, mosquees 4,646, ecoles 3,766, sports 3,575, 5G sites 4,093, ATMs 2,023, formation 1,963, bank branches 1,704 | derived first (many "names" are a place: 5G sites, ATMs), then translation |
+| `address` with no Arabic | 35,143 | pdv 12,180, sports 4,905, post offices 3,907, ecoles 2,620, jeunesse 2,289, formation 1,816, bank branches 1,688 | publisher (BaridiMap check pending), derived, then translation |
+| type label with no Arabic | 7,368 | sports `type_label_fr` 5,234, formation `type_label` 1,963, enseignement-superieur 171 | translation (a few dozen distinct labels) |
+| Arabic name with no Latin | 108 | jeunesse 57, enseignement-superieur 51 | translation |
+| free text | 3 fields | tourisme `description`, livraison `notes`, mosquees `denomination` | translation |
+
+English: no package publishes `_en` for type labels or descriptions yet; proper
+names and streets use the Latin form (ADR 0007). Complete today: wilayas,
+communes, route endpoints, mobilis agences; dairas miss 3 Arabic names.
+
+Order proposed for tickets: (1) `commune_ar` derived everywhere, (2) post office
+addresses, (3) type labels in Arabic and English, (4) place-like names (5G, ATMs)
+derived, (5) per-package name and address translation, largest first, each with a
+review list.
