@@ -84,12 +84,30 @@ export interface Ecole {
   cycle_label_fr: string;
   /** Canonical Arabic label for the cycle. */
   cycle_label_ar: string;
+  /** Where `cycle_label_ar` comes from (ADR 0007): "translation" (our reviewed
+   *  translation table, translations/) or "publisher". */
+  cycle_label_ar_source: "publisher" | "derived" | "translation" | (string & {});
+  /** English cycle label: ours from the reviewed translation table
+   *  (translations/), unless the source publishes one. */
+  cycle_label_en: string;
+  /** Where `cycle_label_en` comes from (ADR 0007): "translation" (our table),
+   *  "publisher" or a key of `metadata.sources`. */
+  cycle_label_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** Establishment kind (mostly "regular"; special-purpose kinds carry cycle "autre"). */
   kind: EcoleKind;
   /** Canonical French label for the kind. */
   kind_label_fr: string;
   /** Canonical Arabic label for the kind. */
   kind_label_ar: string;
+  /** Where `kind_label_ar` comes from (ADR 0007): "translation" (our reviewed
+   *  translation table, translations/) or "publisher". */
+  kind_label_ar_source: "publisher" | "derived" | "translation" | (string & {});
+  /** English kind label: ours from the reviewed translation table
+   *  (translations/), unless the source publishes one. */
+  kind_label_en: string;
+  /** Where `kind_label_en` comes from (ADR 0007): "translation" (our table),
+   *  "publisher" or a key of `metadata.sources`. */
+  kind_label_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** ISCED levels served, from OSM `isced:level`; null if absent. */
   isced_levels: IscedLevels | null;
   /** Ownership sector when asserted (operator:type or a privé/خاص name), else null. */

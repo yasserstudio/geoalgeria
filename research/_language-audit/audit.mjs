@@ -21,7 +21,9 @@ for (const f of files) {
     name_no_fr: k.has("name_ar") || k.has("name_fr") || k.has("name") ? c((r) => hasAr(r.name_ar) && !has(latin(r))) : 0,
     commune_no_ar: k.has("commune") ? c((r) => has(r.commune) && !hasAr(r.commune_ar)) : 0,
     address_no_ar: c((r) => has(r.address ?? r.adresse ?? r.adresse_fr) && !hasAr(r.address_ar)),
-    label_no_ar: [...k].filter((x) => /label(_fr)?$/.test(x)).map((x) => [x, c((r) => has(r[x]) && !hasAr(r[x.replace(/(_fr)?$/, "_ar").replace("label_ar_ar","label_ar")]))]).filter(([, n]) => n).map(([x, n]) => `${x}:${n}`).join(" "),
+    // A label is in Arabic when it is itself Arabic (MFEP's type_label) or has an _ar sibling.
+    label_no_ar: [...k].filter((x) => /label(_fr)?$/.test(x)).map((x) => [x, c((r) => has(r[x]) && ![x, x.replace(/(_fr)?$/, "_ar"), x.replace(/_fr$/, "")].some((y) => hasAr(r[y])))]).filter(([, n]) => n).map(([x, n]) => `${x}:${n}`).join(" "),
+    label_no_en: [...k].filter((x) => /label(_fr)?$/.test(x)).map((x) => [x, c((r) => has(r[x]) && !has(r[x.replace(/(_fr)?$/, "_en")]))]).filter(([, n]) => n).map(([x, n]) => `${x}:${n}`).join(" "),
     text_fields: [...k].filter((x) => /^(description|notes|denomination|via|terminus\d|from|to)$/.test(x)).join(","),
   };
   out.push(g);

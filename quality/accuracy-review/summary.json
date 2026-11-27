@@ -4,7 +4,7 @@
   "inputs": [
     {
       "path": "packages/agriculture/data/agriculture.json",
-      "sha256": "fe165419758b3869430ebf5d8332f521d96008e1b78807c763e65769cd644536"
+      "sha256": "8cea2b7101bfd1845665f1111f0556c7afcfa7df96e7541fb7350bd2c8ad2938"
     },
     {
       "path": "packages/agriculture/data/metadata.json",
@@ -56,7 +56,7 @@
     },
     {
       "path": "packages/cliniques/data/cliniques.json",
-      "sha256": "7bb781b8a5c78e262d279a634afb8103d58d85ede1768c76c7f0a73f7d2b79f3"
+      "sha256": "2b88807e1f70ef734badf344f4dccff0455dfbe3259183ade23ad42d2d3ad77f"
     },
     {
       "path": "packages/cliniques/data/metadata.json",
@@ -68,7 +68,7 @@
     },
     {
       "path": "packages/culture/data/culture.json",
-      "sha256": "935d016af7dc67ddee7ae01bb740409658dd3d60490c3d26bf1d0ec79ba9694d"
+      "sha256": "b9f4cc8c478a386a4df2f59e45d270a38536499e6a54771f6e1a4efd63ce90f2"
     },
     {
       "path": "packages/culture/data/metadata.json",
@@ -92,7 +92,7 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "1e9e03fa3196e168172a2b9441e4b839d8e5daac9bb9319f45271f323fa7d3fd"
+      "sha256": "a142d8d2ed381ffbca58595ffeb5da5de71e224832cca947a7a570ea7ccbb3fd"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
@@ -116,7 +116,7 @@
     },
     {
       "path": "packages/enseignement-superieur/data/institutions.json",
-      "sha256": "d49f5e35e7fa55f7d3c11b4d3d6d33bba3ef252c7cba987f3e8ee536d6dd7a4d"
+      "sha256": "ff7107cd058d750558f107689982dd5afeeaade599785fe4dc601f2a4a12d39d"
     },
     {
       "path": "packages/enseignement-superieur/data/metadata.json",
@@ -140,7 +140,7 @@
     },
     {
       "path": "packages/formation-professionnelle/data/establishments.json",
-      "sha256": "e7b320bc42fae3fe7312cec63b624deec017ac79378e601eab6d52f1f1e13900"
+      "sha256": "62e07dbc8d7a9e8354404249dd9a9e11c20fea255ecca04218b5c6d7353ca924"
     },
     {
       "path": "packages/formation-professionnelle/data/metadata.json",
@@ -164,7 +164,7 @@
     },
     {
       "path": "packages/industrie-pharmaceutique/data/industrie-pharmaceutique.json",
-      "sha256": "2173ccf19023bbfec1cd7357638b622f8705e9e6bdf61b410ee63cc791bb4ace"
+      "sha256": "a4626d1808930c0d4ed22d8be266dba59899e17ab66bcacfaee774aec927e6e4"
     },
     {
       "path": "packages/industrie-pharmaceutique/data/metadata.json",
@@ -172,7 +172,7 @@
     },
     {
       "path": "packages/jeunesse/data/institutions.json",
-      "sha256": "7ac035937d08a6f3e326f683a8065990cc1d324a576b1e3bdd15766a4d1c5763"
+      "sha256": "932bbabe65a41d843799deb06fdbc1954d958f81f52a48f79eefe154e90008d4"
     },
     {
       "path": "packages/jeunesse/data/metadata.json",
@@ -224,7 +224,7 @@
     },
     {
       "path": "packages/ooredoo/data/stores.json",
-      "sha256": "62c5e54fb08c4dd6f277625ba8baf48bff9a8be0f33b9e88e2f64ec766a4aa1c"
+      "sha256": "9713e0837d6b79e860513b059b631cce09f951c2f2d64bbeb868b5c49de49a42"
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
@@ -272,11 +272,11 @@
     },
     {
       "path": "packages/sante/data/sante.json",
-      "sha256": "299d2f9b8f305fe75fe303836ef4c8558e60a688ff33d8e8c414b7055c8ad2ea"
+      "sha256": "99cd89967718e14814e5fc1f72403f367b01253c7020e6d946d0246983631342"
     },
     {
       "path": "packages/sports/data/facilities.json",
-      "sha256": "68af0bf18d5f9e06b305d6cacdc6e1ce929cc40b1472ad52d8df4e12f7ef6078"
+      "sha256": "e32e838d29eb7c319662f7ab3c4423639c7f8b9f281b1e01cc0e538f0d832deb"
     },
     {
       "path": "packages/sports/data/metadata.json",

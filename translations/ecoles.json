@@ -1,0 +1,108 @@
+{
+  "package": "ecoles",
+  "fields": [
+    {
+      "field": "cycle_label",
+      "source": "cycle_label_fr",
+      "lang": "fr",
+      "fill": {
+        "ar": "cycle_label_ar",
+        "en": "cycle_label_en"
+      },
+      "ours": [
+        "ar"
+      ]
+    },
+    {
+      "field": "kind_label",
+      "source": "kind_label_fr",
+      "lang": "fr",
+      "fill": {
+        "ar": "kind_label_ar",
+        "en": "kind_label_en"
+      },
+      "ours": [
+        "ar"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "field": "cycle_label",
+      "text": "École (cycle non précisé)",
+      "ar": "مدرسة (المستوى غير محدد)",
+      "en": "School (level not specified)",
+      "review": "checked"
+    },
+    {
+      "field": "cycle_label",
+      "text": "École primaire",
+      "ar": "مدرسة ابتدائية",
+      "en": "Primary school",
+      "review": "checked"
+    },
+    {
+      "field": "cycle_label",
+      "text": "Collège d'enseignement moyen (CEM)",
+      "ar": "متوسطة",
+      "en": "Middle school (CEM)",
+      "review": "checked"
+    },
+    {
+      "field": "cycle_label",
+      "text": "Lycée",
+      "ar": "ثانوية",
+      "en": "Secondary school",
+      "review": "checked"
+    },
+    {
+      "field": "cycle_label",
+      "text": "Préscolaire / maternelle",
+      "ar": "روضة / تعليم تحضيري",
+      "en": "Preschool / nursery",
+      "review": "checked"
+    },
+    {
+      "field": "kind_label",
+      "text": "École ordinaire",
+      "ar": "مدرسة عادية",
+      "en": "Regular school",
+      "review": "checked"
+    },
+    {
+      "field": "kind_label",
+      "text": "Centre de formation",
+      "ar": "مركز تكوين",
+      "en": "Training centre",
+      "review": "checked"
+    },
+    {
+      "field": "kind_label",
+      "text": "École coranique",
+      "ar": "مدرسة قرآنية",
+      "en": "Quranic school",
+      "review": "checked"
+    },
+    {
+      "field": "kind_label",
+      "text": "École spécialisée (besoins spécifiques)",
+      "ar": "مدرسة للتربية الخاصة",
+      "en": "Special needs school",
+      "review": "checked"
+    },
+    {
+      "field": "kind_label",
+      "text": "École / institut de langues",
+      "ar": "مدرسة أو معهد لغات",
+      "en": "Language school / institute",
+      "review": "checked"
+    },
+    {
+      "field": "kind_label",
+      "text": "Auto-école",
+      "ar": "مدرسة تعليم السياقة",
+      "en": "Driving school",
+      "review": "checked"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "package": "sports",
+  "fields": [
+    {
+      "field": "type_label",
+      "source": "type_label_fr",
+      "lang": "fr",
+      "fill": {
+        "ar": "type_label_ar",
+        "en": "type_label_en"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "field": "type_label",
+      "text": "Terrain sportif de proximité",
+      "ar": "ملعب رياضي جواري",
+      "en": "Local sports ground",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Aire de jeux football",
+      "ar": "مساحة لعب لكرة القدم",
+      "en": "Football play area",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Salle OMS",
+      "ar": "قاعة متعددة الرياضات",
+      "en": "Multi-sports hall",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Salle spécialisée",
+      "ar": "قاعة متخصصة",
+      "en": "Specialised sports hall",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Piscine 25 m",
+      "ar": "مسبح 25 م",
+      "en": "25 m swimming pool",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Bassin de natation",
+      "ar": "حوض سباحة",
+      "en": "Swimming pool",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Piscine de proximité",
+      "ar": "مسبح جواري",
+      "en": "Local swimming pool",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Terrain de football",
+      "ar": "ميدان كرة القدم",
+      "en": "Football pitch",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Stade de football",
+      "ar": "ملعب كرة القدم",
+      "en": "Football stadium",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Stade OMS",
+      "ar": "ملعب متعدد الرياضات",
+      "en": "Multi-sports stadium",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Piste d'athlétisme",
+      "ar": "مضمار ألعاب القوى",
+      "en": "Athletics track",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Boulodrome",
+      "ar": "ملعب الكرة الحديدية",
+      "en": "Boules court",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Aire de jeux de loisirs",
+      "ar": "مساحة لعب ترفيهية",
+      "en": "Recreational play area",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Court de tennis",
+      "ar": "ملعب التنس",
+      "en": "Tennis court",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Unité d'hébergement et de récupération",
+      "ar": "وحدة الإيواء والاسترجاع",
+      "en": "Accommodation and recovery unit",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Piscine 50 m",
+      "ar": "مسبح 50 م",
+      "en": "50 m swimming pool",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Stade d'athlétisme",
+      "ar": "ملعب ألعاب القوى",
+      "en": "Athletics stadium",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Centre équestre",
+      "ar": "مركز الفروسية",
+      "en": "Equestrian centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Base nautique",
+      "ar": "قاعدة الرياضات المائية",
+      "en": "Water sports base",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Complexe sportif",
+      "ar": "مركب رياضي",
+      "en": "Sports complex",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Terrain de réplique",
+      "ar": "ميدان التدريب",
+      "en": "Training pitch",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Champ de tir",
+      "ar": "ميدان الرماية",
+      "en": "Shooting range",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Centre de regroupement et de préparation",
+      "ar": "مركز التجمع والتحضير",
+      "en": "Team gathering and preparation centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "École de jeunes talents",
+      "ar": "مدرسة المواهب الشبابية",
+      "en": "Youth talent school",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Grand stade",
+      "ar": "ملعب كبير",
+      "en": "Major stadium",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Centre de formation régional",
+      "ar": "مركز التكوين الجهوي",
+      "en": "Regional training centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Établissement d'éducation physique et sportive",
+      "ar": "مؤسسة التربية البدنية والرياضية",
+      "en": "Physical education and sports establishment",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Parcours d'athlétisme",
+      "ar": "مسار ألعاب القوى",
+      "en": "Athletics course",
+      "review": "checked"
+    }
+  ]
+}

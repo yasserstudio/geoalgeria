@@ -82,6 +82,7 @@ const المسابح = sports.facilitiesByType("P25");      // كل مسابح 2
 تبقى 180 منشأة بقيمة `null`: لا يطابق اسمها أي بلدية، أو تقع نقطتها خارج البلدية المذكورة
 (القائمة مع السبب في `quality/commune-by-name-review.json` في المستودع).
 `commune_ar` هو الاسم العربي للبلدية حسب الرمز (`commune_ar_source: "derived"`).
+`type_label_ar` و`type_label_en` ترجمتنا لنوع المنشأة (`_source: "translation"`)، من `translations/sports.json` في المستودع.
 
 يحمل الحقل `refs.mjs` المعرّف الفريد (UUID) الخاص بكل سجل في نظام المعلومات الجغرافية للوزارة
 (`properties.id` في طبقة `infrastructures_sportives`)، وهو موجود في كل منشأة منذ تحديث 27 أكتوبر 2026.

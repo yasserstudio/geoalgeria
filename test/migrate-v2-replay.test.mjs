@@ -35,7 +35,7 @@ import { MIGRATIONS } from "../scripts/migrate-to-v2.mjs";
 import { afterReviewFor } from "../scripts/lib/v2-transforms.mjs";
 import { sharedPoints } from "../packages/schema/index.js";
 import { foldNameDashes } from "../scripts/lib/no-em-dash.mjs";
-import { communeTable, languageFields } from "../scripts/lib/language-pass.mjs";
+import { communeTable, languageFields, translationTable } from "../scripts/lib/language-pass.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf-8"));
@@ -548,8 +548,9 @@ for (const [pkg, file, map] of SPECS) {
       }
       // The writer's language pass (ADR 0007, #489) fills each missing language field
       // last, so replay it last: an enriched commune_code above is what it derives from.
+      // The package's translation table (#491) fills its labels, as in the writer.
       assert.deepEqual(
-        languageFields(produced, COMMUNES_AR),
+        languageFields(produced, COMMUNES_AR, translationTable(pkg)),
         shipped,
         `${pkg}/${file}: transform output differs from the committed record ${produced.id}`,
       );

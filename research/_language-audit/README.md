@@ -9,11 +9,11 @@ before #476 (post office `address_ar` then covers 739 of 3,907).
 | `commune` with no Arabic | 65,379 | mosquees 20,759, pdv 12,180, ecoles 11,849, sports 5,234, pharmacies 3,811 | derived: Communes by `commune_code` (46k now; 19,303 rows in pdv, sports, jeunesse have no `commune_code` yet). After #489 (27 Nov 2026): 22,387 left, every one with no `commune_code` (#490). After #490: 3,381 left, all in the #490 review list (`quality/commune-by-name-review.json`: pdv 36, sports 180, jeunesse 81) plus 3,084 in packages outside #490 with no `commune_code` (formation 1,963, livraison 650, thermal springs 281, enseignement-superieur 166, 5G Ooredoo 24) |
 | `name` with no Arabic | 43,078 | pdv 12,180, mosquees 4,646, ecoles 3,766, sports 3,575, 5G sites 4,093, ATMs 2,023, formation 1,963, bank branches 1,704 | derived first (many "names" are a place: 5G sites, ATMs), then translation |
 | `address` with no Arabic | 35,143 | pdv 12,180, sports 4,905, post offices 3,907, ecoles 2,620, jeunesse 2,289, formation 1,816, bank branches 1,688 | publisher (BaridiMap check pending), derived, then translation |
-| type label with no Arabic | 7,368 | sports `type_label_fr` 5,234, formation `type_label` 1,963, enseignement-superieur 171 | translation (a few dozen distinct labels) |
+| type label with no Arabic | 7,368 | sports `type_label_fr` 5,234, formation `type_label` 1,963, enseignement-superieur 171 | translation (a few dozen distinct labels). After #491 (27 Nov 2026): 0, and 0 with no English. The audit now also counts an Arabic base field (formation's MFEP `type_label`), so 1,963 of the 7,368 were already in Arabic and #491 filled 5,405; 96 entries in `translations/`, 11 packages |
 | Arabic name with no Latin | 108 | jeunesse 57, enseignement-superieur 51 | translation |
 | free text | 3 fields | tourisme `description`, livraison `notes`, mosquees `denomination` | translation |
 
-English: no package publishes `_en` for type labels or descriptions yet; proper
+English: since #491 every type label has `_en` (the audit's `label_no_en` column); descriptions do not yet; proper
 names and streets use the Latin form (ADR 0007). Complete today: wilayas,
 communes, route endpoints, mobilis agences; dairas miss 3 Arabic names.
 

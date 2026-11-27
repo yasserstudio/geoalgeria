@@ -150,6 +150,9 @@ data/
   "type": "ehs",
   "type_label_fr": "Établissement Hospitalier Spécialisé",
   "type_label_ar": "المؤسسة الاستشفائية المتخصصة",
+  "type_label_ar_source": "translation",
+  "type_label_en": "Specialised Hospital Establishment",
+  "type_label_en_source": "translation",
   "sector": "public",
   "slug": "etablissement-hospitalier-specialise-psychiatrie-adrar"
 }
@@ -202,6 +205,9 @@ OpenStreetMap أكّده مالك المشروع على الخريطة ضمن 50
   "type": "chu",
   "type_label_fr": "Centre Hospitalo-Universitaire",
   "type_label_ar": "المركز الاستشفائي الجامعي",
+  "type_label_ar_source": "translation",
+  "type_label_en": "University Hospital Centre",
+  "type_label_en_source": "translation",
   "sector": "public",
   "site_of": "06-chu-01"
 }

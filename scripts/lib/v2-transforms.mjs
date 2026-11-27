@@ -34,7 +34,7 @@ import { reconcileCurrentWilayaByCommune } from "./current-wilaya-by-commune.mjs
 import { relabelCommuneAr } from "./telecom-commune-ar.mjs";
 import { withCommuneByName } from "./commune-by-name.mjs";
 import { foldNameDashes } from "./no-em-dash.mjs";
-import { communeTable, languageFields } from "./language-pass.mjs";
+import { communeTable, languageFields, translationTable } from "./language-pass.mjs";
 
 /** Write via a temp sibling + rename so a reader never sees a torn file. Not a
  *  whole-directory transaction; a crash between renames can still leave a mix of
@@ -1143,11 +1143,13 @@ export function writePackageV2({
     const afterReview = f.afterReview ?? afterReviewFor(pkg, f.file);
     // Then the language pass (ADR 0007, private tracker #489), for every package: it
     // fills each missing language field from the first rung that has it and marks it
-    // with `<field>_source`, after afterReview so it sees the reviewed commune.
+    // with `<field>_source`, after afterReview so it sees the reviewed commune. The
+    // package's translation table (translations/<pkg>.json, #491) fills its labels.
     const languageTable = (cachedCommuneTable ??= communeTable());
+    const translations = translationTable(pkg);
     const rows = foldNameDashes(
       (afterReview ? reviewed.records.map((row) => afterReview(row)) : reviewed.records).map((row) =>
-        languageFields(row, languageTable),
+        languageFields(row, languageTable, translations),
       ),
     );
     demoteSharedPoints(rows);

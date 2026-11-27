@@ -126,6 +126,10 @@ data/
   "refs": { "mjs": "379177ee-6904-423b-95c8-6e8e388adbce" },
   "type": "BN",
   "type_label_fr": "Bassin de natation",
+  "type_label_ar": "حوض سباحة",
+  "type_label_ar_source": "translation",
+  "type_label_en": "Swimming pool",
+  "type_label_en_source": "translation",
   "daira": "TSABIT",
   "address": "Tsabit. Adrar",
   "capacity": 80,
@@ -146,7 +150,8 @@ label names exactly one commune in the wilaya (allowing a small spelling differe
 the point is inside that commune's outline. The other 180 keep `null`: their label matches
 no commune, or their point is outside the commune it names, so label and point disagree
 (listed with a reason in `quality/commune-by-name-review.json` in the repository).
-`commune_ar` is our Communes' Arabic name for the code (`commune_ar_source: "derived"`). Reconciled records use the current Wilaya and preserve a
+`commune_ar` is our Communes' Arabic name for the code (`commune_ar_source: "derived"`).
+`type_label_ar` and `type_label_en` are our translations of the type (`_source: "translation"`), from `translations/sports.json` in the repository. Reconciled records use the current Wilaya and preserve a
 differing ministry value in `source_wilaya_code`.
 `geo_precision` is `"exact"` or `"approximate"` (every facility is geocoded, so
 neither is ever `null` here); `geo_method` is always `"sig_mjs"`. `source` is

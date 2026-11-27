@@ -10,7 +10,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { applySites, readSitesSeed } from "../packages/sante/scripts/sites.mjs";
-import { communeTable, languageFields } from "../scripts/lib/language-pass.mjs";
+import { communeTable, languageFields, translationTable } from "../scripts/lib/language-pass.mjs";
 
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const records = read("../packages/sante/data/sante.json");
@@ -20,7 +20,8 @@ const clone = (x) => JSON.parse(JSON.stringify(x));
 test("sante sites: the committed records are what the seed builds", () => {
   // The writer's language pass (ADR 0007) gives each new site its Arabic commune.
   const table = communeTable();
-  const rebuilt = applySites(clone(records), seed).map((r) => languageFields(r, table));
+  const labels = translationTable("sante");
+  const rebuilt = applySites(clone(records), seed).map((r) => languageFields(r, table, labels));
   const byId = (rows) => [...rows].sort((a, b) => (a.id < b.id ? -1 : 1));
   assert.deepEqual(byId(rebuilt), byId(records), "re-applying the seed must change nothing (idempotent)");
 });

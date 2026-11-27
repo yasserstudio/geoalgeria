@@ -1,0 +1,40 @@
+{
+  "package": "ooredoo",
+  "fields": [
+    {
+      "field": "type_label",
+      "source": "type_label_fr",
+      "lang": "fr",
+      "fill": {
+        "ar": "type_label_ar",
+        "en": "type_label_en"
+      },
+      "ours": [
+        "ar"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "field": "type_label",
+      "text": "Espace Services Ooredoo",
+      "ar": "فضاء خدمات أوريدو",
+      "en": "Ooredoo Services Space",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Espace Ooredoo",
+      "ar": "فضاء أوريدو",
+      "en": "Ooredoo Space",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "City Shop Ooredoo",
+      "ar": "متجر أوريدو",
+      "en": "City Shop Ooredoo",
+      "review": "checked"
+    }
+  ]
+}

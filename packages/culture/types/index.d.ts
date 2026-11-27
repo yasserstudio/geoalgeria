@@ -80,6 +80,15 @@ export interface CulturalSite {
   type_label_fr: string;
   /** Canonical Arabic label for the type. */
   type_label_ar: string;
+  /** Where `type_label_ar` comes from (ADR 0007): "translation" (our reviewed
+   *  translation table, translations/) or "publisher". */
+  type_label_ar_source: "publisher" | "derived" | "translation" | (string & {});
+  /** English type label: ours from the reviewed translation table
+   *  (translations/), unless the source publishes one. */
+  type_label_en: string;
+  /** Where `type_label_en` comes from (ADR 0007): "translation" (our table),
+   *  "publisher" or a key of `metadata.sources`. */
+  type_label_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** True when the portal offers a 360° virtual tour of the place. */
   has_virtual_tour: boolean;
   /** Deep link to the place's record on the portal. */

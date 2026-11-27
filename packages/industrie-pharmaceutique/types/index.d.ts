@@ -56,6 +56,15 @@ export interface PharmaManufacturer {
   nature_label_fr: string;
   /** Canonical Arabic label for the nature. */
   nature_label_ar: string;
+  /** Where `nature_label_ar` comes from (ADR 0007): "translation" (our reviewed
+   *  translation table, translations/) or "publisher". */
+  nature_label_ar_source: "publisher" | "derived" | "translation" | (string & {});
+  /** English nature label: ours from the reviewed translation table
+   *  (translations/), unless the source publishes one. */
+  nature_label_en: string;
+  /** Where `nature_label_en` comes from (ADR 0007): "translation" (our table),
+   *  "publisher" or a key of `metadata.sources`. */
+  nature_label_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** URL slug. */
   slug: string;
 }

@@ -83,6 +83,7 @@ concordent, 14 corrections relues, et 4 770 dont le libellé désigne une seule 
 Les 180 autres gardent `null` : leur libellé ne correspond à aucune commune, ou leur point est hors de
 la commune nommée (liste avec motif dans `quality/commune-by-name-review.json` du dépôt).
 `commune_ar` est le nom arabe de la commune pour ce code (`commune_ar_source: "derived"`).
+`type_label_ar` et `type_label_en` sont nos traductions du type (`_source: "translation"`), tirées de `translations/sports.json` dans le dépôt.
 
 `refs.mjs` est l'UUID propre à chaque fiche du SIG du ministère (`properties.id` de la
 couche `infrastructures_sportives`), présent sur chaque infrastructure depuis l'actualisation

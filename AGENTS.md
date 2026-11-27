@@ -62,6 +62,11 @@ converted package rebuilds offline (`--cache`). Rules in
 [`sources/README.md`](sources/README.md). Unconverted packages still cache raw
 pulls in gitignored `research/<pkg>/` until they are next touched.
 
+[`translations/`](translations/README.md) holds the **Translation tables**: one per
+package, the reviewed Arabic, French and English the language pass writes where the
+source does not publish a language, plus the Term list (`glossary.json`) every entry
+follows. Edit a table, never the translated values in published data.
+
 [`refresh-schedule.json`](refresh-schedule.json) is the **freshness schedule**:
 one row per published package with its source, the command that refreshes it, a
 cadence, the date its data was last retrieved and when it is next due. It is

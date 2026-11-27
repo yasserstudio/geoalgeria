@@ -1,0 +1,373 @@
+{
+  "note": "Shared by every table in translations/. A French term found (whole words, any case or accents) in an entry must be written with this Arabic and English. avoid lists words never used; a term-level avoid applies wherever that term appears. Format: translations/README.md.",
+  "avoid": {
+    "fr": [
+      "DAB"
+    ],
+    "ar": [
+      "صراف"
+    ]
+  },
+  "terms": [
+    {
+      "fr": "Janvier",
+      "ar": "جانفي",
+      "en": "January",
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "Février",
+      "ar": "فيفري",
+      "en": "February",
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "Mars",
+      "ar": "مارس",
+      "en": "March",
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "Avril",
+      "ar": "أفريل",
+      "en": "April",
+      "avoid_ar": [
+        "أبريل",
+        "نيسان"
+      ],
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "Mai",
+      "ar": "ماي",
+      "en": "May",
+      "avoid_ar": [
+        "مايو",
+        "أيار"
+      ],
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "Juin",
+      "ar": "جوان",
+      "en": "June",
+      "avoid_ar": [
+        "يونيو",
+        "حزيران"
+      ],
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "Juillet",
+      "ar": "جويلية",
+      "en": "July",
+      "avoid_ar": [
+        "يوليو",
+        "تموز"
+      ],
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "Août",
+      "ar": "أوت",
+      "en": "August",
+      "avoid_ar": [
+        "أغسطس",
+        "آب"
+      ],
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "Septembre",
+      "ar": "سبتمبر",
+      "en": "September",
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "Octobre",
+      "ar": "أكتوبر",
+      "en": "October",
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "Novembre",
+      "ar": "نوفمبر",
+      "en": "November",
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "Décembre",
+      "ar": "ديسمبر",
+      "en": "December",
+      "status": "approved",
+      "note": "Algerian (Maghrebi) month names"
+    },
+    {
+      "fr": "GAB",
+      "ar": "موزع",
+      "en": "ATM",
+      "status": "approved",
+      "note": "Guichet automatique; never DAB, never صراف"
+    },
+    {
+      "fr": "point chaud",
+      "ar": "بؤرة",
+      "avoid_ar": [
+        "ساخنة"
+      ],
+      "status": "approved",
+      "note": "fire hotspot"
+    },
+    {
+      "fr": "liaison",
+      "ar": "خط جوي",
+      "status": "approved",
+      "note": "air route between two airports"
+    },
+    {
+      "fr": "Cité",
+      "ar": "حي",
+      "status": "approved",
+      "note": "English wording of addresses still open (ADR 0007)"
+    },
+    {
+      "fr": "Rue",
+      "ar": "شارع",
+      "status": "approved"
+    },
+    {
+      "fr": "Place",
+      "ar": "ساحة",
+      "status": "proposed"
+    },
+    {
+      "fr": "Lotissement",
+      "ar": "تجزئة",
+      "status": "proposed"
+    },
+    {
+      "fr": "Route",
+      "ar": "طريق",
+      "status": "proposed"
+    },
+    {
+      "fr": "Boulevard",
+      "ar": "شارع",
+      "status": "proposed"
+    },
+    {
+      "fr": "Centre",
+      "ar": "مركز",
+      "en": "centre",
+      "status": "approved"
+    },
+    {
+      "fr": "national",
+      "ar": "وطني",
+      "en": "national",
+      "status": "approved"
+    },
+    {
+      "fr": "de proximité",
+      "ar": "جوار",
+      "en": "local",
+      "status": "approved",
+      "note": "جواري / الجوارية"
+    },
+    {
+      "fr": "public",
+      "ar": "عموم",
+      "en": "public",
+      "status": "approved",
+      "note": "عمومي / العمومية"
+    },
+    {
+      "fr": "Établissement",
+      "ar": "مؤسسة",
+      "en": "establishment",
+      "status": "approved"
+    },
+    {
+      "fr": "Salle",
+      "ar": "قاعة",
+      "status": "approved"
+    },
+    {
+      "fr": "Formation",
+      "ar": "تكوين",
+      "en": "training",
+      "status": "approved",
+      "note": "Algerian usage, never تدريب"
+    },
+    {
+      "fr": "formation professionnelle",
+      "ar": "التكوين المهني",
+      "en": "vocational training",
+      "status": "approved"
+    },
+    {
+      "fr": "Annexe",
+      "ar": "ملحقة",
+      "en": "annex",
+      "status": "approved"
+    },
+    {
+      "fr": "Institut",
+      "ar": "معهد",
+      "en": "institute",
+      "status": "approved"
+    },
+    {
+      "fr": "Direction",
+      "ar": "مديرية",
+      "en": "directorate",
+      "status": "approved"
+    },
+    {
+      "fr": "Agriculture",
+      "ar": "فلاح",
+      "en": "agriculture",
+      "status": "approved",
+      "note": "فلاحة, not زراعة"
+    },
+    {
+      "fr": "Agricoles",
+      "ar": "فلاح",
+      "en": "agricultural",
+      "status": "approved"
+    },
+    {
+      "fr": "École",
+      "ar": "مدرسة",
+      "en": "school",
+      "status": "approved"
+    },
+    {
+      "fr": "Lycée",
+      "ar": "ثانوية",
+      "en": "secondary school",
+      "status": "approved"
+    },
+    {
+      "fr": "Université",
+      "ar": "جامع",
+      "en": "university",
+      "status": "approved"
+    },
+    {
+      "fr": "jeunes",
+      "ar": "شباب",
+      "en": "youth",
+      "status": "approved",
+      "avoid_en": [
+        "young people"
+      ]
+    },
+    {
+      "fr": "Culture",
+      "ar": "ثقاف",
+      "en": "culture",
+      "status": "approved"
+    },
+    {
+      "fr": "Musée",
+      "ar": "متحف",
+      "en": "museum",
+      "status": "approved"
+    },
+    {
+      "fr": "Bibliothèque",
+      "ar": "مكتبة",
+      "en": "library",
+      "status": "approved"
+    },
+    {
+      "fr": "Théâtre",
+      "ar": "مسرح",
+      "en": "theatre",
+      "status": "approved"
+    },
+    {
+      "fr": "cinéma",
+      "ar": "سينما",
+      "en": "cinema",
+      "status": "approved"
+    },
+    {
+      "fr": "Santé",
+      "ar": "صح",
+      "en": "health",
+      "status": "approved"
+    },
+    {
+      "fr": "Hôpital",
+      "ar": "مستشفى",
+      "en": "hospital",
+      "status": "approved"
+    },
+    {
+      "fr": "Clinique",
+      "ar": "مصحة",
+      "en": "clinic",
+      "status": "approved"
+    },
+    {
+      "fr": "Fabricant",
+      "ar": "مصنع",
+      "en": "manufacturer",
+      "status": "approved"
+    },
+    {
+      "fr": "Office",
+      "ar": "ديوان",
+      "en": "office",
+      "status": "approved"
+    },
+    {
+      "fr": "Complexe sportif",
+      "ar": "مركب رياضي",
+      "en": "sports complex",
+      "status": "approved"
+    },
+    {
+      "fr": "Maison",
+      "ar": "دار",
+      "status": "approved"
+    },
+    {
+      "fr": "Stade",
+      "ar": "ملعب",
+      "en": "stadium",
+      "status": "approved"
+    },
+    {
+      "fr": "Piscine",
+      "ar": "مسبح",
+      "en": "swimming pool",
+      "status": "approved"
+    },
+    {
+      "fr": "athlétisme",
+      "ar": "ألعاب القوى",
+      "en": "athletics",
+      "status": "approved"
+    },
+    {
+      "fr": "Espace",
+      "ar": "فضاء",
+      "en": "space",
+      "status": "approved"
+    }
+  ]
+}

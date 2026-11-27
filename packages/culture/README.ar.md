@@ -133,6 +133,9 @@ data/
   "category": "heritage",
   "type_label_fr": "Musée",
   "type_label_ar": "متحف",
+  "type_label_ar_source": "translation",
+  "type_label_en": "Museum",
+  "type_label_en_source": "translation",
   "has_virtual_tour": true,
   "url": "https://cartes.patrimoineculturelalgerien.org/fr/node/101",
   "slug": "musee-national-public-d-art-moderne-et-contemporain"
