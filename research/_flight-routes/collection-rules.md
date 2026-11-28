@@ -1058,3 +1058,29 @@ negative. What no longer stands is the filing's detail:
 **What would undo it.** A withdrawal removes the rows under section 32. A new
 dated schedule with bookings open restores `days`, and `verified` if it is a
 filing. A first operated flight promotes them under section 36.
+
+## 39. One Landed rotation retires an `OPERATED_BY_OTHERS` entry (Owner decision, 2026-11-28)
+
+**What happened.** `ALG-JED` sat in `OPERATED_BY_OTHERS` on two August probes that
+returned only Saudia. On 21 Nov `AH 486`, whose regular sector is Annaba to
+Jeddah (`aae-jed`), showed an Algiers to Jeddah sector for Sat 21 Nov that was
+only Scheduled, so nothing changed. The 28 Nov read of the same history shows it
+**Landed**: 7T-VKJ, off 21:20, Landed 04:07. No other Algiers row appears before
+or after it.
+
+**The decision.** One Landed row of Air Algérie metal on an excluded pair is
+enough to retire the exclusion and ship the leg. The exclusion was a finding that
+another airline flew the pair and Air Algérie did not; an observed Air Algérie
+landing contradicts the second half of it, which is the half that kept the arc
+off the map. Section 36 already accepts a single Landed row as proof that a leg
+flew.
+
+- `alg-jed` ships with `flight` `AH 486`, `evidence` `verified` and the history as
+  `source`.
+- `status` is `unclear` and `days` is null: one rotation is no weekly pattern,
+  and nothing says whether it was a one-off, a Hajj or Umrah-period extra, or the
+  start of a service.
+
+**What would change it.** A second Landed rotation on a repeating weekday gives
+`days` and `active`. A dated report that the flight was a one-off charter moves the
+row out under section 32.
