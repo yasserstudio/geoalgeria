@@ -222,8 +222,10 @@ NGA_FR24 = "https://www.flightradar24.com/data/flights/ah5354"
 #                 scheduled. thu/sun.
 #   AAE_JED_FR24  AH 486: Landed Mon 16 and Wed 18 Nov, Mon 23 and Wed 25 Nov
 #                 scheduled. mon/wed. The same number's ALG to JED sector of Sat
-#                 21 Nov is only Scheduled, so it is no Landed row and `alg-jed`
-#                 is not added.
+#                 21 Nov was only Scheduled when read, so `alg-jed` waited. The
+#                 2026-11-28 read (verification-2026-11-28.md) shows it Landed:
+#                 7T-VKJ, off 21:20 Sat 21 Nov, Landed 04:07. One rotation and no
+#                 pattern, so `alg-jed` ships `unclear` with null days (section 39).
 #   ALG_BOD_FR24  AH 1190: Landed Sat 14 and Sun 15 Nov (Sun 15 on LZ-FSA, a
 #                 wet-leased A320 flying the AH number), Sun 22 and Sat 28 Nov
 #                 scheduled. sat/sun.
@@ -850,9 +852,15 @@ VERIFIED = [
     # Algiers leg is carried. thu/sun off the observed nights, not mirrored.
     {"from": "NDJ", "to": "ALG", "flight": "AH 5371", "status": "active",
      "source": NDJ_ALG_FR24, "days": ["thu", "sun"]},
-    # Annaba to Jeddah. Not the excluded ALG-JED (Saudia metal): a different pair.
+    # Annaba to Jeddah, AH 486's regular sector.
     {"from": "AAE", "to": "JED", "flight": "AH 486", "status": "active",
      "days": ["mon", "wed"],
+     "source": AAE_JED_FR24},
+    # Algiers to Jeddah on the same number: one Landed rotation, Sat 21 Nov 2026
+    # (7T-VKJ). Air Algerie metal on the pair retires the OPERATED_BY_OTHERS entry
+    # (section 39, Owner decision 2026-11-28). One rotation is no weekly pattern,
+    # so `unclear` with null days until the history repeats.
+    {"from": "ALG", "to": "JED", "flight": "AH 486", "status": "unclear",
      "source": AAE_JED_FR24},
     # Algiers to Bordeaux, the outbound BOD-ALG has long had.
     {"from": "ALG", "to": "BOD", "flight": "AH 1190", "status": "active",
@@ -1373,11 +1381,10 @@ CODESHARE_ONLY = set()
 # and nothing of Air Algérie's. They may be seasonal, Hajj-period or simply a
 # table error, and either way an arc here would assert something unsupported.
 OPERATED_BY_OTHERS = {
-    # Checked on two independent dates, 4 and 14 August, both returning only
-    # Saudia and no Air Algérie leg whatsoever. A single empty probe would be
-    # weak evidence per section 7; two on different dates, both showing another
-    # airline actually flying the pair, is a different thing entirely.
-    ("ALG", "JED"),   # SV 0340 / SV 0342, Saudia
+    # ALG-JED was here on two August probes that returned only Saudia (SV 0340 /
+    # SV 0342). Removed 2026-11-28: AH 486 landed Algiers to Jeddah on Sat 21 Nov
+    # 2026 on its own Flightradar24 history, which is Air Algerie metal on the
+    # pair (section 39).
     # Amman, re-checked 2026-09-27 and still excluded in THIS direction. The
     # 2026-07-28 screen found RJ 0518 and no Air Algérie leg, and Air Algérie's own
     # Amman service has stayed suspended since. What changed is the other
