@@ -92,7 +92,12 @@ of the wilayas, never from the wilaya's own name: décret n° 84-79 of 3 April 1
 (*JO* n° 40 of 3 June 2026, p. 5) for 59–69. Deriving it from the name resolves 65
 of 69 and gets 4 wrong: wilaya 16's capital is `1601` (Alger Centre, there is no
 commune called "Alger"), and wilayas 53, 54 and 57 spell their capital commune
-`Ain Salah`, `Ain Guezzam` and `El-M'ghaier`. A commune promoted into wilayas
+`Ain Salah`, `Ain Guezzam` and `El-M'ghaier`. In Arabic, wilaya 53, its daira
+In Salah (507) and its capital commune 5301 are all spelled إن صالح, as the
+Arabic table of décret exécutif 21-198 (*JO* n° 38 of 2021, p. 10) prints it,
+the *Journal officiel*'s French text names "la wilaya de In Salah" and the
+Civil Protection (DGPC) bulletins write ولاية إن صالح. All three were spelled
+عين صالح until the Owner's decision of 27 November 2026; that spelling stays in `name-history.json`, so a search for it still finds them. A commune promoted into wilayas
 59–69 keeps its 2021 mother-wilaya prefix, so a capital code need not start with
 its wilaya code: wilaya 59 (Aflou) reads `319`. Per-wilaya source, citation and
 the one point where the decree and OpenStreetMap disagree:
@@ -272,12 +277,12 @@ membership and no name: it only says how far each list has been checked.
   amending text found; 10 agree with it only through a weak name match.
 
 `name_ar` is read from the Arabic table of 26-253 or 21-198 where it prints
-the seat as our commune record spells it (193 rows). The 13 circonscriptions
+the seat as our commune record spells it (194 rows). The 13 circonscriptions
 administratives of Algiers read theirs from décret présidentiel 26-112 of 2026
 (JO n° 19, p. 3), and 31 more dairas from the seats column of the Arabic table
 of 91-306 (JO n° 41 of 1991, pp. 1575-1602), Beni Maouche (60) among them.
 Every other row carries the Arabic name of the commune the daira is named after
-(311 rows). 26 of those 311 are rows whose decree spells the seat another way,
+(310 rows). 25 of those 310 are rows whose decree spells the seat another way,
 such as تامنغست for تمنراست (21-198) or عين الفكرون for عين فكرون (91-306);
 the audit lists them and changes no name. `name_ar` stays null on Bouinan (91),
 Houari Boumédiène (274) and Aïn Smara (279), which no decree read names as they
@@ -333,7 +338,7 @@ communes (id PK, commune_name_fr, commune_name_ar, daira_name_fr, wilaya_code, w
 
 `name-history.json` lists every name this dataset, or GeoAlgeria's own
 published copy of it, used to carry, with the official text that replaced it:
-2 wilayas and 178 communes as of the April 2026 corrections. The current name is
+3 wilayas and 179 communes as of 27 November 2026. The current name is
 authoritative; a former name still finds its record and is never a label. `require("geoalgeria").findCommune(name)` matches both, so an
 address stored before a correction still resolves.
 
