@@ -16,7 +16,7 @@
     },
     {
       "path": "packages/aviation/data/metadata.json",
-      "sha256": "9df1e6e8beec37b5602f5c01d8df64ebca05c212ee6f49f5b25efae3631c8919"
+      "sha256": "ae4d11de6daf30c406142f8ffc6dca50cc1984fbbe360e76eaec51d3ca2986b9"
     },
     {
       "path": "packages/aviation/data/route-endpoints.json",
@@ -24,7 +24,7 @@
     },
     {
       "path": "packages/aviation/data/routes.json",
-      "sha256": "277d745b07060a05b30ea090519d77077281a91a56cbe2d83154743d5a785d99"
+      "sha256": "58e3cff11f4e58a01f7eb45b1905bca324642fc8d05d0fbd9501404b7c26e941"
     },
     {
       "path": "packages/banques/data/banks.json",
@@ -248,7 +248,7 @@
     },
     {
       "path": "packages/poste/data/postoffices.json",
-      "sha256": "3ecd9e59dd85902988b6d2f765523f68fcf8f6591777fa983cdce47068151f01"
+      "sha256": "41701e71d22391df5ed70afb12a282029a47c3fc68aec90c5534afdc99aa6d94"
     },
     {
       "path": "packages/protection-civile/data/metadata.json",
@@ -292,7 +292,7 @@
     },
     {
       "path": "packages/telecom/data/5g-mobilis.json",
-      "sha256": "4fa297dcc1b371d0e7bbccbd7a4aa3e03ba4ca1d942caf64f564708b605e5b26"
+      "sha256": "90a1e366b1f63d339c3b94f3adbbcdd4693537a5c904976fd93b3b2eb60cb3f4"
     },
     {
       "path": "packages/telecom/data/5g-ooredoo.json",
@@ -469,7 +469,7 @@
           "anac": 33,
           "ourairports": 3
         },
-        "routes": 187,
+        "routes": 188,
         "routes_as_of": "2026-10-09"
       }
     },

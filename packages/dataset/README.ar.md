@@ -157,7 +157,7 @@ sqlite3 mydb.sqlite < full.sql
 | `data/algeria.json` | JSON | 69 ولاية + بلديات | الاستخدام بملف واحد |
 | `data/wilayas.json` | JSON | 69 | قائمة الولايات فقط |
 | `data/dairas.json` | JSON | 551 | قائمة الدوائر مع البلديات التابعة وبلدية المقر والنوع والأسماء العربية ومستوى المراجعة |
-| `data/name-history.json` | JSON | 210 | الكتابات السابقة لأسماء الولايات والبلديات، مع النص الذي عوّض كل واحدة منها |
+| `data/name-history.json` | JSON | 212 | الكتابات السابقة لأسماء الولايات والبلديات، مع النص الذي عوّض كل واحدة منها |
 | `data/phone-code-provenance.json` | JSON | 11 | سبب حمل الولايات 59–69 لقيمة `phone_code` الحالية: النصوص الرسمية التي بُحث فيها وسبب كل `null` |
 | `data/wilaya-lineage.json` | JSON | 69 | رمز كل ولاية في خريطتي 58 و48 ولاية، مع مادة القانون التي تحدّده؛ وتحمله البلديات في `wilaya_code_58` و`wilaya_code_48` |
 | `data/fires/burned-area.json` | JSON | 69 | المساحة المحروقة: الهكتارات حسب الولاية والشهر منذ 2001، من NASA MODIS MCD64A1 (ODbL) |

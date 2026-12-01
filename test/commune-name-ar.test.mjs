@@ -17,7 +17,7 @@ import { NAME_AR_CARRIERS } from "./lib/commune-name-ar-carriers.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 test("the repair set is one reviewed row per commune", () => {
-  assert.equal(NAME_AR_REPAIRS.length, 25);
+  assert.equal(NAME_AR_REPAIRS.length, 26);
   const codes = NAME_AR_REPAIRS.map((r) => r.code_commune);
   assert.equal(new Set(codes).size, codes.length, "a commune is repaired twice");
   for (const repair of NAME_AR_REPAIRS) {
@@ -30,14 +30,14 @@ test("the repair set is one reviewed row per commune", () => {
       );
     }
   }
-  // Three rows are not tatweel removals: Souk El Tenine's definite article, and the two
+  // Four rows are not tatweel removals: Souk El Tenine's definite article, and the three
   // wilaya seat communes whose name_ar disagreed with their own wilaya's name.
   assert.deepEqual(
     NAME_AR_REPAIRS.filter((r) => r.repair !== "tatweel").map((r) => r.code_commune),
-    [608, 3301, 3401],
+    [608, 3301, 3401, 5301],
   );
   // A seat repair has to agree with the wilaya table it was repaired from, which is the
-  // only reason those two rows changed.
+  // only reason those three rows changed.
   const wilayaNameAr = new Map(
     JSON.parse(readFileSync(join(ROOT, "packages", "dataset", "data", "wilayas.json"), "utf-8")).wilayas.map(
       (w) => [w.code, w.name_ar],
@@ -76,7 +76,7 @@ for (const [label, read, scope] of NAME_AR_CARRIERS) {
   test(`${label} carries no tatweel in a commune name_ar`, () => {
     // A kashida is justification typography, never part of a name: it folds away
     // in every search key and renders as broken type in a search snippet. Once
-    // the 25 repairs are applied there is none left in this repository's commune
+    // the 26 repairs are applied there is none left in this repository's commune
     // names, so the floor is zero rather than "no more than before".
     const hits = read()
       .filter((row) => row.name_ar?.includes(TATWEEL))

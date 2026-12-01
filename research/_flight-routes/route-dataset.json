@@ -637,6 +637,21 @@
       "great_circle_km": 2255
     },
     {
+      "id": "alg-jed",
+      "from": "ALG",
+      "to": "JED",
+      "carrier": "AH",
+      "flight": "AH 486",
+      "status": "unclear",
+      "days": null,
+      "evidence": "verified",
+      "source": "https://www.flightradar24.com/data/flights/ah486",
+      "sources": [
+        "https://www.flightradar24.com/data/flights/ah486"
+      ],
+      "great_circle_km": 3838
+    },
+    {
       "id": "alg-jnb",
       "from": "ALG",
       "to": "JNB",

@@ -157,7 +157,7 @@ Téléchargez `data/geojson/communes.geojson` depuis ce dépôt – GeoJSON stan
 | `data/algeria.json` | JSON | 69 wilayas + communes | Utilisation en fichier unique |
 | `data/wilayas.json` | JSON | 69 | Liste des wilayas uniquement |
 | `data/dairas.json` | JSON | 551 | Liste des daïras avec communes membres, commune siège, type, noms arabes et niveau d'audit |
-| `data/name-history.json` | JSON | 210 | Anciennes graphies des noms de wilayas et de communes, avec le texte qui a remplacé chacune |
+| `data/name-history.json` | JSON | 212 | Anciennes graphies des noms de wilayas et de communes, avec le texte qui a remplacé chacune |
 | `data/phone-code-provenance.json` | JSON | 11 | Pourquoi les wilayas 59–69 portent le `phone_code` qu'elles portent : les textes officiels consultés et la raison de chaque `null` |
 | `data/wilaya-lineage.json` | JSON | 69 | Le code de chaque wilaya sur les cartes à 58 et à 48 wilayas, avec l'article de loi qui le fixe ; les communes le portent en `wilaya_code_58` / `wilaya_code_48` |
 | `data/fires/burned-area.json` | JSON | 69 | Superficie brûlée : hectares par wilaya et par mois depuis 2001, d'après NASA MODIS MCD64A1 (ODbL) |

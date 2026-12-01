@@ -2,7 +2,7 @@
   "metadata": {
     "title": "GeoAlgeria former names",
     "description": "Names this dataset, or GeoAlgeria's own published copy of it, used to carry, kept so a search for the older spelling still reaches the record. Each entry names the official text that replaced it. The current name is authoritative; a former name still finds its record and is never a label.",
-    "updated": "2026-09-24",
+    "updated": "2026-11-27",
     "sources": [
       {
         "key": "jora-25-2026",
@@ -20,6 +20,12 @@
         "key": "jora-40-2026",
         "name": "Journal Officiel n° 40, 3 June 2026 (Presidential decree 26-206)",
         "url": "https://www.joradp.dz/FTP/JO-FRANCAIS/2026/F2026040.pdf",
+        "evidence_type": "official"
+      },
+      {
+        "key": "decret-21-198",
+        "name": "الجريدة الرسمية رقم 38، 20 ماي 2021 (المرسوم التنفيذي 21-198)",
+        "url": "https://www.joradp.dz/FTP/JO-ARABE/2021/A2021038.pdf",
         "evidence_type": "official"
       }
     ]
@@ -49,6 +55,18 @@
       "sources": [
         "JORA n° 25 (2026), law 26-06 art. 32, item 1, p. 7",
         "JORA n° 25 (2026), wilaya table, p. 16"
+      ]
+    },
+    {
+      "code": 53,
+      "name_fr": "In Salah",
+      "name_ar": "إن صالح",
+      "former_names_fr": [],
+      "former_names_ar": [
+        "عين صالح"
+      ],
+      "sources": [
+        "JORA n° 38 (2021), decree 21-198 art. 1, wilaya 53 table, Arabic edition p. 10"
       ]
     }
   ],
@@ -2441,6 +2459,19 @@
       "former_names_ar": [],
       "sources": [
         "JORA n° 25 (2026), law 26-06 art. 52 bis 20, item 7, p. 9"
+      ]
+    },
+    {
+      "code_commune": 5301,
+      "wilaya_code": 53,
+      "name_fr": "Ain Salah",
+      "name_ar": "إن صالح",
+      "former_names_fr": [],
+      "former_names_ar": [
+        "عين صالح"
+      ],
+      "sources": [
+        "JORA n° 38 (2021), decree 21-198 art. 1, wilaya 53 table, Arabic edition p. 10"
       ]
     }
   ]

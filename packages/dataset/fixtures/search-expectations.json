@@ -187,9 +187,9 @@
         { "type": "wilaya", "code": 65, "match": "prefix" },
         { "type": "wilaya", "code": 46, "match": "prefix" },
         { "type": "wilaya", "code": 54, "match": "prefix" },
-        { "type": "wilaya", "code": 53, "match": "prefix" }
+        { "type": "wilaya", "code": 53, "match": "prefix", "matched": "former" }
       ],
-      "note": "an Arabic query still comes in the name order of name_fr: ain defla, ain ouessara, ain temouchent, in guezzam, in salah"
+      "note": "an Arabic query still comes in the name order of name_fr: ain defla, ain ouessara, ain temouchent, in guezzam, in salah; In Salah matches on its former Arabic name عين صالح"
     },
     {
       "id": "order.code",

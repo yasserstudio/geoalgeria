@@ -114,11 +114,13 @@ reads as further along than it is.
   stays 2026-10-09 because the pass read flights, not the network.
   _(logged and resolved 2026-11-21)_
 
-- [ ] **`alg-jed` on AH 486, re-check after 22 Nov 2026.** The 21 Nov history
-  shows AH 486 Algiers to Jeddah on Sat 21 Nov as Scheduled only. A Landed row
-  makes it Air Algérie's own leg; until then `ALG-JED` stays in
-  `OPERATED_BY_OTHERS` (Saudia) and `aae-jed` is a different pair.
-  _(logged 2026-11-21)_
+- [x] **`alg-jed` on AH 486, re-check after 22 Nov 2026.** The 28 Nov read
+  (`verification-2026-11-28.md`) shows the Sat 21 Nov Algiers to Jeddah sector
+  Landed on 7T-VKJ. `alg-jed` ships `unclear` with null days and `ALG-JED` leaves
+  `OPERATED_BY_OTHERS` (section 39, Owner decision). Doha was read the same day:
+  one Landed rotation each way, Tue 24 Nov, the rest Canceled, so no daily
+  service and no change. Routes are 179 nonstop and 9 planned, 80 endpoints.
+  _(logged 2026-11-21, resolved 2026-11-28)_
 
 - [ ] **The Kuwait-Amman rotation has no tracker data at all, re-check after 3 Nov
   2026.** `AH 4064` and `AH 4065` were both looked up on Flightradar24 on 30 Oct
@@ -179,8 +181,9 @@ reads as further along than it is.
   N'Djamena route, none of which flip on the date alone, only on a dated
   report that they flew.
   Since: Tripoli flipped 30 Oct, N'Djamena and both Lille legs out of Algiers
-  are `verified` on their Flightradar24 histories (21 Nov).
-  _(logged 2026-10-09, updated 2026-11-21)_
+  are `verified` on their Flightradar24 histories (21 Nov). Doha going daily
+  was not observed on the 28 Nov read (`verification-2026-11-28.md`).
+  _(logged 2026-10-09, updated 2026-11-28)_
 
 - [ ] **Carriers beyond Air Algérie.** v1 is deliberately one operator, which the
   app's title and copy now have to caveat, since other carriers do fly nonstop
