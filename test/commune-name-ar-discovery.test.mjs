@@ -2,7 +2,7 @@
 // with the commune registry, found by walking the directory rather than by reading a
 // list of carriers.
 //
-// THE BUG THIS EXISTS FOR. The 25 reviewed name repairs are applied by
+// THE BUG THIS EXISTS FOR. The 26 reviewed name repairs are applied by
 // scripts/fix-commune-name-ar.mjs to the carriers named in
 // test/lib/commune-name-ar-carriers.mjs, whose header claims to list every file that
 // holds a commune `name_ar`. It did not: data/wilaya-capitals.metadata.json quotes

@@ -83,10 +83,22 @@ function atSupersededPoint(code, lat, lng) {
 }
 /** code_commune -> { from, to } for a commune filed under the wrong daira. */
 const communeDairas = new Map(communeDairaCorrections.map((c) => [c.code_commune, c]));
-/** wilaya code -> { from, to } */
-const wilayaNames = new Map(
-  wilayaNameCorrections.map((c) => [c.code, { from: c.from, formerNames: [c.from, ...(c.former_names ?? [])], to: c.to }]),
-);
+/** wilaya code -> { name_fr?: {from,to}, name_ar?: {from,to} } */
+const wilayaNames = new Map();
+for (const c of wilayaNameCorrections) {
+  const entry = wilayaNames.get(c.code) ?? {};
+  entry[c.field] = { from: c.from, formerNames: [c.from, ...(c.former_names ?? [])], to: c.to };
+  wilayaNames.set(c.code, entry);
+}
+/** Assert one wilaya name field of a carrier row and apply its correction.
+ *  `quote` turns a name into the form the carrier stores, a SQL literal for SQL. */
+function renameWilaya(row, key, code, field, where, quote = (value) => value) {
+  const rename = wilayaNames.get(Number(code))?.[field];
+  if (!rename) return false;
+  expect(row[key], [...rename.formerNames, rename.to].map(quote), `${where} ${code} ${field}`);
+  row[key] = quote(rename.to);
+  return true;
+}
 
 const splitPaths = [
   join(DATA, "communes_w1_w23.json"),
@@ -229,12 +241,13 @@ function patchNestedNames(node, wilaya) {
   if (node.name_ar && bucket.ar.has(node.name_ar)) node.name_ar = bucket.ar.get(node.name_ar);
 }
 for (const wilaya of wilayasDoc.wilayas) {
-  const rename = wilayaNames.get(wilaya.code);
+  const rename = wilayaNames.get(wilaya.code)?.name_fr;
   if (rename) {
     expect(wilaya.name_fr, [...rename.formerNames, rename.to], `wilayas.json ${wilaya.code} name_fr`);
     wilaya.name_fr = rename.to;
     if (wilaya.name_en === rename.from) wilaya.name_en = rename.to;
   }
+  renameWilaya(wilaya, "name_ar", wilaya.code, "name_ar", "wilayas.json");
   for (const commune of wilaya.communes ?? []) patchNestedNames(commune, wilaya.code);
   for (const daira of wilaya.dairas ?? []) {
     patchNestedNames(daira, wilaya.code);
@@ -280,13 +293,10 @@ queueJson(dairasPath, dairas);
 // --- algeria.json (and any --target copy of it) -----------------------------
 function patchUnified(doc, label) {
   for (const wilaya of doc) {
-    const rename = wilayaNames.get(Number(wilaya.code));
-    if (rename) {
-      expect(wilaya.name_fr, [...rename.formerNames, rename.to], `${label} ${wilaya.code} name_fr`);
-      wilaya.name_fr = rename.to;
-    }
+    renameWilaya(wilaya, "name_fr", wilaya.code, "name_fr", label);
+    renameWilaya(wilaya, "name_ar", wilaya.code, "name_ar", label);
     // A reform wilaya names its mother in prose, so a renamed mother renames it.
-    const mother = wilayaNameCorrections.find((c) => c.from === wilaya.parent_wilaya);
+    const mother = wilayaNameCorrections.find((c) => c.field === "name_fr" && c.from === wilaya.parent_wilaya);
     if (mother) wilaya.parent_wilaya = mother.to;
     for (const commune of wilaya.communes ?? []) patchCommune(commune, COMMUNE_KEYS, label);
   }
@@ -329,11 +339,8 @@ for (const row of ecommerce) {
     "ecommerce/communes.json",
   );
   delete row.code_commune;
-  const rename = wilayaNames.get(Number(row.wilaya_code));
-  if (rename) {
-    expect(row.wilaya_name_fr, [...rename.formerNames, rename.to], `ecommerce/communes.json ${row.id} wilaya_name_fr`);
-    row.wilaya_name_fr = rename.to;
-  }
+  renameWilaya(row, "wilaya_name_fr", row.wilaya_code, "name_fr", `ecommerce/communes.json ${row.id} wilaya`);
+  renameWilaya(row, "wilaya_name_ar", row.wilaya_code, "name_ar", `ecommerce/communes.json ${row.id} wilaya`);
 }
 queueJson(ecommercePath, ecommerce);
 
@@ -417,10 +424,8 @@ patchCsv(join(DATA, "csv", "communes.csv"), 10, (f) => {
 
 // code,name_fr,name_ar,phone_code,postal_code,latitude,longitude,created,capital_commune_code
 patchCsv(join(DATA, "csv", "wilayas.csv"), 9, (f) => {
-  const rename = wilayaNames.get(Number(f[0]));
-  if (!rename) return;
-  expect(f[1], [...rename.formerNames, rename.to], `csv/wilayas.csv ${f[0]} name_fr`);
-  f[1] = rename.to;
+  renameWilaya(f, 1, f[0], "name_fr", "csv/wilayas.csv");
+  renameWilaya(f, 2, f[0], "name_ar", "csv/wilayas.csv");
 });
 
 // id,commune_name_fr,commune_name_ar,daira_name_fr,wilaya_code,wilaya_name_fr,wilaya_name_ar,postal_code
@@ -434,11 +439,8 @@ patchCsv(join(DATA, "ecommerce", "communes.csv"), 8, (f) => {
     f[2] = names.name_ar.to;
   }
   f[3] = dairaFor(code, f[4], f[3], "ecommerce/communes.csv");
-  const rename = wilayaNames.get(Number(f[4]));
-  if (rename) {
-    expect(f[5], [...rename.formerNames, rename.to], `ecommerce/communes.csv ${f[0]} wilaya_name_fr`);
-    f[5] = rename.to;
-  }
+  renameWilaya(f, 5, f[4], "name_fr", `ecommerce/communes.csv ${f[0]} wilaya`);
+  renameWilaya(f, 6, f[4], "name_ar", `ecommerce/communes.csv ${f[0]} wilaya`);
 });
 
 // --- SQL --------------------------------------------------------------------
@@ -480,11 +482,9 @@ function patchSql(path, patch) {
 
 patchSql(join(DATA, "sql", "full.sql"), (f) => {
   if (isWilayaSqlRow(f)) {
-    const rename = wilayaNames.get(Number(f[0]));
-    if (!rename) return false;
-    expect(f[1], [sqlQuote(rename.from), sqlQuote(rename.to)], `sql/full.sql wilaya ${f[0]}`);
-    f[1] = sqlQuote(rename.to);
-    return true;
+    const fr = renameWilaya(f, 1, f[0], "name_fr", "sql/full.sql wilaya", sqlQuote);
+    const ar = renameWilaya(f, 2, f[0], "name_ar", "sql/full.sql wilaya", sqlQuote);
+    return fr || ar;
   }
   if (!isCommuneSqlRow(f)) return false;
   const code = Number(f[8]);
@@ -527,12 +527,8 @@ patchSql(join(DATA, "ecommerce", "communes.sql"), (f) => {
   }
   const daira = dairaFor(code, f[4], unquote(f[3]), "ecommerce/communes.sql");
   if (sqlQuote(daira) !== f[3]) { f[3] = sqlQuote(daira); changed = true; }
-  const rename = wilayaNames.get(Number(f[4]));
-  if (rename) {
-    expect(f[5], [sqlQuote(rename.from), sqlQuote(rename.to)], `ecommerce/communes.sql ${f[0]} wilaya_name_fr`);
-    f[5] = sqlQuote(rename.to);
-    changed = true;
-  }
+  if (renameWilaya(f, 5, f[4], "name_fr", `ecommerce/communes.sql ${f[0]} wilaya`, sqlQuote)) changed = true;
+  if (renameWilaya(f, 6, f[4], "name_ar", `ecommerce/communes.sql ${f[0]} wilaya`, sqlQuote)) changed = true;
   return changed;
 });
 
@@ -557,7 +553,8 @@ for (const provider of ["yalidine", "zr_express", "maystro"]) {
 // --- the two flat CSVs beside the JSON --------------------------------------
 // code,name_ar,name_fr,name_en,created,mother_wilaya_code,law,communes_count,…,capital_commune_code
 patchCsv(join(DATA, "wilayas.csv"), 12, (f) => {
-  const rename = wilayaNames.get(Number(f[0]));
+  renameWilaya(f, 1, f[0], "name_ar", "wilayas.csv");
+  const rename = wilayaNames.get(Number(f[0]))?.name_fr;
   if (!rename) return;
   expect(f[2], [...rename.formerNames, rename.to], `wilayas.csv ${f[0]} name_fr`);
   f[2] = rename.to;
@@ -613,10 +610,8 @@ function patchCommunePoints(doc, label, { strict = false } = {}) {
 
 function patchWilayaPoints(doc, label) {
   for (const feature of doc.features) {
-    const rename = wilayaNames.get(Number(feature.properties.code));
-    if (!rename) continue;
-    expect(feature.properties.name_fr, [...rename.formerNames, rename.to], `${label} ${feature.properties.code} name_fr`);
-    feature.properties.name_fr = rename.to;
+    renameWilaya(feature.properties, "name_fr", feature.properties.code, "name_fr", label);
+    renameWilaya(feature.properties, "name_ar", feature.properties.code, "name_ar", label);
   }
 }
 

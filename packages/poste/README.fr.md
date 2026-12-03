@@ -106,7 +106,8 @@ data/
   "class": "CE",
   "postal_code": "01000",
   "postal_code_old": null,
-  "address": "ADRAR CENTRE RUE DES MARYTIM"
+  "address": "ADRAR CENTRE RUE DES MARYTIM",
+  "address_ar": null
 }
 ```
 
@@ -118,11 +119,17 @@ facultatif `source_commune_code` la conserve sans modification.
 d'Algérie Poste, conservé tel quel ; `"derived"` est le nom du registre national
 des communes pour `commune_code`, utilisé quand Algérie Poste n'en donne pas. `geo_precision` vaut `"exact"` (ou `null` avec `lat`/`lng` quand
 le bureau n'est pas géocodé) ; `geo_method` indique comment le point a été obtenu.
+`name_ar` vaut `null` quand Algérie Poste ne donne pas de nom arabe au bureau.
+`address_ar` n'est renseigné que lorsque `address` répète seulement le nom du
+bureau ou celui de sa commune : il vaut alors ce `name_ar` ou ce `commune_ar`
+(739 bureaux sur 3 907). Les autres bureaux ont `null` ; aucune adresse n'est
+translittérée.
 
 **DAB** – même structure, identifié par `id`/`name`/`wilaya_code`/`postal_code`
 avec `lat`/`lng`, plus un champ `status` (`"OPEN"`, `"CLOSED (OFFLINE)"`, ou la
 valeur source non documentée `"1"`) ; `commune_code` est renseigné pour 90
 enregistrements corroborés et vaut sinon `null` ; `address` vaut toujours `null`.
+Les DAB n'ont ni `name_ar` ni `address_ar`.
 
 ## Besoin des divisions administratives ?
 

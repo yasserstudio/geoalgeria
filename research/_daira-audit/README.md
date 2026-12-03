@@ -70,10 +70,10 @@ which re-tabled three of its dairas in 2025 and which 26-253 supersedes.
 | `name_ar_source` | Dairas | Read from |
 |---|---|---|
 | `decree_26_253_ar` | 142 | the Arabic table of 26-253, on `decree_table` rows |
-| `decree_21_198_ar` | 51 | the Arabic table of 21-198, on `decree_table` rows |
+| `decree_21_198_ar` | 52 | the Arabic table of 21-198, on `decree_table` rows |
 | `decree_26_112_ar` | 13 | the annex of 26-112: the circonscriptions administratives of Algiers (177 to 189) |
 | `decree_91_306_ar` | 31 | the seats column of the Arabic table of 91-306 |
-| `seat_commune` | 311 | the `name_ar` of the seat commune the daira is named after |
+| `seat_commune` | 310 | the `name_ar` of the seat commune the daira is named after |
 | null | 3 | Bouinan (91), Houari Boumédiène (274), Aïn Smara (279) |
 
 A decree source is used only where the decree prints the seat as our commune
@@ -90,20 +90,28 @@ The three null rows have no decree name that fits them today: 91-306 prints
 Bouinan's communes under the Chebli daira, Houari Boumédiène's seat as
 هيليو بوليس, and Aïn Smara as a commune of El Khroub.
 
-26 of the `seat_commune` rows are rows whose decree spells the seat another way
+25 of the `seat_commune` rows are rows whose decree spells the seat another way
 (`name_ar_decree_spelling`, with the decree in `decree`):
 
-- 16 are 21-198 rows. For six the text layer gives the printed form, such as
-  تامنغست (112) for تمنراست and إن صالح (507) for عين صالح; for the other ten it
+- 15 are 21-198 rows. For five the text layer gives the printed form, such as
+  تامنغست (112) for تمنراست and إن غار (506) for إينغر; for the other ten it
   did not yield one.
 - 10 are 91-306 rows, read from the page image: عين الفكرون (27), مصطفى بن إبراهيم
   (250), قلعة بوسبع (270), خزارة (276), وادي زناتي (277), ترعي بينان (441),
   عين الأشياخ (443), برج الامير خالد (445), الخميس (453) and روينة (455).
 
-By the Owner's decision these 26 keep the seat commune's spelling, so the
+By the Owner's decision these 25 keep the seat commune's spelling, so the
 daira and commune records stay consistent; the decree spellings are recorded
 only. Any respelling is made on the commune records in a follow-up, and the
 daira's `name_ar` follows it.
+
+In Salah (507) was the 26th. Its decree spelling, إن صالح, was adopted on
+27 Nov 2026 by the Owner's decision, for wilaya 53, this daira and its seat
+commune 5301 together, so the commune itself was respelled and the rule above
+still holds. Its `name_ar` is now read from 21-198 (`decree_21_198_ar`), and
+عين صالح stays a former name in `name-history.json`. The Journal officiel's
+French text names "la wilaya de In Salah", and the DGPC bulletins write
+ولاية إن صالح.
 
 Two member communes print differently in the Arabic tables than in our commune
 records (`name_ar_mismatches`): Sidi Abdelli (1334) and Sidi Abderrahmane
@@ -128,7 +136,7 @@ Deferred by the Owner from geoalgeria.com#360 (`kind`, `seat_commune_code` and
 
 - A test that each graded daira's communes equal the list the decree prints
   (only decree 26-253 has a machine-readable table, `research/_dairas/`).
-- Respelling the 26 seat communes in `name_ar_decree_spelling`, at commune
-  level.
+- Respelling the 25 seat communes in `name_ar_decree_spelling`, at commune
+  level (In Salah, 5301, was done on 27 Nov 2026).
 - Grading the 13 circonscriptions administratives of Algiers from the annex of
   décret présidentiel 26-112, which was read for their names only.

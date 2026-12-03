@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.7.0
+
+### Minor Changes
+
+- b398c46: Add `data/fires/burned-area.json`, read by `require("geoalgeria").burnedArea`: hectares burned per wilaya and month since January 2001, for the 69 wilayas. The burned cells are NASA MODIS MCD64A1 v061 (DOI 10.5067/MODIS/MCD64A1.061), counted inside the detailed wilaya outlines, so the file is ODbL 1.0. Cells that NASA MCD12Q1 land cover calls snow, barren or water are left out. National totals from 2002 to 2024 are within 1% of the GWIS country totals (EU JRC GWIS, CC BY 4.0, used as a check).
+- 1dff23d: Post offices gain `address_ar`, and `name_ar` is now nullable.
+
+  **Migration: `name_ar` on post offices is now nullable.** It was `string`; it is now `string | null`, and 17 of 3,907 offices carry `null`. Those 17 held the text "NULL" or an empty string, which was never an Arabic name. If you do `office.name_ar.trim()` or `office.name_ar.length`, guard it: `office.name_ar?.trim()`, or fall back to `office.name`. TypeScript consumers under `strictNullChecks` will see this at compile time; plain JavaScript will see it at runtime. ATMs are unchanged.
+
+  - **New `address_ar` on every post office.** When an office's `address` only repeats its own name or its commune's (739 of 3,907), `address_ar` is that name's `name_ar` or `commune_ar`, as Algérie Poste publishes it on BaridiMap. Every other office has `null`; no address is transliterated.
+  - The `geoalgeria` mirror of the postal data carries the same change.
+
+### Patch Changes
+
+- 292974c: In Salah (wilaya 53, its daira and its capital commune 5301) is now spelled إن صالح in Arabic, as decree 21-198 and the Civil Protection write it. The old spelling عين صالح stays in `data/name-history.json`, so a search for it still finds the record.
+
 ## 2.6.0
 
 ### Minor Changes
