@@ -61,6 +61,28 @@ The same table file, with new entries appended to `entries`:
 - Follow the glossary for every French term it lists. If a term is missing and you
   needed it, add it to `glossary.json` with `"status": "proposed"`.
 
+## Post office names and addresses (`poste.json`, #492)
+
+The table is a draft: leave `"draft": true`. Fill only the offices whose `name_ar`
+or `address_ar` is `null` in `packages/poste/data/postoffices.json`; a value with
+a `_source` is already published. Entries are by text, so one entry covers every
+office with the same address.
+
+- An address is a Latin street address as BaridiMap wrote it, often in capitals
+  and abbreviated: `CITE` حي, `RUE` شارع, `ROUTE` طريق, `RN`/`ROUTE NATIONALE`
+  الطريق الوطني, `N°` رقم, `BT`/`BAT` عمارة, `LOGTS` مسكن, `ZONE INDUSTRIELLE`
+  المنطقة الصناعية, `DOUAR` دوار, `QUARTIER` حي. Add a missing term to the
+  glossary as proposed.
+- A place name in the address is written the way its commune or locality is
+  written in Arabic in `packages/dataset/data/communes_*.json` when it is one.
+- A street, cité or school named after a person: the person's name rule above.
+- Keep numbers as digits. Translate what the address says; never add a commune or
+  wilaya it does not name.
+- An address that only repeats the office name gets the same Arabic as the name:
+  validation refuses the two when they differ.
+- Post offices only: the table is scoped to `postoffices.json`, so ATMs are not
+  part of it.
+
 ## Check before you hand back
 
 ```

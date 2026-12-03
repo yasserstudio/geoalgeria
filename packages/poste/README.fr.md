@@ -93,6 +93,7 @@ data/
   "id": "1",
   "name": "ADRAR RP",
   "name_ar": "أدرار م ر",
+  "name_ar_source": "publisher",
   "wilaya_code": "01",
   "commune_code": "0101",
   "commune": "ADRAR",
@@ -107,7 +108,8 @@ data/
   "postal_code": "01000",
   "postal_code_old": null,
   "address": "ADRAR CENTRE RUE DES MARYTIM",
-  "address_ar": null
+  "address_ar": null,
+  "address_ar_source": null
 }
 ```
 
@@ -119,11 +121,15 @@ facultatif `source_commune_code` la conserve sans modification.
 d'Algérie Poste, conservé tel quel ; `"derived"` est le nom du registre national
 des communes pour `commune_code`, utilisé quand Algérie Poste n'en donne pas. `geo_precision` vaut `"exact"` (ou `null` avec `lat`/`lng` quand
 le bureau n'est pas géocodé) ; `geo_method` indique comment le point a été obtenu.
-`name_ar` vaut `null` quand Algérie Poste ne donne pas de nom arabe au bureau.
-`address_ar` n'est renseigné que lorsque `address` répète seulement le nom du
-bureau ou celui de sa commune : il vaut alors ce `name_ar` ou ce `commune_ar`
-(739 bureaux sur 3 907). Les autres bureaux ont `null` ; aucune adresse n'est
-translittérée.
+`name_ar_source` et `address_ar_source` indiquent l'origine de chaque valeur
+arabe (ADR 0007) et valent `null` exactement quand la valeur l'est. `name_ar` est
+celui d'Algérie Poste (`"publisher"`, 3 890 bureaux), ou le nom arabe de la
+commune quand le nom du bureau répète seulement celui de la commune (`"derived"`,
+4). `address_ar` vaut `name_ar` ou `commune_ar` quand `address` répète seulement
+le nom du bureau ou celui de sa commune (`"derived"`, 740 bureaux). Notre
+traduction relue (`"translation"`) complète le reste au fil de la relecture ;
+d'ici là, ces valeurs sont `null`. Le texte mal encodé des adresses
+BaridiMap (« CitÃ© ») est rétabli (« Cité »).
 
 **DAB** – même structure, identifié par `id`/`name`/`wilaya_code`/`postal_code`
 avec `lat`/`lng`, plus un champ `status` (`"OPEN"`, `"CLOSED (OFFLINE)"`, ou la

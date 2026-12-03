@@ -195,3 +195,25 @@ test("every published label field is translated by its package's table", () => {
   assert.deepEqual(uncovered, []);
   assert.ok(rows >= 26146, `checked ${rows} labelled rows`);
 });
+
+test("a draft table is not applied, so a half-written table never empties published fields (#492)", () => {
+  const dir = join(dirname(fileURLToPath(import.meta.url)), "..", "translations");
+  const drafts = readdirSync(dir)
+    .filter((f) => f.endsWith(".json") && f !== "glossary.json")
+    .filter((f) => JSON.parse(readFileSync(join(dir, f), "utf8")).draft === true);
+  for (const file of drafts) assert.equal(translationTable(file.replace(/\.json$/, "")), null, file);
+});
+
+test("a table field scoped to one file leaves the package's other files alone (#492)", () => {
+  const table = {
+    package: "poste",
+    fields: [{ field: "name", source: "name", lang: "fr", file: "postoffices.json", fill: { ar: "name_ar" } }],
+    entries: [{ field: "name", text: "ORAN USTO", ar: "وهران الأوستو", review: "checked" }],
+  };
+  const office = { id: "3984", name: "ORAN USTO", name_ar: null };
+  const atm = { id: "11610", name: "ORAN USTO" };
+  assert.equal(languageFields(office, communes, table, "postoffices.json").name_ar, "وهران الأوستو");
+  assert.deepEqual(languageFields(atm, communes, table, "atms.json"), atm);
+  assert.deepEqual(languageProblems(atm, { enabled: [], translations: table, file: "atms.json" }), []);
+  assert.equal(languageProblems({ id: "1", name: "X" }, { enabled: [], translations: table, file: "postoffices.json" }).length, 1);
+});

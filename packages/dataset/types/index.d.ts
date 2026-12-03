@@ -530,8 +530,12 @@ declare namespace algeriaGeodata {
     /** Stable id, unique within this file. Opaque: do not parse. */
     id: string;
     name: string;
-    /** Office name in Arabic, or null when Algérie Poste gives none. */
+    /** Office name in Arabic: Algérie Poste's own (`publisher`), the Arabic
+     *  commune when the name only repeats the commune's (`derived`), or our reviewed
+     *  translation (`translation`); null until one of them has it. */
     name_ar: string | null;
+    /** Where `name_ar` comes from (ADR 0007); null exactly when `name_ar` is. */
+    name_ar_source: "publisher" | "derived" | "translation" | null;
     /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
     wilaya_code: string;
     /** Commune (ONS) code as a 4-digit string. */
@@ -561,10 +565,12 @@ declare namespace algeriaGeodata {
     /** Previous postal code, or null when the office was never renumbered. */
     postal_code_old: string | null;
     address: string;
-    /** Arabic for `address`, only when the address just repeats the office's
-     *  name or its commune's: then it is `name_ar` or `commune_ar`. Null for
-     *  every other office; no address is transliterated. */
+    /** Arabic for `address`: `name_ar` or `commune_ar` when the address only
+     *  repeats the office's name or its commune's (`derived`), else our reviewed
+     *  translation (`translation`); null until one of them has it. */
     address_ar: string | null;
+    /** Where `address_ar` comes from (ADR 0007); null exactly when `address_ar` is. */
+    address_ar_source: "derived" | "translation" | null;
   }
 
   /** An ATM (GAB). Mirrored from @geoalgeria/poste. */

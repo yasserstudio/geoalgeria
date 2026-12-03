@@ -90,12 +90,16 @@ function place(record, field, value, source, after) {
 /** The order a field's languages are placed in after its source field. */
 const LANGUAGES = ["fr", "ar", "en"];
 
-/** A package's reviewed translation table (translations/<package>.json), or null. */
+/** A package's reviewed translation table (translations/<package>.json), or null
+ *  when it has none or it is a draft. */
 const tables = new Map();
 export function translationTable(pkg) {
   if (!tables.has(pkg)) {
     const path = join(TRANSLATIONS, `${pkg}.json`);
-    tables.set(pkg, existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : null);
+    const table = existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : null;
+    // A draft table is still being written and reviewed: applying it would remove
+    // every value it has no checked entry for yet, so it is not applied at all.
+    tables.set(pkg, table?.draft === true ? null : table);
   }
   return tables.get(pkg);
 }
@@ -145,10 +149,13 @@ function without(record, field) {
   return rest;
 }
 
+/** The table's fields that apply to one file: a field naming a `file` applies to that file only. */
+const fieldsFor = (table, file) => (table?.fields ?? []).filter((spec) => !spec.file || spec.file === file);
+
 /** The record with each table field's missing languages filled from its checked entry. */
-function translatedFields(record, table) {
+function translatedFields(record, table, file) {
   let out = record;
-  for (const spec of table?.fields ?? []) {
+  for (const spec of fieldsFor(table, file)) {
     if (missing(out[spec.source])) continue;
     const entry = entryFor(table, spec, out);
     let anchor = spec.source;
@@ -172,16 +179,16 @@ function translatedFields(record, table) {
 /**
  * One record with every missing language field filled from the first rung that has
  * it: `communes` for the derived Arabic commune, `translations` (the package's table,
- * from translationTable) for the fields it declares.
+ * from translationTable) for the fields it declares for `file`.
  */
-export function languageFields(record, communes, translations = null) {
+export function languageFields(record, communes, translations = null, file = null) {
   let out = record;
   for (const spec of FIELDS) {
     if (!spec.applies(record)) continue;
     const resolved = resolve(spec, out, communes);
     if (resolved) out = place(out, spec.field, resolved.value, resolved.source, spec.after);
   }
-  return translatedFields(out, translations);
+  return translatedFields(out, translations, file);
 }
 
 /**
@@ -190,7 +197,7 @@ export function languageFields(record, communes, translations = null) {
  * table declares, a missing language, a missing `_source`, or a `_source` that is not
  * publisher, derived, translation or one of the package's source keys.
  */
-export function languageProblems(record, { enabled, sources = [], translations = null }) {
+export function languageProblems(record, { enabled, sources = [], translations = null, file = null }) {
   const problems = [];
   const check = (field) => {
     const sourceKey = `${field}_source`;
@@ -204,7 +211,7 @@ export function languageProblems(record, { enabled, sources = [], translations =
   // Every field the package's translation table declares, wherever its source is set.
   // A value marked translation must be the table's checked entry, so published data a
   // table change has not been re-emitted into fails.
-  for (const spec of translations?.fields ?? []) {
+  for (const spec of fieldsFor(translations, file)) {
     if (missing(record[spec.source])) continue;
     const entry = entryFor(translations, spec, record);
     for (const lang of LANGUAGES) {

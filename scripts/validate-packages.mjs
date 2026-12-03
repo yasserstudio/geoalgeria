@@ -1089,6 +1089,7 @@ function validateDataset(pkg, spec) {
     enabled: spec.languages ?? ["commune_ar"],
     sources: (meta.sources ?? []).map((s) => s.key),
     translations: translationTable(pkg),
+    file: spec.json,
   };
   for (const row of arr) for (const problem of languageProblems(row, languages)) fail(`${label} id=${row.id}: ${problem}`);
 

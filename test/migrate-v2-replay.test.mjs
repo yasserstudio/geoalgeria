@@ -550,7 +550,7 @@ for (const [pkg, file, map] of SPECS) {
       // last, so replay it last: an enriched commune_code above is what it derives from.
       // The package's translation table (#491) fills its labels, as in the writer.
       assert.deepEqual(
-        languageFields(produced, COMMUNES_AR, translationTable(pkg)),
+        languageFields(produced, COMMUNES_AR, translationTable(pkg), file),
         shipped,
         `${pkg}/${file}: transform output differs from the committed record ${produced.id}`,
       );

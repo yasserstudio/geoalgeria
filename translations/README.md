@@ -35,6 +35,14 @@ whose table field is missing a language or its `_source`.
 }
 ```
 
+A field may name a `file` (such as `"postoffices.json"`): it then applies to that
+file of the package only, and the package's other files are left alone.
+
+`draft` (optional): `true` while the table is being written and reviewed. The
+writer ignores a draft table, so the values it has no checked entry for yet are not
+removed; the glossary test still checks its entries. Remove `draft` once every entry
+is checked, then re-emit. `note` (optional) is for the reader, never published.
+
 `fields`, one per translated field:
 
 - `field`: the name entries refer to.

@@ -162,7 +162,7 @@ export const named = (rows) => rows.filter((r) => r.name).length;
 export const LINKAGE = "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort.";
 
 // canonical leading columns for CSV; domain extras are appended in first-seen order.
-const BASE_COLS = ["id", "name", "name_fr", "name_ar", "wilaya_code", "source_wilaya_code", "commune_code", "source_commune_code", "commune", "commune_ar", "commune_ar_source", "lat", "lng", "geo_precision", "geo_method", "source", "refs"];
+const BASE_COLS = ["id", "name", "name_fr", "name_ar", "name_ar_source", "wilaya_code", "source_wilaya_code", "commune_code", "source_commune_code", "commune", "commune_ar", "commune_ar_source", "lat", "lng", "geo_precision", "geo_method", "source", "refs"];
 export function colsFor(rows) {
   const base = BASE_COLS.filter((c) => rows.some((r) => c in r));
   const extra = [];
@@ -664,7 +664,8 @@ export const MIGRATIONS = {
         source: "baridimap",
         class: r.class, postal_code: r.postal_code, postal_code_old: r.postal_code_old, address: r.address,
       }),
-      // name_ar cleaned and address_ar derived from the reviewed values (private tracker #476).
+      // Garbled text repaired, name_ar cleaned, address_ar derived from the reviewed
+      // values, and both marked with `_source` (private tracker #476, #492).
       afterReview: postOfficeArabicFields },
       { file: "atms.json", map: (r) => clean({
         id: String(r.id), name: r.name,
@@ -1152,7 +1153,7 @@ export function writePackageV2({
     const translations = translationTable(pkg);
     const rows = foldNameDashes(
       (afterReview ? reviewed.records.map((row) => afterReview(row)) : reviewed.records).map((row) =>
-        languageFields(row, languageTable, translations),
+        languageFields(row, languageTable, translations, f.file),
       ),
     );
     demoteSharedPoints(rows);

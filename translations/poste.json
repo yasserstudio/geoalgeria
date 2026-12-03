@@ -1,0 +1,10 @@
+{
+  "package": "poste",
+  "draft": true,
+  "note": "Draft until every entry is checked (#492 on the private tracker): the writer ignores a draft table. Names and addresses are BaridiMap's Latin text; name_ar and address_ar already set by Algérie Poste (publisher) or copied from the record's own Arabic names (derived) are kept. Post offices only: ATMs keep their own treatment.",
+  "fields": [
+    { "field": "name", "source": "name", "lang": "fr", "file": "postoffices.json", "fill": { "ar": "name_ar" } },
+    { "field": "address", "source": "address", "lang": "fr", "file": "postoffices.json", "fill": { "ar": "address_ar" } }
+  ],
+  "entries": []
+}
