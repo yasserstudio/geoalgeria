@@ -64,14 +64,16 @@ jobs:
 
       - name: Create Release PR or Stage Packages
         id: changesets
-        uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1.9.0
+        uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
         with:
-          publish: pnpm release-staged
-          createGithubReleases: false
-          title: "chore: version packages"
-          commit: "chore: version packages"
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          publish-script: pnpm release-staged
+          create-github-releases: false
+          pr-title: "chore: version packages"
+          commit-message: "chore: version packages"
+          # v1 pushed with the git CLI; keep it, so the Version PR is still built
+          # in this runner's checkout the way release-guard and release-gap expect.
+          push-with-git-cli: true
+          github-token: ${{ secrets.GITHUB_TOKEN }}
 
       # Name every publishable package whose version will NOT reach npm on this
       # run: a package npm has never seen, or a dir missing from the two loops in
