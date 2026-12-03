@@ -144,7 +144,14 @@
     {
       "fr": "Rue",
       "ar": "شارع",
-      "status": "approved"
+      "en": "Street",
+      "status": "approved",
+      "except_fr": [
+        "Rue nationale",
+        "Rue national",
+        "Rue nationnal",
+        "Rue nationnale"
+      ]
     },
     {
       "fr": "Place",
@@ -164,14 +171,60 @@
     {
       "fr": "Boulevard",
       "ar": "شارع",
+      "en": "Boulevard",
       "status": "approved",
       "note": "Same Arabic as Rue, as in Algerian usage (owner, 27 Nov 2026)"
+    },
+    {
+      "fr": "Avenue",
+      "ar": "شارع",
+      "en": "Avenue",
+      "status": "approved"
+    },
+    {
+      "fr": "Quartier",
+      "ar": "حي",
+      "en": "Neighbourhood",
+      "status": "approved"
+    },
+    {
+      "fr": "Village",
+      "ar": "قرية",
+      "en": "Village",
+      "status": "approved"
+    },
+    {
+      "fr": "Douar",
+      "ar": "دوار",
+      "en": "Douar",
+      "status": "approved"
+    },
+    {
+      "fr": "Route nationale",
+      "ar": "الطريق الوطني",
+      "en": "National road",
+      "status": "approved"
+    },
+    {
+      "fr": "Logement",
+      "ar": "مسكن",
+      "en": "Housing unit",
+      "status": "approved"
+    },
+    {
+      "fr": "Zone industrielle",
+      "ar": "المنطقة الصناعية",
+      "en": "Industrial zone",
+      "status": "approved"
     },
     {
       "fr": "Centre",
       "ar": "مركز",
       "en": "centre",
-      "status": "approved"
+      "status": "approved",
+      "except_fr": [
+        "Alger Centre"
+      ]
     },
     {
       "fr": "national",

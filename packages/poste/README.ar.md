@@ -107,8 +107,8 @@ data/
   "postal_code": "01000",
   "postal_code_old": null,
   "address": "ADRAR CENTRE RUE DES MARYTIM",
-  "address_ar": null,
-  "address_ar_source": null
+  "address_ar": "مركز أدرار شارع الشهداء",
+  "address_ar_source": "translation"
 }
 ```
 
@@ -118,16 +118,17 @@ GeoAlgeria. عندما ينشر بريد الجزائر قيمة أصلية مخ
 `source_commune_code` دون تغيير. ويبيّن `commune_ar_source` مصدر `commune_ar`:
 القيمة `"publisher"` تعني الاسم العربي كما كتبه بريد الجزائر دون تغيير، والقيمة
 `"derived"` تعني اسم البلدية في السجل الوطني للبلديات حسب `commune_code`، ويُستعمل
-حين لا يذكر بريد الجزائر اسمًا. `geo_precision` تكون `"exact"` (أو `null` إلى جانب
+حين لا يذكر بريد الجزائر اسما. `geo_precision` تكون `"exact"` (أو `null` إلى جانب
 `lat`/`lng` عندما لا يكون المكتب مُرمّزًا جغرافيًا)؛ `geo_method` يحدد كيفية
 الحصول على الإحداثية.
-يبيّن `name_ar_source` و`address_ar_source` مصدر كل قيمة عربية (ADR 0007)،
-ويكونان `null` حين تكون القيمة `null`. الاسم `name_ar` هو اسم بريد الجزائر نفسه
+يبيّن `name_ar_source` و`address_ar_source` مصدر كل قيمة عربية (ADR 0007). الاسم `name_ar` هو اسم بريد الجزائر نفسه
 (`"publisher"`، 3890 مكتبًا)، أو اسم البلدية بالعربية حين يكرر اسم المكتب اسم
 بلديته فقط (`"derived"`، 4 مكاتب). ويكون `address_ar` هو `name_ar` أو `commune_ar`
 حين يكرر `address` اسم المكتب أو اسم بلديته فقط (`"derived"`، 740 مكتبًا).
-وتملأ ترجمتنا المراجَعة (`"translation"`) الباقي كلما رُوجعت، وتبقى القيم `null`
-إلى ذلك الحين. ويُصحَّح النص المشوَّه في عناوين BaridiMap («CitÃ©») إلى
+وتملأ ترجمتنا المراجَعة (`"translation"`) كل المكاتب الأخرى (13 اسما و3167
+عنوانا)، فلا يبقى مكتب بقيمة `null` في `name_ar` أو `address_ar`. والشوارع
+التي تحمل اسم شخص تكتب بالصيغة العربية المنشورة للشخصيات الوطنية، وبكتابتنا
+في غير ذلك. ويُصحَّح النص المشوَّه في عناوين BaridiMap («CitÃ©») إلى
 ما قُصد به («Cité»).
 
 **جهاز صراف آلي** – نفس الشكل، مُعرّف بـ `id`/`name`/`wilaya_code`/`postal_code`

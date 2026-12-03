@@ -81,8 +81,14 @@ export function postOfficeArabicProblems(row) {
       problems.push(`${field}_source ${JSON.stringify(source ?? null)} is not one of ${allowed.join(", ")}`);
     return source;
   };
-  if (row.name_ar != null && !arabicOrNull(row.name_ar))
-    problems.push(`name_ar ${JSON.stringify(row.name_ar)} has no Arabic text`);
+  // Three languages (#492): every office shows its name and address in Arabic,
+  // published, derived or from the reviewed table.
+  for (const key of ["name", "address"])
+    if (row[key] && row[`${key}_ar`] == null && `${key}_ar` in row)
+      problems.push(`${key}_ar is null; every office needs an Arabic ${key} (translations/poste.json)`);
+  for (const field of ["name_ar", "address_ar"])
+    if (row[field] != null && !arabicOrNull(row[field]))
+      problems.push(`${field} ${JSON.stringify(row[field])} has no Arabic text`);
   if (sourced("name_ar", LANGUAGE_SOURCES) === "derived" && row.name_ar !== row.commune_ar)
     problems.push(`name_ar ${JSON.stringify(row.name_ar)} is marked derived but is not commune_ar`);
   if (!("address_ar" in row)) problems.push("address_ar is missing");

@@ -108,8 +108,8 @@ data/
   "postal_code": "01000",
   "postal_code_old": null,
   "address": "ADRAR CENTRE RUE DES MARYTIM",
-  "address_ar": null,
-  "address_ar_source": null
+  "address_ar": "مركز أدرار شارع الشهداء",
+  "address_ar_source": "translation"
 }
 ```
 
@@ -122,13 +122,15 @@ d'Algérie Poste, conservé tel quel ; `"derived"` est le nom du registre nation
 des communes pour `commune_code`, utilisé quand Algérie Poste n'en donne pas. `geo_precision` vaut `"exact"` (ou `null` avec `lat`/`lng` quand
 le bureau n'est pas géocodé) ; `geo_method` indique comment le point a été obtenu.
 `name_ar_source` et `address_ar_source` indiquent l'origine de chaque valeur
-arabe (ADR 0007) et valent `null` exactement quand la valeur l'est. `name_ar` est
+arabe (ADR 0007). `name_ar` est
 celui d'Algérie Poste (`"publisher"`, 3 890 bureaux), ou le nom arabe de la
 commune quand le nom du bureau répète seulement celui de la commune (`"derived"`,
 4). `address_ar` vaut `name_ar` ou `commune_ar` quand `address` répète seulement
 le nom du bureau ou celui de sa commune (`"derived"`, 740 bureaux). Notre
-traduction relue (`"translation"`) complète le reste au fil de la relecture ;
-d'ici là, ces valeurs sont `null`. Le texte mal encodé des adresses
+traduction relue (`"translation"`) complète tous les autres bureaux (13 noms,
+3 167 adresses) : aucun bureau n'a de `name_ar` ni d'`address_ar` à `null`. Les
+rues qui portent le nom d'une personne suivent la graphie arabe publiée pour les
+figures nationales, et notre propre graphie sinon. Le texte mal encodé des adresses
 BaridiMap (« CitÃ© ») est rétabli (« Cité »).
 
 **DAB** – même structure, identifié par `id`/`name`/`wilaya_code`/`postal_code`

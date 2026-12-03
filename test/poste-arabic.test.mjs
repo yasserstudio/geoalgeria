@@ -1,7 +1,8 @@
 // Post office Arabic fields (private tracker #476). Cases are real BaridiMap
 // records: an address that only repeats the office's name or its commune gets
-// that name's published Arabic, anything else gets null, and nothing is
-// transliterated.
+// that name's published Arabic; anything else is left null for the reviewed
+// table (translations/poste.json), and validation requires both Arabic fields
+// on every office (#492).
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -35,7 +36,7 @@ test("the name wins when the address repeats both", () => {
   assert.equal(row.address_ar, "أدرار البريد");
 });
 
-test("a street address gets null, never a transliteration", () => {
+test("the derive step leaves a street address null for the translation table", () => {
   assert.equal(postOfficeArabicFields(office()).address_ar, null);
 });
 
@@ -108,18 +109,18 @@ test("a second pass changes nothing", () => {
   }
 });
 
-const published = (fields) => office({ name_ar_source: "publisher", address_ar: null, address_ar_source: null, ...fields });
+const published = (fields) => office({ name_ar_source: "publisher", address_ar: "شارع الشهداء", address_ar_source: "translation", ...fields });
 
 test("validation refuses a derived address_ar that is not a published Arabic name of the record", () => {
   assert.deepEqual(postOfficeArabicProblems(published({})), []);
   assert.deepEqual(postOfficeArabicProblems(published({ address_ar: "أدرار", address_ar_source: "derived" })), []);
   assert.deepEqual(postOfficeArabicProblems(published({ address_ar: "أدرار م ر", address_ar_source: "derived" })), []);
-  assert.equal(postOfficeArabicProblems(published({ address_ar: "شارع المريتيم", address_ar_source: "derived" })).length, 1);
+  assert.equal(postOfficeArabicProblems(published({ address_ar: "شارع الشهداء", address_ar_source: "derived" })).length, 1);
   assert.equal(postOfficeArabicProblems(office({ name_ar_source: "publisher" })).length, 1, "address_ar missing");
 });
 
 test("validation takes a translated address_ar (the table is checked by the language pass)", () => {
-  assert.deepEqual(postOfficeArabicProblems(published({ address_ar: "شارع المريتيم", address_ar_source: "translation" })), []);
+  assert.deepEqual(postOfficeArabicProblems(published({ address_ar: "شارع الشهداء", address_ar_source: "translation" })), []);
 });
 
 test("validation refuses a translated address that repeats the name but not its Arabic (#476 rule kept)", () => {
@@ -129,11 +130,11 @@ test("validation refuses a translated address that repeats the name but not its 
 });
 
 test("validation refuses an Arabic value without its source, or a source without a value", () => {
-  assert.equal(postOfficeArabicProblems(published({ address_ar: "أدرار" })).length, 1);
-  assert.equal(postOfficeArabicProblems(published({ address_ar_source: "derived" })).length, 1);
+  assert.equal(postOfficeArabicProblems(published({ address_ar: "أدرار", address_ar_source: null })).length, 1);
+  assert.ok(postOfficeArabicProblems(published({ address_ar: null, address_ar_source: "derived" })).some((p) => p.startsWith("address_ar_source")));
   assert.equal(postOfficeArabicProblems(published({ name_ar_source: null })).length, 1);
   assert.equal(postOfficeArabicProblems(published({ name_ar_source: "guess" })).length, 1);
-  assert.equal(postOfficeArabicProblems(published({ name_ar: null })).length, 1);
+  assert.ok(postOfficeArabicProblems(published({ name_ar: null })).some((p) => p.startsWith("name_ar_source")));
 });
 
 test("validation refuses a derived name_ar that is not the Arabic commune", () => {
@@ -144,10 +145,18 @@ test("validation refuses a derived name_ar that is not the Arabic commune", () =
 test("validation refuses a name_ar with no Arabic text", () => {
   assert.equal(postOfficeArabicProblems(published({ name_ar: "NULL" })).length, 1);
   assert.equal(postOfficeArabicProblems(published({ name_ar: "" })).length, 1);
-  assert.deepEqual(postOfficeArabicProblems(published({ name_ar: null, name_ar_source: null })), []);
 });
 
 test("validation refuses garbled text in the name or address (#492)", () => {
   assert.equal(postOfficeArabicProblems(published({ address: "CitÃ© Bensalah" })).length, 1);
   assert.equal(postOfficeArabicProblems(published({ name: "N\u00c2\u00b0 3" })).length, 1);
+});
+
+test("validation requires an Arabic name and address on every office: three languages (#492)", () => {
+  const noAddress = postOfficeArabicProblems(published({ address_ar: null, address_ar_source: null }));
+  assert.deepEqual(noAddress, ['address_ar is null; every office needs an Arabic address (translations/poste.json)']);
+  const noName = postOfficeArabicProblems(published({ name_ar: null, name_ar_source: null }));
+  assert.deepEqual(noName, ['name_ar is null; every office needs an Arabic name (translations/poste.json)']);
+  const latin = postOfficeArabicProblems(published({ address_ar: "CAPER" }));
+  assert.deepEqual(latin, ['address_ar "CAPER" has no Arabic text']);
 });

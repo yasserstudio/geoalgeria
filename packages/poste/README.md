@@ -107,8 +107,8 @@ data/
   "postal_code": "01000",
   "postal_code_old": null,
   "address": "ADRAR CENTRE RUE DES MARYTIM",
-  "address_ar": null,
-  "address_ar_source": null
+  "address_ar": "مركز أدرار شارع الشهداء",
+  "address_ar_source": "translation"
 }
 ```
 
@@ -122,12 +122,14 @@ commune registry's name for `commune_code`, used where Algérie Poste gives none
 `geo_precision` is `"exact"` (or `null` alongside `lat`/`lng` when the office
 isn't geocoded); `geo_method` names how the point was obtained.
 `name_ar_source` and `address_ar_source` say where each Arabic value comes from
-(ADR 0007), and are `null` exactly when the value is. `name_ar` is Algérie
+(ADR 0007). `name_ar` is Algérie
 Poste's own (`"publisher"`, 3,890 offices), or the Arabic commune when the name
 only repeats the commune's (`"derived"`, 4). `address_ar` is `name_ar` or
 `commune_ar` when `address` only repeats the office's name or its commune's
-(`"derived"`, 740 offices). Our reviewed translation (`"translation"`) fills the
-rest as it is checked; until then those values are `null`. Garbled text in
+(`"derived"`, 740 offices). Every other office has our reviewed translation
+(`"translation"`: 13 names, 3,167 addresses), so no office has a `null`
+`name_ar` or `address_ar`. Streets named after a person use the published Arabic
+form for national figures and our own spelling otherwise. Garbled text in
 BaridiMap addresses ("CitÃ©") is repaired to what was meant ("Cité").
 
 **ATM** – same shape, keyed by `id`/`name`/`wilaya_code`/`postal_code` with

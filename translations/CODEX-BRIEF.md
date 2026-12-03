@@ -15,7 +15,8 @@ entry before it ships.
   after someone, a martyr, a scholar). Add the entry with only the languages you can
   write without the name (often none), set `"review": "pending"` and add
   `"note": "person's name: review"`. A reviewer writes the Arabic or Latin form from
-  a published source.
+  a published source; for a post office street with no published form, the reviewer
+  writes our own spelling and notes it (Owner, 3 Dec 2026, #492).
 
 ## Inputs
 
@@ -63,7 +64,7 @@ The same table file, with new entries appended to `entries`:
 
 ## Post office names and addresses (`poste.json`, #492)
 
-The table is a draft: leave `"draft": true`. Fill only the offices whose `name_ar`
+Filled and reviewed 3 Dec 2026; for a new office, add a `"pending"` entry. Fill only the offices whose `name_ar`
 or `address_ar` is `null` in `packages/poste/data/postoffices.json`; a value with
 a `_source` is already published. Entries are by text, so one entry covers every
 office with the same address.

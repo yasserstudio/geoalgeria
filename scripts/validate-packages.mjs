@@ -467,8 +467,9 @@ const PACKAGES = {
       csv: "csv/postoffices.csv",
       geojson: "geojson/postoffices.geojson",
       required: ["id", "name", "wilaya_code"],
-      // name_ar has Arabic text or is null; address_ar is one of the record's own
-      // published Arabic names or null, never a transliteration (private tracker #476).
+      // Every office has an Arabic name_ar and address_ar with its source: derived
+      // ones are the record's own Arabic names (#476), the rest are reviewed
+      // translations (translations/poste.json, #492).
       rowProblems: postOfficeArabicProblems,
     },
     {
