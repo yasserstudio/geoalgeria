@@ -33,7 +33,13 @@ new release rather than as patches to old versions.
   release workflow; there is no long-lived token to leak. See `RELEASING.md`.
 - **Staged publishing.** Every release is staged on npm and requires a manual
   2FA approval before it goes live, so a rogue push can't auto-publish.
-- **Provenance.** Published packages carry npm provenance attestations.
+- **PyPI the same way.** The Python package `geoalgeria` is published by the
+  release workflow through PyPI **Trusted Publishing** (OIDC), from a job that
+  runs no project code, in a `pypi` environment that needs the maintainer's
+  approval before each upload. A project-scoped PyPI token exists only as the
+  maintainer's manual fallback, outside the repository.
+- **Provenance.** Published packages carry npm provenance attestations, and
+  the PyPI files carry PyPI attestations.
 - **Dependency security** is handled by the org-wide Socket.dev GitHub App on
   every PR, plus `pnpm audit --prod` in CI.
 

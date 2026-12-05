@@ -97,6 +97,9 @@ release machinery below handles versioning either way.
 We use **Changesets + a "Version Packages" PR + staged Trusted Publishing**:
 
 - Land changes **with changesets** on `main`.
+- The Python package `python/` is not a changeset package: bumping the version in
+  `python/pyproject.toml` (and `__version__`) publishes it to PyPI on merge,
+  through the `pypi` environment's approval. See `RELEASING.md`.
 - The **Release** workflow opens/updates a **`chore: version packages` PR** that
   bumps versions and CHANGELOGs. **Merging that PR** is the release trigger.
 - On merge, packages are **staged** on npm (OIDC, no token) and per-package
