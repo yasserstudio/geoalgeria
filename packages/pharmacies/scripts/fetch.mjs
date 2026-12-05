@@ -22,8 +22,8 @@
 import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import { buildMetadata, toCSV, toGeoJSON, validateReviewLedger, applyReviewedOverrides } from "@geoalgeria/schema";
-import { carryOverIds, colsFor, forwardRetiredId, loadReviewLedger, readCommitted, readRetiredIds, readRetiredMigrations, writeRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
+import { buildMetadata, toCSV, toGeoJSON } from "@geoalgeria/schema";
+import { carryOverIds, colsFor, forwardRetiredId, readCommitted, readRetiredIds, readRetiredMigrations, reviewLedgerFor, writeRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
 import { RESOLVE_RULES, describeLinkage, resolveCommune } from "../../../scripts/lib/build-utils.mjs";
 import { TIFINAGH_LETTER, splitByScript, stripLeadingMarks } from "../../../scripts/lib/name-script.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
@@ -497,15 +497,11 @@ async function main() {
   }
 
   // Reviewed corrections from quality/overrides/pharmacies.json, applied after ids
-  // are pinned so a decision's record_id is the published id (geoalgeria#381).
-  const ledger = loadReviewLedger("pharmacies");
-  if (ledger) {
-    const { errors } = validateReviewLedger(ledger);
-    if (errors.length) throw new Error(`pharmacies: invalid review ledger:\n  ${errors.join("\n  ")}`);
-    const reviewed = applyReviewedOverrides(rows, ledger, { file: "pharmacies.json" });
-    rows = reviewed.records;
-    console.log(`  review ledger: ${reviewed.stats.patched} patched, ${reviewed.stats.excluded} excluded`);
-  }
+  // are pinned so a decision's record_id is the published id (geoalgeria#381). The
+  // shared helper is the one writePackageV2 uses, so the same dataset and file checks hold.
+  const reviewed = reviewLedgerFor("pharmacies", ["pharmacies.json"]).apply("pharmacies.json", rows);
+  rows = reviewed.records;
+  console.log(`  review ledger: ${reviewed.stats.patched} patched, ${reviewed.stats.excluded} excluded`);
 
   // A live pull stamps today; a --cache replay reuses the committed dates so it
   // reproduces the committed metadata instead of flipping it to the replay date.

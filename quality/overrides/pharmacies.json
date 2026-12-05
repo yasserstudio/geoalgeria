@@ -9,13 +9,20 @@
       "record_id": "10-00019",
       "status": "corrected",
       "publish_action": "patch",
-      "expect": { "name": "arraw lahram", "name_fr": "saoudi" },
-      "patch": { "name": "Pharmacie Saada Saoudi", "name_fr": "Pharmacie Saada Saoudi" },
+      "expect": { "name": "arraw lahram", "name_fr": "saoudi", "name_ar": "سعودي لونيس و اخونه" },
+      "patch": { "name": "Pharmacie Saada Saoudi", "name_fr": "Pharmacie Saada Saoudi", "name_ar": "صيدلية سعادة سعودي" },
+      "notes": "name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Saada Saoudi, not a name found in a source, so all three languages name the same pharmacy. The OpenStreetMap Arabic name (Saoudi Lounis and brothers) names the business owners, not the pharmacy. The exact OSM point is kept.",
       "evidence": [
         {
           "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-saada-saoudi/chorfa/39073",
           "checked_at": "2026-12-05",
-          "note": "Docteur360 lists Pharmacie SAADA SAOUDI, rue Maiche Hocine, Chorfa (Bouira). The OpenStreetMap node's own name:fr (saoudi) and name:ar (Saoudi Lounis and brothers) agree; its name tag (arraw lahram) is not the pharmacy's name. Reported in yasserstudio/geoalgeria#381. Arabic name and the exact OSM point are kept."
+          "published": false,
+          "note": "Docteur360 lists Pharmacie SAADA SAOUDI, rue Maiche Hocine, Chorfa (Bouira). The OpenStreetMap node's own name:fr (saoudi) agrees; its name tag (arraw lahram) is not the pharmacy's name. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://github.com/yasserstudio/geoalgeria/issues/381",
+          "checked_at": "2026-12-05",
+          "note": "The correction was reported in this issue."
         }
       ]
     }

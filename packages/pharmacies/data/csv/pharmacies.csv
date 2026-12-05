@@ -691,7 +691,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 10-00016,,,,10,1001,Bouira,36.378591,3.88629,exact,osm_node,osm,"{""osm"":""node/4181110516""}",privé,,,true,"Rue Habel Arezki, Bouira",,,,
 10-00017,Pharmacie agsous,Pharmacie agsous,,10,1001,Bouira,36.379805,3.882066,exact,osm_node,osm,"{""osm"":""node/4181176201""}",privé,,,true,Bouira,,,,
 10-00018,Slimani,Slimani,,10,1038,Sour El Ghozlane,36.1478,3.690968,exact,osm_node,osm,"{""osm"":""node/4288320389""}",,,,,,,,,
-10-00019,Pharmacie Saada Saoudi,Pharmacie Saada Saoudi,سعودي لونيس و اخونه,10,1017,Chorfa,36.358667,4.32082,exact,osm_node,osm,"{""osm"":""node/4354050798""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-saada-saoudi/chorfa/39073""]"
+10-00019,Pharmacie Saada Saoudi,Pharmacie Saada Saoudi,صيدلية سعادة سعودي,10,1017,Chorfa,36.358667,4.32082,exact,osm_node,osm,"{""osm"":""node/4354050798""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://github.com/yasserstudio/geoalgeria/issues/381""]"
 10-00020,Babou Tarek,Babou Tarek,,10,1017,Chorfa,36.359941,4.323335,exact,osm_node,osm,"{""osm"":""node/4354067895""}",privé,,,,,,,,
 10-00022,,,,10,1027,Aghbalou,36.419551,4.33968,exact,osm_node,osm,"{""osm"":""node/4524161791""}",,,,,,,,,
 10-00023,Pharmacie boumedian,Pharmacie boumedian,صيدلية بومديان,10,1027,Aghbalou,36.420167,4.341297,exact,osm_node,osm,"{""osm"":""node/4524166191""}",,,,,,,,,

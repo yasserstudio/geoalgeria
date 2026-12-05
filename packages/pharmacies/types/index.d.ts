@@ -41,7 +41,11 @@ export interface Pharmacy {
    *  removed, reordered or transliterated. So this one may hold more than one
    *  script at once, and may be the only field carrying a Tamazight name, since
    *  Tifinagh is published here rather than in `name_fr` or `name_ar`, which hold
-   *  one script each. Prefer `name_fr` or `name_ar` for a single-script label. */
+   *  one script each. Prefer `name_fr` or `name_ar` for a single-script label.
+   *  The one exception: a reviewed correction from the package's correction ledger
+   *  can replace any of the three names, and such a record carries the `review_*`
+   *  fields below (the CSV has those columns too). An Arabic name the source lacks
+   *  is then GeoAlgeria's own spelling, labelled as such in the ledger. */
   name: string | null;
   /** French/Latin name, or null. Latin letters only: a tag holding more than one
    *  script is split at each boundary, never translated. */
@@ -84,7 +88,8 @@ export interface Pharmacy {
   reviewed_at?: string;
   /** Who recorded the reviewed correction. */
   reviewed_by?: string;
-  /** Public evidence URLs the correction was checked against. */
+  /** Public evidence URLs the correction rests on. Evidence whose source forbids
+   *  reuse stays in the ledger and is not listed here. */
   review_evidence?: string[];
 }
 
