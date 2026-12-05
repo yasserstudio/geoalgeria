@@ -106,3 +106,6 @@ MEMORY.md
 # Service-account keys live in the workspace-level keys/ folder; never in a repo
 keys/
 *.iam.gserviceaccount.json
+
+# === Large research downloads ===
+*.osm.pbf

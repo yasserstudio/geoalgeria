@@ -333,31 +333,46 @@ answers 404 rather than 401 for an unauthenticated write to a scope. Run
 
 ### Python package (PyPI)
 
-`python/` publishes `geoalgeria` to PyPI. Until the Trusted Publisher job lands
-in `release.yml`, release it by hand after a `geoalgeria` data release:
+`python/` publishes `geoalgeria` to PyPI from `release.yml` through PyPI
+Trusted Publishing: no token in the repository. On every push to `main`, the
+`pypi-build` job reads the version in `python/pyproject.toml`; when PyPI does
+not have it yet, it builds the sdist and wheel, and `pypi-publish` uploads
+them. PyPI only accepts an upload from a job in the `pypi` environment (the
+publisher is bound to it), and that environment waits for the maintainer's
+approval, so the `release` job's own `id-token` cannot publish to PyPI. So a
+Python release is a PR that bumps the version, after a `geoalgeria` data release:
 
 ```bash
 cd python
 python build_data.py                     # copies data, LICENSE, NOTICE from packages/dataset
 uv run --with pytest --with-editable . pytest -q   # needs Node and a root pnpm install
 # bump version in pyproject.toml and __version__ in src/geoalgeria/__init__.py
-rm -rf dist && uv build
-UV_PUBLISH_TOKEN=$(tr -d '[:space:]' < ~/.credentials/pypi-geoalgeria-token) uv publish
+# (test/pypi-publish.test.mjs fails if the two differ)
 ```
 
-The token lives in `~/.credentials/pypi-geoalgeria-token` (project-scoped,
-`chmod 600`); the line above reads it without a prompt, so it also runs from an
-agent shell, which has no tty. PyPI's JSON API lags the upload by minutes:
-verify with an isolated install instead
+Merge it, approve the `pypi` deployment (Actions run, Review deployments),
+then verify with an isolated install; PyPI's JSON API lags the upload
+by minutes
 (`uv run --isolated --no-cache --with geoalgeria==X.Y.Z python -c "import geoalgeria; print(geoalgeria.__version__)"`).
+
+The Trusted Publisher on pypi.org (project `geoalgeria`, Publishing) is owner
+`yasserstudio`, repository `geoalgeria`, workflow `release.yml`, environment
+`pypi`. Renaming the workflow file or the environment breaks publishing until
+the publisher is updated to match.
+
+Manual fallback, only if CI cannot publish: `rm -rf dist && uv build`, then
+`UV_PUBLISH_TOKEN=$(tr -d '[:space:]' < ~/.credentials/pypi-geoalgeria-token) uv publish`
+with a project-scoped token (username `__token__`; PyPI rejects passwords). The
+token is held by the maintainer only, never in the repository; revoke it on
+pypi.org once a CI publish has succeeded, and mint a new one only if this
+fallback is ever needed.
 
 Between releases, CI's `python` job compares the bundled records and the
 Python `search()` with `packages/`, so a PR that changes wilayas, communes,
 dairas, the Wilaya lineage or name history also runs `python python/build_data.py`
 and commits `python/src/geoalgeria/data`.
 
-PyPI rejects account passwords: the token is a project-scoped API token
-(username `__token__`). 0.1.0 (data 2.4.1) was published on 2026-10-31, 0.2.0 (data 2.5.0) and
+0.1.0 (data 2.4.1) was published on 2026-10-31, 0.2.0 (data 2.5.0) and
 0.2.1 (data 2.6.0) on 2026-11-21, 0.2.2 (data 2.7.0) on 2026-12-01.
 
 ### 5. Approve the staged packages
@@ -560,6 +575,14 @@ These are prerequisites the workflow can't do for you:
 5. **Repo → Settings → Actions → General → Workflow permissions**: *Allow GitHub
    Actions to create and approve pull requests* (so the bot can open the Version
    PR). ✅ Already enabled for this repo.
+
+6. **PyPI Trusted Publisher and the `pypi` environment** (Python package
+   `geoalgeria`): on pypi.org, project `geoalgeria` → Publishing → add a GitHub
+   publisher: owner `yasserstudio`, repository `geoalgeria`, workflow
+   `release.yml`, environment `pypi`. On GitHub, Settings → Environments → new
+   environment `pypi`: required reviewer = the maintainer, deployment branches =
+   `main` only. Without the environment GitHub creates it unprotected on the
+   first run, and a version bump would upload with no approval.
 
 ## Manual fallback
 

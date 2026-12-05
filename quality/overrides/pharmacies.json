@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "dataset": "pharmacies",
+  "reviewer": "GeoAlgeria owner",
+  "reviewed_at": "2026-12-05",
+  "decisions": [
+    {
+      "file": "pharmacies.json",
+      "record_id": "10-00019",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "arraw lahram", "name_fr": "saoudi", "name_ar": "سعودي لونيس و اخونه" },
+      "patch": { "name": "Pharmacie Saada Saoudi", "name_fr": "Pharmacie Saada Saoudi", "name_ar": "صيدلية سعادة سعودي" },
+      "notes": "name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Saada Saoudi, not a name found in a source, so all three languages name the same pharmacy. The OpenStreetMap Arabic name (Saoudi Lounis and brothers) names the business owners, not the pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-saada-saoudi/chorfa/39073",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie SAADA SAOUDI, rue Maiche Hocine, Chorfa (Bouira). The OpenStreetMap node's own name:fr (saoudi) agrees; its name tag (arraw lahram) is not the pharmacy's name. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://github.com/yasserstudio/geoalgeria/issues/381",
+          "checked_at": "2026-12-05",
+          "note": "The correction was reported in this issue."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "13-00042",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie Centrale", "name_fr": "Pharmacie Centrale", "name_ar": null },
+      "patch": { "name": "Pharmacie Abderrezak Belmimoun", "name_fr": "Pharmacie Abderrezak Belmimoun", "name_ar": "صيدلية عبد الرزاق بلميمون" },
+      "notes": "Single listing pin 16 m from our point, no other listing within 80 m; the listing street gives only the quarter, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Abderrezak Belmimoun, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-abderrezak-belmimoun/chetouane/16260",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie ABDERREZAK BELMIMOUN, AIN EL HOUTZ, CHETOUANE, 16 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4196223902",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "13-00082",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Ikram Safi Benslimane", "name_fr": "Pharmacie Ikram Safi Benslimane", "name_ar": "صيدلية إكرام صافي بن سليمان" },
+      "notes": "Single listing pin 8 m from our point, no other listing within 80 m; the listing names a street the OpenStreetMap point does not confirm, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Ikram Safi Benslimane, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-ikram-safi-benslimane/mansourah/17456",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie IKRAM SAFI BENSLIMANE, LOTISSEMENT APC N° 01/34, MANSOURAH, 8 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/6358144785",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00199",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Ouazaa", "name_fr": "Pharmacie Ouazaa", "name_ar": "صيدلية وزاع" },
+      "notes": "Single listing pin 6 m from our point, no other listing within 80 m; the listing names a street the OpenStreetMap point does not confirm, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Ouazaa, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-ouazaa/alger-centre/14571",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie OUAZAA, 96 RUE DEBBIH SHERIF, ALGER CENTRE, 6 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/2966128665",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00327",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie Centrale", "name_fr": "Pharmacie Centrale", "name_ar": "الصيدلية المركزية" },
+      "patch": { "name": "Pharmacie Malika Morsli", "name_fr": "Pharmacie Malika Morsli", "name_ar": "صيدلية مليكة مرسلي" },
+      "notes": "name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Malika Morsli, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-malika-morsli/bir-mourad-rais/17874",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie Malika Morsli, 01 Avenue Mohammedi, Bir Mourad Rais, 22 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4003196068",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00405",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Yacine Ait Idir", "name_fr": "Pharmacie Yacine Ait Idir", "name_ar": "صيدلية ياسين آيت إيدير" },
+      "notes": "name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Yacine Ait Idir, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-yacine-ait-idir/djasr-kasantina-gue-de-constantine-ou-ain-naadja/19314",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie Yacine Ait Idir in the centre of Djasr Kasentina, 7 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4511280989",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing. The node's own name:ar tag reads AIT IDIR, which agrees."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00502",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Belle Fontaine", "name_fr": "Pharmacie Belle Fontaine", "name_ar": "صيدلية بال فونتان" },
+      "notes": "name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Belle Fontaine, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie/el-achour/19526",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie Belle Fontaine, Rue Ouahrani Abdelkader, El Achour, 13 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/5520454824",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00675",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Dalila Hammoutene", "name_fr": "Pharmacie Dalila Hammoutene", "name_ar": "صيدلية دليلة حموطن" },
+      "notes": "Single listing pin 9 m from our point, no other listing within 80 m; the listing names a street the OpenStreetMap point does not confirm, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Dalila Hammoutene, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-dalila-hammoutene/bab-ezzouar/16832",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie DALILA HAMMOUTENE, LOTISSEMENT N°405, CITÉ DOUZI 03, BAB EZZOUAR, 9 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/8758744317",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "17-00011",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Ghouini", "name_fr": "Pharmacie Ghouini", "name_ar": "صيدلية غويني" },
+      "notes": "Single listing pin 8 m from our point, no other listing within 80 m; the listing names a street the OpenStreetMap point does not confirm, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Ghouini, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-ghouini/djelfa/15656",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie GHOUINI, 161/139 CITE BOUKHALFA ;BOUTRIFISS, DJELFA, 8 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/2507197224",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "22-00042",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Wafaa Hadjraoui", "name_fr": "Pharmacie Wafaa Hadjraoui", "name_ar": "صيدلية وفاء حجراوي" },
+      "notes": "Single listing pin 2 m from our point, no other listing within 80 m; the listing street gives only the town centre, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Wafaa Hadjraoui, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-wafaa-hadjraoui/sidi-bel-abbes/19285",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie WAFAA HADJRAOUI, SIDI BEL ABBES CENTRE, 2 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4436005599",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "25-00029",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "pharmacie", "name_fr": "pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Chafia Bouchareb", "name_fr": "Pharmacie Chafia Bouchareb", "name_ar": "صيدلية شافية بوشارب" },
+      "notes": "Single listing pin 28 m from our point, no other listing within 80 m; the listing street gives only the town centre, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Chafia Bouchareb, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-chafia-bouchareb/el-khroub/16784",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie CHAFIA BOUCHAREB, EL KHROUB CENTRE, 28 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4405554489",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "30-00034",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "pharmacie", "name_fr": "pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Djaber Bahayou", "name_fr": "Pharmacie Djaber Bahayou", "name_ar": "صيدلية جابر باحيو" },
+      "notes": "name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Djaber Bahayou, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-djaber-bahayou/ouargla/16849",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie Djaber Bahayou, Avenue Larbi Ben M'hidi, Ouargla, 6 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/6407323795",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "40-00026",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Sofiane Hamzaoui", "name_fr": "Pharmacie Sofiane Hamzaoui", "name_ar": "صيدلية سفيان حمزاوي" },
+      "notes": "Single listing pin 27 m from our point, no other listing within 80 m; the listing street gives only the town centre, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Sofiane Hamzaoui, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-sofiane-hamzaoui/el-hamma/19118",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie SOFIANE HAMZAOUI, EL HAMMA CENTRE, 27 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4699135592",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "43-00068",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Adlen Ben Charif", "name_fr": "Pharmacie Adlen Ben Charif", "name_ar": "صيدلية عدلان بن شريف" },
+      "notes": "Single listing pin 8 m from our point, no other listing within 80 m; the listing names a street the OpenStreetMap point does not confirm, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Adlen Ben Charif, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-adlen-ben-charif/oued-athmenia/16313",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie ADLEN BEN CHARIF, RUE BENZEGGOURT, OUED ATHMANIA, 8 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/5113900223",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "44-00031",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Embarek Dis", "name_fr": "Pharmacie Embarek Dis", "name_ar": "صيدلية امبارك ديس" },
+      "notes": "Single listing pin 12 m from our point, no other listing within 80 m; the listing names a street the OpenStreetMap point does not confirm, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Embarek Dis, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-embarek-dis/khemis-miliana/16978",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie EMBAREK DIS, RUE DARDARA, KHEMIS MILIANA, 12 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/5210946031",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "44-00045",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Fatihia Ali Mehdi", "name_fr": "Pharmacie Fatihia Ali Mehdi", "name_ar": "صيدلية فتيحة علي مهدي" },
+      "notes": "Single listing pin 8 m from our point, no other listing within 80 m; the listing street gives only the town centre, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Fatihia Ali Mehdi, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-fatihia-ali-mehdi/ain-defla/17096",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie FATIHIA ALI MEHDI, AIN DEFLA CENTRE, 8 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/8972147420",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "44-00050",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Abboub", "name_fr": "Pharmacie Abboub", "name_ar": "صيدلية عبوب" },
+      "notes": "Single listing pin 5 m from our point, no other listing within 80 m; the listing street gives only the town centre, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Abboub, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-abboub/rouina/14655",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie ABBOUB, ROUINA CENTRE, 5 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/14225406801",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "55-00005",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Ben Namia", "name_fr": "Pharmacie Ben Namia", "name_ar": "صيدلية بن نامية" },
+      "notes": "Single listing pin 8 m from our point, no other listing within 80 m; the listing names a street the OpenStreetMap point does not confirm, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Ben Namia, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-ben-namia/blidet-amor/15750",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie BEN NAMIA, CHEMIN DE WILAYA N°3, BLIDET AMOR, 8 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4068420554",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "57-00003",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "Pharmacie", "name_fr": "Pharmacie", "name_ar": null },
+      "patch": { "name": "Pharmacie Mebrouki", "name_fr": "Pharmacie Mebrouki", "name_ar": "صيدلية مبروكي" },
+      "notes": "Single listing pin 7 m from our point, no other listing within 80 m; the listing street gives only the town centre, so the street is not confirmed. name_ar is GeoAlgeria's own Arabic spelling of the French name Pharmacie Mebrouki, not a name found in a source, so all three languages name the same pharmacy. The exact OSM point is kept.",
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-mebrouki/djamaa/14729",
+          "checked_at": "2026-12-05",
+          "published": false,
+          "note": "Docteur360 lists Pharmacie MEBROUKI, DJAMAA CENTRE, 7 m from our point. Docteur360's terms forbid reuse, so this link stays here as evidence only and is not published."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/6939941095",
+          "checked_at": "2026-12-05",
+          "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
+        }
+      ]
+    }
+  ]
+}

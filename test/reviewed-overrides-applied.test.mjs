@@ -16,7 +16,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import { validateReviewLedger } from "../packages/schema/index.js";
+import { publishedEvidenceUrls, validateReviewLedger } from "../packages/schema/index.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OVERRIDES = join(ROOT, "quality", "overrides");
@@ -63,9 +63,18 @@ test("quality/overrides: every patched value is the value the package ships", ()
       assert.equal(record.reviewed_by, decision.reviewer ?? ledger.reviewer, `${where}: reviewed_by`);
       assert.deepEqual(
         record.review_evidence,
-        decision.evidence.map((item) => item.url),
+        publishedEvidenceUrls(decision),
         `${where}: review_evidence`,
       );
+      // an item marked `published: false` stays in the ledger (its source's terms
+      // forbid reuse), so its URL appears nowhere in the shipped record
+      for (const item of decision.evidence) {
+        if (item.published !== false) continue;
+        assert.ok(
+          !JSON.stringify(record).includes(item.url),
+          `${where}: unpublished evidence ${item.url} is in the published record`,
+        );
+      }
       checked++;
     }
   }

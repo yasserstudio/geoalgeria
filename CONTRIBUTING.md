@@ -36,7 +36,7 @@ This is a small monorepo:
 | `packages/ferroviaire/` | `@geoalgeria/ferroviaire` | rail & urban transit, 691 train/tram/metro/aerial-tramway/gondola nodes (SNTF/SETRAM/SEMA), Wikidata + OSM composite, bilingual |
 | `packages/buses/` | `@geoalgeria/buses` | urban/suburban bus networks, 184 Lines, 76 shapes, 128 Directions and 1,599 Stations across 16 Operators |
 | `packages/industrie-pharmaceutique/` | `@geoalgeria/industrie-pharmaceutique` | pharmaceutical manufacturers, 171 medicine & medical-device makers (Ministry of Pharmaceutical Industry), bilingual, geocoded |
-| `packages/pharmacies/` | `@geoalgeria/pharmacies` | pharmacies (officines), 3,811 geocoded, 67 wilayas (OpenStreetMap) |
+| `packages/pharmacies/` | `@geoalgeria/pharmacies` | pharmacies (officines), 3,810 geocoded, 67 wilayas (OpenStreetMap) |
 | `packages/ooredoo/` | `@geoalgeria/ooredoo` | Ooredoo stores, 572 EO/CSO/ESO with real coordinates (ooredoo.dz); completes the telecom retail trio |
 | `packages/transport/` | `@geoalgeria/transport` | transport umbrella, re-exports aviation + ferroviaire + gares-routieres + buses |
 | `packages/pharma/` | `@geoalgeria/pharma` | pharma umbrella, re-exports industrie-pharmaceutique + pharmacies |

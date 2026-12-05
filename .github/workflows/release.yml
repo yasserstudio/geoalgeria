@@ -197,3 +197,91 @@ jobs:
             gh workflow run announce.yml -f tag="$TAG" \
               || echo "::warning::Could not dispatch Announce for $TAG: run it by hand (Actions tab → Announce)."
           done
+
+  # Python package `geoalgeria` (python/), published through PyPI Trusted
+  # Publishing (#356): no token in the repository. It ships whenever the version
+  # in python/pyproject.toml at the pushed commit is not on PyPI yet, so a PR
+  # that bumps it (with the bundled data CI already compares to packages/)
+  # releases it on merge. Build and publish are separate jobs, per the
+  # gh-action-pypi-publish guidance: only the publish job can mint the OIDC
+  # token, and it runs no project code.
+  pypi-build:
+    needs: release
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      publish: ${{ steps.version.outputs.publish }}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+        with:
+          persist-credentials: false
+
+      - name: Is this version new to PyPI?
+        id: version
+        working-directory: python
+        run: |
+          set -euo pipefail
+          VER=$(sed -n 's/^version = "\(.*\)"$/\1/p' pyproject.toml)
+          [ -n "$VER" ] || { echo "::error::no version in python/pyproject.toml"; exit 1; }
+          STATUS=$(curl -s -o /dev/null -w '%{http_code}' "https://pypi.org/pypi/geoalgeria/$VER/json")
+          case "$STATUS" in
+            200) echo "skip: geoalgeria $VER is already on PyPI"; echo "publish=false" >> "$GITHUB_OUTPUT" ;;
+            404) echo "publishing: geoalgeria $VER"; echo "publish=true" >> "$GITHUB_OUTPUT" ;;
+            *) echo "::error::PyPI answered $STATUS for geoalgeria $VER"; exit 1 ;;
+          esac
+
+      # The wheel must bundle the dataset this commit releases. CI's python job
+      # compares the records, not data/VERSION, so a Python bump made without
+      # re-running build_data.py after the dataset's Version PR would ship a
+      # stale DATA_VERSION that PyPI never lets us replace.
+      - name: Bundled data matches the released dataset
+        if: steps.version.outputs.publish == 'true'
+        run: |
+          set -euo pipefail
+          BUNDLED=$(tr -d '[:space:]' < python/src/geoalgeria/data/VERSION)
+          DATASET=$(sed -n 's/^  "version": "\(.*\)",$/\1/p' packages/dataset/package.json)
+          if [ "$BUNDLED" != "$DATASET" ]; then
+            echo "::error::python bundles data $BUNDLED but packages/dataset is $DATASET: run python python/build_data.py and commit"
+            exit 1
+          fi
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        if: steps.version.outputs.publish == 'true'
+        with:
+          enable-cache: false # no shared cache in the job that builds release files
+
+      - name: Build sdist and wheel
+        if: steps.version.outputs.publish == 'true'
+        working-directory: python
+        run: uv build
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.version.outputs.publish == 'true'
+        with:
+          name: python-dist
+          path: python/dist/
+          if-no-files-found: error
+
+  pypi-publish:
+    needs: pypi-build
+    if: needs.pypi-build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/geoalgeria
+    permissions:
+      id-token: write # Trusted Publishing; nothing else in this job
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: python-dist
+          path: dist/
+
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          # A re-run after a partial upload (wheel in, sdist failed) must finish
+          # the sdist rather than fail on the wheel: PyPI refuses re-uploads, and
+          # the next push would see the version and skip it for good.
+          skip-existing: true
