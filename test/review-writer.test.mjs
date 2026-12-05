@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { writePackageV2 } from "../scripts/lib/v2-transforms.mjs";
+import { reviewLedgerFor, writePackageV2 } from "../scripts/lib/v2-transforms.mjs";
 
 const row = {
   id: "sante:16-00001",
@@ -80,4 +80,47 @@ test("canonical writer applies the reviewed ledger before validation and emit", 
 test("canonical writer rejects stale reviewed corrections before emitting data", () => {
   const dir = mkdtempSync(join(tmpdir(), "geoalgeria-review-stale-"));
   assert.throws(() => write(dir, ledger({ name: "Older upstream name" })), /stale decision/);
+});
+
+// A builder that emits outside writePackageV2 (packages/pharmacies) goes through
+// the same helper, so a decision aimed at a file it does not write fails the build
+// instead of being skipped: applyReviewedOverrides only ever sees one file's
+// decisions, so a mistyped `file` would otherwise never be read.
+test("a decision aimed at a file the builder does not own fails instead of being skipped", () => {
+  const pharmacy = { ...row, id: "10-00019" };
+  const mistyped = {
+    schema_version: 1,
+    dataset: "pharmacies",
+    reviewer: "reviewer@example.com",
+    reviewed_at: "2026-08-28",
+    decisions: [
+      {
+        file: "pharmacy.json",
+        record_id: pharmacy.id,
+        status: "duplicate",
+        publish_action: "exclude",
+        expect: { ...pharmacy },
+        evidence,
+      },
+    ],
+  };
+  assert.throws(
+    () => reviewLedgerFor("pharmacies", ["pharmacies.json"], mistyped),
+    /review ledger targets file\(s\) not owned by this writer: pharmacy\.json/,
+  );
+  assert.throws(
+    () => reviewLedgerFor("pharmacies", ["pharmacies.json"], { ...mistyped, dataset: "sante" }),
+    /review ledger dataset is "sante"/,
+  );
+
+  const fixed = { ...mistyped, decisions: [{ ...mistyped.decisions[0], file: "pharmacies.json" }] };
+  const applied = reviewLedgerFor("pharmacies", ["pharmacies.json"], fixed).apply("pharmacies.json", [pharmacy]);
+  assert.deepEqual(applied.records, []);
+  assert.equal(applied.stats.excluded, 1);
+});
+
+test("no ledger applies nothing", () => {
+  const applied = reviewLedgerFor("pharmacies", ["pharmacies.json"], null).apply("pharmacies.json", [row]);
+  assert.deepEqual(applied.records, [row]);
+  assert.deepEqual(applied.stats, { reviewed: 0, patched: 0, excluded: 0, kept: 0 });
 });

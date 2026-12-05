@@ -15225,9 +15225,9 @@
   },
   {
     "id": "10-00019",
-    "name": "arraw lahram",
-    "name_fr": "saoudi",
-    "name_ar": "سعودي لونيس و اخونه",
+    "name": "Pharmacie Saada Saoudi",
+    "name_fr": "Pharmacie Saada Saoudi",
+    "name_ar": "صيدلية سعادة سعودي",
     "wilaya_code": "10",
     "commune_code": "1017",
     "commune": "Chorfa",
@@ -15243,7 +15243,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://github.com/yasserstudio/geoalgeria/issues/381"
+    ]
   },
   {
     "id": "10-00020",

@@ -375,3 +375,106 @@ test("unknown ids, forbidden identity changes, and unsupported new fields fail",
     /does not exist on the baseline record or the shared optional-field vocabulary/,
   );
 });
+
+// Some sources' terms forbid reuse, so their link is evidence for the reviewer
+// and stays in the ledger: `published: false` keeps it out of review_evidence.
+const withUnpublished = [
+  {
+    url: "https://terms-forbid-reuse.example/listing/1",
+    checked_at: "2026-12-05",
+    published: false,
+  },
+  ...evidence,
+];
+
+test("an unpublished evidence URL never reaches the published record", () => {
+  const decision = {
+    file: "sante.json",
+    record_id: "sante:16-00001",
+    status: "corrected",
+    publish_action: "patch",
+    expect: { name: "Old name" },
+    patch: { name: "Reviewed name" },
+    evidence: withUnpublished,
+  };
+  const first = applyReviewedOverrides(rows, ledger([decision]), {
+    file: "sante.json",
+  });
+  assert.deepEqual(first.records[0].review_evidence, [
+    "https://example.com/official-record",
+  ]);
+  assert.doesNotMatch(
+    JSON.stringify(first.records),
+    /terms-forbid-reuse/,
+  );
+
+  // and re-applying the same ledger to its own output is still a no-op
+  const second = applyReviewedOverrides(first.records, ledger([decision]), {
+    file: "sante.json",
+  });
+  assert.deepEqual(second, first);
+});
+
+test("patch and exclude decisions need at least one published evidence item", () => {
+  const onlyUnpublished = [withUnpublished[0]];
+  const invalid = validateReviewLedger(
+    ledger([
+      {
+        file: "sante.json",
+        record_id: "sante:16-00001",
+        status: "corrected",
+        publish_action: "patch",
+        expect: { name: "Old name" },
+        patch: { name: "Reviewed name" },
+        evidence: onlyUnpublished,
+      },
+      {
+        file: "sante.json",
+        record_id: "sante:16-00002",
+        status: "duplicate",
+        publish_action: "exclude",
+        expect: { ...rows[1] },
+        evidence: onlyUnpublished,
+      },
+    ]),
+  );
+  const message = invalid.errors.join("\n");
+  assert.match(message, /decisions\[0\]\.evidence needs at least one published item/);
+  assert.match(message, /decisions\[1\]\.evidence needs at least one published item/);
+  assert.throws(
+    () =>
+      applyReviewedOverrides(
+        rows,
+        ledger([
+          {
+            file: "sante.json",
+            record_id: "sante:16-00001",
+            status: "corrected",
+            publish_action: "patch",
+            expect: { name: "Old name" },
+            patch: { name: "Reviewed name" },
+            evidence: onlyUnpublished,
+          },
+        ]),
+        { file: "sante.json" },
+      ),
+    /needs at least one published item/,
+  );
+});
+
+test("published must be a boolean when present", () => {
+  const invalid = validateReviewLedger(
+    ledger([
+      {
+        file: "sante.json",
+        record_id: "sante:16-00001",
+        status: "corrected",
+        publish_action: "patch",
+        expect: { name: "Old name" },
+        patch: { name: "Reviewed name" },
+        evidence: [{ ...evidence[0], published: "no" }],
+      },
+    ]),
+  );
+  assert.match(invalid.errors.join("\n"), /evidence\[0\]\.published must be a boolean when present/);
+});
