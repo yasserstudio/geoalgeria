@@ -822,7 +822,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 13-00039,Pharmacie Chifaa Boumerzak,Pharmacie Chifaa Boumerzak,,13,1301,Tlemcen,34.913336,-1.353504,exact,osm_node,osm,"{""osm"":""node/4194318848""}",,,,,,,,,
 13-00040,Tchiali,Tchiali,,13,1301,Tlemcen,34.892731,-1.32885,exact,osm_node,osm,"{""osm"":""node/4195762925""}",,,,,,,,,
 13-00041,Pharmacie Chikh,Pharmacie Chikh,,13,1350,Chetouane,34.921417,-1.294586,exact,osm_node,osm,"{""osm"":""node/4196223829""}",,,,,,,,,
-13-00042,Pharmacie Centrale,Pharmacie Centrale,,13,1350,Chetouane,34.920306,-1.290602,exact,osm_node,osm,"{""osm"":""node/4196223902""}",,,,,,,,,
+13-00042,Pharmacie Abderrezak Belmimoun,Pharmacie Abderrezak Belmimoun,صيدلية عبد الرزاق بلميمون,13,1350,Chetouane,34.920306,-1.290602,exact,osm_node,osm,"{""osm"":""node/4196223902""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/4196223902""]"
 13-00043,Zaïr,Zaïr,زايير,13,1319,Dar Yaghmouracène,35.097431,-1.797681,exact,osm_node,osm,"{""osm"":""node/4242784750""}",,,,,,,,,
 13-00044,Pharmacie EMDIMED,Pharmacie EMDIMED,,13,1307,Ghazaouet,35.100324,-1.860763,exact,osm_node,osm,"{""osm"":""node/4296805855""}",,,,,,,,,
 13-00045,Pharmacie Gharnati 2,Pharmacie Gharnati 2,,13,1307,Ghazaouet,35.063666,-1.820366,exact,osm_node,osm,"{""osm"":""node/4303129790""}",,,Mo-Su 09:00-22:00,,,,,,
@@ -862,7 +862,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 13-00079,Pharmacie,Pharmacie,,13,1351,Mansourah,34.872995,-1.367137,exact,osm_node,osm,"{""osm"":""node/6358126985""}",,,,,"Evitement Ouest de Tlemcen, 13000",,,,
 13-00080,Pharmacie 2206,Pharmacie 2206,,13,1351,Mansourah,34.874733,-1.36769,exact,osm_node,osm,"{""osm"":""node/6358126986""}",,,,true,,,,,
 13-00081,Pharmacie 8310,Pharmacie 8310,,13,1351,Mansourah,34.87529,-1.364773,exact,osm_node,osm,"{""osm"":""node/6358126987""}",,,,true,,,,,
-13-00082,Pharmacie,Pharmacie,,13,1351,Mansourah,34.875766,-1.361122,exact,osm_node,osm,"{""osm"":""node/6358144785""}",,,,,Bouhannak,,,,
+13-00082,Pharmacie Ikram Safi Benslimane,Pharmacie Ikram Safi Benslimane,صيدلية إكرام صافي بن سليمان,13,1351,Mansourah,34.875766,-1.361122,exact,osm_node,osm,"{""osm"":""node/6358144785""}",,,,,Bouhannak,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/6358144785""]"
 13-00083,Znagi,Znagi,,13,1313,Ouled Mimoun,34.901073,-1.039078,exact,osm_node,osm,"{""osm"":""node/8181100524""}",,,,,,,,,
 13-00084,Benabdelhadi,Benabdelhadi,,13,1313,Ouled Mimoun,34.904066,-1.035538,exact,osm_node,osm,"{""osm"":""node/8181100920""}",,,,,,,,,
 13-00085,فارماستي,Farmacity,فارماستي,13,1340,Nédroma,35.013319,-1.751401,approximate,osm_centroid,osm,"{""osm"":""way/1172723004""}",,,,,ندرومة,,,,
@@ -1277,7 +1277,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 16-00196,,,,16,1605,Bab El Oued,36.792924,3.050406,exact,osm_node,osm,"{""osm"":""node/2964719834""}",,,,,,,,,
 16-00197,Ait Mouhab,Ait Mouhab,,16,1605,Bab El Oued,36.791081,3.052577,exact,osm_node,osm,"{""osm"":""node/2964720667""}",,,,,Boulevard du Colonel Lotfi,,,,
 16-00198,Pharmacie Ramdani,Pharmacie Ramdani,رمضاني,16,1601,Alger Centre,36.780416,3.060367,exact,osm_node,osm,"{""osm"":""node/2966128663""}",,,,true,,,,,
-16-00199,Pharmacie,Pharmacie,,16,1601,Alger Centre,36.782201,3.055548,exact,osm_node,osm,"{""osm"":""node/2966128665""}",,,,,الجزائر الوسطى,,,,
+16-00199,Pharmacie Ouazaa,Pharmacie Ouazaa,صيدلية وزاع,16,1601,Alger Centre,36.782201,3.055548,exact,osm_node,osm,"{""osm"":""node/2966128665""}",,,,,الجزائر الوسطى,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/2966128665""]"
 16-00200,,,,16,1602,Sidi M'hamed,36.765205,3.049918,exact,osm_node,osm,"{""osm"":""node/2968139837""}",,,,,,,,,
 16-00201,,,,16,1602,Sidi M'hamed,36.764204,3.056242,exact,osm_node,osm,"{""osm"":""node/2968139840""}",,,,,,,,,
 16-00202,,,,16,1601,Alger Centre,36.769077,3.056361,exact,osm_node,osm,"{""osm"":""node/2968139843""}",,,,,,,,,
@@ -1404,7 +1404,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 16-00324,,,,16,1601,Alger Centre,36.772872,3.055239,exact,osm_node,osm,"{""osm"":""node/3949870082""}",,,,,الجزائر الوسطى,,,,
 16-00325,Pharmacie Mohammadia صيدلية المحمدية,Pharmacie Mohammadia,صيدلية المحمدية,16,1629,Mohammadia,36.730818,3.139855,exact,osm_node,osm,"{""osm"":""node/3950812727""}",,,,,المحمدية,,,,
 16-00326,M.YAGOUB,M.YAGOUB,,16,1633,Les Eucalyptus,36.661906,3.156128,exact,osm_node,osm,"{""osm"":""node/4002866243""}",Mustapha YAGOUB,,,,Eucalyptus,,,,
-16-00327,Pharmacie Centrale,Pharmacie Centrale,الصيدلية المركزية,16,1609,Bir Mourad Rais,36.739947,3.049526,exact,osm_node,osm,"{""osm"":""node/4003196068""}",,,,,,,,,
+16-00327,Pharmacie Malika Morsli,Pharmacie Malika Morsli,صيدلية مليكة مرسلي,16,1609,Bir Mourad Rais,36.739947,3.049526,exact,osm_node,osm,"{""osm"":""node/4003196068""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/4003196068""]"
 16-00328,,,,16,1614,Baraki,36.683639,3.101091,exact,osm_node,osm,"{""osm"":""node/4015835389""}",,,,,,,,,
 16-00329,,,,16,1610,El Biar,36.760215,3.025885,exact,osm_node,osm,"{""osm"":""node/4035894163""}",,,,,"نهج 11 ديسمبر 1960, الأبيار",,,,
 16-00330,صيدلية مغراني سمير,Moghrani samir,صيدلية مغراني سمير,16,1618,Kouba,36.734341,3.06784,exact,osm_node,osm,"{""osm"":""node/4040570071""}",سمير مغراني,'+213 773 92 67 67,,,"شارع العناصر, القبة",,,,
@@ -1482,7 +1482,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 16-00402,,,,16,1642,Rouiba,36.733324,3.280411,exact,osm_node,osm,"{""osm"":""node/4504993889""}",,,,,,,,,
 16-00403,,,,16,1622,Ben Aknoun,36.754418,3.00535,exact,osm_node,osm,"{""osm"":""node/4510434190""}",,,,,,,,,
 16-00404,Pharmacie Bel Khatir,Pharmacie Bel Khatir,,16,1626,Djasr Kasentina,36.710995,3.089468,exact,osm_node,osm,"{""osm"":""node/4511261791""}",,,,,,,,,
-16-00405,Pharmacie,Pharmacie,,16,1626,Djasr Kasentina,36.712699,3.087228,exact,osm_node,osm,"{""osm"":""node/4511280989""}",,,,,,,,,
+16-00405,Pharmacie Yacine Ait Idir,Pharmacie Yacine Ait Idir,صيدلية ياسين آيت إيدير,16,1626,Djasr Kasentina,36.712699,3.087228,exact,osm_node,osm,"{""osm"":""node/4511280989""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/4511280989""]"
 16-00406,GUESSOUM,Pharmacie,,16,1626,Djasr Kasentina,36.709506,3.092934,exact,osm_node,osm,"{""osm"":""node/4512878890""}",,,,,,,,,
 16-00407,,,,16,1643,Reghaia,36.724504,3.338258,exact,osm_node,osm,"{""osm"":""node/4524479597""}",,,,,,,,,
 16-00408,Pharmacie Boutiche,Pharmacie Boutiche,,16,1643,Reghaia,36.728235,3.339179,exact,osm_node,osm,"{""osm"":""node/4524500189""}",,,,,,,,,
@@ -1578,7 +1578,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 16-00499,Pharmacie Bouseksou,Pharmacie Bouseksou,بوسكسو,16,1603,El Madania,36.742284,3.067997,exact,osm_node,osm,"{""osm"":""node/5520365422""}",,,,true,,,,,
 16-00500,زخروف,Pharmacie Zekhrouf,زخروف,16,1603,El Madania,36.741618,3.065635,exact,osm_node,osm,"{""osm"":""node/5520365423""}",,,,,,,,,
 16-00501,Pharmacie Lahneche,Pharmacie Lahneche,لحنش,16,1603,El Madania,36.744776,3.057751,exact,osm_node,osm,"{""osm"":""node/5520365424""}",,,,true,,,,,
-16-00502,Pharmacie,Pharmacie,,16,1652,El Achour,36.737337,3.000459,exact,osm_node,osm,"{""osm"":""node/5520454824""}",,,,,rue Abdelkader ouahrani,,,,
+16-00502,Pharmacie Belle Fontaine,Pharmacie Belle Fontaine,صيدلية بال فونتان,16,1652,El Achour,36.737337,3.000459,exact,osm_node,osm,"{""osm"":""node/5520454824""}",,,,,rue Abdelkader ouahrani,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/5520454824""]"
 16-00503,,,,16,1613,El Harrach,36.720347,3.146233,exact,osm_node,osm,"{""osm"":""node/5531759610""}",,,,,,,,,
 16-00504,,,,16,1614,Baraki,36.666371,3.11855,exact,osm_node,osm,"{""osm"":""node/5531759910""}",,,,,براقي,,,,
 16-00505,pharmacie Mourad,pharmacie Mourad,,16,1618,Kouba,36.734528,3.075463,exact,osm_node,osm,"{""osm"":""node/5533258821""}",,,,,,,,,
@@ -1751,7 +1751,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 16-00672,,,,16,1643,Reghaia,36.743113,3.350684,exact,osm_node,osm,"{""osm"":""node/8240465703""}",,,,,,,,,
 16-00673,,,,16,1619,Bachedjerah,36.727829,3.121068,exact,osm_node,osm,"{""osm"":""node/8360440012""}",,,,,,,,,
 16-00674,,,,16,1617,Hussein Dey,36.734889,3.097974,exact,osm_node,osm,"{""osm"":""node/8502832517""}",,,,,16005,,,,
-16-00675,Pharmacie,Pharmacie,,16,1621,Bab Ezzouar,36.73646,3.184403,exact,osm_node,osm,"{""osm"":""node/8758744317""}",,,,,,,,,
+16-00675,Pharmacie Dalila Hammoutene,Pharmacie Dalila Hammoutene,صيدلية دليلة حموطن,16,1621,Bab Ezzouar,36.73646,3.184403,exact,osm_node,osm,"{""osm"":""node/8758744317""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/8758744317""]"
 16-00676,Chawki pharmacie,Chawki pharmacie,,16,1649,Souidania,36.707255,2.917953,exact,osm_node,osm,"{""osm"":""node/9052747917""}",,,,,,,,,
 16-00677,,,,16,1648,Rahmania,36.680335,2.9052,exact,osm_node,osm,"{""osm"":""node/9457958242""}",,,,,,,,,
 16-00678,,,,16,1654,Douira,36.688608,2.937906,exact,osm_node,osm,"{""osm"":""node/9457960723""}",,,,,,,,,
@@ -1840,7 +1840,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 17-00008,,,,17,1701,Djelfa,34.664663,3.277326,exact,osm_node,osm,"{""osm"":""node/2437918853""}",,,,,,,,,
 17-00009,,,,17,1701,Djelfa,34.660956,3.274045,exact,osm_node,osm,"{""osm"":""node/2437918856""}",,,,,الجلفة,,,,
 17-00010,Pharmacie,Pharmacie,,17,1701,Djelfa,34.662157,3.246046,exact,osm_node,osm,"{""osm"":""node/2458292457""}",,,,,,,,,
-17-00011,Pharmacie,Pharmacie,,17,1701,Djelfa,34.679281,3.265296,exact,osm_node,osm,"{""osm"":""node/2507197224""}",,,,,,,,,
+17-00011,Pharmacie Ghouini,Pharmacie Ghouini,صيدلية غويني,17,1701,Djelfa,34.679281,3.265296,exact,osm_node,osm,"{""osm"":""node/2507197224""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/2507197224""]"
 17-00012,Pasteur,Pasteur,,17,1701,Djelfa,34.665402,3.256819,exact,osm_node,osm,"{""osm"":""node/2611204855""}",,,,,,,,,
 17-00013,لارصي,Larci,لارصي,17,1701,Djelfa,34.666804,3.251755,exact,osm_node,osm,"{""osm"":""node/2618697710""}",,,,,,,,,
 17-00014,براهيمي,Pharmacie Brahimi,صيدلية براهيمي,17,1701,Djelfa,34.667163,3.25333,exact,osm_node,osm,"{""osm"":""node/2618703130""}",,,Mo-Su 10:00-23:30,,"200/01 حي قناني, 17000",,,,
@@ -2182,7 +2182,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 22-00038,Pharmacie 0322,Pharmacie 0322,,22,2201,Sidi Bel-Abbes,35.217644,-0.621984,exact,osm_node,osm,"{""osm"":""node/4375060660""}",,,,true,,,,,
 22-00040,Pharmacie,Pharmacie,,22,2201,Sidi Bel-Abbes,35.204293,-0.644762,exact,osm_node,osm,"{""osm"":""node/4434574891""}",,,Sa-Th 08:00-22:00,,"Rue Djouihel Boumediene, 22000",,,,
 22-00041,Pharmacie,Pharmacie,,22,2201,Sidi Bel-Abbes,35.204296,-0.638655,exact,osm_node,osm,"{""osm"":""node/4434836489""}",,,,,22000,,,,
-22-00042,Pharmacie,Pharmacie,,22,2201,Sidi Bel-Abbes,35.208203,-0.645903,exact,osm_node,osm,"{""osm"":""node/4436005599""}",,,,,22000,,,,
+22-00042,Pharmacie Wafaa Hadjraoui,Pharmacie Wafaa Hadjraoui,صيدلية وفاء حجراوي,22,2201,Sidi Bel-Abbes,35.208203,-0.645903,exact,osm_node,osm,"{""osm"":""node/4436005599""}",,,,,22000,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/4436005599""]"
 22-00043,Chaabane noumane,Chaabane noumane,,22,2201,Sidi Bel-Abbes,35.186332,-0.641345,exact,osm_node,osm,"{""osm"":""node/4516217091""}",,,,,,,,,
 22-00044,صيدلية تامي,Pharmacie Tami,صيدلية تامي,22,2201,Sidi Bel-Abbes,35.180861,-0.63109,exact,osm_node,osm,"{""osm"":""node/4704094395""}",,,Mo-Su 08:30-22:00,,سيدي بلعباس,,,,
 22-00045,,,,22,2229,Sfisef,35.232574,-0.246932,exact,osm_node,osm,"{""osm"":""node/4943050322""}",,,,,سفيزف,,,,
@@ -2362,7 +2362,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 25-00026,Pharmacie Boutbela,Pharmacie Boutbela,,25,2501,Constantine,36.312807,6.628728,exact,osm_node,osm,"{""osm"":""node/4379747691""}",,,,,,,,,
 25-00027,,,,25,2501,Constantine,36.314547,6.632356,exact,osm_node,osm,"{""osm"":""node/4379774089""}",,,,,,,,,
 25-00028,,,,25,2501,Constantine,36.29985,6.61945,exact,osm_node,osm,"{""osm"":""node/4381307099""}",,,,,,,,,
-25-00029,pharmacie,pharmacie,,25,2506,El Khroub,36.244522,6.577614,exact,osm_node,osm,"{""osm"":""node/4405554489""}",,,,,,,,,
+25-00029,Pharmacie Chafia Bouchareb,Pharmacie Chafia Bouchareb,صيدلية شافية بوشارب,25,2506,El Khroub,36.244522,6.577614,exact,osm_node,osm,"{""osm"":""node/4405554489""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/4405554489""]"
 25-00030,,,,25,2506,El Khroub,36.255162,6.699685,exact,osm_node,osm,"{""osm"":""node/4542065995""}",,,,,الخروب,,,,
 25-00031,,,,25,2506,El Khroub,36.257633,6.694444,exact,osm_node,osm,"{""osm"":""node/4542065997""}",,,,,الخروب,,,,
 25-00032,Pharmacie Messaci,Pharmacie Messaci,,25,2506,El Khroub,36.263436,6.691621,exact,osm_node,osm,"{""osm"":""node/4542065998""}",,,,,,,,,
@@ -2588,7 +2588,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 30-00031,Pharmacie Tablit صيدلية تابليت,Pharmacie Tablit,صيدلية تابليت,30,3004,Hassi Messaoud,31.686521,6.069641,exact,osm_node,osm,"{""osm"":""node/5204168023""}",,,,true,حاسي مسعود,,,,
 30-00032,صيدلية دلول عين البيضاء,Pharmacie Delloul,صيدلية دلول عين البيضاء,30,3002,Ain Beida,31.940848,5.39003,exact,osm_node,osm,"{""osm"":""node/5809065454""}",احسن معاملة,,Mo-Su 08:00-00:00,,Rue Mohamed Boudiaf,,,,
 30-00033,,,,30,3001,Ouargla,31.956622,5.270199,exact,osm_node,osm,"{""osm"":""node/6063205204""}",,,Mo-Su 08:00-18:00,,,,,,
-30-00034,pharmacie,pharmacie,,30,3001,Ouargla,31.944888,5.321572,exact,osm_node,osm,"{""osm"":""node/6407323795""}",,,,,,,,,
+30-00034,Pharmacie Djaber Bahayou,Pharmacie Djaber Bahayou,صيدلية جابر باحيو,30,3001,Ouargla,31.944888,5.321572,exact,osm_node,osm,"{""osm"":""node/6407323795""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/6407323795""]"
 30-00035,Gandafa fatna,Gandafa fatna,,30,3001,Ouargla,31.958679,5.336795,exact,osm_node,osm,"{""osm"":""node/6407323990""}",,,,,,,,,
 30-00036,pharmacie,pharmacie,,30,3005,Rouissat,31.935039,5.330254,exact,osm_node,osm,"{""osm"":""node/6407378886""}",,,,,,,,,
 30-00037,صيدلية الليل,pharmacie de nuit,صيدلية الليل,30,3005,Rouissat,31.94002,5.340682,exact,osm_node,osm,"{""osm"":""node/6419455089""}",,,,,,,,,
@@ -3052,7 +3052,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 40-00023,Pharmacie Hasnaoui,Pharmacie Hasnaoui,صيدلية حسناوي,40,4013,Babar,35.168967,7.097543,exact,osm_node,osm,"{""osm"":""node/4557570790""}",B Salim,0671668864,Mo-Su 08:00-23:00,,"Chahid Guntri Bachir 1935/1955, 40006",,,,
 40-00024,ⵜⴰⴼⴰⵔⵎⴰⵙⵉⵜ ⵏ ⴱⵓⵣⵢⴰⵏصيدلية بوزيان,Pharmacie Bouziane,صيدلية بوزيان,40,4001,Khenchela,35.42432,7.151242,exact,osm_node,osm,"{""osm"":""node/4582556217""}",,,,true,خنشلة 40000,,,,
 40-00025,صيدلية بن جراد,Pharmacie Djrad Nadjoua,صيدلية بن جراد,40,4001,Khenchela,35.422464,7.147455,exact,osm_node,osm,"{""osm"":""node/4582598296""}",بن جراد,,,true,خنشلة 40000,,,,
-40-00026,Pharmacie,Pharmacie,,40,4005,El Hamma,35.462812,7.084606,exact,osm_node,osm,"{""osm"":""node/4699135592""}",,,,,,,,,
+40-00026,Pharmacie Sofiane Hamzaoui,Pharmacie Sofiane Hamzaoui,صيدلية سفيان حمزاوي,40,4005,El Hamma,35.462812,7.084606,exact,osm_node,osm,"{""osm"":""node/4699135592""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/4699135592""]"
 40-00027,صيدلية قصوري,Pharmacie Ksouri,صيدلية قصوري,40,4008,Bouhmama,35.321598,6.747983,exact,osm_node,osm,"{""osm"":""node/5153532021""}",,,,true,,,,,
 40-00028,صيدلية زقادة,Pharmacie Zggada,صيدلية زقادة,40,4008,Bouhmama,35.321215,6.743254,exact,osm_node,osm,"{""osm"":""node/5162599721""}",,,,true,,,,,
 40-00029,ⵜⴰⴼⴰⵔⵎⴰⵙⵉⵜ ⵏ ⵊⴰⵔⵎⵓⵏ صيدالية جرمون,Pharmacie Djermoune,صيدالية جرمون,40,4001,Khenchela,35.430753,7.151309,exact,osm_node,osm,"{""osm"":""node/5304393323""}",,,,,Rue Kabrine Mohamed,,,,
@@ -3279,7 +3279,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 43-00065,,,,43,4315,Rouached,36.458728,6.035967,exact,osm_node,osm,"{""osm"":""node/5002035140""}",,,,,,,,,
 43-00066,,,,43,4317,Grarem Gouga,36.514243,6.32766,exact,osm_node,osm,"{""osm"":""node/5106990030""}",,,,,القرارم قوقة,,,,
 43-00067,صيدلية كشود,Pharmacie Kachoud,صيدلية كشود,43,4317,Grarem Gouga,36.518578,6.323425,exact,osm_node,osm,"{""osm"":""node/5107030522""}",,,,,,,,,
-43-00068,Pharmacie,Pharmacie,,43,4304,Oued Athmenia,36.248761,6.288268,exact,osm_node,osm,"{""osm"":""node/5113900223""}",,,,,,,,,
+43-00068,Pharmacie Adlen Ben Charif,Pharmacie Adlen Ben Charif,صيدلية عدلان بن شريف,43,4304,Oued Athmenia,36.248761,6.288268,exact,osm_node,osm,"{""osm"":""node/5113900223""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/5113900223""]"
 43-00069,صيدلية سجال,Pharmacie Sedjal,صيدلية سجال,43,4304,Oued Athmenia,36.247971,6.28729,exact,osm_node,osm,"{""osm"":""node/5113921822""}",,,,,,,,,
 43-00070,صيدلية أفريد,Pharmacie Afrid,صيدلية أفريد,43,4304,Oued Athmenia,36.246318,6.285445,exact,osm_node,osm,"{""osm"":""node/5113921825""}",,,,,,,,,
 43-00071,صيدلية مقراني,Pharmacie Mokrani,صيدلية مقراني,43,4304,Oued Athmenia,36.247528,6.287807,exact,osm_node,osm,"{""osm"":""node/5114360831""}",,,,,,,,,
@@ -3351,7 +3351,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 44-00027,,,,44,4401,Ain-Defla,36.263245,1.968671,exact,osm_node,osm,"{""osm"":""node/4582564991""}",,,,,عين الدفلى,,,,
 44-00028,Boujine,Boujine,,44,4424,Sidi-Lakhdar,36.265622,2.16077,exact,osm_node,osm,"{""osm"":""node/4610653389""}",,,,,,,,,
 44-00030,Pharmacie elwiam -Mokhtari Mohamed.,Pharmacie elwiam -Mokhtari Mohamed.,صيدلية الوئام مخطاري محمد,44,4404,Khemis-Miliana,36.259935,2.243574,exact,osm_node,osm,"{""osm"":""node/5104210433""}",,,,,,,,,
-44-00031,Pharmacie,Pharmacie,,44,4404,Khemis-Miliana,36.255853,2.226987,exact,osm_node,osm,"{""osm"":""node/5210946031""}",,,,,44012,,,,
+44-00031,Pharmacie Embarek Dis,Pharmacie Embarek Dis,صيدلية امبارك ديس,44,4404,Khemis-Miliana,36.255853,2.226987,exact,osm_node,osm,"{""osm"":""node/5210946031""}",,,,,44012,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/5210946031""]"
 44-00032,,,,44,4416,Rouina,36.243595,1.808078,exact,osm_node,osm,"{""osm"":""node/5235175814""}",,,,,"Rue des Martyrs شارع الشهداء, Rouina 44017",,,,
 44-00033,Pharmacie pasteur,Pharmacie Pasteur (Dr bnkhedouma.S),,44,4401,Ain-Defla,36.258848,1.966113,exact,osm_node,osm,"{""osm"":""node/5437336421""}",,'+213698268244,Mo-Su 08:00-21:00,,44000,,,,
 44-00034,Pharmacie krari,Pharmacie krari,,44,4411,El-Abadia,36.275513,1.685283,exact,osm_node,osm,"{""osm"":""node/5650545421""}",,,,,,,,,
@@ -3365,12 +3365,12 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 44-00042,Pharmacie Dr BENACHOUR,Pharmacie Dr BENACHOUR,,44,4420,Ain-Soltane,36.249407,2.295759,exact,osm_node,osm,"{""osm"":""node/8181447161""}",,,Su-Th 08:30-20:00,true,"Ain Soltane Centre, Aïn Soltane 44019",,,,
 44-00043,صيدلية الشفاء,Pharmacie El-Chifa,صيدلية الشفاء,44,4430,Mekhatria,36.303915,1.95869,exact,osm_node,osm,"{""osm"":""node/8653495717""}",,,,,,,,,
 44-00044,Pharmacie ZAHAF,Pharmacie ZAHAF,,44,4401,Ain-Defla,36.249569,1.950813,exact,osm_node,osm,"{""osm"":""node/8730785407""}",,,24/7,true,"حي خياط محمد, Ain Defla 44000",,,,
-44-00045,Pharmacie,Pharmacie,,44,4401,Ain-Defla,36.256473,1.952926,exact,osm_node,osm,"{""osm"":""node/8972147420""}",,,,,"Rue des Frères Mettay, Aïn Defla 44061",,,,
+44-00045,Pharmacie Fatihia Ali Mehdi,Pharmacie Fatihia Ali Mehdi,صيدلية فتيحة علي مهدي,44,4401,Ain-Defla,36.256473,1.952926,exact,osm_node,osm,"{""osm"":""node/8972147420""}",,,,,"Rue des Frères Mettay, Aïn Defla 44061",corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/8972147420""]"
 44-00046,,,,44,4416,Rouina,36.243154,1.81113,exact,osm_node,osm,"{""osm"":""node/9310395124""}",,,,true,"Rue des Martyrs شارع الشهداء, Rouina 44017",,,,
 44-00047,ZITOUNI B,ZITOUNI B,,44,4409,Bourached,36.168225,1.929637,exact,osm_node,osm,"{""osm"":""node/9660932517""}",,,,,,,,,
 44-00048,Pharmacie 5799,Pharmacie 5799,,44,4403,Boumedfaa,36.367541,2.480497,approximate,osm_centroid,osm,"{""osm"":""way/1202096957""}",,,24/7,true,بومدفع,,,,
 44-00049,Pharmacie de Ben Allal,Pharmacie de Ben Allal,,44,4425,Ben Allal,36.310849,2.16237,approximate,osm_centroid,osm,"{""osm"":""way/293193034""}",,,,,Ben ALLEL 44210,,,,
-44-00050,Pharmacie,Pharmacie,,44,4416,Rouina,36.243586,1.805646,exact,osm_node,osm,"{""osm"":""node/14225406801""}",,,,,شارع 20 أوت 1955,,,,
+44-00050,Pharmacie Abboub,Pharmacie Abboub,صيدلية عبوب,44,4416,Rouina,36.243586,1.805646,exact,osm_node,osm,"{""osm"":""node/14225406801""}",,,,,شارع 20 أوت 1955,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/14225406801""]"
 45-00001,Pharmacie Brinkene صيدلية برينكان,Pharmacie Brinkene,صيدلية برينكان,45,4502,Mecheria,33.532706,-0.276453,exact,osm_node,osm,"{""osm"":""node/10119098926""}",,,"Mo-Th,Sa-Su 09:00-21:45; Sa 09:00-17:00; PH closed",,,,,,
 45-00002,,,,45,4501,Naama,33.269456,-0.316234,exact,osm_node,osm,"{""osm"":""node/4634744511""}",,,,,النعامة,,,,
 46-00001,Pharmacie Bendjebara,Pharmacie Bendjebara,,46,4623,Beni Saf,35.305636,-1.368886,exact,osm_node,osm,"{""osm"":""node/12026308749""}",,,,,,,,,
@@ -3661,7 +3661,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 55-00002,Pharmacy صيدلية,Pharmacie,صيدلية,55,5502,Blidet Amor,32.944472,5.975667,exact,osm_node,osm,"{""osm"":""node/4068420551""}",,,,,بلدة عمر,,,,
 55-00003,Pharmacie,Pharmacie,,55,5502,Blidet Amor,32.946317,5.977313,exact,osm_node,osm,"{""osm"":""node/4068420552""}",,,,,بلدة عمر,,,,
 55-00004,Pharmacie صيدلية,Pharmacie,صيدلية,55,5502,Blidet Amor,32.947699,5.976655,exact,osm_node,osm,"{""osm"":""node/4068420553""}",,,,,بلدة عمر,,,,
-55-00005,Pharmacie,Pharmacie,,55,5502,Blidet Amor,32.948607,5.979021,exact,osm_node,osm,"{""osm"":""node/4068420554""}",,,,,بلدة عمر,,,,
+55-00005,Pharmacie Ben Namia,Pharmacie Ben Namia,صيدلية بن نامية,55,5502,Blidet Amor,32.948607,5.979021,exact,osm_node,osm,"{""osm"":""node/4068420554""}",,,,,بلدة عمر,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/4068420554""]"
 55-00006,صيدلية الفارابي,Pharmacie El Farabi,صيدلية الفارابي,55,5501,Touggourt,33.106419,6.070035,exact,osm_node,osm,"{""osm"":""node/4337278701""}",,,,,تقرت,,,,
 55-00007,صيدلية خديجة,Pharmacie Khadidja,صيدلية خديجة,55,5501,Touggourt,33.107717,6.070184,exact,osm_node,osm,"{""osm"":""node/4337278989""}",,,,,تقرت,,,,
 55-00008,صيدلية شتحونة,Pharmacie Chahtouna,صيدلية شتحونة,55,5501,Touggourt,33.108991,6.074075,exact,osm_node,osm,"{""osm"":""node/4337420792""}",,,,,تقرت,,,,
@@ -3682,7 +3682,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 56-00003,صيدلية بوشمع عبد الرحيم Pharmacie Bouchemaa Abdel Rahim,Pharmacie Bouchemaa Abdel Rahim,صيدلية بوشمع عبد الرحيم,56,5601,Djanet,24.528165,9.490407,exact,osm_node,osm,"{""osm"":""node/5964348893""}",,'+213 670 47 69 69,,true,جانت,,,,
 57-00001,صيدلية الأقصى,Pharmacie Al Aqsa,صيدلية الأقصى,57,5701,El-M'ghaier,33.951142,5.924779,exact,osm_node,osm,"{""osm"":""node/4756248040""}",,,,,المغير,,,,
 57-00002,صيدلية بن الزاوي,Pharmacie Benzaoui,صيدلية بن الزاوي,57,5706,Djamaa,33.531542,5.988646,exact,osm_node,osm,"{""osm"":""node/5521434322""}",بن الزاوي,'+21332156895,24/7,,جامعة,,,,
-57-00003,Pharmacie,Pharmacie,,57,5706,Djamaa,33.579426,5.992836,exact,osm_node,osm,"{""osm"":""node/6939941095""}",,,,,,,,,
+57-00003,Pharmacie Mebrouki,Pharmacie Mebrouki,صيدلية مبروكي,57,5706,Djamaa,33.579426,5.992836,exact,osm_node,osm,"{""osm"":""node/6939941095""}",,,,,,corrected,2026-12-05,GeoAlgeria owner,"[""https://www.openstreetmap.org/node/6939941095""]"
 57-00004,,,,57,5706,Djamaa,33.526271,5.988333,exact,osm_node,osm,"{""osm"":""node/6949656886""}",,,,,جامعة,,,,
 57-00005,,,,57,5706,Djamaa,33.537472,6.02044,approximate,osm_centroid,osm,"{""osm"":""way/1176044300""}",,,,true,"تيقيدين, جامعة",,,,
 57-00006,صيدلية العموري,Pharmacie Amouri,صيدلية العموري,57,5701,El-M'ghaier,33.948589,5.923892,approximate,osm_centroid,osm,"{""osm"":""way/1176055329""}",العموري,,,,المغير,,,,
@@ -3757,7 +3757,6 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,lat,lng,geo_precision,g
 65-00019,,,,65,1731,Aïn Ouessara,35.457174,2.897681,exact,osm_node,osm,"{""osm"":""node/4109934111""}",,,,,,,,,
 65-00021,صيدلية الحياة,Pharmacie Begaa,صيدلية الحياة,65,1719,Sidi Ladjel,35.437113,2.51567,exact,osm_node,osm,"{""osm"":""node/4557266091""}",,0776695970,,true,,,,,
 65-00022,,,,65,1731,Aïn Ouessara,35.462609,2.898951,exact,osm_node,osm,"{""osm"":""node/4720798132""}",,,,,,,,,
-65-00023,Pharmacie Centrale,Pharmacie Centrale,الفرقة المتنقلة للدرك الوطني,65,1731,Aïn Ouessara,35.455279,2.90451,exact,osm_node,osm,"{""osm"":""node/4788831451""}",,,,,,,,,
 65-00024,صيدلية سيدي لعجال,Pharmacie Sidi Ladjel,صيدلية سيدي لعجال,65,1719,Sidi Ladjel,35.438777,2.515957,exact,osm_node,osm,"{""osm"":""node/4890776605""}",,0660 44 46 87,,,,,,,
 65-00026,طمار محمد,Temmar Mohamed,طمار محمد,65,1731,Aïn Ouessara,35.454998,2.894103,exact,osm_node,osm,"{""osm"":""node/6497745386""}",,,Mo-Su 08:00-00:00,,"Rue benbadis, 17200",,,,
 65-00027,Pharmacie,Pharmacie,,65,1731,Aïn Ouessara,35.452406,2.894212,exact,osm_node,osm,"{""osm"":""node/6852911285""}",,,,,,,,,

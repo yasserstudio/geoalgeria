@@ -228,15 +228,15 @@
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
-      "sha256": "e57027717f9b6f74868f4d53345da2b2a8de7ed145ed62a9e1820552d33c0fd2"
+      "sha256": "72cb75608184f9b330bd99afa1bbb0831e7ce40155ff1c60bbae1f6adebd91d0"
     },
     {
       "path": "packages/pharmacies/data/pharmacies.json",
-      "sha256": "598458994152437e73c0062303b5ef957147ba3ff495d99e6b6485a22c73388a"
+      "sha256": "bc9b1b2d8e45da20f69ed9dec7b3fab6dc1410eaaac2c7e7e9eed229adaff2c6"
     },
     {
       "path": "packages/pharmacies/data/retired-ids.json",
-      "sha256": "20d7de246798d1e614e440f0990ef2db954a85af0d30328a9e99f7e9aca7bf06"
+      "sha256": "d99f147f9a73a6a0ad9dd48fa906cf374c30b550f722b77d1217864497155c54"
     },
     {
       "path": "packages/poste/data/atms.json",
@@ -329,7 +329,7 @@
   ],
   "total_datasets": 26,
   "total_entities": 34,
-  "total_records": 71317,
+  "total_records": 71316,
   "candidates": 17331,
   "reasons": {
     "approximate_coordinate": 16491,
@@ -1785,7 +1785,7 @@
     },
     {
       "dataset": "pharmacies",
-      "total_records": 3811,
+      "total_records": 3810,
       "candidates": 311,
       "reasons": {
         "approximate_coordinate": 303,
@@ -1800,16 +1800,16 @@
         "title_fr": "Pharmacies d'Algérie",
         "title_ar": "صيدليات الجزائر",
         "title_en": "Algeria pharmacies (officines)",
-        "record_count": 3811,
-        "geocoded_count": 3811,
+        "record_count": 3810,
+        "geocoded_count": 3810,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 3508,
+          "exact": 3507,
           "approximate": 303
         },
         "estimated_universe": 11000,
         "coverage_pct": 34.6,
-        "coverage_note": "3811 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north.",
+        "coverage_note": "3810 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north.",
         "wilayas_covered": 67,
         "bbox": [
           -8.139568,
@@ -1829,7 +1829,7 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-10-22",
-        "named": 2474,
+        "named": 2473,
         "with_phone": 146,
         "with_hours": 259,
         "with_address": 1162,
@@ -2615,7 +2615,7 @@
     {
       "dataset": "pharmacies",
       "entity": "pharmacies.json",
-      "total_records": 3811,
+      "total_records": 3810,
       "candidates": 311,
       "reasons": {
         "approximate_coordinate": 303,

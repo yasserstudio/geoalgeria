@@ -205,7 +205,9 @@ function parseAddress(t) {
 // insurance convention, and it stays. The id each excluded element published under
 // is retired in data/retired-ids.json and never reused.
 //   - node/6954436786 "Pharmacie militaire", Sidi Bel-Abbes (published as 22-00057)
-const MILITARY_OSM_IDS = new Set(["node/6954436786"]);
+//   - node/4788831451 "Pharmacie Centrale", Aïn Ouessara, whose name_ar names a National
+//     Gendarmerie mobile brigade (published as 65-00023)
+const MILITARY_OSM_IDS = new Set(["node/6954436786", "node/4788831451"]);
 
 function normOSM(elements, publishedOsmIds = new Set()) {
   const rows = [];
