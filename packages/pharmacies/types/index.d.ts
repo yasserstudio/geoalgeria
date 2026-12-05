@@ -16,6 +16,9 @@ export type GeoPrecision = "exact" | "approximate";
  *  `osm_centroid` = the centroid of a building/area (approximate). */
 export type GeoMethod = "osm_node" | "osm_centroid";
 
+/** A reviewed correction from the package's correction ledger. */
+export type ReviewStatus = "corrected";
+
 /** External identifiers keyed by source system. */
 export interface Refs {
   /** OSM element, e.g. "node/3012904279". */
@@ -75,6 +78,14 @@ export interface Pharmacy {
   dispensing: boolean | null;
   /** Street address from OSM addr:* tags, or null. */
   address: string | null;
+  /** Present only when a reviewed correction was applied to this record. */
+  review_status?: ReviewStatus;
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction was checked against. */
+  review_evidence?: string[];
 }
 
 /** One provenance entry in `metadata.sources[]`. */

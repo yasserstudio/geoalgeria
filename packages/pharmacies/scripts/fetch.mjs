@@ -22,8 +22,8 @@
 import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import { buildMetadata, toCSV, toGeoJSON } from "@geoalgeria/schema";
-import { carryOverIds, forwardRetiredId, readCommitted, readRetiredIds, readRetiredMigrations, writeRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
+import { buildMetadata, toCSV, toGeoJSON, validateReviewLedger, applyReviewedOverrides } from "@geoalgeria/schema";
+import { carryOverIds, colsFor, forwardRetiredId, loadReviewLedger, readCommitted, readRetiredIds, readRetiredMigrations, writeRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
 import { RESOLVE_RULES, describeLinkage, resolveCommune } from "../../../scripts/lib/build-utils.mjs";
 import { TIFINAGH_LETTER, splitByScript, stripLeadingMarks } from "../../../scripts/lib/name-script.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
@@ -496,11 +496,16 @@ async function main() {
     );
   }
 
-  const cols = [
-    "id", "name", "name_fr", "name_ar", "wilaya_code", "commune_code", "commune",
-    "lat", "lng", "geo_precision", "geo_method", "source", "refs",
-    "operator", "phone", "opening_hours", "dispensing", "address",
-  ];
+  // Reviewed corrections from quality/overrides/pharmacies.json, applied after ids
+  // are pinned so a decision's record_id is the published id (geoalgeria#381).
+  const ledger = loadReviewLedger("pharmacies");
+  if (ledger) {
+    const { errors } = validateReviewLedger(ledger);
+    if (errors.length) throw new Error(`pharmacies: invalid review ledger:\n  ${errors.join("\n  ")}`);
+    const reviewed = applyReviewedOverrides(rows, ledger, { file: "pharmacies.json" });
+    rows = reviewed.records;
+    console.log(`  review ledger: ${reviewed.stats.patched} patched, ${reviewed.stats.excluded} excluded`);
+  }
 
   // A live pull stamps today; a --cache replay reuses the committed dates so it
   // reproduces the committed metadata instead of flipping it to the replay date.
@@ -545,7 +550,9 @@ async function main() {
   mkdirSync(join(OUT_DIR, "csv"), { recursive: true });
   mkdirSync(join(OUT_DIR, "geojson"), { recursive: true });
   writeJSON("pharmacies.json", rows);
-  writeText("csv/pharmacies.csv", toCSV(rows, cols));
+  // colsFor: the shared column order, plus any review_* columns a correction added:
+  // the same columns scripts/sync-package-commune-codes.mjs renders.
+  writeText("csv/pharmacies.csv", toCSV(rows, colsFor(rows)));
   writeJSON("geojson/pharmacies.geojson", toGeoJSON(rows));
   writeJSON("metadata.json", metadata);
   writeRetiredIds(OUT_DIR, retiredIds, migrations);

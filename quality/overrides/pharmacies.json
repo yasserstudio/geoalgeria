@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "dataset": "pharmacies",
+  "reviewer": "GeoAlgeria owner",
+  "reviewed_at": "2026-12-05",
+  "decisions": [
+    {
+      "file": "pharmacies.json",
+      "record_id": "10-00019",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": { "name": "arraw lahram", "name_fr": "saoudi" },
+      "patch": { "name": "Pharmacie Saada Saoudi", "name_fr": "Pharmacie Saada Saoudi" },
+      "evidence": [
+        {
+          "url": "https://docteur360.com.dz/pharmacies/pharmacie/pharmacie-saada-saoudi/chorfa/39073",
+          "checked_at": "2026-12-05",
+          "note": "Docteur360 lists Pharmacie SAADA SAOUDI, rue Maiche Hocine, Chorfa (Bouira). The OpenStreetMap node's own name:fr (saoudi) and name:ar (Saoudi Lounis and brothers) agree; its name tag (arraw lahram) is not the pharmacy's name. Reported in yasserstudio/geoalgeria#381. Arabic name and the exact OSM point are kept."
+        }
+      ]
+    }
+  ]
+}
