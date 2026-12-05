@@ -5,7 +5,7 @@
 // records their own geometry contradicts, so it fails the day a new one appears. It
 // cannot tell a shrinking list from a list someone edited: deleting a group's rows and
 // deleting the records both make it pass. This file pins the two numbers that cannot be
-// edited into agreement, the corrections and the 281 residual.
+// edited into agreement, the corrections and the 279 residual.
 //
 // WHY IT RE-DERIVES RATHER THAN RESTATES. test/reviewed-overrides-applied.test.mjs
 // already checks that every ledger decision was applied field by field. What it cannot
@@ -17,7 +17,7 @@
 // is actually in. A decision that stops holding fails here even though the ledger still
 // describes it accurately.
 //
-// WHY 281 REMAIN. They are not a tolerance. 55 of the 358 found on 2026-09-29 were a
+// WHY 279 REMAIN. They are not a tolerance. 55 of the 358 found on 2026-09-29 were a
 // stale label a reform explains, and those are corrected. The rest are a coordinate and
 // an attribution that disagree with no reform to explain them, a coordinate too rounded
 // to join on, or a commune OpenStreetMap ships no relation for;
@@ -30,8 +30,13 @@
 // nearest centre, which re-placed 18 of its 33 rows. The 2026-10-27 sports refresh
 // retired @geoalgeria/sports `01835` (Messaad, listed under `commune_outline`): the
 // Ministry of Youth and Sports SIG no longer holds that facility, so the record left
-// the package rather than being corrected. The residual only ever goes down, and only
-// with the record that left it named here.
+// the package rather than being corrected. It was 281 until #490 gave sports records
+// the commune their label names when the point is inside that commune's outline:
+// `02802` (EL AOUINET, listed under Médéa, `kept_low_precision`) now carries commune
+// 2657 and wilaya 67, the wilaya its point is in, and `04493` (OUED CHORFA, Aïn Defla)
+// is inside its commune's outline, which outranks the simplified Wilaya outline it
+// fell outside. The residual only ever goes down, and only with the record that left
+// it named here.
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -76,7 +81,7 @@ const TOTAL = 57;
 // other two (16-048, 33-007) across a one-character spelling difference: in every one
 // of them the source names the commune and the reduced outline disputes it, and only
 // the DGPC can settle that. They stay under #209.
-const RESIDUAL = 281;
+const RESIDUAL = 279;
 // The Journal officiel each reform appears in, which its decisions have to cite.
 const REFORM_EVIDENCE = {
   2026: [
@@ -164,7 +169,7 @@ test("every correction still holds against the registry and the commune outlines
   }
 });
 
-test("the residual is the documented 281, and no corrected record is in it", () => {
+test("the residual is the documented 279, and no corrected record is in it", () => {
   assert.equal(exceptions.count, RESIDUAL);
   assert.equal(exceptions.pre_existing, RESIDUAL, "a residual row this batch created is not a residual");
   assert.equal(exceptions.created_by_this_batch, 0);

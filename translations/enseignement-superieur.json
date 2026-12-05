@@ -1,0 +1,44 @@
+{
+  "package": "enseignement-superieur",
+  "fields": [
+    {
+      "field": "type_label",
+      "source": "type_label_fr",
+      "lang": "fr",
+      "fill": {
+        "ar": "type_label_ar",
+        "en": "type_label_en"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "field": "type_label",
+      "text": "Grande école",
+      "ar": "مدرسة عليا",
+      "en": "Higher school",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Université",
+      "ar": "جامعة",
+      "en": "University",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "École normale supérieure",
+      "ar": "المدرسة العليا للأساتذة",
+      "en": "Higher Teacher Training School",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Centre universitaire",
+      "ar": "مركز جامعي",
+      "en": "University centre",
+      "review": "checked"
+    }
+  ]
+}

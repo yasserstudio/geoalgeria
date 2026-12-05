@@ -5,6 +5,8 @@
     "wilaya_code": "02",
     "commune_code": "0201",
     "commune": "Chlef",
+    "commune_ar": "الشلف",
+    "commune_ar_source": "derived",
     "lat": 36.1647,
     "lng": 1.3317,
     "geo_precision": "approximate",
@@ -14,7 +16,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-chelicomp"
   },
   {
@@ -23,6 +28,8 @@
     "wilaya_code": "02",
     "commune_code": "0201",
     "commune": "Chlef",
+    "commune_ar": "الشلف",
+    "commune_ar_source": "derived",
     "lat": 36.1647,
     "lng": 1.3317,
     "geo_precision": "approximate",
@@ -32,7 +39,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-riadh-pharm"
   },
   {
@@ -41,6 +51,8 @@
     "wilaya_code": "02",
     "commune_code": "0201",
     "commune": "Chlef",
+    "commune_ar": "الشلف",
+    "commune_ar_source": "derived",
     "lat": 36.1647,
     "lng": 1.3317,
     "geo_precision": "approximate",
@@ -50,7 +62,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-groupe-sante"
   },
   {
@@ -59,6 +74,8 @@
     "wilaya_code": "02",
     "commune_code": "0221",
     "commune": "Oued Sly",
+    "commune_ar": "وادي سلي",
+    "commune_ar_source": "derived",
     "lat": 36.1,
     "lng": 1.2,
     "geo_precision": "approximate",
@@ -68,7 +85,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-d-b-f"
   },
   {
@@ -77,6 +97,8 @@
     "wilaya_code": "03",
     "commune_code": "0301",
     "commune": "Laghouat",
+    "commune_ar": "الأغواط",
+    "commune_ar_source": "derived",
     "lat": 33.8,
     "lng": 2.875,
     "geo_precision": "approximate",
@@ -86,7 +108,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-calgaz-algerie"
   },
   {
@@ -95,6 +120,8 @@
     "wilaya_code": "04",
     "commune_code": "0401",
     "commune": "Oum El Bouaghi",
+    "commune_ar": "أم البواقي",
+    "commune_ar_source": "derived",
     "lat": 35.8706,
     "lng": 7.117,
     "geo_precision": "approximate",
@@ -104,7 +131,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-biomest"
   },
   {
@@ -113,6 +143,8 @@
     "wilaya_code": "04",
     "commune_code": "0403",
     "commune": "Ain M'lila",
+    "commune_ar": "عين مليلة",
+    "commune_ar_source": "derived",
     "lat": 36.03823,
     "lng": 6.57318,
     "geo_precision": "approximate",
@@ -122,7 +154,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-imgsa-groupe-industrie-pharmaceutique"
   },
   {
@@ -131,6 +166,8 @@
     "wilaya_code": "04",
     "commune_code": "0403",
     "commune": "Ain M'lila",
+    "commune_ar": "عين مليلة",
+    "commune_ar_source": "derived",
     "lat": 36.03823,
     "lng": 6.57318,
     "geo_precision": "approximate",
@@ -140,7 +177,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-democedes-pharma-algerie"
   },
   {
@@ -149,6 +189,8 @@
     "wilaya_code": "04",
     "commune_code": "0403",
     "commune": "Ain M'lila",
+    "commune_ar": "عين مليلة",
+    "commune_ar_source": "derived",
     "lat": 36.03823,
     "lng": 6.57318,
     "geo_precision": "approximate",
@@ -158,7 +200,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-imgsa-groupe-industrie-pharmaceutique"
   },
   {
@@ -167,6 +212,8 @@
     "wilaya_code": "05",
     "commune_code": "0522",
     "commune": "Ain Yagout",
+    "commune_ar": "عين ياقوت",
+    "commune_ar_source": "derived",
     "lat": 35.7746,
     "lng": 6.41644,
     "geo_precision": "approximate",
@@ -176,7 +223,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-chark-pharm-production-de-medicaments"
   },
   {
@@ -194,7 +244,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-biotechnologie-pharmaceutique"
   },
   {
@@ -212,7 +265,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-usine-oasis-des-zibans-de-production-pharmaceutique-et-couture-et-textile"
   },
   {
@@ -221,6 +277,8 @@
     "wilaya_code": "09",
     "commune_code": "0923",
     "commune": "Beni-Tamou",
+    "commune_ar": "بني تامو",
+    "commune_ar_source": "derived",
     "lat": 36.536389,
     "lng": 2.8161,
     "geo_precision": "approximate",
@@ -230,7 +288,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-coperdis-industrie"
   },
   {
@@ -239,6 +300,8 @@
     "wilaya_code": "09",
     "commune_code": "0901",
     "commune": "Blida",
+    "commune_ar": "البليدة",
+    "commune_ar_source": "derived",
     "lat": 36.47004,
     "lng": 2.8319,
     "geo_precision": "approximate",
@@ -248,7 +311,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-expensimed"
   },
   {
@@ -257,6 +323,8 @@
     "wilaya_code": "09",
     "commune_code": "0901",
     "commune": "Blida",
+    "commune_ar": "البليدة",
+    "commune_ar_source": "derived",
     "lat": 36.47004,
     "lng": 2.8319,
     "geo_precision": "approximate",
@@ -266,7 +334,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-labioco"
   },
   {
@@ -275,6 +346,8 @@
     "wilaya_code": "09",
     "commune_code": "0901",
     "commune": "Blida",
+    "commune_ar": "البليدة",
+    "commune_ar_source": "derived",
     "lat": 36.47004,
     "lng": 2.8319,
     "geo_precision": "approximate",
@@ -284,7 +357,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-pharma-sphere"
   },
   {
@@ -293,6 +369,8 @@
     "wilaya_code": "09",
     "commune_code": "0920",
     "commune": "Boufarik",
+    "commune_ar": "بوفاريك",
+    "commune_ar_source": "derived",
     "lat": 36.57413,
     "lng": 2.9108333,
     "geo_precision": "approximate",
@@ -302,7 +380,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-aldaph-boufarik"
   },
   {
@@ -311,6 +392,8 @@
     "wilaya_code": "10",
     "commune_code": "1001",
     "commune": "Bouira",
+    "commune_ar": "البويرة",
+    "commune_ar_source": "derived",
     "lat": 36.37763,
     "lng": 3.8962348,
     "geo_precision": "approximate",
@@ -320,7 +403,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-diagnopharm"
   },
   {
@@ -329,6 +415,8 @@
     "wilaya_code": "10",
     "commune_code": "1001",
     "commune": "Bouira",
+    "commune_ar": "البويرة",
+    "commune_ar_source": "derived",
     "lat": 36.37763,
     "lng": 3.8962348,
     "geo_precision": "approximate",
@@ -338,7 +426,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-chimie-pharmacie-commerce-multiples-cpcm"
   },
   {
@@ -347,6 +438,8 @@
     "wilaya_code": "10",
     "commune_code": "1001",
     "commune": "Bouira",
+    "commune_ar": "البويرة",
+    "commune_ar_source": "derived",
     "lat": 36.37763,
     "lng": 3.8962348,
     "geo_precision": "approximate",
@@ -356,7 +449,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-magpharm-bouira"
   },
   {
@@ -365,6 +461,8 @@
     "wilaya_code": "10",
     "commune_code": "1045",
     "commune": "Oued El Berdi",
+    "commune_ar": "وادي البردي",
+    "commune_ar_source": "derived",
     "lat": 36.2638925,
     "lng": 3.9266502,
     "geo_precision": "approximate",
@@ -374,7 +472,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-rosaspharma"
   },
   {
@@ -383,6 +484,8 @@
     "wilaya_code": "10",
     "commune_code": "1001",
     "commune": "Bouira",
+    "commune_ar": "البويرة",
+    "commune_ar_source": "derived",
     "lat": 36.37763,
     "lng": 3.8962348,
     "geo_precision": "approximate",
@@ -392,7 +495,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-biopharm-bouira"
   },
   {
@@ -401,6 +507,8 @@
     "wilaya_code": "12",
     "commune_code": "1201",
     "commune": "Tebessa",
+    "commune_ar": "تبسة",
+    "commune_ar_source": "derived",
     "lat": 35.405556,
     "lng": 8.12417,
     "geo_precision": "approximate",
@@ -410,7 +518,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-escencia-pharm-import-export"
   },
   {
@@ -419,6 +530,8 @@
     "wilaya_code": "13",
     "commune_code": "1301",
     "commune": "Tlemcen",
+    "commune_ar": "تلمسان",
+    "commune_ar_source": "derived",
     "lat": 34.882777,
     "lng": -1.316667,
     "geo_precision": "approximate",
@@ -428,7 +541,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-promedal-zone-1"
   },
   {
@@ -437,6 +553,8 @@
     "wilaya_code": "13",
     "commune_code": "1301",
     "commune": "Tlemcen",
+    "commune_ar": "تلمسان",
+    "commune_ar_source": "derived",
     "lat": 34.882777,
     "lng": -1.316667,
     "geo_precision": "approximate",
@@ -446,7 +564,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-promedal-zone-2-et-3"
   },
   {
@@ -455,6 +576,8 @@
     "wilaya_code": "13",
     "commune_code": "1301",
     "commune": "Tlemcen",
+    "commune_ar": "تلمسان",
+    "commune_ar_source": "derived",
     "lat": 34.882777,
     "lng": -1.316667,
     "geo_precision": "approximate",
@@ -464,7 +587,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-benject-pharma"
   },
   {
@@ -473,6 +599,8 @@
     "wilaya_code": "15",
     "commune_code": "1501",
     "commune": "Tizi-Ouzou",
+    "commune_ar": "تيزي وزو",
+    "commune_ar_source": "derived",
     "lat": 36.733333,
     "lng": 4.05,
     "geo_precision": "approximate",
@@ -482,7 +610,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-cherifi-bio-plus"
   },
   {
@@ -491,6 +622,8 @@
     "wilaya_code": "15",
     "commune_code": "1522",
     "commune": "Tizi-Rached",
+    "commune_ar": "تيزي راشد",
+    "commune_ar_source": "derived",
     "lat": 36.6799518,
     "lng": 4.2087286,
     "geo_precision": "approximate",
@@ -500,7 +633,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-entreprise-dahmane-hassene"
   },
   {
@@ -509,6 +645,8 @@
     "wilaya_code": "15",
     "commune_code": "1501",
     "commune": "Tizi-Ouzou",
+    "commune_ar": "تيزي وزو",
+    "commune_ar_source": "derived",
     "lat": 36.733333,
     "lng": 4.05,
     "geo_precision": "approximate",
@@ -518,7 +656,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-vicralys"
   },
   {
@@ -527,6 +668,8 @@
     "wilaya_code": "15",
     "commune_code": "1501",
     "commune": "Tizi-Ouzou",
+    "commune_ar": "تيزي وزو",
+    "commune_ar_source": "derived",
     "lat": 36.733333,
     "lng": 4.05,
     "geo_precision": "approximate",
@@ -536,7 +679,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-cytolab"
   },
   {
@@ -545,6 +691,8 @@
     "wilaya_code": "15",
     "commune_code": "1501",
     "commune": "Tizi-Ouzou",
+    "commune_ar": "تيزي وزو",
+    "commune_ar_source": "derived",
     "lat": 36.733333,
     "lng": 4.05,
     "geo_precision": "approximate",
@@ -554,7 +702,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-dimed"
   },
   {
@@ -563,6 +714,8 @@
     "wilaya_code": "15",
     "commune_code": "1501",
     "commune": "Tizi-Ouzou",
+    "commune_ar": "تيزي وزو",
+    "commune_ar_source": "derived",
     "lat": 36.733333,
     "lng": 4.05,
     "geo_precision": "approximate",
@@ -572,7 +725,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-sutural"
   },
   {
@@ -581,6 +737,8 @@
     "wilaya_code": "15",
     "commune_code": "1501",
     "commune": "Tizi-Ouzou",
+    "commune_ar": "تيزي وزو",
+    "commune_ar_source": "derived",
     "lat": 36.733333,
     "lng": 4.05,
     "geo_precision": "approximate",
@@ -590,7 +748,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-aldaph-tizi-ouzou"
   },
   {
@@ -599,6 +760,8 @@
     "wilaya_code": "15",
     "commune_code": "1501",
     "commune": "Tizi-Ouzou",
+    "commune_ar": "تيزي وزو",
+    "commune_ar_source": "derived",
     "lat": 36.733333,
     "lng": 4.05,
     "geo_precision": "approximate",
@@ -608,7 +771,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-cytolab"
   },
   {
@@ -626,7 +792,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-bihospic"
   },
   {
@@ -644,7 +813,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-ppc-medical"
   },
   {
@@ -662,7 +834,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-vacu-tube"
   },
   {
@@ -680,7 +855,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-3-s-medical-industries"
   },
   {
@@ -689,6 +867,8 @@
     "wilaya_code": "16",
     "commune_code": "1651",
     "commune": "Ouled Fayet",
+    "commune_ar": "اولاد فايت",
+    "commune_ar_source": "derived",
     "lat": 36.7365,
     "lng": 2.949444,
     "geo_precision": "approximate",
@@ -698,7 +878,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-alpha-diagnostic"
   },
   {
@@ -707,6 +890,8 @@
     "wilaya_code": "16",
     "commune_code": "1622",
     "commune": "Ben Aknoun",
+    "commune_ar": "ابن عكنون",
+    "commune_ar_source": "derived",
     "lat": 36.758895,
     "lng": 3.0100658,
     "geo_precision": "approximate",
@@ -716,7 +901,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-ascensia-diabetes-care-algeria"
   },
   {
@@ -725,6 +913,8 @@
     "wilaya_code": "16",
     "commune_code": "1639",
     "commune": "Bordj El Bahri",
+    "commune_ar": "برج البحري",
+    "commune_ar_source": "derived",
     "lat": 36.790624,
     "lng": 3.250161,
     "geo_precision": "approximate",
@@ -734,7 +924,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-bio-osteo"
   },
   {
@@ -743,6 +936,8 @@
     "wilaya_code": "16",
     "commune_code": "1615",
     "commune": "Oued Smar",
+    "commune_ar": "وادي السمار",
+    "commune_ar_source": "derived",
     "lat": 36.70442,
     "lng": 3.168156,
     "geo_precision": "approximate",
@@ -752,7 +947,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-commerce-international-les-cretes"
   },
   {
@@ -761,6 +959,8 @@
     "wilaya_code": "16",
     "commune_code": "1651",
     "commune": "Ouled Fayet",
+    "commune_ar": "اولاد فايت",
+    "commune_ar_source": "derived",
     "lat": 36.7365,
     "lng": 2.949444,
     "geo_precision": "approximate",
@@ -770,7 +970,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-condomed"
   },
   {
@@ -788,7 +991,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-diagus"
   },
   {
@@ -806,7 +1012,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-giap-general-industrie-d-articles-parapharmaceutiques"
   },
   {
@@ -815,6 +1024,8 @@
     "wilaya_code": "16",
     "commune_code": "1648",
     "commune": "Rahmania",
+    "commune_ar": "الرحمانية",
+    "commune_ar_source": "derived",
     "lat": 36.680833,
     "lng": 2.906,
     "geo_precision": "approximate",
@@ -824,7 +1035,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-lyn-fabrication-de-pansement"
   },
   {
@@ -842,7 +1056,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-medi-pic"
   },
   {
@@ -851,6 +1068,8 @@
     "wilaya_code": "16",
     "commune_code": "1620",
     "commune": "Dar El Beida",
+    "commune_ar": "الدار البيضاء",
+    "commune_ar_source": "derived",
     "lat": 36.7133,
     "lng": 3.2125,
     "geo_precision": "approximate",
@@ -860,7 +1079,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-the-abou-samra-brother-s-import-export"
   },
   {
@@ -869,6 +1091,8 @@
     "wilaya_code": "16",
     "commune_code": "1615",
     "commune": "Oued Smar",
+    "commune_ar": "وادي السمار",
+    "commune_ar_source": "derived",
     "lat": 36.70442,
     "lng": 3.168156,
     "geo_precision": "approximate",
@@ -878,7 +1102,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-diagnostics-care"
   },
   {
@@ -896,7 +1123,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-laboratoires-sterimed"
   },
   {
@@ -914,7 +1144,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-vital-care-production-distribution-et-logistique"
   },
   {
@@ -932,7 +1165,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-vital-care-production-distribution-et-logistique-site-de-production-2"
   },
   {
@@ -950,7 +1186,10 @@
     "role": "fabricant",
     "nature": "mixte",
     "nature_label_fr": "Fabricant mixte (produits pharmaceutiques et dispositifs médicaux)",
-    "nature_label_ar": "مصنّع مختلط (منتجات صيدلانية وأجهزة طبية)",
+    "nature_label_ar": "مصنع مختلط (منتجات صيدلانية وأجهزة طبية)",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Mixed manufacturer (pharmaceuticals and medical devices)",
+    "nature_label_en_source": "translation",
     "slug": "sarl-gencopharm"
   },
   {
@@ -959,6 +1198,8 @@
     "wilaya_code": "16",
     "commune_code": "1642",
     "commune": "Rouiba",
+    "commune_ar": "الرويبة",
+    "commune_ar_source": "derived",
     "lat": 36.7259091,
     "lng": 3.28079,
     "geo_precision": "approximate",
@@ -968,7 +1209,10 @@
     "role": "fabricant",
     "nature": "mixte",
     "nature_label_fr": "Fabricant mixte (produits pharmaceutiques et dispositifs médicaux)",
-    "nature_label_ar": "مصنّع مختلط (منتجات صيدلانية وأجهزة طبية)",
+    "nature_label_ar": "مصنع مختلط (منتجات صيدلانية وأجهزة طبية)",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Mixed manufacturer (pharmaceuticals and medical devices)",
+    "nature_label_en_source": "translation",
     "slug": "sarl-genericlab"
   },
   {
@@ -977,6 +1221,8 @@
     "wilaya_code": "16",
     "commune_code": "1642",
     "commune": "Rouiba",
+    "commune_ar": "الرويبة",
+    "commune_ar_source": "derived",
     "lat": 36.7259091,
     "lng": 3.28079,
     "geo_precision": "approximate",
@@ -986,7 +1232,10 @@
     "role": "fabricant",
     "nature": "mixte",
     "nature_label_fr": "Fabricant mixte (produits pharmaceutiques et dispositifs médicaux)",
-    "nature_label_ar": "مصنّع مختلط (منتجات صيدلانية وأجهزة طبية)",
+    "nature_label_ar": "مصنع مختلط (منتجات صيدلانية وأجهزة طبية)",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Mixed manufacturer (pharmaceuticals and medical devices)",
+    "nature_label_en_source": "translation",
     "slug": "sarl-imc-industrie-medico-chirurgicales"
   },
   {
@@ -995,6 +1244,8 @@
     "wilaya_code": "16",
     "commune_code": "1620",
     "commune": "Dar El Beida",
+    "commune_ar": "الدار البيضاء",
+    "commune_ar_source": "derived",
     "lat": 36.7133,
     "lng": 3.2125,
     "geo_precision": "approximate",
@@ -1004,7 +1255,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "epe-spa-groupe-industriel-saidal-dar-el-beida"
   },
   {
@@ -1013,6 +1267,8 @@
     "wilaya_code": "16",
     "commune_code": "1626",
     "commune": "Djasr Kasentina",
+    "commune_ar": "جسر قسنطينة",
+    "commune_ar_source": "derived",
     "lat": 36.6969,
     "lng": 3.058889,
     "geo_precision": "approximate",
@@ -1022,7 +1278,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "epe-spa-groupe-industriel-saidal-gue-de-constatine"
   },
   {
@@ -1031,6 +1290,8 @@
     "wilaya_code": "16",
     "commune_code": "1615",
     "commune": "Oued Smar",
+    "commune_ar": "وادي السمار",
+    "commune_ar_source": "derived",
     "lat": 36.70442,
     "lng": 3.168156,
     "geo_precision": "approximate",
@@ -1040,7 +1301,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "epe-spa-groupe-industriel-saidal-oued-smar"
   },
   {
@@ -1049,6 +1313,8 @@
     "wilaya_code": "16",
     "commune_code": "1613",
     "commune": "El Harrach",
+    "commune_ar": "الحراش",
+    "commune_ar_source": "derived",
     "lat": 36.720797,
     "lng": 3.137389,
     "geo_precision": "approximate",
@@ -1058,7 +1324,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "epe-spa-groupe-industriel-saidal-unite-de-production-el-harrach"
   },
   {
@@ -1076,7 +1345,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-pharmalliance"
   },
   {
@@ -1085,6 +1357,8 @@
     "wilaya_code": "16",
     "commune_code": "1644",
     "commune": "Ain Benian",
+    "commune_ar": "عين بنيان",
+    "commune_ar_source": "derived",
     "lat": 36.791944,
     "lng": 2.9337917,
     "geo_precision": "approximate",
@@ -1094,7 +1368,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-spimaco-saoudienne-algerie"
   },
   {
@@ -1112,7 +1389,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-tabuk-algerie"
   },
   {
@@ -1121,6 +1401,8 @@
     "wilaya_code": "16",
     "commune_code": "1615",
     "commune": "Oued Smar",
+    "commune_ar": "وادي السمار",
+    "commune_ar_source": "derived",
     "lat": 36.70442,
     "lng": 3.168156,
     "geo_precision": "approximate",
@@ -1130,7 +1412,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-alfacare"
   },
   {
@@ -1139,6 +1424,8 @@
     "wilaya_code": "16",
     "commune_code": "1650",
     "commune": "Cheraga",
+    "commune_ar": "الشراقة",
+    "commune_ar_source": "derived",
     "lat": 36.7677,
     "lng": 2.95924,
     "geo_precision": "approximate",
@@ -1148,7 +1435,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-alphacare"
   },
   {
@@ -1166,7 +1456,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-dar-al-dawa-algeria"
   },
   {
@@ -1184,7 +1477,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-el-kendi-corporation-lil-adouiya"
   },
   {
@@ -1193,6 +1489,8 @@
     "wilaya_code": "16",
     "commune_code": "1642",
     "commune": "Rouiba",
+    "commune_ar": "الرويبة",
+    "commune_ar_source": "derived",
     "lat": 36.7259091,
     "lng": 3.28079,
     "geo_precision": "approximate",
@@ -1202,7 +1500,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-genericlab"
   },
   {
@@ -1220,7 +1521,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-hikma-pharma-algeria-baba-ali"
   },
   {
@@ -1229,6 +1533,8 @@
     "wilaya_code": "16",
     "commune_code": "1645",
     "commune": "Staoueli",
+    "commune_ar": "سطاوالي",
+    "commune_ar_source": "derived",
     "lat": 36.753333,
     "lng": 2.894444,
     "geo_precision": "approximate",
@@ -1238,7 +1544,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-hikma-pharma-algeria-injectables"
   },
   {
@@ -1247,6 +1556,8 @@
     "wilaya_code": "16",
     "commune_code": "1645",
     "commune": "Staoueli",
+    "commune_ar": "سطاوالي",
+    "commune_ar_source": "derived",
     "lat": 36.753333,
     "lng": 2.894444,
     "geo_precision": "approximate",
@@ -1256,7 +1567,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-hikma-pharma-algeria-staoueli-a"
   },
   {
@@ -1265,6 +1579,8 @@
     "wilaya_code": "16",
     "commune_code": "1645",
     "commune": "Staoueli",
+    "commune_ar": "سطاوالي",
+    "commune_ar_source": "derived",
     "lat": 36.753333,
     "lng": 2.894444,
     "geo_precision": "approximate",
@@ -1274,7 +1590,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-hikma-pharma-algeria-staoueli-b"
   },
   {
@@ -1283,6 +1602,8 @@
     "wilaya_code": "16",
     "commune_code": "1642",
     "commune": "Rouiba",
+    "commune_ar": "الرويبة",
+    "commune_ar_source": "derived",
     "lat": 36.7259091,
     "lng": 3.28079,
     "geo_precision": "approximate",
@@ -1292,7 +1613,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-imc-industrie-medico-chirurgicales"
   },
   {
@@ -1310,7 +1634,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoire-algerien-du-medicament"
   },
   {
@@ -1319,6 +1646,8 @@
     "wilaya_code": "16",
     "commune_code": "1620",
     "commune": "Dar El Beida",
+    "commune_ar": "الدار البيضاء",
+    "commune_ar_source": "derived",
     "lat": 36.7133,
     "lng": 3.2125,
     "geo_precision": "approximate",
@@ -1328,7 +1657,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-beker-unite-a"
   },
   {
@@ -1337,6 +1669,8 @@
     "wilaya_code": "16",
     "commune_code": "1620",
     "commune": "Dar El Beida",
+    "commune_ar": "الدار البيضاء",
+    "commune_ar_source": "derived",
     "lat": 36.7133,
     "lng": 3.2125,
     "geo_precision": "approximate",
@@ -1346,7 +1680,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-beker-unite-b"
   },
   {
@@ -1355,6 +1692,8 @@
     "wilaya_code": "16",
     "commune_code": "1615",
     "commune": "Oued Smar",
+    "commune_ar": "وادي السمار",
+    "commune_ar_source": "derived",
     "lat": 36.70442,
     "lng": 3.168156,
     "geo_precision": "approximate",
@@ -1364,7 +1703,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-merinal-oued-smar"
   },
   {
@@ -1382,7 +1724,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-lad-pharma"
   },
   {
@@ -1391,6 +1736,8 @@
     "wilaya_code": "16",
     "commune_code": "1620",
     "commune": "Dar El Beida",
+    "commune_ar": "الدار البيضاء",
+    "commune_ar_source": "derived",
     "lat": 36.7133,
     "lng": 3.2125,
     "geo_precision": "approximate",
@@ -1400,7 +1747,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-magpharm-dar-el-beida"
   },
   {
@@ -1409,6 +1759,8 @@
     "wilaya_code": "16",
     "commune_code": "1646",
     "commune": "Zeralda",
+    "commune_ar": "زرالدة",
+    "commune_ar_source": "derived",
     "lat": 36.6946148,
     "lng": 2.8277963,
     "geo_precision": "approximate",
@@ -1418,7 +1770,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-medipharma-international"
   },
   {
@@ -1436,7 +1791,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-vecopharm-alger"
   },
   {
@@ -1454,7 +1812,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-abdi-ibrahim-remede-pharma"
   },
   {
@@ -1463,6 +1824,8 @@
     "wilaya_code": "16",
     "commune_code": "1642",
     "commune": "Rouiba",
+    "commune_ar": "الرويبة",
+    "commune_ar_source": "derived",
     "lat": 36.7259091,
     "lng": 3.28079,
     "geo_precision": "approximate",
@@ -1472,7 +1835,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-astrazeneca-algeria-pharmaceutical-industries"
   },
   {
@@ -1490,7 +1856,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-biogenal-pharma"
   },
   {
@@ -1499,6 +1868,8 @@
     "wilaya_code": "16",
     "commune_code": "1615",
     "commune": "Oued Smar",
+    "commune_ar": "وادي السمار",
+    "commune_ar_source": "derived",
     "lat": 36.70442,
     "lng": 3.168156,
     "geo_precision": "approximate",
@@ -1508,7 +1879,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-biopharm-oued-smar"
   },
   {
@@ -1517,6 +1891,8 @@
     "wilaya_code": "16",
     "commune_code": "1646",
     "commune": "Zeralda",
+    "commune_ar": "زرالدة",
+    "commune_ar_source": "derived",
     "lat": 36.6946148,
     "lng": 2.8277963,
     "geo_precision": "approximate",
@@ -1526,7 +1902,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-biormone"
   },
   {
@@ -1544,7 +1923,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-el-kendi-industrie-du-medicament"
   },
   {
@@ -1562,7 +1944,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-el-kendi-industrie-du-medicament-unite-d-oncologie"
   },
   {
@@ -1571,6 +1956,8 @@
     "wilaya_code": "16",
     "commune_code": "1615",
     "commune": "Oued Smar",
+    "commune_ar": "وادي السمار",
+    "commune_ar_source": "derived",
     "lat": 36.70442,
     "lng": 3.168156,
     "geo_precision": "approximate",
@@ -1580,7 +1967,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-jamjoom-algeria-lil-dawa"
   },
   {
@@ -1598,7 +1988,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-les-laboratoires-frater-razes"
   },
   {
@@ -1616,7 +2009,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-les-laboratoires-frater-razes-forme-seche"
   },
   {
@@ -1625,6 +2021,8 @@
     "wilaya_code": "16",
     "commune_code": "1643",
     "commune": "Reghaia",
+    "commune_ar": "رغاية",
+    "commune_ar_source": "derived",
     "lat": 36.7359,
     "lng": 3.3402,
     "geo_precision": "approximate",
@@ -1634,7 +2032,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-linde-gas-algerie-reghaia"
   },
   {
@@ -1643,6 +2044,8 @@
     "wilaya_code": "16",
     "commune_code": "1650",
     "commune": "Cheraga",
+    "commune_ar": "الشراقة",
+    "commune_ar_source": "derived",
     "lat": 36.7677,
     "lng": 2.95924,
     "geo_precision": "approximate",
@@ -1652,7 +2055,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-mayoly-spindler-algerie"
   },
   {
@@ -1661,6 +2067,8 @@
     "wilaya_code": "16",
     "commune_code": "1650",
     "commune": "Cheraga",
+    "commune_ar": "الشراقة",
+    "commune_ar_source": "derived",
     "lat": 36.7677,
     "lng": 2.95924,
     "geo_precision": "approximate",
@@ -1670,7 +2078,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-pharmaceutical-laboratory-international"
   },
   {
@@ -1688,7 +2099,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-prodiphal-production"
   },
   {
@@ -1697,6 +2111,8 @@
     "wilaya_code": "16",
     "commune_code": "1615",
     "commune": "Oued Smar",
+    "commune_ar": "وادي السمار",
+    "commune_ar_source": "derived",
     "lat": 36.70442,
     "lng": 3.168156,
     "geo_precision": "approximate",
@@ -1706,7 +2122,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-profam-oued-smar"
   },
   {
@@ -1715,6 +2134,8 @@
     "wilaya_code": "16",
     "commune_code": "1643",
     "commune": "Reghaia",
+    "commune_ar": "رغاية",
+    "commune_ar_source": "derived",
     "lat": 36.7359,
     "lng": 3.3402,
     "geo_precision": "approximate",
@@ -1724,7 +2145,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-profam-reghaia"
   },
   {
@@ -1733,6 +2157,8 @@
     "wilaya_code": "16",
     "commune_code": "1650",
     "commune": "Cheraga",
+    "commune_ar": "الشراقة",
+    "commune_ar_source": "derived",
     "lat": 36.7677,
     "lng": 2.95924,
     "geo_precision": "approximate",
@@ -1742,7 +2168,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-propharmal"
   },
   {
@@ -1751,6 +2180,8 @@
     "wilaya_code": "16",
     "commune_code": "1648",
     "commune": "Rahmania",
+    "commune_ar": "الرحمانية",
+    "commune_ar_source": "derived",
     "lat": 36.680833,
     "lng": 2.906,
     "geo_precision": "approximate",
@@ -1760,7 +2191,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-sanofi-aventis-algerie"
   },
   {
@@ -1769,6 +2203,8 @@
     "wilaya_code": "16",
     "commune_code": "1642",
     "commune": "Rouiba",
+    "commune_ar": "الرويبة",
+    "commune_ar_source": "derived",
     "lat": 36.7259091,
     "lng": 3.28079,
     "geo_precision": "approximate",
@@ -1778,7 +2214,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-sidal"
   },
   {
@@ -1796,7 +2235,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-somedial"
   },
   {
@@ -1814,7 +2256,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-upjohn-saidal-pharma"
   },
   {
@@ -1832,7 +2277,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-vital-care-production-distribution-et-logistique"
   },
   {
@@ -1841,6 +2289,8 @@
     "wilaya_code": "18",
     "commune_code": "1801",
     "commune": "Jijel",
+    "commune_ar": "جيجل",
+    "commune_ar_source": "derived",
     "lat": 36.82055,
     "lng": 5.7667,
     "geo_precision": "approximate",
@@ -1850,7 +2300,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-biorem"
   },
   {
@@ -1859,6 +2312,8 @@
     "wilaya_code": "19",
     "commune_code": "1901",
     "commune": "Setif",
+    "commune_ar": "سطيف",
+    "commune_ar_source": "derived",
     "lat": 36.19112,
     "lng": 5.4150871,
     "geo_precision": "approximate",
@@ -1868,7 +2323,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-benkhelifa-medical-service"
   },
   {
@@ -1877,6 +2335,8 @@
     "wilaya_code": "19",
     "commune_code": "1901",
     "commune": "Setif",
+    "commune_ar": "سطيف",
+    "commune_ar_source": "derived",
     "lat": 36.19112,
     "lng": 5.4150871,
     "geo_precision": "approximate",
@@ -1886,7 +2346,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-aldismed"
   },
   {
@@ -1895,6 +2358,8 @@
     "wilaya_code": "19",
     "commune_code": "1901",
     "commune": "Setif",
+    "commune_ar": "سطيف",
+    "commune_ar_source": "derived",
     "lat": 36.19112,
     "lng": 5.4150871,
     "geo_precision": "approximate",
@@ -1904,7 +2369,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-salem-setif"
   },
   {
@@ -1913,6 +2381,8 @@
     "wilaya_code": "19",
     "commune_code": "1901",
     "commune": "Setif",
+    "commune_ar": "سطيف",
+    "commune_ar_source": "derived",
     "lat": 36.19112,
     "lng": 5.4150871,
     "geo_precision": "approximate",
@@ -1922,7 +2392,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-genis-produits-pharmaceutiques-et-para-pharmaceutiques"
   },
   {
@@ -1931,6 +2404,8 @@
     "wilaya_code": "19",
     "commune_code": "1901",
     "commune": "Setif",
+    "commune_ar": "سطيف",
+    "commune_ar_source": "derived",
     "lat": 36.19112,
     "lng": 5.4150871,
     "geo_precision": "approximate",
@@ -1940,7 +2415,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-bioscan-industrie"
   },
   {
@@ -1949,6 +2427,8 @@
     "wilaya_code": "19",
     "commune_code": "1920",
     "commune": "El Eulma",
+    "commune_ar": "العلمة",
+    "commune_ar_source": "derived",
     "lat": 36.156449,
     "lng": 5.69016,
     "geo_precision": "approximate",
@@ -1958,7 +2438,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-salem-el-eulma"
   },
   {
@@ -1967,6 +2450,8 @@
     "wilaya_code": "19",
     "commune_code": "1901",
     "commune": "Setif",
+    "commune_ar": "سطيف",
+    "commune_ar_source": "derived",
     "lat": 36.19112,
     "lng": 5.4150871,
     "geo_precision": "approximate",
@@ -1976,7 +2461,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-optipharm"
   },
   {
@@ -1985,6 +2473,8 @@
     "wilaya_code": "19",
     "commune_code": "1920",
     "commune": "El Eulma",
+    "commune_ar": "العلمة",
+    "commune_ar_source": "derived",
     "lat": 36.156449,
     "lng": 5.69016,
     "geo_precision": "approximate",
@@ -1994,7 +2484,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-pharma-invest-production"
   },
   {
@@ -2003,6 +2496,8 @@
     "wilaya_code": "22",
     "commune_code": "2201",
     "commune": "Sidi Bel-Abbes",
+    "commune_ar": "سيدي بلعباس",
+    "commune_ar_source": "derived",
     "lat": 35.2022249,
     "lng": -0.6298922,
     "geo_precision": "approximate",
@@ -2012,7 +2507,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-linde-gas-algerie-sidi-bel-abbes"
   },
   {
@@ -2021,6 +2519,8 @@
     "wilaya_code": "22",
     "commune_code": "2201",
     "commune": "Sidi Bel-Abbes",
+    "commune_ar": "سيدي بلعباس",
+    "commune_ar_source": "derived",
     "lat": 35.2022249,
     "lng": -0.6298922,
     "geo_precision": "approximate",
@@ -2030,7 +2530,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-tabet-pharm"
   },
   {
@@ -2039,6 +2542,8 @@
     "wilaya_code": "22",
     "commune_code": "2201",
     "commune": "Sidi Bel-Abbes",
+    "commune_ar": "سيدي بلعباس",
+    "commune_ar_source": "derived",
     "lat": 35.2022249,
     "lng": -0.6298922,
     "geo_precision": "approximate",
@@ -2048,7 +2553,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-linde-gas-algerie-sidi-bel-abbes"
   },
   {
@@ -2057,6 +2565,8 @@
     "wilaya_code": "23",
     "commune_code": "2301",
     "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "commune_ar_source": "derived",
     "lat": 36.9,
     "lng": 7.7667,
     "geo_precision": "approximate",
@@ -2066,7 +2576,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "epe-spa-groupe-industriel-saidal-annaba"
   },
   {
@@ -2075,6 +2588,8 @@
     "wilaya_code": "23",
     "commune_code": "2301",
     "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "commune_ar_source": "derived",
     "lat": 36.9,
     "lng": 7.7667,
     "geo_precision": "approximate",
@@ -2084,7 +2599,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-evolab"
   },
   {
@@ -2102,7 +2620,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoire-mm"
   },
   {
@@ -2111,6 +2632,8 @@
     "wilaya_code": "23",
     "commune_code": "2301",
     "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "commune_ar_source": "derived",
     "lat": 36.9,
     "lng": 7.7667,
     "geo_precision": "approximate",
@@ -2120,7 +2643,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-rovac"
   },
   {
@@ -2129,6 +2655,8 @@
     "wilaya_code": "23",
     "commune_code": "2301",
     "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "commune_ar_source": "derived",
     "lat": 36.9,
     "lng": 7.7667,
     "geo_precision": "approximate",
@@ -2138,7 +2666,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-biocare"
   },
   {
@@ -2147,6 +2678,8 @@
     "wilaya_code": "23",
     "commune_code": "2301",
     "commune": "Annaba",
+    "commune_ar": "عنابة",
+    "commune_ar_source": "derived",
     "lat": 36.9,
     "lng": 7.7667,
     "geo_precision": "approximate",
@@ -2156,7 +2689,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-biocare-biotech"
   },
   {
@@ -2165,6 +2701,8 @@
     "wilaya_code": "25",
     "commune_code": "2501",
     "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "commune_ar_source": "derived",
     "lat": 36.364164,
     "lng": 6.608428,
     "geo_precision": "approximate",
@@ -2174,7 +2712,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-neomedic"
   },
   {
@@ -2183,6 +2724,8 @@
     "wilaya_code": "25",
     "commune_code": "2501",
     "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "commune_ar_source": "derived",
     "lat": 36.364164,
     "lng": 6.608428,
     "geo_precision": "approximate",
@@ -2192,7 +2735,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "epe-spa-groupe-industriel-saidal-unite-de-production-constantine-1"
   },
   {
@@ -2201,6 +2747,8 @@
     "wilaya_code": "25",
     "commune_code": "2501",
     "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "commune_ar_source": "derived",
     "lat": 36.364164,
     "lng": 6.608428,
     "geo_precision": "approximate",
@@ -2210,7 +2758,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "epe-spa-groupe-industriel-saidal-unite-de-production-constantine-2"
   },
   {
@@ -2219,6 +2770,8 @@
     "wilaya_code": "25",
     "commune_code": "2504",
     "commune": "Zighoud Youcef",
+    "commune_ar": "زيغود يوسف",
+    "commune_ar_source": "derived",
     "lat": 36.53307,
     "lng": 6.71238,
     "geo_precision": "approximate",
@@ -2228,7 +2781,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-biogalenic-zighoud-youcef"
   },
   {
@@ -2237,6 +2793,8 @@
     "wilaya_code": "25",
     "commune_code": "2501",
     "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "commune_ar_source": "derived",
     "lat": 36.364164,
     "lng": 6.608428,
     "geo_precision": "approximate",
@@ -2246,7 +2804,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-geo-pharm"
   },
   {
@@ -2255,6 +2816,8 @@
     "wilaya_code": "25",
     "commune_code": "2501",
     "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "commune_ar_source": "derived",
     "lat": 36.364164,
     "lng": 6.608428,
     "geo_precision": "approximate",
@@ -2264,7 +2827,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-isopharm-algerie"
   },
   {
@@ -2282,7 +2848,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-kpma"
   },
   {
@@ -2300,7 +2869,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-kpma-biotic"
   },
   {
@@ -2309,6 +2881,8 @@
     "wilaya_code": "25",
     "commune_code": "2506",
     "commune": "El Khroub",
+    "commune_ar": "الخروب",
+    "commune_ar_source": "derived",
     "lat": 36.26333,
     "lng": 6.69361,
     "geo_precision": "approximate",
@@ -2318,7 +2892,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-de-diagnostic-maghrebins-ldm"
   },
   {
@@ -2327,6 +2904,8 @@
     "wilaya_code": "25",
     "commune_code": "2501",
     "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "commune_ar_source": "derived",
     "lat": 36.364164,
     "lng": 6.608428,
     "geo_precision": "approximate",
@@ -2336,7 +2915,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-physiopharm"
   },
   {
@@ -2345,6 +2927,8 @@
     "wilaya_code": "25",
     "commune_code": "2501",
     "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "commune_ar_source": "derived",
     "lat": 36.364164,
     "lng": 6.608428,
     "geo_precision": "approximate",
@@ -2354,7 +2938,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-nadpharmadic-production"
   },
   {
@@ -2363,6 +2950,8 @@
     "wilaya_code": "25",
     "commune_code": "2501",
     "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "commune_ar_source": "derived",
     "lat": 36.364164,
     "lng": 6.608428,
     "geo_precision": "approximate",
@@ -2372,7 +2961,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-neomedic"
   },
   {
@@ -2381,6 +2973,8 @@
     "wilaya_code": "25",
     "commune_code": "2501",
     "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "commune_ar_source": "derived",
     "lat": 36.364164,
     "lng": 6.608428,
     "geo_precision": "approximate",
@@ -2390,7 +2984,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-odontomedica"
   },
   {
@@ -2399,6 +2996,8 @@
     "wilaya_code": "25",
     "commune_code": "2501",
     "commune": "Constantine",
+    "commune_ar": "قسنطينة",
+    "commune_ar_source": "derived",
     "lat": 36.364164,
     "lng": 6.608428,
     "geo_precision": "approximate",
@@ -2408,7 +3007,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-pharmidal-ns"
   },
   {
@@ -2426,7 +3028,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-union-pharmaceutique-constantinoise-palma"
   },
   {
@@ -2435,6 +3040,8 @@
     "wilaya_code": "27",
     "commune_code": "2704",
     "commune": "Stidia",
+    "commune_ar": "ستيدية",
+    "commune_ar_source": "derived",
     "lat": 35.8307225,
     "lng": 0,
     "geo_precision": "approximate",
@@ -2444,7 +3051,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoire-groupement-pharmaceutique-algerien"
   },
   {
@@ -2453,6 +3063,8 @@
     "wilaya_code": "27",
     "commune_code": "2704",
     "commune": "Stidia",
+    "commune_ar": "ستيدية",
+    "commune_ar_source": "derived",
     "lat": 35.8307225,
     "lng": 0,
     "geo_precision": "approximate",
@@ -2462,7 +3074,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-groupement-pharmaceutique-algerien-site-de-stidia"
   },
   {
@@ -2480,7 +3095,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-inotis"
   },
   {
@@ -2498,7 +3116,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-hygimed-oran"
   },
   {
@@ -2507,6 +3128,8 @@
     "wilaya_code": "31",
     "commune_code": "3105",
     "commune": "Es Senia",
+    "commune_ar": "السانية",
+    "commune_ar_source": "derived",
     "lat": 35.6478,
     "lng": -0.6241804,
     "geo_precision": "approximate",
@@ -2516,7 +3139,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-maghreb-dental-industry"
   },
   {
@@ -2525,6 +3151,8 @@
     "wilaya_code": "31",
     "commune_code": "3104",
     "commune": "Hassi Bounif",
+    "commune_ar": "حاسي بونيف",
+    "commune_ar_source": "derived",
     "lat": 35.6792778,
     "lng": -0.5,
     "geo_precision": "approximate",
@@ -2534,7 +3162,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-aures-gaz-industriels"
   },
   {
@@ -2552,7 +3183,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-biohder-group"
   },
   {
@@ -2570,7 +3204,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-continental-pharm"
   },
   {
@@ -2579,6 +3216,8 @@
     "wilaya_code": "31",
     "commune_code": "3111",
     "commune": "Oued Tlelat",
+    "commune_ar": "وادي تليلات",
+    "commune_ar_source": "derived",
     "lat": 35.5519239,
     "lng": -0.4522604,
     "geo_precision": "approximate",
@@ -2588,7 +3227,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-geomedica"
   },
   {
@@ -2606,7 +3248,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoire-moben"
   },
   {
@@ -2624,7 +3269,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-pharmaghreb"
   },
   {
@@ -2642,7 +3290,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-orion-lab"
   },
   {
@@ -2660,7 +3311,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-world-medecine-limited"
   },
   {
@@ -2678,7 +3332,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-groupement-pharmaceutique-algerien-oran"
   },
   {
@@ -2687,6 +3344,8 @@
     "wilaya_code": "31",
     "commune_code": "3106",
     "commune": "Arzew",
+    "commune_ar": "أرزيو",
+    "commune_ar_source": "derived",
     "lat": 35.85048,
     "lng": -0.3167,
     "geo_precision": "approximate",
@@ -2696,7 +3355,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-linde-gas-algerie-arzew"
   },
   {
@@ -2705,6 +3367,8 @@
     "wilaya_code": "31",
     "commune_code": "3103",
     "commune": "Bir El Djir",
+    "commune_ar": "بئر الجير",
+    "commune_ar_source": "derived",
     "lat": 35.7368,
     "lng": -0.545,
     "geo_precision": "approximate",
@@ -2714,7 +3378,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-societe-pharmaceutique-algerienne-sophal-site-02-unite-06-bir-el-djir"
   },
   {
@@ -2723,6 +3390,8 @@
     "wilaya_code": "31",
     "commune_code": "3103",
     "commune": "Bir El Djir",
+    "commune_ar": "بئر الجير",
+    "commune_ar_source": "derived",
     "lat": 35.7368,
     "lng": -0.545,
     "geo_precision": "approximate",
@@ -2732,7 +3401,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-societe-pharmaceutique-algerienne-sophal-site-01"
   },
   {
@@ -2741,6 +3413,8 @@
     "wilaya_code": "34",
     "commune_code": "3413",
     "commune": "Medjana",
+    "commune_ar": "مجانة",
+    "commune_ar_source": "derived",
     "lat": 36.1319,
     "lng": 4.669,
     "geo_precision": "approximate",
@@ -2750,7 +3424,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-bordj-el-mokrani-medical"
   },
   {
@@ -2759,6 +3436,8 @@
     "wilaya_code": "35",
     "commune_code": "3501",
     "commune": "Boumerdes",
+    "commune_ar": "بومرداس",
+    "commune_ar_source": "derived",
     "lat": 36.766,
     "lng": 3.477,
     "geo_precision": "approximate",
@@ -2768,7 +3447,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "epe-spa-socothyd"
   },
   {
@@ -2777,6 +3459,8 @@
     "wilaya_code": "35",
     "commune_code": "3501",
     "commune": "Boumerdes",
+    "commune_ar": "بومرداس",
+    "commune_ar_source": "derived",
     "lat": 36.766,
     "lng": 3.477,
     "geo_precision": "approximate",
@@ -2786,7 +3470,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-oasis-el-ikhoua-mouas"
   },
   {
@@ -2795,6 +3482,8 @@
     "wilaya_code": "35",
     "commune_code": "3537",
     "commune": "Khemis El Khechna",
+    "commune_ar": "خميس الخشنة",
+    "commune_ar_source": "derived",
     "lat": 36.65,
     "lng": 3.3308,
     "geo_precision": "approximate",
@@ -2804,7 +3493,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-merinal-khemis-el-khechna"
   },
   {
@@ -2813,6 +3505,8 @@
     "wilaya_code": "35",
     "commune_code": "3537",
     "commune": "Khemis El Khechna",
+    "commune_ar": "خميس الخشنة",
+    "commune_ar_source": "derived",
     "lat": 36.65,
     "lng": 3.3308,
     "geo_precision": "approximate",
@@ -2822,7 +3516,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-at-pharma-khemis-el-khechna"
   },
   {
@@ -2831,6 +3528,8 @@
     "wilaya_code": "35",
     "commune_code": "3502",
     "commune": "Boudouaou",
+    "commune_ar": "بودواو",
+    "commune_ar_source": "derived",
     "lat": 36.72735,
     "lng": 3.40995,
     "geo_precision": "approximate",
@@ -2840,7 +3539,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-glaxo-smith-kline-algerie"
   },
   {
@@ -2849,6 +3551,8 @@
     "wilaya_code": "35",
     "commune_code": "3520",
     "commune": "Ouled Moussa",
+    "commune_ar": "أولاد موسى",
+    "commune_ar_source": "derived",
     "lat": 36.6857409,
     "lng": 3.3892894,
     "geo_precision": "approximate",
@@ -2858,7 +3562,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-soprodim"
   },
   {
@@ -2867,6 +3574,8 @@
     "wilaya_code": "36",
     "commune_code": "3619",
     "commune": "Zerizer",
+    "commune_ar": "زريزر",
+    "commune_ar_source": "derived",
     "lat": 36.727222,
     "lng": 7.894722,
     "geo_precision": "approximate",
@@ -2876,7 +3585,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-onyx-industrie-pharmaceutique"
   },
   {
@@ -2885,6 +3597,8 @@
     "wilaya_code": "36",
     "commune_code": "3601",
     "commune": "El Tarf",
+    "commune_ar": "الطارف",
+    "commune_ar_source": "derived",
     "lat": 36.7667186,
     "lng": 8.317,
     "geo_precision": "approximate",
@@ -2894,7 +3608,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-biothera"
   },
   {
@@ -2903,6 +3620,8 @@
     "wilaya_code": "36",
     "commune_code": "3601",
     "commune": "El Tarf",
+    "commune_ar": "الطارف",
+    "commune_ar_source": "derived",
     "lat": 36.7667186,
     "lng": 8.317,
     "geo_precision": "approximate",
@@ -2912,7 +3631,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-les-laboratoires-inpha-medis"
   },
   {
@@ -2921,6 +3643,8 @@
     "wilaya_code": "42",
     "commune_code": "4201",
     "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "commune_ar_source": "derived",
     "lat": 36.591944,
     "lng": 2.443,
     "geo_precision": "approximate",
@@ -2930,7 +3654,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "eurl-moderne-sante"
   },
   {
@@ -2939,6 +3666,8 @@
     "wilaya_code": "42",
     "commune_code": "4201",
     "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "commune_ar_source": "derived",
     "lat": 36.591944,
     "lng": 2.443,
     "geo_precision": "approximate",
@@ -2948,7 +3677,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-soins-et-sante"
   },
   {
@@ -2957,6 +3689,8 @@
     "wilaya_code": "42",
     "commune_code": "4222",
     "commune": "Cherchell",
+    "commune_ar": "شرشال",
+    "commune_ar_source": "derived",
     "lat": 36.605,
     "lng": 2.19083,
     "geo_precision": "approximate",
@@ -2966,7 +3700,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "epe-spa-groupe-industriel-saidal-unite-de-production-cherchel"
   },
   {
@@ -2975,6 +3712,8 @@
     "wilaya_code": "42",
     "commune_code": "4201",
     "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "commune_ar_source": "derived",
     "lat": 36.591944,
     "lng": 2.443,
     "geo_precision": "approximate",
@@ -2984,7 +3723,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-biologie-et-vitamine-d-algerie-biovital"
   },
   {
@@ -2993,6 +3735,8 @@
     "wilaya_code": "42",
     "commune_code": "4201",
     "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "commune_ar_source": "derived",
     "lat": 36.591944,
     "lng": 2.443,
     "geo_precision": "approximate",
@@ -3002,7 +3746,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-laboratoires-novapharm-trading"
   },
   {
@@ -3011,6 +3758,8 @@
     "wilaya_code": "42",
     "commune_code": "4201",
     "commune": "Tipaza",
+    "commune_ar": "تيبازة",
+    "commune_ar_source": "derived",
     "lat": 36.591944,
     "lng": 2.443,
     "geo_precision": "approximate",
@@ -3020,7 +3769,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-novapharm-production"
   },
   {
@@ -3038,7 +3790,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-technipharm"
   },
   {
@@ -3047,6 +3802,8 @@
     "wilaya_code": "44",
     "commune_code": "4404",
     "commune": "Khemis-Miliana",
+    "commune_ar": "خميس مليانة",
+    "commune_ar_source": "derived",
     "lat": 36.261,
     "lng": 2.220167,
     "geo_precision": "approximate",
@@ -3056,7 +3813,10 @@
     "role": "fabricant",
     "nature": "pp",
     "nature_label_fr": "Fabricant de produits pharmaceutiques",
-    "nature_label_ar": "مصنّع منتجات صيدلانية",
+    "nature_label_ar": "مصنع منتجات صيدلانية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Pharmaceutical manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "spa-at-pharma-khemis-miliana"
   },
   {
@@ -3065,6 +3825,8 @@
     "wilaya_code": "46",
     "commune_code": "4601",
     "commune": "Ain Temouchent",
+    "commune_ar": "عين تموشنت",
+    "commune_ar_source": "derived",
     "lat": 35.297,
     "lng": -1.133333,
     "geo_precision": "approximate",
@@ -3074,7 +3836,10 @@
     "role": "fabricant",
     "nature": "dm",
     "nature_label_fr": "Fabricant de dispositifs médicaux",
-    "nature_label_ar": "مصنّع أجهزة طبية",
+    "nature_label_ar": "مصنع أجهزة طبية",
+    "nature_label_ar_source": "translation",
+    "nature_label_en": "Medical device manufacturer",
+    "nature_label_en_source": "translation",
     "slug": "sarl-top-gloves-latex-industries"
   }
 ]

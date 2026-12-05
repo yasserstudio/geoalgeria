@@ -75,8 +75,11 @@ for (const pkg of packages) {
   const oldMeta = JSON.parse(readFileSync(join(dir, "metadata.json"), "utf8"));
   // Every file the writer owns, in the order MIGRATIONS declares, so re-emitting one
   // package's correction cannot drop its other files from the manifest.
-  const files = (config.files ?? [{ file: config.file }]).map(({ file }) => ({
+  // A file declared without a GeoJSON mirror (mobilis pdv.json has no coordinates)
+  // keeps that flag, or a re-emit would add an empty FeatureCollection.
+  const files = (config.files ?? [{ file: config.file }]).map(({ file, geojson }) => ({
     file,
+    ...(geojson === false ? { geojson: false } : {}),
     rows: JSON.parse(readFileSync(join(dir, file), "utf8")),
   }));
   // A package dates its capture by its first declared source, as its own writer does.

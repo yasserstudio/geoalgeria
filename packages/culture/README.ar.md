@@ -119,6 +119,8 @@ data/
   "wilaya_code": "16",
   "commune_code": "1607",
   "commune": "Casbah",
+  "commune_ar": "القصبة",
+  "commune_ar_source": "derived",
   "lat": 36.777301,
   "lng": 3.057572,
   "geo_precision": "exact",
@@ -131,6 +133,9 @@ data/
   "category": "heritage",
   "type_label_fr": "Musée",
   "type_label_ar": "متحف",
+  "type_label_ar_source": "translation",
+  "type_label_en": "Museum",
+  "type_label_en_source": "translation",
   "has_virtual_tour": true,
   "url": "https://cartes.patrimoineculturelalgerien.org/fr/node/101",
   "slug": "musee-national-public-d-art-moderne-et-contemporain"

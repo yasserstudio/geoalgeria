@@ -1,0 +1,86 @@
+{
+  "package": "formation-professionnelle",
+  "fields": [
+    {
+      "field": "type_label",
+      "source": "type_label",
+      "lang": "ar",
+      "fill": {
+        "fr": "type_label_fr",
+        "en": "type_label_en"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "field": "type_label",
+      "text": "مركز التكوين المهني والتمهين",
+      "fr": "Centre de formation professionnelle et d'apprentissage",
+      "en": "Vocational Training and Apprenticeship Centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "مؤسسة خاصة معتمدة",
+      "fr": "Établissement privé agréé",
+      "en": "Approved private establishment",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "معهد وطني متخصص في التكوين المهني",
+      "fr": "Institut national spécialisé de formation professionnelle",
+      "en": "National Specialised Vocational Training Institute",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "ملحقة مركز التكوين المهني والتمهين",
+      "fr": "Annexe du centre de formation professionnelle et d'apprentissage",
+      "en": "Annex of a Vocational Training and Apprenticeship Centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "مديرية التكوين والتعليم المهنيين",
+      "fr": "Direction de la formation et de l'enseignement professionnels",
+      "en": "Directorate of Vocational Training and Education",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "معهد التعليم المهني",
+      "fr": "Institut d'enseignement professionnel",
+      "en": "Vocational Education Institute",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "ملحقة المركز الوطني للتكوين والتعليم المهنيين عن بعد",
+      "fr": "Annexe du Centre national de la formation et de l'enseignement professionnels à distance",
+      "en": "Annex of the National Centre for Distance Vocational Training and Education",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "ملحقة معهد وطني متخصص في التكوين المهني",
+      "fr": "Annexe d'institut national spécialisé de formation professionnelle",
+      "en": "Annex of a National Specialised Vocational Training Institute",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "معهد التكوين والتعليم المهنيين",
+      "fr": "Institut de formation et d'enseignement professionnels",
+      "en": "Vocational Training and Education Institute",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "معهد وطني للتكوين والتعليم المهنيين",
+      "fr": "Institut national de la formation et de l'enseignement professionnels",
+      "en": "National Institute of Vocational Training and Education",
+      "review": "checked"
+    }
+  ]
+}

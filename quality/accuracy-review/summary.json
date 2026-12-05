@@ -4,7 +4,7 @@
   "inputs": [
     {
       "path": "packages/agriculture/data/agriculture.json",
-      "sha256": "206342054390859258f119b9bfcde2ab0c9a3ba2db05097fd955f71a76e1a1de"
+      "sha256": "8cea2b7101bfd1845665f1111f0556c7afcfa7df96e7541fb7350bd2c8ad2938"
     },
     {
       "path": "packages/agriculture/data/metadata.json",
@@ -32,7 +32,7 @@
     },
     {
       "path": "packages/banques/data/branches.json",
-      "sha256": "a83a968880517cc59bf3a6c29808b0951e4bc23a8a6d7ac1b53bc050cfd80b2a"
+      "sha256": "38e1e49ba3fdead2dd3afa104091ced8b696b9a6042cd147e1e3bd54e18305eb"
     },
     {
       "path": "packages/banques/data/institutions.json",
@@ -56,7 +56,7 @@
     },
     {
       "path": "packages/cliniques/data/cliniques.json",
-      "sha256": "572d9e8b9dc6cfd7fa6ca1390b4c04ccf37d4bed8a15e4be8a8d26fdf8efc41e"
+      "sha256": "c3e609a41f65aeec661031ea85ad630ed8f0f89cc514b09935a2ea49c1e43266"
     },
     {
       "path": "packages/cliniques/data/metadata.json",
@@ -68,7 +68,7 @@
     },
     {
       "path": "packages/culture/data/culture.json",
-      "sha256": "19c7223178bf6a65693729861c80b1c2618f11f8ca432041fa6b5699d7642787"
+      "sha256": "bf88832787fde004c9f5f02fc50c2d448b10060f0a16ed43596933e82e58916d"
     },
     {
       "path": "packages/culture/data/metadata.json",
@@ -84,7 +84,7 @@
     },
     {
       "path": "packages/djezzy/data/boutiques.json",
-      "sha256": "bd9585550cde01685cb9401a1029b9779a18734ab2dd898f6b3f29ed8c04352f"
+      "sha256": "b4fa665a7de58579dcd4ab1d0ebb85b453d4a48fd81b53004a309aa24473ccfe"
     },
     {
       "path": "packages/djezzy/data/metadata.json",
@@ -92,7 +92,7 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "974742f409db90293c15a162ba338ab391bb2646a4d39912c849fe19ae8388c2"
+      "sha256": "489cfbeeb05230e1e3f68054fd1968d3f7185916b45d2f6d6dd66c3e44310332"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
@@ -104,7 +104,7 @@
     },
     {
       "path": "packages/emploi/data/alem.json",
-      "sha256": "f83a9945ddaae01e6bdf3f969e7093bc707a5d6802b49deb08f6010fba59dbc6"
+      "sha256": "914eb260b00a55d20d30e4618e261e3089c6ffa8fee15934374077aa62b6ff15"
     },
     {
       "path": "packages/emploi/data/awem.json",
@@ -116,7 +116,7 @@
     },
     {
       "path": "packages/enseignement-superieur/data/institutions.json",
-      "sha256": "d49f5e35e7fa55f7d3c11b4d3d6d33bba3ef252c7cba987f3e8ee536d6dd7a4d"
+      "sha256": "ff7107cd058d750558f107689982dd5afeeaade599785fe4dc601f2a4a12d39d"
     },
     {
       "path": "packages/enseignement-superieur/data/metadata.json",
@@ -136,11 +136,11 @@
     },
     {
       "path": "packages/ferroviaire/data/stations.json",
-      "sha256": "66073fca60e902057701328f7f0887001e9e030aa4bf4b73860f06cd03cfcee9"
+      "sha256": "7ad958bcb12ff80ffc4aa65f7248bcf232b596871b0d0eb1f84083877ce15dc2"
     },
     {
       "path": "packages/formation-professionnelle/data/establishments.json",
-      "sha256": "e7b320bc42fae3fe7312cec63b624deec017ac79378e601eab6d52f1f1e13900"
+      "sha256": "62e07dbc8d7a9e8354404249dd9a9e11c20fea255ecca04218b5c6d7353ca924"
     },
     {
       "path": "packages/formation-professionnelle/data/metadata.json",
@@ -160,11 +160,11 @@
     },
     {
       "path": "packages/gares-routieres/data/stations.json",
-      "sha256": "6d119d9af7a7a769a92214fef285b1d413d804fce85d5f63b73df2b3b42b8e21"
+      "sha256": "7345a9f5cc1f7b592b1224d6723692ab2a149575d510a9ba6ddb0aa2dba55d80"
     },
     {
       "path": "packages/industrie-pharmaceutique/data/industrie-pharmaceutique.json",
-      "sha256": "4eff8f1246eb5a96cee03066719a047612456e02b06281c048c38106d1f316b6"
+      "sha256": "a4626d1808930c0d4ed22d8be266dba59899e17ab66bcacfaee774aec927e6e4"
     },
     {
       "path": "packages/industrie-pharmaceutique/data/metadata.json",
@@ -172,11 +172,11 @@
     },
     {
       "path": "packages/jeunesse/data/institutions.json",
-      "sha256": "720e5d9484e82ce0a9e7d6dfb490f86004ff6199af905c7ded48f77d86e16f84"
+      "sha256": "ad0a4dcc0a5838ed4cb308ed52bc26ebdc1c2128371a6677ecaa079a87c4674a"
     },
     {
       "path": "packages/jeunesse/data/metadata.json",
-      "sha256": "1339b69aaeeb577e3e84e1653dc00cade49b73311de9eb789723047dbd2393f4"
+      "sha256": "4e1d4902bb4f5183343eb24c2d1bb3161408eacae04bef71da306089f366391d"
     },
     {
       "path": "packages/livraison/data/carriers.json",
@@ -200,15 +200,15 @@
     },
     {
       "path": "packages/mobilis/data/agences.json",
-      "sha256": "20bd5103ef4f1cd4cb9ecb7438378a256edd760f309c8d1302811c7e3bd64229"
+      "sha256": "7dbb28c316cf7f6e8e940da03567d4054aae0e750d69cf45c65d892168b24357"
     },
     {
       "path": "packages/mobilis/data/metadata.json",
-      "sha256": "2ec83c79999860996e90fc733cddf661b9dead1724fcda57bda3dc8116060eed"
+      "sha256": "0a1cf4509404cea2090a41f8f291998be61be3d4ac797e4a88b48f3b5e5b0c47"
     },
     {
       "path": "packages/mobilis/data/pdv.json",
-      "sha256": "3c79e54350fa637696c20d3e9cc4f832c981e77ddbc495b15aeca3f1c8f04b2a"
+      "sha256": "419c0bbbb5c6005be5607c3586e4c19d389b8f623649f911a0e3d6835abc7615"
     },
     {
       "path": "packages/mosquees/data/metadata.json",
@@ -216,7 +216,7 @@
     },
     {
       "path": "packages/mosquees/data/mosquees.json",
-      "sha256": "2e43fd930fe26a2ab1bed5e0c0d238262948ae0e014bea66169fe59ec490255a"
+      "sha256": "07e6db8f7252c9b245429067e8bf1bcdb41d91ef3510e7c8174e9b39623749b9"
     },
     {
       "path": "packages/ooredoo/data/metadata.json",
@@ -224,7 +224,7 @@
     },
     {
       "path": "packages/ooredoo/data/stores.json",
-      "sha256": "18c088169d32e353ebfee5b7047cbd1290564b6dcbf89afdb00958a0a3966079"
+      "sha256": "9713e0837d6b79e860513b059b631cce09f951c2f2d64bbeb868b5c49de49a42"
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
@@ -232,7 +232,7 @@
     },
     {
       "path": "packages/pharmacies/data/pharmacies.json",
-      "sha256": "bc9b1b2d8e45da20f69ed9dec7b3fab6dc1410eaaac2c7e7e9eed229adaff2c6"
+      "sha256": "e32f9fb8fe03b8819b53bded3a78583b59c51fc7560fa196141eceae4ab29a11"
     },
     {
       "path": "packages/pharmacies/data/retired-ids.json",
@@ -240,7 +240,7 @@
     },
     {
       "path": "packages/poste/data/atms.json",
-      "sha256": "329d499865cb14d9381d5f3cb6129ebc7991436d5f4f9ac1a49c85bf97132fd1"
+      "sha256": "2d79c1628dbe54968ee1f715934b6836f74e1bbc1beeed2f92f44c714bb562b6"
     },
     {
       "path": "packages/poste/data/metadata.json",
@@ -248,7 +248,7 @@
     },
     {
       "path": "packages/poste/data/postoffices.json",
-      "sha256": "41701e71d22391df5ed70afb12a282029a47c3fc68aec90c5534afdc99aa6d94"
+      "sha256": "06d5a3b6af8da58d2f140b097b1b64b479494e92aef64924b93c3468c1b85e83"
     },
     {
       "path": "packages/protection-civile/data/metadata.json",
@@ -256,7 +256,7 @@
     },
     {
       "path": "packages/protection-civile/data/protection-civile.json",
-      "sha256": "86d3d541c85851fe03a98b0cfe199165b014ff118556cc1a4df074ff5e6826a9"
+      "sha256": "ece1bc4f5f95a77719457286b12945b580370462d6475562e51b4dbc7a22bad5"
     },
     {
       "path": "packages/protection-civile/data/retired-ids.json",
@@ -272,15 +272,15 @@
     },
     {
       "path": "packages/sante/data/sante.json",
-      "sha256": "4f09366c51a0a8df41337a9d2d380cff17d289ffcc0b0259f0cb170824656f89"
+      "sha256": "8107156c1742d6b0848ba21796034865a42528a5b97503fe947f1e082c2d8588"
     },
     {
       "path": "packages/sports/data/facilities.json",
-      "sha256": "e07837374c75ca6a9c02355e5cf05d0102e755f53a271469fd85655faa11f0d7"
+      "sha256": "1f00f81da419127deaffb5fabec3af63b371304aa8b4367d84394dee7e2a6713"
     },
     {
       "path": "packages/sports/data/metadata.json",
-      "sha256": "0e76cceb8257560884f5547afc1a80a1fc816f8b981ec5ed601df3b61a82ef08"
+      "sha256": "2a40552a6a1222ee7238cb18735c868a182aeaebf9201d536ba4e3351ae692f7"
     },
     {
       "path": "packages/sports/data/retired-ids.json",
@@ -292,11 +292,11 @@
     },
     {
       "path": "packages/telecom/data/5g-mobilis.json",
-      "sha256": "90a1e366b1f63d339c3b94f3adbbcdd4693537a5c904976fd93b3b2eb60cb3f4"
+      "sha256": "a1583f3d66fb28f5029f96ae0824c7c22913bfcae863eb7572471e55bed008a4"
     },
     {
       "path": "packages/telecom/data/5g-ooredoo.json",
-      "sha256": "1faab080ca7d55b5521e290579961b9e56e4a2f129e58d520d3cc4a3eb7f0cf7"
+      "sha256": "1a5ac84baea21a18c6283c706180ddce513e98d7530f5ccdd863c66b49cb65e1"
     },
     {
       "path": "packages/telecom/data/metadata.json",
@@ -304,7 +304,7 @@
     },
     {
       "path": "packages/tourisme/data/attractions.json",
-      "sha256": "f87d81093acd8398377160f7f2a489012b820c1b50da8de96d8222c0ba8466ea"
+      "sha256": "4de0f2219d2cc95e36708f777e6d622dabffd3a0aac3361b8f66ab6f83207ef1"
     },
     {
       "path": "packages/tourisme/data/historic.json",
@@ -312,7 +312,7 @@
     },
     {
       "path": "packages/tourisme/data/lodging.json",
-      "sha256": "b1beed2f342cb9ec9cafe2ee819f6bda5e04cba24d05d1efeb06cde587690cc2"
+      "sha256": "5952b9e17b485f9159a2ca96c021e75aceb8327e6ce2b0247b7ff868e860a56d"
     },
     {
       "path": "packages/tourisme/data/metadata.json",
@@ -324,7 +324,7 @@
     },
     {
       "path": "packages/tourisme/data/thermal-springs.json",
-      "sha256": "c50986f47186ac95d35bec7249cd0af97ede3a8a7ef02ff1e38f52b60c7007aa"
+      "sha256": "aeaf550de16a54d2611ea439b0ed881452d9dc9c038e4a396717e1902d1c5945"
     }
   ],
   "total_datasets": 26,
@@ -333,10 +333,10 @@
   "candidates": 17331,
   "reasons": {
     "approximate_coordinate": 16491,
-    "inside_adjacent_wilaya": 191,
+    "inside_adjacent_wilaya": 190,
     "missing_coordinate": 491,
     "outside_all_wilaya_boundaries": 200,
-    "outside_declared_wilaya": 391,
+    "outside_declared_wilaya": 390,
     "shared_coordinate": 1034
   },
   "datasets": [
@@ -1445,7 +1445,7 @@
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "Youth institutions (auberges & maisons de jeunes, camps) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 129 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value.",
+        "coverage_note": "Youth institutions (auberges & maisons de jeunes, camps) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 129 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value. Elsewhere commune_code is the one commune the SIG's commune label names in its wilaya (a small spelling difference allowed only when one commune is that close), kept only when the point is inside that commune's outline; 99 records whose label names no commune, or a commune their point is outside, keep commune_code null (quality/commune-by-name-review.json).",
         "wilayas_covered": 69,
         "bbox": [
           -8.1489,
@@ -1633,8 +1633,8 @@
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "Mobilis retail network: commercial agencies (geocoded) and points of sale (PDV, listed but not geocoded).",
-        "wilayas_covered": 67,
+        "coverage_note": "Mobilis retail network: commercial agencies (geocoded) and points of sale (PDV, listed but not geocoded). A point of sale's commune_code is the one commune its Mobilis commune name names in its wilaya (a small spelling difference allowed only when one commune is that close); 36 names that match no commune keep commune_code null (quality/commune-by-name-review.json). Mobilis still lists some communes under their pre-2026 wilaya; 503 points of sale are moved to the current wilaya, with source_wilaya_code preserving the Mobilis value.",
+        "wilayas_covered": 69,
         "bbox": [
           -8.14066,
           21.318254,
@@ -2059,9 +2059,9 @@
       "candidates": 137,
       "reasons": {
         "approximate_coordinate": 128,
-        "inside_adjacent_wilaya": 11,
+        "inside_adjacent_wilaya": 10,
         "outside_all_wilaya_boundaries": 1,
-        "outside_declared_wilaya": 12,
+        "outside_declared_wilaya": 11,
         "shared_coordinate": 39
       },
       "metadata_path": "packages/sports/data/metadata.json",
@@ -2080,7 +2080,7 @@
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "Sports facilities (stadiums, gyms, fields, pools) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 270 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value.",
+        "coverage_note": "Sports facilities (stadiums, gyms, fields, pools) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 270 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value. Elsewhere commune_code is the one commune the SIG's commune label names in its wilaya (a small spelling difference allowed only when one commune is that close), kept only when the point is inside that commune's outline; 180 records whose label names no commune, or a commune their point is outside, keep commune_code null (quality/commune-by-name-review.json).",
         "wilayas_covered": 69,
         "bbox": [
           -8.4324,
@@ -2685,9 +2685,9 @@
       "candidates": 137,
       "reasons": {
         "approximate_coordinate": 128,
-        "inside_adjacent_wilaya": 11,
+        "inside_adjacent_wilaya": 10,
         "outside_all_wilaya_boundaries": 1,
-        "outside_declared_wilaya": 12,
+        "outside_declared_wilaya": 11,
         "shared_coordinate": 39
       },
       "path": "packages/sports/data/facilities.json"

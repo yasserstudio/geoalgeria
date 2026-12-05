@@ -126,7 +126,8 @@ national des communes** dès qu'un enregistrement se rattache à une commune
 canonique, 3 013 sur 4 093 ; là où rien ne se rattache, l'étiquette arabe de
 l'opérateur est publiée telle quelle. Les opérateurs traitent cette colonne comme
 du texte libre et la réécrivent d'une extraction à l'autre, leur orthographe
-n'est donc pas celle qui est publiée. Les champs qu'un opérateur donné ne fournit
+n'est donc pas celle qui est publiée. `commune_ar_source` vaut `"derived"` pour un
+nom du registre et est absent quand l'enregistrement n'a pas de commune canonique. Les champs qu'un opérateur donné ne fournit
 pas sont `null` (Djezzy ne publie aucune commune ; Mobilis et Ooredoo publient un
 nom de commune mais pas d'adresse). Pour Ooredoo, `name` est la commune couverte et les
 points sont `approximate` (`operator_commune_point`) : un point par commune

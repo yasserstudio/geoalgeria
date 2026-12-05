@@ -22,9 +22,11 @@ const expected = {
     // 267 until the 2026-10-27 refresh: 01663 and 01666 (Serguine) now reconcile
     // by name rather than through the review ledger, 24 new facilities reconcile
     // and 23 retired ones leave. No carried record changed its reconciliation.
-    count: 270,
-    digest: "b8ecbb9f565c421c84738889f6aab47f5c8ee3fadea61cab1b1b359d86c98e65",
-    byWilaya: { 59: 70, 60: 40, 61: 13, 62: 12, 63: 16, 64: 17, 65: 29, 66: 17, 67: 38, 68: 17, 69: 1 },
+    // 271 since #490: 02802 (EL AOUINET, listed under Médéa) is moved to 67 by the
+    // commune-by-name join, whose point check is looser than this reconciliation's.
+    count: 271,
+    digest: "574337f81cc74881980ba3a0aa92f21710d52e1ee587a1848e19dc59c65f9e88",
+    byWilaya: { 59: 70, 60: 40, 61: 13, 62: 12, 63: 16, 64: 17, 65: 29, 66: 17, 67: 39, 68: 17, 69: 1 },
   },
   jeunesse: {
     file: "institutions.json",

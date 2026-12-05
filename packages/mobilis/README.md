@@ -54,7 +54,7 @@ const inBabEzzouar = pdv.filter((p) => p.commune === "BAB EZZOUAR");
 
 > The points of sale are a **commune-level directory**, the source carries no
 > coordinates for them. To map them, aggregate to commune centroids (join
-> `commune` to the [`geoalgeria`](https://www.npmjs.com/package/geoalgeria)
+> `commune_code` to the [`geoalgeria`](https://www.npmjs.com/package/geoalgeria)
 > communes) or geocode the addresses yourself.
 
 ## Formats
@@ -119,6 +119,9 @@ data/
   "name": "PDV LIBRAIRIE GAFA ABDERRAHMANE",
   "address": "RUE 17 OCTOBRE CITE 20 AOUT N 03",
   "commune": "ADRAR",
+  "commune_code": "0101",
+  "commune_ar": "أدرار",
+  "commune_ar_source": "derived",
   "wilaya_code": "01",
   "lat": null,
   "lng": null
@@ -129,6 +132,16 @@ data/
 (`ag-` for agencies, `pdv-` for points of sale; seq ordered by the source id), so
 it stays unique across the merged `all()` collection. Mobilis' own id is kept as
 `code`. `wilaya_code` joins to GeoAlgeria's `wilaya_code`.
+
+A point of sale's `commune_code` is the one commune its Mobilis commune name names in
+its wilaya, matched on the current, former (JORA) or official 2021 ONS name, allowing a
+small spelling difference only when exactly one commune is that close. 12,144 of 12,180
+points of sale have one; the other 36 carry a name that matches no commune and keep
+`commune_code: null` until reviewed (`quality/commune-by-name-review.json` in the
+repository). `commune_ar` is our Communes' Arabic name for that code
+(`commune_ar_source: "derived"`). Mobilis still lists some communes under their
+pre-2026 wilaya: 503 points of sale whose commune is now in one of wilayas 59 to 69
+carry that wilaya in `wilaya_code` and the Mobilis value in `source_wilaya_code`.
 
 ## Need the administrative divisions too?
 

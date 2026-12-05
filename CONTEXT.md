@@ -238,8 +238,20 @@ _Avoid_: officine, drugstore, chemist
 ### Record attributes
 
 **Bilingual**:
-Carrying both a French (`Fr`) and an Arabic (`Ar`) name for a record.
+Carrying both a French (`Fr`) and an Arabic (`Ar`) name for a record. ADR 0007 extends every reader-facing field to French, Arabic and English; a value we filled carries its **Language source**.
 _Avoid_: multilingual, translated, i18n
+
+**Language source**:
+Where one language of a field comes from, published as `<field>_source` right after the field (`commune_ar_source`). The **language pass** fills a missing language from the first rung that has it: `publisher` (the record's own source wrote it, kept as written), a key of `metadata.sources` (a named source with a compatible licence), `derived` (our own data, such as the Commune's Arabic name looked up by `commune_code`), then `translation` (written by us, from a **Translation table**). A higher rung replaces a lower one on the next emit (ADR 0007). An unmarked value is the publisher's, except in a language a Translation table declares `ours`: there our own fetch script wrote it, and the table replaces it. Not **Evidence type**, whose `derived` describes a whole Source.
+_Avoid_: provenance (for a language), origin, translated flag
+
+**Translation table**:
+One package's reviewed translations, `translations/<package>.json`: for each translated field, its source field and language, the fields each other language fills, and one **entry** per distinct source text (or per record id). Only an entry marked `review: "checked"` is published; a `pending` one waits for a reviewer, and a translation whose entry is withdrawn is removed on the next emit. Its words follow the **Term list**. Format: `translations/README.md`.
+_Avoid_: dictionary, i18n file, locale file
+
+**Term list**:
+`translations/glossary.json`: how a French term is written in Arabic and English in Algerian usage (أوت, GAB, حي), with the renderings it forbids. An `approved` term binds every Translation table entry and `test/glossary.test.mjs` enforces it; a `proposed` one is advisory. Not this file, which is the project's vocabulary for people and code.
+_Avoid_: glossary (for the term list), lexicon
 
 **Geocoded**:
 Carrying real `lat`/`lng` coordinates for a record (as opposed to density-only or wilaya-linked-only).

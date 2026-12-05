@@ -77,6 +77,12 @@ interface Base {
 
 /** A lodging establishment (hotel, hostel, guest house, …). */
 export interface Lodging extends Base {
+  /** Commune name (Arabic): our Communes' name for `commune_code`, present whenever
+   *  `commune_code` is, even where the French `commune` is null. */
+  commune_ar?: string;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   type: LodgingType;
   /** French name, when distinct from `name`. */
   name_fr?: string;
@@ -104,6 +110,12 @@ export interface Lodging extends Base {
 
 /** A tourist attraction (viewpoint, museum, artwork, …). */
 export interface Attraction extends Base {
+  /** Commune name (Arabic): our Communes' name for `commune_code`, present whenever
+   *  `commune_code` is, even where the French `commune` is null. */
+  commune_ar?: string;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   type: AttractionType;
   /** French name, when known. */
   name_fr?: string;
@@ -142,6 +154,12 @@ export interface Historic extends Base {
 /** A thermal spring / hot-water point (ASAL Geoportail). The only layer with
  *  a real `commune` and no `refs` (ASAL has no OSM/Wikidata linkage). */
 export interface ThermalSpring extends Base {
+  /** Commune name (Arabic): our Communes' name for `commune_code`, present whenever
+   *  `commune_code` is. */
+  commune_ar?: string;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   type: ThermalType;
   /** Commune name: always a real value for thermal springs (unlike the
    *  other four layers, where {@link Base.commune} is always null). */

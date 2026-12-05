@@ -87,6 +87,8 @@ data/
   "wilaya_code": "16",
   "commune_code": "1631",
   "commune": "El Magharia",
+  "commune_ar": "المغارية",
+  "commune_ar_source": "derived",
   "lat": 36.7425,
   "lng": 3.108,
   "geo_precision": "exact",

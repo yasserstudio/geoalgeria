@@ -1,0 +1,68 @@
+{
+  "package": "agriculture",
+  "fields": [
+    {
+      "field": "type_label",
+      "source": "type_label_fr",
+      "lang": "fr",
+      "fill": {
+        "ar": "type_label_ar",
+        "en": "type_label_en"
+      },
+      "ours": [
+        "ar"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "field": "type_label",
+      "text": "Direction des Services Agricoles",
+      "ar": "مديرية المصالح الفلاحية",
+      "en": "Directorate of Agricultural Services",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Chambre d'Agriculture",
+      "ar": "الغرفة الفلاحية",
+      "en": "Chamber of Agriculture",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Conservation des Forêts",
+      "ar": "محافظة الغابات",
+      "en": "Forest Conservation Office",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Institut technique et de recherche scientifique",
+      "ar": "معهد تقني ومركز بحث علمي",
+      "en": "Technical and scientific research institute",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Institut et centre de formation",
+      "ar": "معهد ومركز التكوين",
+      "en": "Training institute and centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Complexe / Groupe public",
+      "ar": "مجمع عمومي",
+      "en": "Public complex / group",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Office économique public",
+      "ar": "ديوان اقتصادي عمومي",
+      "en": "Public economic office",
+      "review": "checked"
+    }
+  ]
+}

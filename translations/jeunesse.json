@@ -1,0 +1,82 @@
+{
+  "package": "jeunesse",
+  "fields": [
+    {
+      "field": "type_label",
+      "source": "type_label_fr",
+      "lang": "fr",
+      "fill": {
+        "ar": "type_label_ar",
+        "en": "type_label_en"
+      },
+      "ours": [
+        "ar"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "field": "type_label",
+      "text": "Maison de jeunes",
+      "ar": "دار الشباب",
+      "en": "Youth centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Complexe sportif de proximité",
+      "ar": "مركب رياضي جواري",
+      "en": "Local sports complex",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Salle polyvalente",
+      "ar": "قاعة متعددة الاستعمالات",
+      "en": "Multi-purpose hall",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Auberge de jeunes",
+      "ar": "نزل الشباب",
+      "en": "Youth hostel",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Camp de jeunes",
+      "ar": "مخيم الشباب",
+      "en": "Youth camp",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Centre de loisirs scientifiques",
+      "ar": "مركز الترفيه العلمي",
+      "en": "Science leisure centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Foyer de jeunes",
+      "ar": "نادي الشباب",
+      "en": "Youth club",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Centre culturel",
+      "ar": "مركز ثقافي",
+      "en": "Cultural centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Bloc d'accueil",
+      "ar": "كتلة استقبال",
+      "en": "Reception block",
+      "review": "checked"
+    }
+  ]
+}

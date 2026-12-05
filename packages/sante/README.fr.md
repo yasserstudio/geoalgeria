@@ -141,6 +141,8 @@ data/
   "wilaya_code": "01",
   "commune_code": "0101",
   "commune": "Adrar",
+  "commune_ar": "أدرار",
+  "commune_ar_source": "derived",
   "lat": 27.875834,
   "lng": -0.307533,
   "geo_precision": "exact",
@@ -153,6 +155,9 @@ data/
   "type": "ehs",
   "type_label_fr": "Établissement Hospitalier Spécialisé",
   "type_label_ar": "المؤسسة الاستشفائية المتخصصة",
+  "type_label_ar_source": "translation",
+  "type_label_en": "Specialised Hospital Establishment",
+  "type_label_en_source": "translation",
   "sector": "public",
   "slug": "etablissement-hospitalier-specialise-psychiatrie-adrar"
 }
@@ -200,6 +205,8 @@ les établissements, ignorez les enregistrements qui ont `site_of` ;
   "wilaya_code": "06",
   "commune_code": "0601",
   "commune": "Bejaia",
+  "commune_ar": "بجاية",
+  "commune_ar_source": "derived",
   "lat": 36.756421,
   "lng": 5.083552,
   "geo_precision": "exact",
@@ -209,6 +216,9 @@ les établissements, ignorez les enregistrements qui ont `site_of` ;
   "type": "chu",
   "type_label_fr": "Centre Hospitalo-Universitaire",
   "type_label_ar": "المركز الاستشفائي الجامعي",
+  "type_label_ar_source": "translation",
+  "type_label_en": "University Hospital Centre",
+  "type_label_en_source": "translation",
   "sector": "public",
   "site_of": "06-chu-01"
 }

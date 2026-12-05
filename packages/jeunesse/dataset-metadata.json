@@ -4,7 +4,7 @@
   "name": "Algeria youth institutions",
   "alternateName": "Établissements de jeunesse d'Algérie",
   "identifier": "@geoalgeria/jeunesse",
-  "description": "Youth institutions (auberges & maisons de jeunes, camps) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 129 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value.",
+  "description": "Youth institutions (auberges & maisons de jeunes, camps) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 129 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value. Elsewhere commune_code is the one commune the SIG's commune label names in its wilaya (a small spelling difference allowed only when one commune is that close), kept only when the point is inside that commune's outline; 99 records whose label names no commune, or a commune their point is outside, keep commune_code null (quality/commune-by-name-review.json).",
   "conditionsOfAccess": "Factual public listing (Ministry of Youth and Sports)",
   "isAccessibleForFree": true,
   "creator": {
