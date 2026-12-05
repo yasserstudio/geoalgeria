@@ -43,12 +43,19 @@ ships. It makes no decision of its own, and a second run is a no-op.
   stops if upstream has since added that field. Arbitrary new fields are rejected.
 - `patch` and `exclude` require a public evidence URL and check date. Local,
   private-network, and credential-bearing URLs are rejected.
+- An evidence item may carry `"published": false` (a boolean when present). Some
+  sources' terms forbid reuse, so their link stays in the ledger as evidence for
+  the reviewer and never ships: `review_evidence` lists only the other items. A
+  `patch` or `exclude` decision still needs at least one published item, so a
+  corrected record always cites something a reader can open.
+  `pharmacies.json` 10-00019 is the worked example: the Docteur360 listing is
+  unpublished, the issue that reported the correction is published.
 - Ledgers cannot change record identity, source attribution, or external refs.
 - The normal package schema validation runs after corrections, so reviewed data
   receives the same coordinate, ID, provenance, and vocabulary checks as upstream
   data.
 - Patched records expose `review_status`, `reviewed_at`, `reviewed_by`, and the
-  public `review_evidence` URLs alongside their original source provenance.
+  published `review_evidence` URLs alongside their original source provenance.
   Decisions may carry their own reviewer and timestamp so later ledger merges do
   not rewrite the provenance of earlier reviews.
 

@@ -124,6 +124,17 @@ function matchesExpected(record, expected) {
   });
 }
 
+/**
+ * The evidence URLs a corrected record publishes as `review_evidence`. An item
+ * marked `published: false` is evidence for the reviewer only: some sources'
+ * terms forbid reuse, so their link stays in the ledger and never ships.
+ */
+export function publishedEvidenceUrls(decision) {
+  return (decision.evidence ?? [])
+    .filter((item) => item.published !== false)
+    .map((item) => item.url);
+}
+
 function patchAlreadyApplied(record, decision, ledger) {
   if (decision.publish_action !== "patch") return false;
   const patch = decision.patch ?? {};
@@ -138,10 +149,7 @@ function patchAlreadyApplied(record, decision, ledger) {
     record.review_status === "corrected" &&
     record.reviewed_at === (decision.reviewed_at ?? ledger.reviewed_at) &&
     record.reviewed_by === (decision.reviewer ?? ledger.reviewer) &&
-    deepEqual(
-      record.review_evidence,
-      decision.evidence.map((item) => item.url),
-    )
+    deepEqual(record.review_evidence, publishedEvidenceUrls(decision))
   );
 }
 
@@ -164,6 +172,9 @@ function validateEvidence(evidence, path, errors) {
     }
     if (item.note != null && typeof item.note !== "string") {
       errors.push(`${itemPath}.note must be a string when present`);
+    }
+    if (item.published !== undefined && typeof item.published !== "boolean") {
+      errors.push(`${itemPath}.published must be a boolean when present`);
     }
   });
 }
@@ -314,6 +325,11 @@ export function validateReviewLedger(ledger) {
       (!Array.isArray(decision.evidence) || decision.evidence.length === 0)
     ) {
       errors.push(`${path}.evidence is required for patch and exclude actions`);
+    } else if (
+      new Set(["patch", "exclude"]).has(decision.publish_action) &&
+      !decision.evidence.some((item) => isObject(item) && item.published !== false)
+    ) {
+      errors.push(`${path}.evidence needs at least one published item for patch and exclude actions`);
     }
   });
   return { errors, warnings };
@@ -423,9 +439,7 @@ export function applyReviewedOverrides(records, ledger, { file } = {}) {
     output[match.index].review_status = "corrected";
     output[match.index].reviewed_at = decision.reviewed_at ?? ledger.reviewed_at;
     output[match.index].reviewed_by = decision.reviewer ?? ledger.reviewer;
-    output[match.index].review_evidence = decision.evidence.map(
-      (item) => item.url,
-    );
+    output[match.index].review_evidence = publishedEvidenceUrls(decision);
     patched += 1;
   }
 

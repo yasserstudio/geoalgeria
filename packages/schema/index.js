@@ -30,4 +30,5 @@ export {
   REVIEW_PUBLISH_ACTIONS,
   validateReviewLedger,
   applyReviewedOverrides,
+  publishedEvidenceUrls,
 } from "./src/review.js";

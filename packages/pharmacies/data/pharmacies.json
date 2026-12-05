@@ -16609,9 +16609,9 @@
   },
   {
     "id": "10-00019",
-    "name": "arraw lahram",
-    "name_fr": "saoudi",
-    "name_ar": "سعودي لونيس و اخونه",
+    "name": "Pharmacie Saada Saoudi",
+    "name_fr": "Pharmacie Saada Saoudi",
+    "name_ar": "صيدلية سعادة سعودي",
     "wilaya_code": "10",
     "commune_code": "1017",
     "commune": "Chorfa",
@@ -16629,7 +16629,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://github.com/yasserstudio/geoalgeria/issues/381"
+    ]
   },
   {
     "id": "10-00020",
@@ -19753,9 +19759,9 @@
   },
   {
     "id": "13-00042",
-    "name": "Pharmacie Centrale",
-    "name_fr": "Pharmacie Centrale",
-    "name_ar": null,
+    "name": "Pharmacie Abderrezak Belmimoun",
+    "name_fr": "Pharmacie Abderrezak Belmimoun",
+    "name_ar": "صيدلية عبد الرزاق بلميمون",
     "wilaya_code": "13",
     "commune_code": "1350",
     "commune": "Chetouane",
@@ -19773,7 +19779,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4196223902"
+    ]
   },
   {
     "id": "13-00043",
@@ -20713,9 +20725,9 @@
   },
   {
     "id": "13-00082",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Ikram Safi Benslimane",
+    "name_fr": "Pharmacie Ikram Safi Benslimane",
+    "name_ar": "صيدلية إكرام صافي بن سليمان",
     "wilaya_code": "13",
     "commune_code": "1351",
     "commune": "Mansourah",
@@ -20733,7 +20745,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": "Bouhannak"
+    "address": "Bouhannak",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/6358144785"
+    ]
   },
   {
     "id": "13-00083",
@@ -30673,9 +30691,9 @@
   },
   {
     "id": "16-00199",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Ouazaa",
+    "name_fr": "Pharmacie Ouazaa",
+    "name_ar": "صيدلية وزاع",
     "wilaya_code": "16",
     "commune_code": "1601",
     "commune": "Alger Centre",
@@ -30693,7 +30711,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": "الجزائر الوسطى"
+    "address": "الجزائر الوسطى",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2966128665"
+    ]
   },
   {
     "id": "16-00200",
@@ -33721,9 +33745,9 @@
   },
   {
     "id": "16-00327",
-    "name": "Pharmacie Centrale",
-    "name_fr": "Pharmacie Centrale",
-    "name_ar": "الصيدلية المركزية",
+    "name": "Pharmacie Malika Morsli",
+    "name_fr": "Pharmacie Malika Morsli",
+    "name_ar": "صيدلية مليكة مرسلي",
     "wilaya_code": "16",
     "commune_code": "1609",
     "commune": "Bir Mourad Rais",
@@ -33741,7 +33765,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4003196068"
+    ]
   },
   {
     "id": "16-00328",
@@ -35593,9 +35623,9 @@
   },
   {
     "id": "16-00405",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Yacine Ait Idir",
+    "name_fr": "Pharmacie Yacine Ait Idir",
+    "name_ar": "صيدلية ياسين آيت إيدير",
     "wilaya_code": "16",
     "commune_code": "1626",
     "commune": "Djasr Kasentina",
@@ -35613,7 +35643,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4511280989"
+    ]
   },
   {
     "id": "16-00406",
@@ -37897,9 +37933,9 @@
   },
   {
     "id": "16-00502",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Belle Fontaine",
+    "name_fr": "Pharmacie Belle Fontaine",
+    "name_ar": "صيدلية بال فونتان",
     "wilaya_code": "16",
     "commune_code": "1652",
     "commune": "El Achour",
@@ -37917,7 +37953,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": "rue Abdelkader ouahrani"
+    "address": "rue Abdelkader ouahrani",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5520454824"
+    ]
   },
   {
     "id": "16-00503",
@@ -42049,9 +42091,9 @@
   },
   {
     "id": "16-00675",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Dalila Hammoutene",
+    "name_fr": "Pharmacie Dalila Hammoutene",
+    "name_ar": "صيدلية دليلة حموطن",
     "wilaya_code": "16",
     "commune_code": "1621",
     "commune": "Bab Ezzouar",
@@ -42069,7 +42111,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/8758744317"
+    ]
   },
   {
     "id": "16-00676",
@@ -44185,9 +44233,9 @@
   },
   {
     "id": "17-00011",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Ghouini",
+    "name_fr": "Pharmacie Ghouini",
+    "name_ar": "صيدلية غويني",
     "wilaya_code": "17",
     "commune_code": "1701",
     "commune": "Djelfa",
@@ -44205,7 +44253,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2507197224"
+    ]
   },
   {
     "id": "17-00012",
@@ -52393,9 +52447,9 @@
   },
   {
     "id": "22-00042",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Wafaa Hadjraoui",
+    "name_fr": "Pharmacie Wafaa Hadjraoui",
+    "name_ar": "صيدلية وفاء حجراوي",
     "wilaya_code": "22",
     "commune_code": "2201",
     "commune": "Sidi Bel-Abbes",
@@ -52413,7 +52467,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": "22000"
+    "address": "22000",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4436005599"
+    ]
   },
   {
     "id": "22-00043",
@@ -56713,9 +56773,9 @@
   },
   {
     "id": "25-00029",
-    "name": "pharmacie",
-    "name_fr": "pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Chafia Bouchareb",
+    "name_fr": "Pharmacie Chafia Bouchareb",
+    "name_ar": "صيدلية شافية بوشارب",
     "wilaya_code": "25",
     "commune_code": "2506",
     "commune": "El Khroub",
@@ -56733,7 +56793,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4405554489"
+    ]
   },
   {
     "id": "25-00030",
@@ -62137,9 +62203,9 @@
   },
   {
     "id": "30-00034",
-    "name": "pharmacie",
-    "name_fr": "pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Djaber Bahayou",
+    "name_fr": "Pharmacie Djaber Bahayou",
+    "name_ar": "صيدلية جابر باحيو",
     "wilaya_code": "30",
     "commune_code": "3001",
     "commune": "Ouargla",
@@ -62157,7 +62223,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/6407323795"
+    ]
   },
   {
     "id": "30-00035",
@@ -73273,9 +73345,9 @@
   },
   {
     "id": "40-00026",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Sofiane Hamzaoui",
+    "name_fr": "Pharmacie Sofiane Hamzaoui",
+    "name_ar": "صيدلية سفيان حمزاوي",
     "wilaya_code": "40",
     "commune_code": "4005",
     "commune": "El Hamma",
@@ -73293,7 +73365,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4699135592"
+    ]
   },
   {
     "id": "40-00027",
@@ -78721,9 +78799,9 @@
   },
   {
     "id": "43-00068",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Adlen Ben Charif",
+    "name_fr": "Pharmacie Adlen Ben Charif",
+    "name_ar": "صيدلية عدلان بن شريف",
     "wilaya_code": "43",
     "commune_code": "4304",
     "commune": "Oued Athmenia",
@@ -78741,7 +78819,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5113900223"
+    ]
   },
   {
     "id": "43-00069",
@@ -80449,9 +80533,9 @@
   },
   {
     "id": "44-00031",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Embarek Dis",
+    "name_fr": "Pharmacie Embarek Dis",
+    "name_ar": "صيدلية امبارك ديس",
     "wilaya_code": "44",
     "commune_code": "4404",
     "commune": "Khemis-Miliana",
@@ -80469,7 +80553,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": "44012"
+    "address": "44012",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5210946031"
+    ]
   },
   {
     "id": "44-00032",
@@ -80785,9 +80875,9 @@
   },
   {
     "id": "44-00045",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Fatihia Ali Mehdi",
+    "name_fr": "Pharmacie Fatihia Ali Mehdi",
+    "name_ar": "صيدلية فتيحة علي مهدي",
     "wilaya_code": "44",
     "commune_code": "4401",
     "commune": "Ain-Defla",
@@ -80805,7 +80895,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": "Rue des Frères Mettay, Aïn Defla 44061"
+    "address": "Rue des Frères Mettay, Aïn Defla 44061",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/8972147420"
+    ]
   },
   {
     "id": "44-00046",
@@ -80905,9 +81001,9 @@
   },
   {
     "id": "44-00050",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Abboub",
+    "name_fr": "Pharmacie Abboub",
+    "name_ar": "صيدلية عبوب",
     "wilaya_code": "44",
     "commune_code": "4416",
     "commune": "Rouina",
@@ -80925,7 +81021,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": "شارع 20 أوت 1955"
+    "address": "شارع 20 أوت 1955",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/14225406801"
+    ]
   },
   {
     "id": "45-00001",
@@ -87889,9 +87991,9 @@
   },
   {
     "id": "55-00005",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Ben Namia",
+    "name_fr": "Pharmacie Ben Namia",
+    "name_ar": "صيدلية بن نامية",
     "wilaya_code": "55",
     "commune_code": "5502",
     "commune": "Blidet Amor",
@@ -87909,7 +88011,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": "بلدة عمر"
+    "address": "بلدة عمر",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4068420554"
+    ]
   },
   {
     "id": "55-00006",
@@ -88393,9 +88501,9 @@
   },
   {
     "id": "57-00003",
-    "name": "Pharmacie",
-    "name_fr": "Pharmacie",
-    "name_ar": null,
+    "name": "Pharmacie Mebrouki",
+    "name_fr": "Pharmacie Mebrouki",
+    "name_ar": "صيدلية مبروكي",
     "wilaya_code": "57",
     "commune_code": "5706",
     "commune": "Djamaa",
@@ -88413,7 +88521,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-05",
+    "reviewed_by": "GeoAlgeria owner",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/6939941095"
+    ]
   },
   {
     "id": "57-00004",
@@ -90184,30 +90298,6 @@
     "source": "osm",
     "refs": {
       "osm": "node/4720798132"
-    },
-    "operator": null,
-    "phone": null,
-    "opening_hours": null,
-    "dispensing": null,
-    "address": null
-  },
-  {
-    "id": "65-00023",
-    "name": "Pharmacie Centrale",
-    "name_fr": "Pharmacie Centrale",
-    "name_ar": "الفرقة المتنقلة للدرك الوطني",
-    "wilaya_code": "65",
-    "commune_code": "1731",
-    "commune": "Aïn Ouessara",
-    "commune_ar": "عين وسارة",
-    "commune_ar_source": "derived",
-    "lat": 35.455279,
-    "lng": 2.90451,
-    "geo_precision": "exact",
-    "geo_method": "osm_node",
-    "source": "osm",
-    "refs": {
-      "osm": "node/4788831451"
     },
     "operator": null,
     "phone": null,

@@ -23,7 +23,7 @@ import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { buildMetadata, toCSV, toGeoJSON } from "@geoalgeria/schema";
-import { carryOverIds, forwardRetiredId, readCommitted, readRetiredIds, readRetiredMigrations, writeRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
+import { carryOverIds, colsFor, forwardRetiredId, readCommitted, readRetiredIds, readRetiredMigrations, reviewLedgerFor, writeRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
 import { RESOLVE_RULES, describeLinkage, resolveCommune } from "../../../scripts/lib/build-utils.mjs";
 import { TIFINAGH_LETTER, splitByScript, stripLeadingMarks } from "../../../scripts/lib/name-script.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
@@ -206,7 +206,9 @@ function parseAddress(t) {
 // insurance convention, and it stays. The id each excluded element published under
 // is retired in data/retired-ids.json and never reused.
 //   - node/6954436786 "Pharmacie militaire", Sidi Bel-Abbes (published as 22-00057)
-const MILITARY_OSM_IDS = new Set(["node/6954436786"]);
+//   - node/4788831451 "Pharmacie Centrale", Aïn Ouessara, whose name_ar names a National
+//     Gendarmerie mobile brigade (published as 65-00023)
+const MILITARY_OSM_IDS = new Set(["node/6954436786", "node/4788831451"]);
 
 function normOSM(elements, publishedOsmIds = new Set()) {
   const rows = [];
@@ -507,6 +509,14 @@ async function main() {
   const retiredIds = readRetiredIds(OUT_DIR);
   const migrations = readRetiredMigrations(OUT_DIR);
   let rows = REEMIT ? committed : await build(OFFLINE, committed, retiredIds, migrations);
+  // Reviewed corrections from quality/overrides/pharmacies.json, applied after ids
+  // are pinned so a decision's record_id is the published id (geoalgeria#381), and
+  // before the language pass so it fills from the reviewed names. The shared helper
+  // is the one writePackageV2 uses, so the same dataset and file checks hold; a
+  // --reemit over already-patched records is accepted by the helper as applied.
+  const reviewed = reviewLedgerFor("pharmacies", ["pharmacies.json"]).apply("pharmacies.json", rows);
+  rows = reviewed.records;
+  console.log(`  review ledger: ${reviewed.stats.patched} patched, ${reviewed.stats.excluded} excluded`);
   // Each missing language field from the first rung that has it (ADR 0007).
   const table = communeTable();
   rows = rows.map((r) => languageFields(r, table));
@@ -560,7 +570,9 @@ async function main() {
   mkdirSync(join(OUT_DIR, "csv"), { recursive: true });
   mkdirSync(join(OUT_DIR, "geojson"), { recursive: true });
   writeJSON("pharmacies.json", rows);
-  writeText("csv/pharmacies.csv", toCSV(rows, cols));
+  // colsFor: the shared column order, plus any review_* columns a correction added:
+  // the same columns scripts/sync-package-commune-codes.mjs renders.
+  writeText("csv/pharmacies.csv", toCSV(rows, colsFor(rows)));
   writeJSON("geojson/pharmacies.geojson", toGeoJSON(rows));
   writeJSON("metadata.json", metadata);
   writeRetiredIds(OUT_DIR, retiredIds, migrations);

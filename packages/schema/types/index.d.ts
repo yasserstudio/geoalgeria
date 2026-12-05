@@ -216,6 +216,10 @@ export interface ReviewEvidence {
   url: string;
   checked_at: string;
   note?: string;
+  /** `false` keeps the URL in the ledger as evidence only, out of `review_evidence`:
+   *  some sources' terms forbid reuse. Patch and exclude decisions need at least one
+   *  item that is not `false`. */
+  published?: boolean;
 }
 
 export interface ReviewDecision {
@@ -331,6 +335,9 @@ export function applyReviewedOverrides(
   records: Record<string, unknown>[];
   stats: { reviewed: number; patched: number; excluded: number; kept: number };
 };
+/** The decision's evidence URLs a corrected record publishes as `review_evidence`:
+ *  every item except those marked `published: false`. */
+export function publishedEvidenceUrls(decision: ReviewDecision): string[];
 
 export interface BuildMetadataInput {
   package: string;

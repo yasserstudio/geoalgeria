@@ -415,17 +415,17 @@
       "package": "@geoalgeria/pharmacies",
       "schema_version": "2.0.0",
       "title": "Algeria pharmacies (officines)",
-      "record_count": 3811,
-      "geocoded_count": 3811,
+      "record_count": 3810,
+      "geocoded_count": 3810,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 3508,
+        "exact": 3507,
         "approximate": 303
       },
       "coverage": {
         "pct": 34.6,
         "of": 11000,
-        "note": "3811 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north."
+        "note": "3810 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north."
       },
       "wilayas_covered": 67,
       "bbox": [

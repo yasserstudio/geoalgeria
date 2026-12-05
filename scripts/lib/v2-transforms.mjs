@@ -76,6 +76,44 @@ export function loadReviewLedger(pkg) {
   }
 }
 
+/**
+ * The one way a builder applies its package's review ledger: load it (unless the
+ * caller passes one, or `null` for none), validate it, check it names this package
+ * and only files this builder writes, then apply it per file. The file check is
+ * what stops a mistyped `file` on a decision from being skipped silently, since
+ * `applyReviewedOverrides` only ever looks at one file's decisions.
+ *
+ * @param {string} pkg
+ * @param {string[]} ownedFiles  the data files this builder emits
+ * @param {object|null} [ledger]
+ * @returns {{ apply: (file: string, rows: object[]) =>
+ *   { records: object[], stats: { reviewed: number, patched: number, excluded: number, kept: number } } }}
+ */
+export function reviewLedgerFor(pkg, ownedFiles, ledger = loadReviewLedger(pkg)) {
+  if (!ledger) {
+    return {
+      apply: (_file, rows) => ({ records: rows, stats: { reviewed: 0, patched: 0, excluded: 0, kept: 0 } }),
+    };
+  }
+  const { errors } = validateReviewLedger(ledger);
+  if (errors.length) {
+    throw new Error(`writePackageV2 [${pkg}]: invalid review ledger:\n  ${errors.join("\n  ")}`);
+  }
+  if (ledger.dataset !== pkg) {
+    throw new Error(`writePackageV2 [${pkg}]: review ledger dataset is ${JSON.stringify(ledger.dataset)}`);
+  }
+  const owned = new Set(ownedFiles);
+  const unknownFiles = [
+    ...new Set(ledger.decisions.map((decision) => decision.file).filter((file) => !owned.has(file))),
+  ];
+  if (unknownFiles.length) {
+    throw new Error(
+      `writePackageV2 [${pkg}]: review ledger targets file(s) not owned by this writer: ${unknownFiles.join(", ")}`,
+    );
+  }
+  return { apply: (file, rows) => applyReviewedOverrides(rows, ledger, { file }) };
+}
+
 // --- shared record helpers --------------------------------------------------
 /** commune_code (int|str) → 4-digit ONS string ("1607", "0105"), or null. */
 export const padC = (c) => (c == null || c === "" ? null : String(c).replace(/\D/g, "").padStart(4, "0"));
@@ -1065,36 +1103,11 @@ export function writePackageV2({
   retiredMigrations = null,
   retiredPending = null,
 }) {
-  const effectiveReviewLedger =
-    reviewLedger === undefined ? loadReviewLedger(pkg) : reviewLedger;
-  if (effectiveReviewLedger) {
-    const { errors } = validateReviewLedger(effectiveReviewLedger);
-    if (errors.length) {
-      throw new Error(
-        `writePackageV2 [${pkg}]: invalid review ledger:\n  ${errors.join("\n  ")}`,
-      );
-    }
-    if (effectiveReviewLedger.dataset !== pkg) {
-      throw new Error(
-        `writePackageV2 [${pkg}]: review ledger dataset is ${JSON.stringify(effectiveReviewLedger.dataset)}`,
-      );
-    }
-    const ownedFiles = new Set(
-      files.filter((file) => file.rows != null).map((file) => file.file),
-    );
-    const unknownFiles = [
-      ...new Set(
-        effectiveReviewLedger.decisions
-          .map((decision) => decision.file)
-          .filter((file) => !ownedFiles.has(file)),
-      ),
-    ];
-    if (unknownFiles.length) {
-      throw new Error(
-        `writePackageV2 [${pkg}]: review ledger targets file(s) not owned by this writer: ${unknownFiles.join(", ")}`,
-      );
-    }
-  }
+  const reviewer = reviewLedgerFor(
+    pkg,
+    files.filter((file) => file.rows != null).map((file) => file.file),
+    reviewLedger,
+  );
 
   mkdirSync(join(dir, "csv"), { recursive: true });
   mkdirSync(join(dir, "geojson"), { recursive: true });
@@ -1121,12 +1134,7 @@ export function writePackageV2({
       continue;
     }
     const base = f.file.replace(/\.json$/, "");
-    const reviewed = effectiveReviewLedger
-      ? applyReviewedOverrides(f.rows, effectiveReviewLedger, { file: f.file })
-      : {
-          records: f.rows,
-          stats: { reviewed: 0, patched: 0, excluded: 0, kept: 0 },
-        };
+    const reviewed = reviewer.apply(f.file, f.rows);
     for (const key of Object.keys(review)) review[key] += reviewed.stats[key];
     // No published name carries an em dash or an en dash as a separator: each
     // becomes " - ", a range between two digits is left alone, and nothing but a
