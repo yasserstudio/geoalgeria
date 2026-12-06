@@ -4,6 +4,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadBoundaries } from "../packages/schema/index.js";
+import { WILAYA_BOUNDARIES_DETAILED_PATH } from "./lib/build-utils.mjs";
 import { buildProtectionCivileReview } from "./lib/protection-civile-review.mjs";
 import { captureMeta, readCapture } from "./lib/source-store.mjs";
 
@@ -31,12 +32,7 @@ const records = JSON.parse(readFileSync(join(dataDir, "protection-civile.json"),
 const rawFeatureCollection = readCapture("protection-civile", "dgpc-units");
 const rawCaptureMeta = captureMeta("protection-civile", "dgpc-units");
 if (!rawCaptureMeta?.sha256) throw new Error("DGPC source capture is missing its manifest receipt");
-const boundaryFeatureCollection = JSON.parse(
-  readFileSync(
-    join(repoRoot, "packages", "dataset", "data", "geojson", "wilaya-boundaries.geojson"),
-    "utf8",
-  ),
-);
+const boundaryFeatureCollection = JSON.parse(readFileSync(WILAYA_BOUNDARIES_DETAILED_PATH, "utf8"));
 
 const review = buildProtectionCivileReview({
   records,

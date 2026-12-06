@@ -72,7 +72,7 @@ The rule, the vocabulary and what `pnpm validate` enforces are in
 
 ## Boundary checks
 
-`validateRecords` runs the point-in-wilaya check only when you pass `boundaries` (built with `loadBoundaries(featureCollection)`), so the package ships no polygons. Without them, the Algeria-bbox guard still catches gross coordinate errors. This repo's polygons live in `packages/dataset/data/geojson/wilaya-boundaries.geojson` (69 wilayas, OSM/ODbL; published in the `geoalgeria` npm package under `data/geojson/`).
+`validateRecords` runs the point-in-wilaya check only when you pass `boundaries` (built with `loadBoundaries(featureCollection)`), so the package ships no polygons. Without them, the Algeria-bbox guard still catches gross coordinate errors. This repo's wilaya outlines live in `packages/dataset/data/geojson/wilaya-boundaries-detailed.geojson` (69 wilayas, OSM/ODbL; published in the `geoalgeria` npm package under `data/geojson/`). Use that file, not the 800 m display `wilaya-boundaries.geojson`, whose simplified line can put a point near a boundary on the wrong side.
 
 `loadBoundaries` **throws** rather than returning an empty or partial index, on no usable features, on any feature it cannot index, and on a duplicate wilaya code. `pointInWilaya` reports a code it has no polygon for as *inside* ("can't disprove, don't flag"), so a degraded index does not weaken the check, it silently switches it off; a load-time throw is the only outcome that cannot be mistaken for a clean run.
 

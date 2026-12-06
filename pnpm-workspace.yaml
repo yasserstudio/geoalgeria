@@ -5,3 +5,7 @@ allowBuilds:
   # drives the JS API, which loads the binary from the platform package directly,
   # and CI installs with --ignore-scripts anyway.
   esbuild: false
+  # mapshaper (a build-time devDependency for the boundary scripts) pulls these in for
+  # formats the scripts never read (GeoPackage, msgpack); their pure-JS paths suffice.
+  better-sqlite3: false
+  msgpackr-extract: false

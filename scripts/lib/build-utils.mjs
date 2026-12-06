@@ -19,12 +19,17 @@ export { RESOLVE_RULES, haversine, wcode };
 export { OUTLINE_LESS_RADIUS_M, isTooCoarseToJoin } from "./commune-resolver.mjs";
 
 const REPO_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
+/** The detailed wilaya outlines: the exact dissolve of the commune coverage, the file every point test reads. */
+export const WILAYA_BOUNDARIES_DETAILED_PATH = join(REPO_ROOT, "packages", "dataset", "data", "geojson", "wilaya-boundaries-detailed.geojson");
 const DEG = Math.PI / 180;
 
 // --- the one resolver, over the geometry this repository ships ----------------
 //
-// The wilaya polygons are the 69 display-grade outlines of
-// packages/dataset/data/geojson/wilaya-boundaries.geojson. The commune outlines are
+// The wilaya outlines are the 69 detailed ones of
+// packages/dataset/data/geojson/wilaya-boundaries-detailed.geojson, the exact dissolve
+// of the OSM commune coverage (private tracker #567). Not the display file: its 800 m
+// simplification moves a boundary by hundreds of metres, which flips records that sit
+// near one. The commune outlines are
 // OpenStreetMap's, reduced once into research/_commune-centres/commune-boundaries.json
 // by scripts/build-commune-boundary-cache.mjs (that script refuses to write unless
 // every one of the 1,541 containment verdicts is identical to the verdict from the
@@ -51,7 +56,7 @@ function geometry() {
     GEOMETRY = {
       wilayaGeometries: loadBoundaries(
         JSON.parse(
-          readFileSync(join(REPO_ROOT, "packages", "dataset", "data", "geojson", "wilaya-boundaries.geojson"), "utf-8"),
+          readFileSync(WILAYA_BOUNDARIES_DETAILED_PATH, "utf-8"),
         ),
       ),
       outlines: JSON.parse(

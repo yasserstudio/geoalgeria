@@ -4,9 +4,10 @@
 //
 // WHY A CACHE AND NOT A QUERY. test/commune-centre-in-commune.test.mjs asks one
 // question of every commune centre in every file that carries one: is it inside its
-// own commune? Answering it needs commune polygons, which this repository does not
-// publish (it ships 69 wilaya outlines, simplified to a 3.4 km median vertex gap,
-// and nothing at commune level). The polygons exist only in OpenStreetMap, and the
+// own commune? Answering it needs commune outlines. The ones this repository
+// publishes (commune-boundaries.geojson, and the wilaya outlines dissolved from it)
+// are built from this cache, so they cannot be its reference. The full-resolution
+// outlines exist only in OpenStreetMap, and the
 // `out geom` pull that carries them is 52 MB of way-member geometry. A test that
 // fetches is a test that fails when Overpass is busy, and a moving reference cannot
 // be a ratchet, so the pull is reduced once, here, into a file the test reads.
@@ -14,8 +15,8 @@
 // WHAT "REDUCED" COSTS, AND THE PROOF IT COSTS NOTHING TODAY. Each relation's outer
 // and inner rings are stitched from its way members, then simplified with
 // Douglas-Peucker at TOLERANCE_DEG and rounded to 5 decimals (~1.1 m). That is a
-// display-grade outline by this repository's own standard, roughly 30 times finer
-// than the shipped wilaya outlines, and it is not asserted to be safe: this script
+// display-grade outline by this repository's own standard, and it is not asserted
+// to be safe: this script
 // tests every one of the 1,541 stored centres against BOTH the unsimplified rings
 // and the reduced ones and refuses to write if a single verdict disagrees. It also
 // records each centre's distance to the reduced boundary, so the rows where the

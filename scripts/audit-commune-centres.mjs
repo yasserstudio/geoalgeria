@@ -49,6 +49,7 @@ import {
   arabicNameKey,
 } from "./lib/commune-index.mjs";
 import { coordinateAnomaly, seatNameAgreement } from "./lib/seat-evidence.mjs";
+import { WILAYA_BOUNDARIES_DETAILED_PATH } from "./lib/build-utils.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATASET = join(ROOT, "packages", "dataset", "data");
@@ -171,8 +172,8 @@ const round6 = (n) => Math.round(n * 1e6) / 1e6;
 // The second half of the evidence, and the standard 2026-09-27 set: a stored point
 // OUTSIDE the commune's own `admin_level=8` boundary while that relation's
 // admin_centre node is inside it is a coordinate error, whatever the delta says.
-// The wilaya outlines this repository ships cannot answer it; they are simplified
-// to a 3.4 km median vertex gap and there are no commune outlines at all.
+// A wilaya outline cannot answer it: it says which wilaya a point is in, not which
+// commune.
 //
 // This is a second Overpass pull (`out geom` over the matched relations, ~54 MB),
 // so it is opt-in: --geometry fetches it and writes the verdicts to
@@ -266,7 +267,7 @@ function reduceGeometry(rawGeom, rows) {
 const wilayasDoc = JSON.parse(readFileSync(join(DATASET, "wilayas.json"), "utf8"));
 const wilayas = wilayasDoc.wilayas ?? wilayasDoc;
 const BOUNDARIES = loadBoundaries(
-  JSON.parse(readFileSync(join(DATASET, "geojson", "wilaya-boundaries.geojson"), "utf8")),
+  JSON.parse(readFileSync(WILAYA_BOUNDARIES_DETAILED_PATH, "utf8")),
 );
 const seatInDeclaredWilaya = (commune, seat) =>
   pointInWilaya(seat.lng, seat.lat, String(commune.wilaya_code).padStart(2, "0"), BOUNDARIES);

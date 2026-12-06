@@ -14,8 +14,7 @@
 // invisible to every rule this repository had.
 //
 // WHY NOT commune-in-boundary.test.mjs. That file asks where a centre is relative to
-// the 69 wilaya polygons this repository ships. They are display-grade (mapshaper
-// `dp 2% keep-shapes`, a 3.4 km median vertex gap) and a wilaya is enormous, so a
+// the 69 wilaya outlines this repository ships, and a wilaya is enormous, so a
 // centre can be tens of kilometres from its own town, in the wrong commune, and
 // still sit comfortably inside the right wilaya. Alger Centre was in the sea and
 // Bethioua inside the Arzew LNG complex (issue #167); neither was catchable there.

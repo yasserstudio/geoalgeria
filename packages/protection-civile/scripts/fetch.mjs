@@ -44,7 +44,7 @@ import {
   readRetiredIds,
   dialableContact,
 } from "../../../scripts/lib/v2-transforms.mjs";
-import { communeResolver } from "../../../scripts/lib/build-utils.mjs";
+import { communeResolver, WILAYA_BOUNDARIES_DETAILED_PATH } from "../../../scripts/lib/build-utils.mjs";
 import {
   COMMUNE_JOIN_CLAUSES,
   createCommuneJoin,
@@ -186,7 +186,7 @@ const inBox = (lng, lat) =>
 // --- reference geography (repo boundaries + flagship commune set) -----------
 function loadBoundaryIndex() {
   const fc = JSON.parse(
-    readFileSync(join(REPO_ROOT, "packages", "dataset", "data", "geojson", "wilaya-boundaries.geojson"), "utf-8"),
+    readFileSync(WILAYA_BOUNDARIES_DETAILED_PATH, "utf-8"),
   );
   return loadBoundaries(fc);
 }
