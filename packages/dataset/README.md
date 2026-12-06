@@ -272,7 +272,7 @@ Found wrong data? [Open an issue](https://github.com/yasserstudio/geoalgeria/iss
 
 ## Sponsor
 
-GeoAlgeria is free: MIT code and an MIT compilation, with seven ODbL parts and the mirrored Algérie Poste data named below. If it saves you time, [**sponsor its maintenance**](https://github.com/sponsors/yasserstudio), sponsorships fund keeping the data current through every reform and expanding GeoAlgeria toward *all* kinds of open Algeria data.
+GeoAlgeria is free: MIT code and an MIT compilation, with six ODbL parts and the mirrored Algérie Poste data named below. If it saves you time, [**sponsor its maintenance**](https://github.com/sponsors/yasserstudio), sponsorships fund keeping the data current through every reform and expanding GeoAlgeria toward *all* kinds of open Algeria data.
 
 ---
 
@@ -310,13 +310,13 @@ Package **code** is [MIT](LICENSE), and so is the **compilation**: wilayas, dair
 their bilingual names, postal codes and administrative codes. Free for personal and commercial
 use.
 
-Seven parts of the data come from **OpenStreetMap**, are **© OpenStreetMap contributors** and
+Six parts of the data come from **OpenStreetMap**, are **© OpenStreetMap contributors** and
 are licensed under the **[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)** instead:
 
-- the 69 wilaya boundary polygons in `data/geojson/wilaya-boundaries.geojson`;
+- the 69 wilaya boundary polygons in `data/geojson/wilaya-boundaries.geojson` and
+  `data/geojson/wilaya-boundaries-detailed.geojson`, dissolved from the commune outlines below;
 - the 1,541 commune outlines in `data/geojson/commune-boundaries.geojson` and the same outlines
   cut by wilaya in `data/geojson/commune-boundaries/`;
-- the 69 detailed wilaya outlines in `data/geojson/wilaya-boundaries-detailed.geojson`;
 - 323 of the 1,541 commune centre coordinates, each taken from that commune's own
   `admin_level=8` relation (318 from its `admin_centre` node, 56 on 2026-09-27, 189 on
   2026-09-29, 5 on 2026-10-01 and 68 on 2026-10-01 by the coordinate review, which writes a

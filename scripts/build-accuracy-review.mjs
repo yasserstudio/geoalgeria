@@ -17,9 +17,9 @@ function readInput(path) {
   return JSON.parse(bytes);
 }
 
-const boundaryPath = "packages/dataset/data/geojson/wilaya-boundaries.geojson";
+const boundaryPath = "packages/dataset/data/geojson/wilaya-boundaries-detailed.geojson";
 const boundaryCollection = readInput(boundaryPath);
-const boundaryMetadata = readInput("packages/dataset/data/geojson/wilaya-boundaries.metadata.json");
+const boundaryMetadata = readInput("packages/dataset/data/geojson/wilaya-boundaries-detailed.metadata.json");
 const boundaries = loadBoundaries(boundaryCollection);
 if (boundaries.size !== WILAYA_CODES.length || WILAYA_CODES.some((code) => !boundaries.has(code))) {
   throw new Error("Incomplete wilaya boundary coverage");

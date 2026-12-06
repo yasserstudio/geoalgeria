@@ -25,11 +25,12 @@ import {
   validateRecords,
   WILAYA_CODES,
 } from "../packages/schema/index.js";
+import { WILAYA_BOUNDARIES_DETAILED_PATH } from "../scripts/lib/build-utils.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const read = (...p) => JSON.parse(readFileSync(join(ROOT, ...p), "utf-8"));
 
-const boundaryFc = read("packages", "dataset", "data", "geojson", "wilaya-boundaries.geojson");
+const boundaryFc = JSON.parse(readFileSync(WILAYA_BOUNDARIES_DETAILED_PATH, "utf-8"));
 const boundaries = loadBoundaries(boundaryFc);
 
 test("the shipped boundaries cover all 69 wilayas as polygons", () => {
@@ -37,8 +38,11 @@ test("the shipped boundaries cover all 69 wilayas as polygons", () => {
   assert.equal(boundaries.size, 69);
   for (const code of WILAYA_CODES) assert.ok(boundaries.has(code), `no polygon for wilaya ${code}`);
   const types = boundaryFc.features.map((f) => f.geometry.type);
-  assert.equal(types.filter((t) => t === "Polygon").length, 68);
-  assert.equal(types.filter((t) => t === "MultiPolygon").length, 1);
+  // The detailed outlines keep the islands the display file drops at 800 m, so 7
+  // coastal wilayas are MultiPolygons here; an inland one would be a false exclave
+  // (measured 2026-12-06, private tracker #567).
+  assert.equal(types.filter((t) => t === "Polygon").length, 62);
+  assert.equal(types.filter((t) => t === "MultiPolygon").length, 7);
   // codes join to wilayas.json: the file is useless as an index if they drift
   const wilayaCodes = read("packages", "dataset", "data", "wilayas.json").wilayas.map((w) => w.code);
   assert.deepEqual(

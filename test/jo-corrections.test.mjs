@@ -13,6 +13,7 @@ import {
   wilayaNameCorrections,
 } from "../scripts/lib/jo-2026-corrections.mjs";
 import { supersededCommunePoints } from "../scripts/lib/commune-corrections.mjs";
+import { WILAYA_BOUNDARIES_DETAILED_PATH } from "../scripts/lib/build-utils.mjs";
 
 const dataRoot = join(import.meta.dirname, "../packages/dataset/data");
 const read = (...parts) => JSON.parse(readFileSync(join(dataRoot, ...parts), "utf8"));
@@ -74,7 +75,7 @@ test("no commune coordinate duplicates another", () => {
 const supersededBy = supersededCommunePoints();
 
 test("each repaired point lies inside its own wilaya", () => {
-  const boundaries = loadBoundaries(read("geojson", "wilaya-boundaries.geojson"));
+  const boundaries = loadBoundaries(JSON.parse(readFileSync(WILAYA_BOUNDARIES_DETAILED_PATH, "utf8")));
   for (const correction of coordinateCorrections) {
     const commune = byCode.get(correction.code_commune);
     const allowed = [correction.to, supersededBy.get(correction.code_commune)].filter(Boolean);

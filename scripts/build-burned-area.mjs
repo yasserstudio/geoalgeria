@@ -25,6 +25,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { loadBoundaries, pointInGeometry } from "../packages/schema/src/geo.js";
+import { WILAYA_BOUNDARIES_DETAILED_PATH } from "./lib/build-utils.mjs";
 import { captureMeta, readCapture } from "./lib/source-store.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -89,7 +90,7 @@ function nextMonth(month) {
 
 const cells = opt.cells ? read(opt.cells) : readCapture("geoalgeria", "burned-area-cells");
 const reference = opt.reference ? read(opt.reference) : readCapture("geoalgeria", "gwis-burned-area");
-const boundaries = read(opt.boundaries ?? join(DATA, "geojson", "wilaya-boundaries-detailed.geojson"));
+const boundaries = read(opt.boundaries ?? WILAYA_BOUNDARIES_DETAILED_PATH);
 const retrieved = opt.retrieved ?? captureMeta("geoalgeria", "burned-area-cells").retrieved;
 const out = opt.out ?? join(DATA, "fires", "burned-area.json");
 

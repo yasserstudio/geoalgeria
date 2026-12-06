@@ -5,6 +5,7 @@ import { join } from "node:path";
 import test from "node:test";
 
 import { loadBoundaries, pointInWilaya } from "../packages/schema/index.js";
+import { WILAYA_BOUNDARIES_DETAILED_PATH } from "../scripts/lib/build-utils.mjs";
 
 const dataRoot = join(import.meta.dirname, "../packages/dataset/data");
 const read = (...parts) => JSON.parse(readFileSync(join(dataRoot, ...parts), "utf8"));
@@ -79,7 +80,7 @@ test("schools located in Tabelbala use its current commune and wilaya", () => {
 
 test("Tabelbala's point is inside the Béni Abbès boundary", () => {
   const tabelbala = communes.find((commune) => commune.name_fr === "Tabelbala");
-  const boundaries = loadBoundaries(read("geojson", "wilaya-boundaries.geojson"));
+  const boundaries = loadBoundaries(JSON.parse(readFileSync(WILAYA_BOUNDARIES_DETAILED_PATH, "utf8")));
   assert.equal(pointInWilaya(tabelbala.longitude, tabelbala.latitude, "52", boundaries), true);
   assert.equal(pointInWilaya(tabelbala.longitude, tabelbala.latitude, "08", boundaries), false);
 });

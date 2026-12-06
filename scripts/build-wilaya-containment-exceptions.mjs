@@ -63,6 +63,8 @@ const resolver = communeResolver();
 // Why each file's rows are listed rather than corrected, where the answer is a property
 // of the package rather than of the row. Keyed by the package.
 const REASONS = {
+  buses:
+    "the station's wilaya is the OpenStreetMap admin_level=4 area the capture read it from, and within metres of a boundary that area disagrees with the commune coverage the wilaya outlines are built from; the fix belongs in the capture, not in this join",
   banques:
     "the branch's wilaya comes from each bank's own branch list, and its coordinate from a separate geocode; the two disagree here and only the bank can say which is wrong",
   cliniques:
@@ -167,7 +169,7 @@ for (const file of files) {
 }
 
 const doc = {
-  generated: "2026-10-01",
+  generated: "2026-12-06",
   guard: "test/record-in-declared-wilaya.test.mjs",
   ref: REF,
   note:
@@ -178,8 +180,8 @@ const doc = {
     "reason says which two claims disagree and who can settle it. `pre_existing` is recomputed by running the same " +
     "rule over the same file at origin/main, so a row this batch created cannot hide among the rows it inherited " +
     "(those are yasserstudio/geoalgeria.com#209). Records with no commune outline whose coordinate is inside NO " +
-    "wilaya polygon are not listed and not failed, because the 69 shipped outlines are display-grade (mapshaper " +
-    "`dp 2% keep-shapes`, a 3.4 km median vertex gap) and cut inside the shoreline. Regenerate with " +
+    "wilaya outline are not listed and not failed: they are offshore or just past the OSM coastline the detailed " +
+    "outlines follow. The wilaya outlines are the detailed file, the exact dissolve of the commune coverage. Regenerate with " +
     "`node scripts/build-wilaya-containment-exceptions.mjs --write`.",
   files_checked: files.length,
   count: total,

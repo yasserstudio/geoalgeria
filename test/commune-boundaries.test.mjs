@@ -27,6 +27,7 @@ import {
   ringIsSimple,
   shareInside,
 } from "../scripts/lib/commune-boundaries.mjs";
+import { WILAYA_BOUNDARIES_DETAILED_PATH } from "../scripts/lib/build-utils.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "packages", "dataset", "data");
@@ -39,7 +40,7 @@ const meta = read(join(DATA, "geojson", "commune-boundaries.metadata.json"));
 const records = read(join(DATA, "algeria.json")).flatMap((w) => w.communes);
 const points = read(join(DATA, "geojson", "communes.geojson"));
 const wilayas = new Map(
-  read(join(DATA, "geojson", "wilaya-boundaries.geojson")).features.map((f) => [f.properties.code, f.geometry]),
+  read(WILAYA_BOUNDARIES_DETAILED_PATH).features.map((f) => [f.properties.code, f.geometry]),
 );
 const exceptions = read(join(ROOT, "research", "_commune-centres", "containment-exceptions.json"));
 const fillsDoc = read(join(ROOT, "research", "_commune-centres", "commune-boundary-fills.json"));
@@ -55,16 +56,18 @@ const outsideAllowed = new Set([
   ...meta.derived_outlines.filter((d) => !d.point_inside_outline).map((d) => d.code_commune),
 ]);
 
-/** Measured overlap between two communes that independent simplification leaves
- *  along a shared border. The worst pair is 1.03 km2 (Reggane / Bordj Badji Mokhtar). */
-const MAX_PAIR_OVERLAP_KM2 = 1.1;
-const MAX_TOTAL_OVERLAP_KM2 = 65;
-/** Share of a commune inside its declared wilaya polygon. The wilaya outlines are
- *  3-decimal, 2% simplified, so border and coast communes lose a little; Algiers
- *  (16) is the worst because its wilaya outline is coarse on the coast. */
-const WILAYA_SHARE_FLOOR = 0.8;
-const MAX_BELOW_98 = 136;
-const MAX_BELOW_95 = 7;
+/** Overlap between two communes. Since private tracker #567 the outlines are one
+ *  cleaned coverage with shared boundaries, and the measured overlap is 0 for every
+ *  pair (2026-12-06; it was 1.03 km2 worst, 65 km2 total, when each commune was
+ *  simplified on its own). */
+const MAX_PAIR_OVERLAP_KM2 = 0;
+const MAX_TOTAL_OVERLAP_KM2 = 0;
+/** Share of a commune inside its declared wilaya's detailed outline. That outline
+ *  is the dissolve of these communes, so every share measures 1 to float noise
+ *  (worst 0.99999999997, 2026-12-06). */
+const WILAYA_SHARE_FLOOR = 0.9999;
+const MAX_BELOW_98 = 0;
+const MAX_BELOW_95 = 0;
 
 // ---------------------------------------------------------------------------
 // Identity: codes, properties, completeness. All read-only against the records.
@@ -183,14 +186,14 @@ test("Rule E: a derived outline is the gap its neighbours leave and an independe
   }
 });
 
-test("origin counts in the metadata match the build", () => {
-  const b = build();
+test("origin counts in the metadata match the build", async () => {
+  const b = await build();
   assert.deepEqual(meta.origin.counts, b.origin);
   assert.equal(b.origin.A + b.origin.B + b.origin.C + b.origin.E, features.length);
 });
 
-test("the committed file and sidecar are exactly what the builder produces", () => {
-  const out = serialise(build());
+test("the committed file and sidecar are exactly what the builder produces", async () => {
+  const out = serialise(await build());
   assert.equal(readFileSync(join(DATA, "geojson", "commune-boundaries.geojson"), "utf-8"), out.geo);
   assert.equal(readFileSync(join(DATA, "geojson", "commune-boundaries.metadata.json"), "utf-8"), out.meta);
   for (const [name, body] of out.perWilaya) {
@@ -269,7 +272,7 @@ test("each commune lies in its declared wilaya (measured floor, with ratchets)",
   assert.ok(shares.filter((s) => s.share < 0.95).length <= MAX_BELOW_95);
 });
 
-test("communes overlap only by the slivers independent simplification leaves", () => {
+test("communes do not overlap", () => {
   const polys = features.map((f) => polygonsOf(f.geometry));
   const boxes = polys.map(bboxOf);
   let total = 0;

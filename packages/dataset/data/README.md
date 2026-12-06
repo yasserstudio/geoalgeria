@@ -9,6 +9,7 @@
 | Seed my database | `sql/full.sql` or `ecommerce/communes.sql` |
 | Plot on a map | `geojson/communes.geojson` |
 | Draw wilaya outlines / choropleth | `geojson/wilaya-boundaries.geojson` |
+| Find which wilaya a point is in | `geojson/wilaya-boundaries-detailed.geojson` |
 | Import into Excel/Sheets | `csv/communes.csv` |
 
 ## Files
@@ -35,8 +36,9 @@ data/
 │   ├── wilayas.geojson          ← point features
 │   ├── communes.geojson         ← point features
 │   ├── communes.metadata.json             ← their provenance + licence split
-│   ├── wilaya-boundaries.geojson          ← 69 wilaya polygons (OSM, ODbL)
-│   └── wilaya-boundaries.metadata.json    ← its provenance + simplification
+│   ├── wilaya-boundaries.geojson          ← 69 wilaya outlines, display (OSM, ODbL)
+│   ├── wilaya-boundaries-detailed.geojson ← the same, exact, for point tests
+│   └── wilaya-boundaries*.metadata.json   ← their provenance + simplification
 ├── sql/
 │   └── full.sql                 ← normalized (wilayas + communes tables with FK)
 ├── ecommerce/
@@ -453,30 +455,26 @@ and no official citation has been established for them yet.
 
 ## Wilaya boundaries
 
-`geojson/wilaya-boundaries.geojson` — 69 features (68 `Polygon`, 1 `MultiPolygon` for Alger),
-`properties.code` joining to `wilayas.json`. Derived from OpenStreetMap `admin_level=4`
-relations (**ODbL 1.0, © OpenStreetMap contributors**, one of the two carve-outs from this
-package's MIT licence; the other is the 323 OpenStreetMap-derived commune centres below) and
-simplified with mapshaper (`dp 2%`, `keep-shapes`), coordinates rounded to 3 decimals.
+Two files, one line. Each wilaya is the dissolve of the outlines of its own communes
+(`geojson/commune-boundaries.geojson`, joined on `wilaya_code`), so a wilaya boundary is
+exactly the commune boundaries on either side of it, and the line follows membership,
+the 2019 and 2026 reforms included. Derived from OpenStreetMap `admin_level=8` relations
+(**ODbL 1.0, © OpenStreetMap contributors**, one of the two carve-outs from this package's
+MIT licence; the other is the 323 OpenStreetMap-derived commune centres below).
 
-Display-grade, not survey-grade: the median gap between kept vertices is 3.4 km, so the
-outline can depart from the true border by much more than the ~150 m the coordinate rounding
-implies. Full provenance in `geojson/wilaya-boundaries.metadata.json`.
+- `geojson/wilaya-boundaries-detailed.geojson`: the exact dissolve, 69 features
+  (62 `Polygon`, 7 `MultiPolygon` for coastal islands). Every vertex
+  is a vertex of one of that wilaya's communes. Use it to test a point against a wilaya
+  or to draw over the commune outlines.
+- `geojson/wilaya-boundaries.geojson`: the same network simplified at 800 m for national
+  maps (68 `Polygon`, 1 `MultiPolygon` for Alger), coordinates at 4 decimals. Neighbours
+  still share one line, and every vertex is a vertex of the detailed file, but a coast
+  or boundary can move by up to 800 m, so do not use it to decide which wilaya a point is in.
 
-Two features depart from upstream OSM on purpose, because OSM added each 2019 and 2026 reform
-wilaya as a new relation without shrinking the parent it was carved out of:
-
-- **2026-08-09**: El Aricha (63) subtracted from Tlemcen (13), which still spanned its
-  pre-reform extent.
-- **2026-09-29**: the territory of three communes moved to the wilaya each one declares.
-  El Alia (5513) and El-Hadjira (5507) are communes of Touggourt (55) and were drawn as
-  Ouargla (30); Mansoura (4713) is a commune of Ghardaïa (47) and was drawn as El Meniaa (58).
-  Touggourt goes from 9,775 to 18,831 km2 and Ouargla from 144,496 to 135,440; Ghardaïa from
-  21,218 to 26,008 and El Meniaa from 63,353 to 58,563. Each pair's total is unchanged to
-  within 0.05 km2, and so is the union of all 69. The moved parts come from the communes' own
-  OpenStreetMap `admin_level=8` outlines.
-
-Neither is a defect re-sourcing from OSM would fix: a live pull reproduces both.
+`properties.code` joins both to `wilayas.json`. Full provenance, including the hand
+corrections of the earlier OSM `admin_level=4` outline (El Aricha on 2026-08-09, and the
+Touggourt and Ghardaia communes on 2026-09-29) that this construction now keeps by itself:
+`geojson/wilaya-boundaries.metadata.json` and `geojson/wilaya-boundaries-detailed.metadata.json`.
 
 ## Commune centres
 
@@ -648,7 +646,7 @@ a Wikidata query. Per-part terms: the package `LICENSE` and `NOTICE`.
 - APS (Algérie Presse Service)
 - Echorouk Online, Awras, Djelfa Info, Aures News, El Moudjahid, France 24 Arabic
 - Algérie Poste for postal codes
-- OpenStreetMap `admin_level=4` relations (ODbL 1.0) for `geojson/wilaya-boundaries.geojson`
+- OpenStreetMap `admin_level=8` commune relations (ODbL 1.0), dissolved, for `geojson/wilaya-boundaries.geojson` and `geojson/wilaya-boundaries-detailed.geojson` (until 2026-12-06 the first came from `admin_level=4` relations)
 - OpenStreetMap `admin_level=8` commune relations (ODbL 1.0) for the wilaya 30/55 and 47/58 membership correction of 2026-09-29
 - OpenStreetMap `admin_level=8` relation `admin_centre` nodes (ODbL 1.0) for the 318 commune centres corrected in the four batches above
 - OpenStreetMap `admin_level=8` relation centroids (ODbL 1.0) for the 5 commune centres replaced in version 2.1.0
