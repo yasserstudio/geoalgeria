@@ -172,6 +172,10 @@ Full details and one-time setup: [`RELEASING.md`](RELEASING.md).
 
 ## Agent skills
 
+### Code review
+
+The `code-review` skill's Standards/Spec sub-agents run as `code-review-axis` (`.claude/agents/code-review-axis.md`). Diffs touching payments/wallet, auth/RLS, secrets, migrations or anti-fraud get a full-tool review on the strongest model instead.
+
 Configuration for the [mattpocock/skills](https://github.com/mattpocock/skills) engineering-skills workflow (`/grill-with-docs` → `/to-spec` → `/to-tickets` → `/implement`, plus `/triage`, `/wayfinder`, `/research`, `/tdd`, `/code-review`).
 
 ### Issue tracker
