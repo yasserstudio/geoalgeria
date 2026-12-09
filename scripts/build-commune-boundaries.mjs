@@ -27,6 +27,12 @@
 //   Rule D  no commune point is ever moved, and no outline is drawn by hand, merged
 //           across communes or inferred from a name.
 //
+// SHARED BOUNDARIES (#567). Each outline was simplified on its own, so two neighbours drew
+// their common boundary twice, a few tens of metres apart. The last step turns the
+// outlines into one clean coverage (scripts/lib/shared-boundaries.mjs): every sliver of gap
+// or overlap up to 3 km2 goes to a neighbour and each shared boundary becomes one line.
+// The wilaya outlines are then dissolved from this file, so they follow it exactly.
+//
 // USAGE
 //   node scripts/build-commune-boundaries.mjs --extract-fills [geo/geoBoundaries-DZA-ADM3.geojson]
 //       evaluate Rules B and C against the supplied file; write the fills file.
@@ -53,6 +59,7 @@ import {
   round,
   shareInside,
 } from "./lib/commune-boundaries.mjs";
+import { cleanCoverage, GAP_FILL_AREA } from "./lib/shared-boundaries.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATASET = join(ROOT, "packages", "dataset", "data");
@@ -66,6 +73,12 @@ const CACHE = join(CENTRES, "commune-boundaries.json");
 const EXCEPTIONS = join(CENTRES, "containment-exceptions.json");
 const FILLS = join(CENTRES, "commune-boundary-fills.json");
 const DEFAULT_SUPPLIED = join(ROOT, "geo", "geoBoundaries-DZA-ADM3.geojson");
+/**
+ * The wilaya outlines Rules B and E were measured against: the OSM admin_level=4 display
+ * file as it stood before #567. The published wilaya file is now dissolved from this
+ * file's output, so reading it here would be circular; this copy is frozen instead.
+ */
+const RULE_WILAYAS = join(ROOT, "research", "_wilaya-boundaries", "osm-admin4-display-2026-09-29.geojson");
 
 /** Rule B clause 4: at least this share of the polygon inside its declared wilaya. */
 export const MIN_WILAYA_SHARE = 0.98;
@@ -84,7 +97,7 @@ function records() {
 
 function wilayaPolygons() {
   const by = new Map();
-  for (const f of read(join(DATASET, "geojson", "wilaya-boundaries.geojson")).features)
+  for (const f of read(RULE_WILAYAS).features)
     by.set(f.properties.code, f.geometry);
   return by;
 }
@@ -288,7 +301,7 @@ export function shapeIoU(a, b) {
   return inter / (multiArea(a) + multiArea(b) - inter);
 }
 
-export function build({ fills: fillsOverride, derive = true } = {}) {
+export async function build({ fills: fillsOverride, derive = true } = {}) {
   const recs = records();
   const cache = new Map(read(CACHE).communes.map((e) => [e.code_commune, e]));
   const fillsDoc = fillsOverride ?? read(FILLS);
@@ -363,6 +376,19 @@ export function build({ fills: fillsOverride, derive = true } = {}) {
   }
   features.sort((a, b) => a.properties.wilaya_code - b.properties.wilaya_code || a.properties.code_commune - b.properties.code_commune);
 
+  // Shared boundaries: one clean coverage. The rules above chose each outline; this only
+  // moves boundaries onto each other, so the derived outlines are measured again after it.
+  const cleaned = await cleanCoverage(features);
+  features.forEach((f, i) => {
+    f.geometry = toGeometry(polygonsOf(cleaned[i].geometry));
+  });
+  for (const d of derived) {
+    const f = features.find((x) => x.properties.code_commune === d.code_commune);
+    const c = recs.find((r) => r.code_commune === d.code_commune);
+    d.shape_iou_with_geoboundaries = Number(shapeIoU(polygonsOf(f.geometry), ruleE.get(d.code_commune).reference).toFixed(3));
+    d.point_inside_outline = pointInGeometry(c.longitude, c.latitude, f.geometry);
+  }
+
   const all = features.flatMap((f) => polygonsOf(f.geometry));
   const bbox = bboxOf(all);
   const geometryTypes = {};
@@ -422,7 +448,10 @@ function metadata(b) {
     ],
     simplification: {
       method:
-        "Outlines taken from the committed cache (Douglas-Peucker 0.0005 degrees) and rounded to 4 decimals; Rule B polygons reduced from full resolution with Douglas-Peucker at 0.0005 degrees and rounded to 4 decimals. Exterior rings counter-clockwise.",
+        "Outlines taken from the committed cache (Douglas-Peucker 0.0005 degrees) and rounded to 4 decimals; Rule B polygons reduced from full resolution with Douglas-Peucker at 0.0005 degrees and rounded to 4 decimals. Then made one clean coverage with mapshaper (exact version pinned in package.json): gaps between communes up to " +
+        GAP_FILL_AREA +
+        " go to a neighbour, overlaps are split, and each boundary two communes share is one line. The clean runs again on its own 4-decimal output until a pass changes nothing. Exterior rings counter-clockwise.",
+      shared_boundaries: true,
       coordinate_precision_dp: 4,
       vertices: b.vertices,
     },
@@ -430,7 +459,8 @@ function metadata(b) {
       "Identity comes from the commune records, never from a name: each feature is attached to its code_commune through the OSM relation id the record carries, or through the five-clause Rule B. Properties are copied from the records, not from any source file.",
       "No commune point was read to be changed. The 16 communes in research/_commune-centres/containment-exceptions.json keep the point they have; their outlines ship under Rule C.",
       "Licence: ODbL-1.0 is recorded, while the package itself declares SEE LICENSE IN LICENSE for its mixed terms, because the outlines are OpenStreetMap-derived; the package LICENSE and NOTICE list this file as an ODbL 1.0 part, (c) OpenStreetMap contributors. The geoBoundaries ADM3 file (OSM extract of 2023-01-19, geoBoundaries build of 2023-12-12, boundaryID DZA-ADM3-69997007) supplies the Rule B outlines and the Rule C corroboration; its stated source is OpenStreetMap via osm-boundaries.com, so its outlines carry the same ODbL terms, and NOTICE credits geoBoundaries for them.",
-      "repaired_rings lists every ring that touched itself after the cache's simplification or the 4-decimal rounding and was made simple by deleting 1 to 4 vertices; none changed its area by more than 0.03%.",
+      "repaired_rings lists every ring that touched itself after the cache's simplification or the 4-decimal rounding and was made simple by deleting 1 to 4 vertices, before the shared-boundary clean; none changed its area by more than 0.03%.",
+      "Shared boundaries (#567): the outlines were simplified one by one, so neighbours drew a common boundary twice and left about 9,000 slivers of gap or overlap. The clean step gives each sliver to one neighbour; no commune gained or lost more than a sliver, and no point was read or moved. Rules B and E were measured against the OSM admin_level=4 wilaya outlines as they stood on 2026-09-29 (research/_wilaya-boundaries/osm-admin4-display-2026-09-29.geojson), because the published wilaya file is now dissolved from this one.",
       "No commune point was moved for a derived outline either: where the point falls outside it, derived_outlines says so.",
       "Absent communes are listed in missing_codes with the reason. No outline was drawn to fill them.",
     ],
@@ -459,13 +489,13 @@ function perWilayaIsCurrent(perWilaya) {
   return [...perWilaya].every(([name, body]) => names.includes(name) && readFileSync(join(OUT_DIR, name), "utf-8") === body);
 }
 
-function main() {
+async function main() {
   const argv = process.argv.slice(2);
   if (argv.includes("--extract-fills")) {
     const given = argv.find((a) => a.endsWith(".geojson"));
     return extractFills(given ?? DEFAULT_SUPPLIED);
   }
-  const out = serialise(build());
+  const out = serialise(await build());
   if (argv.includes("--write")) {
     writeFileSync(OUT, out.geo);
     writeFileSync(OUT_META, out.meta);
@@ -489,6 +519,6 @@ function main() {
   }
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) main();
+if (process.argv[1] === fileURLToPath(import.meta.url)) await main();
 void polygonClipping;
 void multiArea;

@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { applyReviewedOverrides, loadBoundaries, pointInWilaya } from "../packages/schema/index.js";
-import { communeResolver } from "../scripts/lib/build-utils.mjs";
+import { communeResolver, WILAYA_BOUNDARIES_DETAILED_PATH } from "../scripts/lib/build-utils.mjs";
 
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url)));
 const ledger = read("../quality/overrides/telecom.json");
@@ -11,7 +11,7 @@ const djezzyRecords = read("../packages/telecom/data/5g-djezzy.json");
 const metadata = read("../packages/telecom/data/metadata.json");
 const sourceManifest = read("../sources/telecom/manifest.json");
 const capture = read("../sources/telecom/mobilis-5g.json");
-const boundaries = loadBoundaries(read("../packages/dataset/data/geojson/wilaya-boundaries.geojson"));
+const boundaries = loadBoundaries(JSON.parse(readFileSync(WILAYA_BOUNDARIES_DETAILED_PATH)));
 
 // Mobilis decisions come in exactly two shapes, and which one a row gets is the
 // review decision itself: correct the wilaya when the operator's own commune and

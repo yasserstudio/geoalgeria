@@ -272,7 +272,7 @@ Des données incorrectes ? [Ouvrez une issue](https://github.com/yasserstudio/g
 
 ## Sponsoriser
 
-GeoAlgeria est gratuit : code MIT et compilation MIT, avec sept parties sous ODbL et les données Algérie Poste miroir indiquées plus bas. Si cela vous fait gagner du temps, [**sponsorisez sa maintenance**](https://github.com/sponsors/yasserstudio) – les sponsorisations financent la mise à jour des données à chaque réforme et l'expansion de GeoAlgeria vers *tous* les types de données ouvertes sur l'Algérie.
+GeoAlgeria est gratuit : code MIT et compilation MIT, avec six parties sous ODbL et les données Algérie Poste miroir indiquées plus bas. Si cela vous fait gagner du temps, [**sponsorisez sa maintenance**](https://github.com/sponsors/yasserstudio) – les sponsorisations financent la mise à jour des données à chaque réforme et l'expansion de GeoAlgeria vers *tous* les types de données ouvertes sur l'Algérie.
 
 ---
 
@@ -310,13 +310,14 @@ Le **code** du paquet est sous [MIT](LICENSE), ainsi que la **compilation** : w
 communes, leurs noms bilingues, codes postaux et codes administratifs. Libre pour usage
 personnel et commercial.
 
-Sept parties des données proviennent d'**OpenStreetMap**, sont **© les contributeurs
+Six parties des données proviennent d'**OpenStreetMap**, sont **© les contributeurs
 d'OpenStreetMap** et sont sous licence **[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)** :
 
-- les 69 polygones de limites de wilaya dans `data/geojson/wilaya-boundaries.geojson` ;
+- les 69 polygones de limites de wilaya dans `data/geojson/wilaya-boundaries.geojson` et
+  `data/geojson/wilaya-boundaries-detailed.geojson`, issus de la fusion
+  des contours de communes ci-dessous ;
 - les 1 541 contours de communes dans `data/geojson/commune-boundaries.geojson` et les mêmes
   contours découpés par wilaya dans `data/geojson/commune-boundaries/` ;
-- les 69 contours détaillés de wilayas dans `data/geojson/wilaya-boundaries-detailed.geojson` ;
 - 323 des 1 541 coordonnées de chefs-lieux de communes, chacune issue de la relation
   `admin_level=8` de la commune elle-même (318 de son nœud `admin_centre`, 56 le 2026-09-27,
   189 le 2026-09-29, 5 le 2026-10-01 et 68 le 2026-10-01 par la revue des coordonnées, qui

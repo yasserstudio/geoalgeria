@@ -18,8 +18,8 @@
 // The gate is adjacency, not distance, and it is the same wilayaNeighbours() the
 // package validator uses:
 //   - outside the declared wilaya but inside a NEIGHBOUR (or inside none at all,
-//     i.e. just off the national outline) → warning. The shipped outlines are
-//     simplified display-grade geometry, so this is unprovable either way here.
+//     i.e. just off the national outline) → warning here; the distance rule
+//     below is what fails it.
 //   - inside a wilaya that does NOT touch the declared one → nothing about the
 //     geometry can explain it. That fails.
 //
@@ -42,6 +42,7 @@ import {
 // The seven carriers and their readers are shared with the OSM-seat guard, so the
 // two standards are held over the same set of files by construction.
 import { COMMUNE_COUNT, COPIES } from "./lib/commune-carriers.mjs";
+import { WILAYA_BOUNDARIES_DETAILED_PATH } from "../scripts/lib/build-utils.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "packages", "dataset", "data");
@@ -56,7 +57,7 @@ const readJson = (...p) => JSON.parse(readText(...p));
 // validator one, so the drift is recorded rather than papered over.
 const UNCHECKABLE = { "data/sql/full.sql": ["Stidia (w27)"] };
 
-const boundaryFc = readJson("geojson", "wilaya-boundaries.geojson");
+const boundaryFc = JSON.parse(readFileSync(WILAYA_BOUNDARIES_DETAILED_PATH, "utf-8"));
 const BOUNDARIES = loadBoundaries(boundaryFc);
 const NEIGHBOURS = wilayaNeighbours(boundaryFc);
 
@@ -115,22 +116,22 @@ for (const [label, load] of COPIES) {
 // So a second, quantitative rule rides on the same loop: how far outside its own
 // wilaya polygon a centre is allowed to sit.
 //
-// TOLERANCE_M is set by the defect it has to catch, not by headroom over the
-// artefacts, because the two distributions overlap and no threshold separates
-// them. After the 2026-09-27 repair (research/_commune-centres/) the ten centres
-// that are legitimately outside the simplified outline measure
-//   10 · 29 · 83 · 92 · 134 · 139 · 210 · 231 · 426 · 479 m,
-// each verified to be inside its own commune per OSM, while the repaired defects
-// ran from 132 m to 188 km with Alger Centre at 997 m. 500 m is therefore the
-// loosest line that still fails an Alger Centre, and the tightest that does not
-// fail Tigzirt at 479 m.
+// The outlines read here are the DETAILED wilaya ones, the exact dissolve of
+// the OSM commune coverage (private tracker #567), not the display file. Against
+// the old display outlines (simplified, median 3.4 km vertex gap) ten correct
+// centres sat 10 to 479 m outside, so the line had to be 500 m: the loosest that
+// still failed Alger Centre at 997 m. Against the display file built for #567
+// (Douglas-Peucker 800 m), El Marsa (w16) sat 540 m out while inside its own OSM
+// commune by 169 m. On the detailed outlines all 1,541 centres are inside their
+// own wilaya (measured 2026-12-06), so there is no artefact left to absorb and
+// the line is 0: any centre outside its own wilaya is a fact to decide.
 //
 // This is a net, not a classifier: crossing it means a human has to decide error
-// or artefact, the way those 68 were decided, against the commune's own OSM
-// boundary rather than against these display-grade outlines. Nothing under it is
-// certified correct, and a centre wrong by hundreds of metres inside the right
-// commune (Bethioua's own class) stays invisible here.
-const TOLERANCE_M = 500;
+// or artefact, the way the 68 of September were decided, against the commune's
+// own OSM admin_level=8 boundary. Nothing inside is certified correct, and a
+// centre wrong by hundreds of metres inside the right commune (Bethioua's own
+// class) stays invisible here.
+const TOLERANCE_M = 0;
 
 // Centres known to sit further out than that, pinned with what was checked, so
 // they neither fail the build nor hide a new one.
@@ -142,13 +143,14 @@ const TOLERANCE_M = 500;
 // which made the outline the suspect. It was. Touggourt (55) and El Meniaa (58)
 // were carved out of Ouargla (30) and Ghardaia (47) in 2019 and OpenStreetMap
 // never re-cut the admin_level=4 relations, so the three communes' territory
-// stayed with the mother wilaya. scripts/fix-wilaya-membership.mjs moved it and
-// test/wilaya-membership.test.mjs holds that correction in place.
+// stayed with the mother wilaya. The outlines are now dissolved from the commune
+// coverage (private tracker #567), so each commune's territory follows its
+// wilaya_code by construction; test/wilaya-membership.test.mjs holds that in place.
 const OUTSIDE_WILAYA = {};
 
 /** Metres from (lng,lat) to the nearest edge of a Polygon/MultiPolygon.
- *  Equirectangular around the point: at these distances the projection error is
- *  far under the 3.4 km vertex gap of the geometry being measured against. */
+ *  Equirectangular around the point: at the distances a pin would record, the
+ *  projection error is far under a metre. */
 function metresOutside(lng, lat, geom) {
   const kx = 111320 * Math.cos((lat * Math.PI) / 180);
   const ky = 110540;

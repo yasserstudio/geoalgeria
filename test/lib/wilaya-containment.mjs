@@ -74,11 +74,11 @@ export function recordsOf(root, file) {
  * `outside_declared_wilaya_polygon`  the row names no commune, or one with no outline, and the
  *                    coordinate is inside a DIFFERENT wilaya's shipped polygon.
  *
- * A row whose commune has no outline and whose coordinate is inside NO wilaya polygon
- * is not a violation. The 69 outlines this repository ships are display-grade
- * (mapshaper `dp 2% keep-shapes`, a 3.4 km median vertex gap) and cut inside the real
- * shoreline, so a coastal or border record sits outside every one of them as a
- * simplification artefact. Failing those would be failing the outlines, which are #171.
+ * A row whose commune has no outline and whose coordinate is inside NO wilaya outline
+ * is not a violation. The outlines read here are the detailed ones, the exact dissolve
+ * of the commune coverage (private tracker #567), and they stop at the OSM coastline,
+ * so a record offshore or just past that coastline sits outside every one of them.
+ * Failing those would be failing the coastline, not the record.
  *
  * `rule` is the clause of resolveCommune() that decides the row today, so the reason a
  * row is listed is derived rather than asserted: `kept_low_precision` and

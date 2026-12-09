@@ -18,19 +18,18 @@
 //
 // Two rules, because the interesting failure is not the same as the obvious one:
 //
-//   1. Every commune centre is inside the polygon of the wilaya it declares, or
-//      within the tolerance test/commune-in-boundary.test.mjs sets for these
-//      display-grade outlines. That file owns the sweep; this one pins the three
+//   1. Every commune centre is inside the wilaya outline of its declared wilaya.
+//      test/commune-in-boundary.test.mjs owns the sweep; this one pins the three
 //      reported cases by name so a regression names them.
 //   2. Each corrected polygon still covers the same area as the union of its own
 //      member communes' OSM outlines. That is the rebuild the transfer stands in
-//      for, and it is the rule that would have caught the defect in the first
+//      for (since #567 the build itself), and it is the rule that would have caught the defect in the first
 //      place: wilaya 55 was drawn at 9,775 km2 against 18,843 km2 of member
 //      communes, a 48% shortfall no coordinate check could see.
 //
 // Rule 2 reads research/_wilaya-boundaries/commune-outlines-2026-09-29.json
 // (OSM admin_level=8, ODbL 1.0, timestamp_osm_base 2026-09-29T13:04:54Z), the
-// same cache scripts/fix-wilaya-membership.mjs transferred from.
+// cache the retired scripts/fix-wilaya-membership.mjs transferred from.
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -103,10 +102,10 @@ for (const r of REPORTED) {
 }
 
 // A corrected polygon is allowed to differ from the union of its members by this
-// much. The two are not the same geometry and cannot be: the wilaya outlines are
-// simplified to a median vertex gap of 3.4 km, the commune outlines to 55 m, and
-// the transfer simplified the moved part to 550 m before cutting. 2% of the
-// wilaya's own area absorbs that; the defect this rule exists to catch was 48%.
+// much. The two are not the same geometry: this file is the display outline,
+// simplified at 800 m, and the cache is an older pull of the commune outlines than
+// the coverage it was dissolved from. 2% of the wilaya's own area absorbs that;
+// the defect this rule exists to catch was 48%.
 const AREA_TOLERANCE_PCT = 2;
 
 // Ghardaia (47) is checked against nine of its ten communes: Dhayet Bendhahoua
@@ -166,43 +165,24 @@ for (const wilaya of outlines.wilayas) {
   });
 }
 
-test("the transfer neither created nor lost territory", () => {
-  // to' ∪ from' must still be to ∪ from and to' ∩ from' must be empty, which is
-  // the property that makes the transfer safe for the 65 polygons it does not
-  // touch: nothing is taken from or given to a third wilaya.
-  const PAIRS = [
-    [30, 55, 154271],
-    [47, 58, 84571],
-  ];
-  for (const [a, b, beforeKm2] of PAIRS) {
-    const ga = asMulti(geometryOf(a));
-    const gb = asMulti(geometryOf(b));
-    const sum = multiArea(ga) + multiArea(gb);
-    assert.ok(
-      Math.abs(sum - beforeKm2) <= 5,
-      `w${a} + w${b} is now ${Math.round(sum)} km2, not the ${beforeKm2} km2 the pair covered before the transfer`,
-    );
-    const overlap = polygonClipping.intersection(ga, gb);
-    const overlapKm2 = overlap.length ? multiArea(overlap) : 0;
-    assert.ok(overlapKm2 <= 1, `w${a} and w${b} overlap by ${overlapKm2.toFixed(2)} km2`);
-    const union = polygonClipping.union(ga, gb);
-    assert.ok(
-      Math.abs(multiArea(union) - sum) <= 1,
-      `w${a} and w${b} leave a gap: union ${Math.round(multiArea(union))} km2 against sum ${Math.round(sum)} km2`,
-    );
-  }
-});
-
 test("the correction is committed, not just reproducible", () => {
-  // Same acceptance check scripts/fix-wilaya-membership.mjs --check runs, so the
-  // suite fails on a file that was regenerated from OSM and lost the correction.
+  // Since private tracker #567 both wilaya files are the dissolve of the commune
+  // coverage by declared wilaya_code (scripts/build-wilaya-boundaries.mjs), so the
+  // #171 transfer is no longer a step that can be lost on regeneration: it is what
+  // the build does. The old pair-area check (w30+w55, w47+w58 against their
+  // pre-transfer sums) retired with scripts/fix-wilaya-membership.mjs. No overlap is
+  // held country-wide by test/wilaya-boundaries-disjoint.test.mjs and
+  // test/wilaya-boundaries-detailed.test.mjs; no gap by the latter's "the wilayas tile
+  // the country with no hole and no false exclave".
   assert.equal(outlines.timestamp_osm_base, "2026-09-29T13:04:54Z");
   assert.equal(outlines.licence, "ODbL 1.0, (c) OpenStreetMap contributors");
-  const meta = readJson("packages", "dataset", "data", "geojson", "wilaya-boundaries.metadata.json");
-  assert.ok(
-    meta.provenance_notes.some((n) => n.includes("fix-wilaya-membership.mjs")),
-    "wilaya-boundaries.metadata.json must record the membership correction as a departure from upstream OSM",
-  );
+  for (const file of ["wilaya-boundaries", "wilaya-boundaries-detailed"]) {
+    const meta = readJson("packages", "dataset", "data", "geojson", `${file}.metadata.json`);
+    assert.ok(
+      meta.provenance_notes.some((n) => n.startsWith("Derived, not drawn")),
+      `${file}.metadata.json must record that the outlines follow commune membership, not OSM admin_level=4`,
+    );
+  }
 });
 
 test("wilaya 55 has five dairas and El Alia is in El Hadjira", () => {

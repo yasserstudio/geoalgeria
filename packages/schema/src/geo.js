@@ -103,15 +103,15 @@ export function loadBoundaries(fc, codeProp) {
 /** Which wilayas border which, keyed by zero-padded code.
  *
  *  This is what separates the two kinds of "outside its declared wilaya": landing
- *  in a NEIGHBOUR is explainable by the geometry (the shipped outlines are
- *  simplified, median gap between kept vertices 3.4 km) or by a border-adjacent
- *  facility; landing in a wilaya that does not touch the declared one is not.
+ *  in a NEIGHBOUR is explainable by the geometry (the display outlines are
+ *  simplified at 800 m, so a point near a boundary can land on the wrong side) or
+ *  by a facility next to a boundary; landing in a wilaya that does not touch the declared one is not.
  *  Distance cannot make that call: Algeria's Saharan wilayas are hundreds of km
  *  across, so "40 km outside" is next-door in the south and three wilayas away in
  *  the north. Adjacency is scale-free.
  *
- *  Every boundary comes from one OSM extraction, so neighbours share vertices
- *  exactly and no tolerance is needed.
+ *  Both wilaya files are dissolved from one clean commune coverage, so neighbours
+ *  share vertices exactly and no tolerance is needed.
  *
  *  @param {{features: object[]}} fc  the wilaya-boundaries FeatureCollection
  *  @returns {Map<string, Set<string>>}

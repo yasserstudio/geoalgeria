@@ -3,6 +3,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { loadBoundaries, pointInGeometry } from "../../packages/schema/index.js";
+import { WILAYA_BOUNDARIES_DETAILED_PATH } from "./build-utils.mjs";
 import {
   arabicNameKey,
   canonicalCommunes,
@@ -24,11 +25,7 @@ const motherByWilaya = new Map(
     String(wilaya.mother_wilaya_code ?? wilaya.code).padStart(2, "0"),
   ]),
 );
-const boundaries = loadBoundaries(
-  JSON.parse(
-    readFileSync(join(DATASET, "geojson", "wilaya-boundaries.geojson"), "utf8"),
-  ),
-);
+const boundaries = loadBoundaries(JSON.parse(readFileSync(WILAYA_BOUNDARIES_DETAILED_PATH, "utf8")));
 
 const communesByName = new Map();
 for (const commune of canonicalCommunes) {

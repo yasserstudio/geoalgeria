@@ -91,7 +91,7 @@ module.exports = {
   },
 
   // Hectares burned per wilaya and month since 2001, from NASA's MODIS grids.
-  // Terms: ODbL, see NOTICE part 7.
+  // Terms: ODbL, see NOTICE part 6.
   get burnedArea() {
     if (!_burnedArea) _burnedArea = require("./data/fires/burned-area.json");
     return _burnedArea;
