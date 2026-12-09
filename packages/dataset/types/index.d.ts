@@ -530,8 +530,12 @@ declare namespace algeriaGeodata {
     /** Stable id, unique within this file. Opaque: do not parse. */
     id: string;
     name: string;
-    /** Office name in Arabic, or null when Algérie Poste gives none. */
-    name_ar: string | null;
+    /** Office name in Arabic: Algérie Poste's own (`publisher`), the Arabic
+     *  commune when the name only repeats the commune's (`derived`), or our reviewed
+     *  translation (`translation`). Every office has one (#492). */
+    name_ar: string;
+    /** Where `name_ar` comes from (ADR 0007). */
+    name_ar_source: "publisher" | "derived" | "translation";
     /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
     wilaya_code: string;
     /** Commune (ONS) code as a 4-digit string. */
@@ -543,6 +547,9 @@ declare namespace algeriaGeodata {
     commune: string;
     /** Commune name in Arabic. */
     commune_ar: string;
+    /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+     *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+    commune_ar_source: "publisher" | "derived" | "translation" | (string & {});
     /** Latitude, or null when the office is not geocoded. */
     lat: number | null;
     /** Longitude, or null. Both coordinates are set, or both are null. */
@@ -558,10 +565,12 @@ declare namespace algeriaGeodata {
     /** Previous postal code, or null when the office was never renumbered. */
     postal_code_old: string | null;
     address: string;
-    /** Arabic for `address`, only when the address just repeats the office's
-     *  name or its commune's: then it is `name_ar` or `commune_ar`. Null for
-     *  every other office; no address is transliterated. */
-    address_ar: string | null;
+    /** Arabic for `address`: `name_ar` or `commune_ar` when the address only
+     *  repeats the office's name or its commune's (`derived`), else our reviewed
+     *  translation (`translation`). Every office has one (#492). */
+    address_ar: string;
+    /** Where `address_ar` comes from (ADR 0007). */
+    address_ar_source: "derived" | "translation";
   }
 
   /** An ATM (GAB). Mirrored from @geoalgeria/poste. */
@@ -581,6 +590,9 @@ declare namespace algeriaGeodata {
     commune: string;
     /** Commune name in Arabic. */
     commune_ar: string;
+    /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+     *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+    commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
     /** Latitude, or null when the ATM is not geocoded. */
     lat: number | null;
     /** Longitude, or null. Both coordinates are set, or both are null. */

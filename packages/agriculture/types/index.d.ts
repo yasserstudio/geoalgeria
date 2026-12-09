@@ -50,6 +50,12 @@ export interface AgricultureInstitution {
   commune_code: string | null;
   /** Commune name (French), best-effort. Null when unresolved. */
   commune: string | null;
+  /** Commune name (Arabic): the source's own when it publishes one, otherwise
+   *  our Communes' name for `commune_code`. Present whenever `commune_code` is. */
+  commune_ar?: string;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Latitude: a commune or wilaya centroid, never a surveyed point. */
   lat: number;
   /** Longitude: see `lat`. */
@@ -66,6 +72,15 @@ export interface AgricultureInstitution {
   type_label_fr: string;
   /** Canonical Arabic label for the type. */
   type_label_ar: string;
+  /** Where `type_label_ar` comes from (ADR 0007): "translation" (our reviewed
+   *  translation table, translations/) or "publisher". */
+  type_label_ar_source: "publisher" | "derived" | "translation" | (string & {});
+  /** English type label: ours from the reviewed translation table
+   *  (translations/), unless the source publishes one. */
+  type_label_en: string;
+  /** Where `type_label_en` comes from (ADR 0007): "translation" (our table),
+   *  "publisher" or a key of `metadata.sources`. */
+  type_label_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** Ownership sector (always "public" for the MADR directory). */
   sector: AgricultureSector;
   /** Latin abbreviation (e.g. "ITMAS Adrar"), or null. */

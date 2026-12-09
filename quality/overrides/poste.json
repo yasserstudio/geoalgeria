@@ -202,6 +202,48 @@
       "notes": "Club des Pins is a suburb of Cheraga: OSM node 3405300437 (place=suburb, Q17176380) and the Owner's reading of 2026-10-29. The office's own OSM node (4147407047), where packages/poste/scripts/fetch.mjs OFFICE_OSM_POINT places it, lies inside Cheraga's outline (1650), not Staoueli's (1645), which BaridiMap names.",
       "reviewer": "geoalgeria-maintainers",
       "reviewed_at": "2026-10-29"
+    },
+    {
+      "file": "postoffices.json",
+      "record_id": "2796",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": {
+        "address": "BT I N?Â‚Ã‚Â°1 CITE 500 LOGTS"
+      },
+      "patch": {
+        "address": "BT I N°1 CITE 500 LOGTS"
+      },
+      "reviewer": "geoalgeria-maintainers",
+      "reviewed_at": "2026-12-03",
+      "notes": "Garbled twice with a byte lost (#492 on the private tracker), so it cannot be decoded; every other layer reads N°, the sign BaridiMap writes before a building number.",
+      "evidence": [
+        {
+          "url": "https://baridimap.poste.dz",
+          "checked_at": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "file": "postoffices.json",
+      "record_id": "2060",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": {
+        "address": "CITE 20 AO?Â›T"
+      },
+      "patch": {
+        "address": "CITE 20 AOUT"
+      },
+      "reviewer": "geoalgeria-maintainers",
+      "reviewed_at": "2026-12-03",
+      "notes": "Garbled with a byte lost (#492 on the private tracker): the bytes left decode to an invisible control character, not text. The office is REGUIBA 20 AOUT, so the street is CITE 20 AOUT.",
+      "evidence": [
+        {
+          "url": "https://baridimap.poste.dz",
+          "checked_at": "2026-12-03"
+        }
+      ]
     }
   ]
 }

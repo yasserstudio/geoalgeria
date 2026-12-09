@@ -95,8 +95,10 @@ data/
   "name": "Auberge de jeunes El amir Abdelkader, Sbaa",
   "name_ar": null,
   "wilaya_code": "01",
-  "commune_code": null,
+  "commune_code": "0126",
   "commune": "SEBAA",
+  "commune_ar": "السبع",
+  "commune_ar_source": "derived",
   "lat": 28.2186,
   "lng": -0.173,
   "geo_precision": "exact",
@@ -105,6 +107,9 @@ data/
   "type": "AJ",
   "type_label_fr": "Auberge de jeunes",
   "type_label_ar": "نزل الشباب",
+  "type_label_ar_source": "translation",
+  "type_label_en": "Youth hostel",
+  "type_label_en_source": "translation",
   "daira": "TSABIT",
   "address": "sabaa, tsabit, adrar",
   "capacity": 50,
@@ -123,9 +128,13 @@ appariement géographique au plus proche (≤ 200 m, et vérifié par type pour 
 le nom d'un bâtiment voisin) – présent sur ~59 % des enregistrements, `null` où aucune
 correspondance de confiance n'existe (comme ci-dessus). `name` est `null` pour les ~5 % que
 la source laisse vides ; `commune` et `daira` sont en français (majuscules, comme publiés), ou `null` sur les 21 et 3 enregistrements dont le référentiel du SIG est vide ;
-`commune_code` est renseigné pour 143 enregistrements : 129 dont le libellé exact de commune actuel,
-ancien (JORA) ou officiel ONS 2021 concorde avec le point, et 14 corrections revues ; sinon il vaut
-`null`. `refs.mjs` est l'UUID propre à chaque fiche du SIG du ministère (`properties.id` de la couche
+`commune_code` est renseigné pour 2 235 enregistrements : 129 dont le libellé exact de commune actuel,
+ancien (JORA) ou officiel ONS 2021 concorde avec le point, 14 corrections revues, et 2 092 autres dont
+le libellé de commune désigne une seule commune de la wilaya (à une petite différence d'orthographe
+près) et dont le point est dans le contour de cette commune. Les 99 autres gardent `null` : 18 n'ont
+pas de libellé de commune, les autres ne désignent aucune commune ou une commune dont leur point est
+hors du contour (listés avec un motif dans `quality/commune-by-name-review.json` dans le dépôt).
+`commune_ar` est le nom arabe de cette commune dans nos Communes (`commune_ar_source: "derived"`). `refs.mjs` est l'UUID propre à chaque fiche du SIG du ministère (`properties.id` de la couche
 `etablissements_de_jeunes`), présent sur chaque établissement depuis la mise à jour du 2026-10-27 :
 `id` est reporté sur lui, de sorte qu'un établissement que le ministère renomme, réadresse ou déplace
 garde son id. Le CSV porte `refs` en colonne JSON après `source`. Pour l'ensemble complet des divisions wilaya/commune en français, joignez

@@ -1,0 +1,54 @@
+{
+  "package": "sante",
+  "fields": [
+    {
+      "field": "type_label",
+      "source": "type_label_fr",
+      "lang": "fr",
+      "fill": {
+        "ar": "type_label_ar",
+        "en": "type_label_en"
+      },
+      "ours": [
+        "ar"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "field": "type_label",
+      "text": "Établissement Public de Santé de Proximité",
+      "ar": "المؤسسة العمومية للصحة الجوارية",
+      "en": "Local Public Health Establishment",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Établissement Public Hospitalier",
+      "ar": "المؤسسة العمومية الاستشفائية",
+      "en": "Public Hospital Establishment",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Établissement Hospitalier Spécialisé",
+      "ar": "المؤسسة الاستشفائية المتخصصة",
+      "en": "Specialised Hospital Establishment",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Centre Hospitalo-Universitaire",
+      "ar": "المركز الاستشفائي الجامعي",
+      "en": "University Hospital Centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Hôpital",
+      "ar": "مستشفى",
+      "en": "Hospital",
+      "review": "checked"
+    }
+  ]
+}

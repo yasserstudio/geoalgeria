@@ -34,12 +34,18 @@ export interface Institution {
   wilaya_code: string;
   /** Ministry wilaya code when it differs from the reconciled current wilaya. */
   source_wilaya_code?: string;
-  /** Commune (ONS) code where a unique canonical match supports a reconciled
-   *  current wilaya; otherwise null because the SIG supplies only a name. */
+  /** Commune (ONS) code of the one commune the SIG's commune name names in its
+   *  wilaya, where the point does not contradict it; otherwise null. */
   commune_code: string | null;
   /** Commune name (French, uppercase as published), or `null` where the SIG leaves
    *  its commune referential unset (21 records as of 2026-10-27). */
   commune: string | null;
+  /** Commune name (Arabic): the source's own when it publishes one, otherwise
+   *  our Communes' name for `commune_code`. Present whenever `commune_code` is. */
+  commune_ar?: string;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Latitude (WGS84). */
   lat: number;
   /** Longitude (WGS84). */
@@ -59,6 +65,15 @@ export interface Institution {
   type_label_fr: string;
   /** Canonical Arabic label for the type. */
   type_label_ar: string;
+  /** Where `type_label_ar` comes from (ADR 0007): "translation" (our reviewed
+   *  translation table, translations/) or "publisher". */
+  type_label_ar_source: "publisher" | "derived" | "translation" | (string & {});
+  /** English type label: ours from the reviewed translation table
+   *  (translations/), unless the source publishes one. */
+  type_label_en: string;
+  /** Where `type_label_en` comes from (ADR 0007): "translation" (our table),
+   *  "publisher" or a key of `metadata.sources`. */
+  type_label_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** Daïra name (French, uppercase as published), or `null` where the SIG leaves
    *  its daïra referential unset (3 records as of 2026-10-27). */
   daira: string | null;

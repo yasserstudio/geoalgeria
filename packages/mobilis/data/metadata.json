@@ -13,8 +13,8 @@
   },
   "estimated_universe": null,
   "coverage_pct": null,
-  "coverage_note": "Mobilis retail network: commercial agencies (geocoded) and points of sale (PDV, listed but not geocoded).",
-  "wilayas_covered": 67,
+  "coverage_note": "Mobilis retail network: commercial agencies (geocoded) and points of sale (PDV, listed but not geocoded). A point of sale's commune_code is the one commune its Mobilis commune name names in its wilaya (a small spelling difference allowed only when one commune is that close); 36 names that match no commune keep commune_code null (quality/commune-by-name-review.json). Mobilis still lists some communes under their pre-2026 wilaya; 503 points of sale are moved to the current wilaya, with source_wilaya_code preserving the Mobilis value.",
+  "wilayas_covered": 69,
   "bbox": [
     -8.14066,
     21.318254,

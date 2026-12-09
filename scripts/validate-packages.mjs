@@ -71,6 +71,7 @@ import { emDashErrors, nameEmDashErrors } from "./lib/no-em-dash.mjs";
 import { WILAYA_BOUNDARIES_DETAILED_PATH } from "./lib/build-utils.mjs";
 import { rules as normalizeRules } from "../packages/normalize/index.js";
 import { corpus as normalizeCorpus } from "../packages/normalize/fixtures/corpus.js";
+import { languageProblems, translationTable } from "./lib/language-pass.mjs";
 import { postOfficeArabicProblems } from "./lib/poste-arabic.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -467,8 +468,9 @@ const PACKAGES = {
       csv: "csv/postoffices.csv",
       geojson: "geojson/postoffices.geojson",
       required: ["id", "name", "wilaya_code"],
-      // name_ar has Arabic text or is null; address_ar is one of the record's own
-      // published Arabic names or null, never a transliteration (private tracker #476).
+      // Every office has an Arabic name_ar and address_ar with its source: derived
+      // ones are the record's own Arabic names (#476), the rest are reviewed
+      // translations (translations/poste.json, #492).
       rowProblems: postOfficeArabicProblems,
     },
     {
@@ -1080,6 +1082,19 @@ function validateDataset(pkg, spec) {
   } catch (e) {
     fail(`${pkg}/metadata.json: cannot read: ${e.message}`);
   }
+  // Every enabled language field is filled and says where it came from (ADR 0007).
+  // Enabled per package as each ticket lands its fields; #489 enables commune_ar
+  // everywhere a record carries a commune_code, and a spec can narrow it with
+  // `languages`. A named source must be one of the package's own source keys. #491
+  // adds every label its translation table declares (translations/<pkg>.json).
+  const languages = {
+    enabled: spec.languages ?? ["commune_ar"],
+    sources: (meta.sources ?? []).map((s) => s.key),
+    translations: translationTable(pkg),
+    file: spec.json,
+  };
+  for (const row of arr) for (const problem of languageProblems(row, languages)) fail(`${label} id=${row.id}: ${problem}`);
+
   // v2 packages carry canonical metadata: multi-file packages track per-file counts in
   // entities[], single-file packages use record_count. v1 uses the package-named key.
   const isV2 = requireV2(pkg, meta);

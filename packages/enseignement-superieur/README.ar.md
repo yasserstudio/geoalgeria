@@ -127,6 +127,10 @@ data/
   "source": "mesrs",
   "type": "universite",
   "type_label_fr": "Université",
+  "type_label_ar": "جامعة",
+  "type_label_ar_source": "translation",
+  "type_label_en": "University",
+  "type_label_en_source": "translation",
   "sector": "public",
   "supervisory_ministry": null,
   "website": "http://www.usthb.dz/"

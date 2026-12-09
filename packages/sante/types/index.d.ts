@@ -67,6 +67,12 @@ export interface HealthEstablishment {
   commune_code: string | null;
   /** Commune name (French), best-effort from the establishment locality. Null when unresolved. */
   commune: string | null;
+  /** Commune name (Arabic): the source's own when it publishes one, otherwise
+   *  our Communes' name for `commune_code`. Present whenever `commune_code` is. */
+  commune_ar?: string;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Latitude, or null when the establishment could not be geocoded. */
   lat: number | null;
   /** Longitude, or null. Both coordinates are set, or both are null. */
@@ -89,6 +95,15 @@ export interface HealthEstablishment {
   type_label_fr: string;
   /** Canonical Arabic label for the type. */
   type_label_ar: string;
+  /** Where `type_label_ar` comes from (ADR 0007): "translation" (our reviewed
+   *  translation table, translations/) or "publisher". */
+  type_label_ar_source: "publisher" | "derived" | "translation" | (string & {});
+  /** English type label: ours from the reviewed translation table
+   *  (translations/), unless the source publishes one. */
+  type_label_en: string;
+  /** Where `type_label_en` comes from (ADR 0007): "translation" (our table),
+   *  "publisher" or a key of `metadata.sources`. */
+  type_label_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** Ownership sector ("public" for the MoH registry). */
   sector: HealthSector;
   /** URL slug of the source post (French post preferred). Absent on a site record. */

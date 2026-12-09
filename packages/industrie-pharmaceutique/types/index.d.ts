@@ -30,6 +30,12 @@ export interface PharmaManufacturer {
   commune_code: string | null;
   /** Commune name (French), when resolved. Null when only the wilaya is known. */
   commune: string | null;
+  /** Commune name (Arabic): the source's own when it publishes one, otherwise
+   *  our Communes' name for `commune_code`. Present whenever `commune_code` is. */
+  commune_ar?: string;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Latitude (commune or wilaya centroid). */
   lat: number;
   /** Longitude (commune or wilaya centroid). */
@@ -50,6 +56,15 @@ export interface PharmaManufacturer {
   nature_label_fr: string;
   /** Canonical Arabic label for the nature. */
   nature_label_ar: string;
+  /** Where `nature_label_ar` comes from (ADR 0007): "translation" (our reviewed
+   *  translation table, translations/) or "publisher". */
+  nature_label_ar_source: "publisher" | "derived" | "translation" | (string & {});
+  /** English nature label: ours from the reviewed translation table
+   *  (translations/), unless the source publishes one. */
+  nature_label_en: string;
+  /** Where `nature_label_en` comes from (ADR 0007): "translation" (our table),
+   *  "publisher" or a key of `metadata.sources`. */
+  nature_label_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** URL slug. */
   slug: string;
 }

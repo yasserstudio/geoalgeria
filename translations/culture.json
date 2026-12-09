@@ -1,0 +1,96 @@
+{
+  "package": "culture",
+  "fields": [
+    {
+      "field": "type_label",
+      "source": "type_label_fr",
+      "lang": "fr",
+      "fill": {
+        "ar": "type_label_ar",
+        "en": "type_label_en"
+      },
+      "ours": [
+        "ar"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "field": "type_label",
+      "text": "Bien culturel protégé",
+      "ar": "ممتلك ثقافي محمي",
+      "en": "Protected cultural property",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Bibliothèque",
+      "ar": "مكتبة",
+      "en": "Library",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Maison de la culture",
+      "ar": "دار الثقافة",
+      "en": "House of Culture",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Musée",
+      "ar": "متحف",
+      "en": "Museum",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Théâtre",
+      "ar": "مسرح",
+      "en": "Theatre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Direction de la culture",
+      "ar": "مديرية الثقافة",
+      "en": "Directorate of Culture",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Salle de cinéma",
+      "ar": "قاعة سينما",
+      "en": "Cinema",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Centre culturel",
+      "ar": "مركز ثقافي",
+      "en": "Cultural centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "École d'art",
+      "ar": "مدرسة الفنون",
+      "en": "Art school",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Musée du Moudjahid",
+      "ar": "متحف المجاهد",
+      "en": "Moudjahid Museum",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Palais de la culture",
+      "ar": "قصر الثقافة",
+      "en": "Palace of Culture",
+      "review": "checked"
+    }
+  ]
+}

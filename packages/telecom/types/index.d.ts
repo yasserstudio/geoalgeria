@@ -40,6 +40,9 @@ export interface CoverageSite {
   commune: string | null;
   /** Commune name (Arabic), or null. */
   commune_ar: string | null;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Latitude (WGS84). */
   lat: number | null;
   /** Longitude (WGS84). */

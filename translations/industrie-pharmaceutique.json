@@ -1,0 +1,40 @@
+{
+  "package": "industrie-pharmaceutique",
+  "fields": [
+    {
+      "field": "nature_label",
+      "source": "nature_label_fr",
+      "lang": "fr",
+      "fill": {
+        "ar": "nature_label_ar",
+        "en": "nature_label_en"
+      },
+      "ours": [
+        "ar"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "field": "nature_label",
+      "text": "Fabricant de produits pharmaceutiques",
+      "ar": "مصنع منتجات صيدلانية",
+      "en": "Pharmaceutical manufacturer",
+      "review": "checked"
+    },
+    {
+      "field": "nature_label",
+      "text": "Fabricant de dispositifs médicaux",
+      "ar": "مصنع أجهزة طبية",
+      "en": "Medical device manufacturer",
+      "review": "checked"
+    },
+    {
+      "field": "nature_label",
+      "text": "Fabricant mixte (produits pharmaceutiques et dispositifs médicaux)",
+      "ar": "مصنع مختلط (منتجات صيدلانية وأجهزة طبية)",
+      "en": "Mixed manufacturer (pharmaceuticals and medical devices)",
+      "review": "checked"
+    }
+  ]
+}

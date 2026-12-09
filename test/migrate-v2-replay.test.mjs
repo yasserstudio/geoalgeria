@@ -32,12 +32,15 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { MIGRATIONS } from "../scripts/migrate-to-v2.mjs";
+import { afterReviewFor } from "../scripts/lib/v2-transforms.mjs";
 import { sharedPoints } from "../packages/schema/index.js";
 import { foldNameDashes } from "../scripts/lib/no-em-dash.mjs";
+import { communeTable, languageFields, translationTable } from "../scripts/lib/language-pass.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf-8"));
 const FIXTURE = read("test/fixtures/migrate-v2-v1-sample.json");
+const COMMUNES_AR = communeTable();
 
 /** [pkg, file, map] for every file the migration writes. */
 const SPECS = Object.entries(MIGRATIONS).flatMap(([pkg, cfg]) =>
@@ -524,7 +527,7 @@ for (const [pkg, file, map] of SPECS) {
       // (scripts/lib/telecom-commune-ar.mjs), so replay that here as the dash fold is
       // replayed above. It runs after CORRECTIONS because a reviewed wilaya is what the
       // commune is resolved against.
-      const afterReview = MIGRATIONS[pkg]?.files?.find((spec) => spec.file === file)?.afterReview;
+      const afterReview = afterReviewFor(pkg, file);
       if (afterReview) Object.assign(produced, afterReview(produced));
       const shipped = committed.get(produced.id);
       // A refreshed source may remove a row sampled at the v2 cutover. Its
@@ -543,7 +546,14 @@ for (const [pkg, file, map] of SPECS) {
           produced.source_commune_code = shipped.source_commune_code;
         else delete produced.source_commune_code;
       }
-      assert.deepEqual(produced, shipped, `${pkg}/${file}: transform output differs from the committed record ${produced.id}`);
+      // The writer's language pass (ADR 0007, #489) fills each missing language field
+      // last, so replay it last: an enriched commune_code above is what it derives from.
+      // The package's translation table (#491) fills its labels, as in the writer.
+      assert.deepEqual(
+        languageFields(produced, COMMUNES_AR, translationTable(pkg), file),
+        shipped,
+        `${pkg}/${file}: transform output differs from the committed record ${produced.id}`,
+      );
     }
   });
 }

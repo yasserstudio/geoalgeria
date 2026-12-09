@@ -1,0 +1,54 @@
+{
+  "package": "cliniques",
+  "fields": [
+    {
+      "field": "type_label",
+      "source": "type_label_fr",
+      "lang": "fr",
+      "fill": {
+        "ar": "type_label_ar",
+        "en": "type_label_en"
+      },
+      "ours": [
+        "ar"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "field": "type_label",
+      "text": "Clinique",
+      "ar": "عيادة / مصحة",
+      "en": "Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Polyclinique",
+      "ar": "عيادة متعددة الخدمات",
+      "en": "Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Salle de soins / dispensaire",
+      "ar": "قاعة علاج / مستوصف",
+      "en": "Treatment room / dispensary",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Centre de santé",
+      "ar": "مركز صحي",
+      "en": "Health centre",
+      "review": "checked"
+    },
+    {
+      "field": "type_label",
+      "text": "Maternité / clinique d'accouchement",
+      "ar": "مصحة توليد",
+      "en": "Maternity clinic",
+      "review": "checked"
+    }
+  ]
+}

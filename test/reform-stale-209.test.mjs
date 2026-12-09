@@ -5,7 +5,7 @@
 // records their own geometry contradicts, so it fails the day a new one appears. It
 // cannot tell a shrinking list from a list someone edited: deleting a group's rows and
 // deleting the records both make it pass. This file pins the two numbers that cannot be
-// edited into agreement, the corrections and the 281 residual.
+// edited into agreement, the corrections and the 279 residual.
 //
 // WHY IT RE-DERIVES RATHER THAN RESTATES. test/reviewed-overrides-applied.test.mjs
 // already checks that every ledger decision was applied field by field. What it cannot
@@ -17,7 +17,7 @@
 // is actually in. A decision that stops holding fails here even though the ledger still
 // describes it accurately.
 //
-// WHY 281 REMAIN. They are not a tolerance. 55 of the 358 found on 2026-09-29 were a
+// WHY 279 REMAIN. They are not a tolerance. 55 of the 358 found on 2026-09-29 were a
 // stale label a reform explains, and those are corrected. The rest are a coordinate and
 // an attribution that disagree with no reform to explain them, a coordinate too rounded
 // to join on, or a commune OpenStreetMap ships no relation for;
@@ -41,6 +41,10 @@
 // thermal-spring-92) and twelve inherited ones became visible: three ETUSA bus stops in
 // Rouiba and Reghaia filed under 35, the Habibas islands filed under 46 but in the Oran
 // commune Ain El Kerma, and eight more 8 to 127 m over a boundary.
+//
+// 289 to 288: #490 gave sports records the commune their label names when the point is
+// inside that commune's outline, so `02802` (EL AOUINET, listed under Médéa,
+// `kept_low_precision`) now carries commune 2657 and wilaya 67, the wilaya its point is in.
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -85,7 +89,7 @@ const TOTAL = 57;
 // other two (16-048, 33-007) across a one-character spelling difference: in every one
 // of them the source names the commune and the reduced outline disputes it, and only
 // the DGPC can settle that. They stay under #209.
-const RESIDUAL = 289;
+const RESIDUAL = 288;
 // The Journal officiel each reform appears in, which its decisions have to cite.
 const REFORM_EVIDENCE = {
   2026: [

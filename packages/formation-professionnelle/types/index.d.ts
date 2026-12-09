@@ -65,6 +65,18 @@ export interface Establishment {
   type: EstablishmentType;
   /** Arabic label for the type. */
   type_label: string;
+  /** French type label: ours from the reviewed translation table
+   *  (translations/), unless the source publishes one. */
+  type_label_fr: string;
+  /** Where `type_label_fr` comes from (ADR 0007): "translation" (our table),
+   *  "publisher" or a key of `metadata.sources`. */
+  type_label_fr_source: "publisher" | "derived" | "translation" | (string & {});
+  /** English type label: ours from the reviewed translation table
+   *  (translations/), unless the source publishes one. */
+  type_label_en: string;
+  /** Where `type_label_en` comes from (ADR 0007): "translation" (our table),
+   *  "publisher" or a key of `metadata.sources`. */
+  type_label_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** Abbreviation (French preferred, Arabic fallback), or `null`. */
   abreviation: string | null;
   /** MFEP establishment code. */

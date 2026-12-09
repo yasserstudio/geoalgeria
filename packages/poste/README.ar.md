@@ -92,10 +92,12 @@ data/
   "id": "1",
   "name": "ADRAR RP",
   "name_ar": "أدرار م ر",
+  "name_ar_source": "publisher",
   "wilaya_code": "01",
   "commune_code": "0101",
   "commune": "ADRAR",
   "commune_ar": "أدرار",
+  "commune_ar_source": "publisher",
   "lat": 27.8708439,
   "lng": -0.2871417,
   "geo_precision": "exact",
@@ -105,20 +107,29 @@ data/
   "postal_code": "01000",
   "postal_code_old": null,
   "address": "ADRAR CENTRE RUE DES MARYTIM",
-  "address_ar": null
+  "address_ar": "مركز أدرار شارع الشهداء",
+  "address_ar_source": "translation"
 }
 ```
 
 `class` هو تصنيف المكتب (`CE`، `R1`–`R4`، `HC`، `GA`). `commune_code` هو
 كود ONS الموحّد المكوّن من 4 أرقام، والذي يرتبط بـ `code_commune` الخاص بـ
 GeoAlgeria. عندما ينشر بريد الجزائر قيمة أصلية مختلفة، يحتفظ بها الحقل الاختياري
-`source_commune_code` دون تغيير. `geo_precision` تكون `"exact"` (أو `null` إلى جانب
+`source_commune_code` دون تغيير. ويبيّن `commune_ar_source` مصدر `commune_ar`:
+القيمة `"publisher"` تعني الاسم العربي كما كتبه بريد الجزائر دون تغيير، والقيمة
+`"derived"` تعني اسم البلدية في السجل الوطني للبلديات حسب `commune_code`، ويُستعمل
+حين لا يذكر بريد الجزائر اسما. `geo_precision` تكون `"exact"` (أو `null` إلى جانب
 `lat`/`lng` عندما لا يكون المكتب مُرمّزًا جغرافيًا)؛ `geo_method` يحدد كيفية
 الحصول على الإحداثية.
-يكون `name_ar` قيمة `null` عندما لا يعطي بريد الجزائر للمكتب اسمًا بالعربية.
-لا يُملأ `address_ar` إلا عندما يكرر `address` اسم المكتب أو اسم بلديته فقط:
-فيكون عندئذ `name_ar` أو `commune_ar` نفسه (739 مكتبًا من 3907). وتبقى قيمته
-`null` في باقي المكاتب، ولا يُكتب أي عنوان بحروف عربية نقلًا عن اللاتينية.
+يبيّن `name_ar_source` و`address_ar_source` مصدر كل قيمة عربية (ADR 0007). الاسم `name_ar` هو اسم بريد الجزائر نفسه
+(`"publisher"`، 3890 مكتبًا)، أو اسم البلدية بالعربية حين يكرر اسم المكتب اسم
+بلديته فقط (`"derived"`، 4 مكاتب). ويكون `address_ar` هو `name_ar` أو `commune_ar`
+حين يكرر `address` اسم المكتب أو اسم بلديته فقط (`"derived"`، 740 مكتبًا).
+وتملأ ترجمتنا المراجَعة (`"translation"`) كل المكاتب الأخرى (13 اسما و3167
+عنوانا)، فلا يبقى مكتب بقيمة `null` في `name_ar` أو `address_ar`. والشوارع
+التي تحمل اسم شخص تكتب بالصيغة العربية المنشورة للشخصيات الوطنية، وبكتابتنا
+في غير ذلك. ويُصحَّح النص المشوَّه في عناوين BaridiMap («CitÃ©») إلى
+ما قُصد به («Cité»).
 
 **جهاز صراف آلي** – نفس الشكل، مُعرّف بـ `id`/`name`/`wilaya_code`/`postal_code`
 مع `lat`/`lng`، بالإضافة إلى حقل `status` (‏`"OPEN"`، ‏`"CLOSED (OFFLINE)"`، أو

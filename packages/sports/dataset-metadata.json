@@ -4,7 +4,7 @@
   "name": "Algeria sports facilities",
   "alternateName": "Infrastructures sportives d'Algérie",
   "identifier": "@geoalgeria/sports",
-  "description": "Sports facilities (stadiums, gyms, fields, pools) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 270 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value.",
+  "description": "Sports facilities (stadiums, gyms, fields, pools) from the Ministry of Youth and Sports SIG. The SIG still labels some communes under their pre-2026 mother wilaya; 270 records are reconciled to the current wilaya only where an exact current, former (JORA) or official ONS 2021 French commune match and polygon containment agree, with source_wilaya_code preserving the ministry value. Elsewhere commune_code is the one commune the SIG's commune label names in its wilaya (a small spelling difference allowed only when one commune is that close), kept only when the point is inside that commune's outline; 180 records whose label names no commune, or a commune their point is outside, keep commune_code null (quality/commune-by-name-review.json).",
   "conditionsOfAccess": "Factual public listing (Ministry of Youth and Sports)",
   "isAccessibleForFree": true,
   "creator": {

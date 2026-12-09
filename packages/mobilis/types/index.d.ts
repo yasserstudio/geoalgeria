@@ -31,6 +31,12 @@ export interface Agence {
   commune_code: string | null;
   /** Commune name when `commune_code` is available. */
   commune: string | null;
+  /** Commune name (Arabic): the source's own when it publishes one, otherwise
+   *  our Communes' name for `commune_code`. Present whenever `commune_code` is. */
+  commune_ar?: string;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Latitude: agencies are fully geocoded. */
   lat: number;
   /** Longitude: agencies are fully geocoded. */
@@ -68,13 +74,23 @@ export interface Pdv {
   id: string;
   /** Point-of-sale name. */
   name: string;
-  /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
+  /** Wilaya code, zero-padded 2-digit string ("01".."69"): the wilaya of
+   *  `commune_code` where there is one, else the one Mobilis lists. */
   wilaya_code: string;
-  /** Commune (ONS) code. Currently null for every point of sale (the directory
-   *  gives a commune name only); typed as `string | null` for the future. */
+  /** The wilaya Mobilis lists, when its commune is now in one of the 2026
+   *  wilayas (Decree 26-206) and `wilaya_code` was moved there. */
+  source_wilaya_code?: string;
+  /** Commune (ONS) code of the one commune the Mobilis commune name names in its
+   *  wilaya; null for the few names that match none, or more than one. */
   commune_code: string | null;
-  /** Commune name. */
+  /** Commune name, as Mobilis writes it. */
   commune: string;
+  /** Arabic commune name (ADR 0007): our Communes' name for `commune_code`.
+   *  Present whenever `commune_code` is. */
+  commune_ar?: string;
+  /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
+   *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
+  commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Always null: points of sale carry no coordinate. */
   lat: null;
   /** Always null: points of sale carry no coordinate. */
