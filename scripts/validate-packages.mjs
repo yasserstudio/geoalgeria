@@ -68,6 +68,7 @@ import {
 // not exist. The table and the corpus are read from the package as data.
 import { normalizeRuleErrors } from "./lib/normalize-rules.mjs";
 import { emDashErrors, nameEmDashErrors } from "./lib/no-em-dash.mjs";
+import { WILAYA_BOUNDARIES_DETAILED_PATH } from "./lib/build-utils.mjs";
 import { rules as normalizeRules } from "../packages/normalize/index.js";
 import { corpus as normalizeCorpus } from "../packages/normalize/fixtures/corpus.js";
 import { languageProblems, translationTable } from "./lib/language-pass.mjs";
@@ -145,17 +146,17 @@ const hasCoord = (r) => Number.isFinite(toNum(r.lat)) && Number.isFinite(toNum(r
 // features, over which loadBoundaries indexes nothing and pointInWilaya answers
 // "inside" for everything. Wiring that would have produced a false green.
 //
-// The polygons now ship here (dataset/geojson/wilaya-boundaries.geojson, OSM/ODbL,
+// The polygons now ship here (dataset/geojson/wilaya-boundaries-detailed.geojson, OSM/ODbL,
 // see its .metadata.json). loadBoundaries throws on an empty or partial index,
 // and this file refuses to run without them, so the check cannot go quiet again.
-const BOUNDARIES_FILE = join(ROOT, "packages", "dataset", "data", "geojson", "wilaya-boundaries.geojson");
+const BOUNDARIES_FILE = WILAYA_BOUNDARIES_DETAILED_PATH;
 let boundaryFc, BOUNDARIES;
 try {
   boundaryFc = readJson(BOUNDARIES_FILE);
   BOUNDARIES = loadBoundaries(boundaryFc);
 } catch (e) {
   console.error(
-    `FAILED: cannot load the wilaya boundaries from packages/dataset/data/geojson/wilaya-boundaries.geojson: ${e.message}\n` +
+    `FAILED: cannot load the wilaya boundaries from packages/dataset/data/geojson/wilaya-boundaries-detailed.geojson: ${e.message}\n` +
       `The geo-in-boundary check is not optional: skipping it would report every package clean over data nothing looked at.`,
   );
   process.exit(1);

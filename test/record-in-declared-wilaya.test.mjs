@@ -30,11 +30,10 @@
 // forgiven by a threshold.
 //
 // WHAT IT DELIBERATELY DOES NOT FAIL. A record with no commune outline to check whose
-// coordinate is inside NO wilaya polygon at all. The 69 outlines this repository ships
-// are display-grade (mapshaper `dp 2% keep-shapes`, a 3.4 km median vertex gap) and cut
-// inside the real shoreline, so coastal and border records sit outside every one of them
-// as an artefact of the simplification. Failing those would be failing the outlines,
-// which are #171.
+// coordinate is inside NO wilaya outline at all: offshore, or just past the OSM
+// coastline. The outlines are the detailed ones (the exact dissolve of the commune
+// coverage, private tracker #567), so a record near a boundary is judged against the commune
+// line itself; the display file's 800 m simplification is never used here.
 //
 // THE DATASET'S OWN COMMUNE CENTRES ARE NOT HERE either: test/commune-in-boundary
 // .test.mjs and test/commune-centre-in-commune.test.mjs hold those rows, with their

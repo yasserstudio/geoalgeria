@@ -243,3 +243,19 @@ test("El Aricha (63) is outside Tlemcen (13), the pair that prompted this test",
     assert.equal(inGeometry(p, elAricha), false, `${p} should not be inside El Aricha`);
   }
 });
+
+test("every wilaya's capital commune centre is inside its own display outline", () => {
+  // The display file is simplified at 800 m (private tracker #567), which moves a
+  // coast by up to that much; a capital is the point a map labels the wilaya at, so
+  // the simplification must never push one out. All 69 measured inside 2026-12-06.
+  const read = (...p) => JSON.parse(readFileSync(join(ROOT, "packages", "dataset", "data", ...p), "utf-8"));
+  const centres = new Map(read("algeria.json").flatMap((w) => w.communes).map((c) => [c.code_commune, c]));
+  const outside = [];
+  for (const w of read("wilayas.json").wilayas) {
+    const c = centres.get(w.capital_commune_code);
+    assert.ok(c, `w${w.code}: capital commune ${w.capital_commune_code} is not in algeria.json`);
+    const geom = wilayas.find((x) => x.code === w.code).geom;
+    if (!inGeometry([c.longitude, c.latitude], geom)) outside.push(`w${w.code} ${c.name_fr}`);
+  }
+  assert.deepEqual(outside, [], "capital(s) outside their own wilaya's display outline");
+});

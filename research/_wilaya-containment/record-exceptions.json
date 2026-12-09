@@ -1,11 +1,11 @@
 {
-  "generated": "2026-10-01",
+  "generated": "2026-12-06",
   "guard": "test/record-in-declared-wilaya.test.mjs",
   "ref": "origin/main",
-  "note": "Published records their own geometry contradicts. `kind: commune_outline` is a coordinate outside the OpenStreetMap outline of the commune the record names; `kind: wilaya_polygon` is a record with no commune outline to check whose coordinate is inside a different wilaya's shipped polygon. Every row is a defect, not a tolerance: `rule` names the clause of scripts/lib/commune-resolver.mjs that decides it today, and the group's reason says which two claims disagree and who can settle it. `pre_existing` is recomputed by running the same rule over the same file at origin/main, so a row this batch created cannot hide among the rows it inherited (those are yasserstudio/geoalgeria.com#209). Records with no commune outline whose coordinate is inside NO wilaya polygon are not listed and not failed, because the 69 shipped outlines are display-grade (mapshaper `dp 2% keep-shapes`, a 3.4 km median vertex gap) and cut inside the shoreline. Regenerate with `node scripts/build-wilaya-containment-exceptions.mjs --write`.",
+  "note": "Published records their own geometry contradicts. `kind: commune_outline` is a coordinate outside the OpenStreetMap outline of the commune the record names; `kind: wilaya_polygon` is a record with no commune outline to check whose coordinate is inside a different wilaya's shipped polygon. Every row is a defect, not a tolerance: `rule` names the clause of scripts/lib/commune-resolver.mjs that decides it today, and the group's reason says which two claims disagree and who can settle it. `pre_existing` is recomputed by running the same rule over the same file at origin/main, so a row this batch created cannot hide among the rows it inherited (those are yasserstudio/geoalgeria.com#209). Records with no commune outline whose coordinate is inside NO wilaya outline are not listed and not failed: they are offshore or just past the OSM coastline the detailed outlines follow. The wilaya outlines are the detailed file, the exact dissolve of the commune coverage. Regenerate with `node scripts/build-wilaya-containment-exceptions.mjs --write`.",
   "files_checked": 46,
-  "count": 279,
-  "pre_existing": 279,
+  "count": 288,
+  "pre_existing": 288,
   "created_by_this_batch": 0,
   "groups": [
     {
@@ -68,6 +68,58 @@
           "kind": "outside_declared_wilaya_polygon",
           "containing_commune": null,
           "containing_wilaya": "29",
+          "pre_existing": true
+        }
+      ]
+    },
+    {
+      "file": "packages/buses/data/stations.json",
+      "package": "buses",
+      "count": 3,
+      "pre_existing": 3,
+      "created_by_this_batch": 0,
+      "kinds": {
+        "outside_declared_wilaya_polygon": 3
+      },
+      "rules": {
+        "commune_outline": 3
+      },
+      "reason": "the station's wilaya is the OpenStreetMap admin_level=4 area the capture read it from, and within metres of a boundary that area disagrees with the commune coverage the wilaya outlines are built from; the fix belongs in the capture, not in this join",
+      "records": [
+        {
+          "id": "osm-node-3021822772",
+          "declared_wilaya": "35",
+          "declared_commune": null,
+          "lng": 3.270895,
+          "lat": 36.698106,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "16",
+          "pre_existing": true
+        },
+        {
+          "id": "osm-node-5448308166",
+          "declared_wilaya": "35",
+          "declared_commune": null,
+          "lng": 3.380968,
+          "lat": 36.729937,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "16",
+          "pre_existing": true
+        },
+        {
+          "id": "osm-node-5448314880",
+          "declared_wilaya": "35",
+          "declared_commune": null,
+          "lng": 3.380951,
+          "lat": 36.729897,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "16",
           "pre_existing": true
         }
       ]
@@ -376,7 +428,8 @@
         "outside_own_commune_outline": 2
       },
       "rules": {
-        "wilaya_nearest": 2
+        "wilaya_nearest": 1,
+        "kept_outside_wilaya_polygons": 1
       },
       "reason": "a row the join refuses to move: a station whose coordinate carries fewer than three decimals, or whose commune has no OpenStreetMap relation",
       "records": [
@@ -398,10 +451,10 @@
           "declared_commune": "3528",
           "lng": 3.916204,
           "lat": 36.914478,
-          "rule": "wilaya_nearest",
+          "rule": "kept_outside_wilaya_polygons",
           "kind": "outside_own_commune_outline",
           "containing_commune": null,
-          "containing_wilaya": "35",
+          "containing_wilaya": null,
           "pre_existing": true
         }
       ]
@@ -715,34 +768,6 @@
           "kind": "outside_own_commune_outline",
           "containing_commune": null,
           "containing_wilaya": "16",
-          "pre_existing": true
-        }
-      ]
-    },
-    {
-      "file": "packages/poste/data/atms.json",
-      "package": "poste",
-      "count": 1,
-      "pre_existing": 1,
-      "created_by_this_batch": 0,
-      "kinds": {
-        "outside_declared_wilaya_polygon": 1
-      },
-      "rules": {
-        "commune_outline": 1
-      },
-      "reason": "Algérie Poste's own office and ATM lists carry the wilaya and the commune; the coordinate is the operator's, and a disagreement is a row for the operator, not for this join",
-      "records": [
-        {
-          "id": "14761",
-          "declared_wilaya": "20",
-          "declared_commune": null,
-          "lng": -0.1471426,
-          "lat": 35.1196427,
-          "rule": "commune_outline",
-          "kind": "outside_declared_wilaya_polygon",
-          "containing_commune": null,
-          "containing_wilaya": "29",
           "pre_existing": true
         }
       ]
@@ -1491,7 +1516,7 @@
           "rule": "commune_outline",
           "kind": "outside_own_commune_outline",
           "containing_commune": 3532,
-          "containing_wilaya": "16",
+          "containing_wilaya": "35",
           "pre_existing": true
         },
         {
@@ -2223,6 +2248,18 @@
           "pre_existing": true
         },
         {
+          "id": "djezzy-42d9ff9e55",
+          "declared_wilaya": "16",
+          "declared_commune": null,
+          "lng": 3.3541,
+          "lat": 36.7702,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "35",
+          "pre_existing": true
+        },
+        {
           "id": "djezzy-59dc53c9b7",
           "declared_wilaya": "25",
           "declared_commune": null,
@@ -2268,18 +2305,6 @@
           "kind": "outside_declared_wilaya_polygon",
           "containing_commune": null,
           "containing_wilaya": "60",
-          "pre_existing": true
-        },
-        {
-          "id": "djezzy-9af394aaf4",
-          "declared_wilaya": "16",
-          "declared_commune": null,
-          "lng": 3.38115,
-          "lat": 36.72926,
-          "rule": "commune_outline",
-          "kind": "outside_declared_wilaya_polygon",
-          "containing_commune": null,
-          "containing_wilaya": "35",
           "pre_existing": true
         },
         {
@@ -2345,16 +2370,44 @@
       ]
     },
     {
-      "file": "packages/tourisme/data/attractions.json",
-      "package": "tourisme",
-      "count": 21,
-      "pre_existing": 21,
+      "file": "packages/telecom/data/5g-mobilis.json",
+      "package": "telecom",
+      "count": 1,
+      "pre_existing": 1,
       "created_by_this_batch": 0,
       "kinds": {
-        "outside_declared_wilaya_polygon": 21
+        "outside_declared_wilaya_polygon": 1
       },
       "rules": {
-        "commune_outline": 21
+        "commune_outline": 1
+      },
+      "reason": "the operator's 5G coverage export carries its own wilaya label per point; the label and the point are both the operator's, so a disagreement is theirs to resolve",
+      "records": [
+        {
+          "id": "mobilis-e90120b36c",
+          "declared_wilaya": "16",
+          "declared_commune": null,
+          "lng": 3.058379,
+          "lat": 36.620901,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "09",
+          "pre_existing": true
+        }
+      ]
+    },
+    {
+      "file": "packages/tourisme/data/attractions.json",
+      "package": "tourisme",
+      "count": 26,
+      "pre_existing": 26,
+      "created_by_this_batch": 0,
+      "kinds": {
+        "outside_declared_wilaya_polygon": 26
+      },
+      "rules": {
+        "commune_outline": 26
       },
       "reason": "the attraction's wilaya comes from the source listing's own wilaya field while the coordinate is OpenStreetMap's, and for a natural feature that straddles a border the listing is often right and the polygon crude",
       "records": [
@@ -2419,6 +2472,18 @@
           "pre_existing": true
         },
         {
+          "id": "attraction-317",
+          "declared_wilaya": "10",
+          "declared_commune": null,
+          "lng": 3.3726118,
+          "lat": 36.5553582,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "35",
+          "pre_existing": true
+        },
+        {
           "id": "attraction-347",
           "declared_wilaya": "15",
           "declared_commune": null,
@@ -2467,6 +2532,18 @@
           "pre_existing": true
         },
         {
+          "id": "attraction-423",
+          "declared_wilaya": "17",
+          "declared_commune": null,
+          "lng": 2.3683371,
+          "lat": 34.6302147,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "03",
+          "pre_existing": true
+        },
+        {
           "id": "attraction-463",
           "declared_wilaya": "21",
           "declared_commune": null,
@@ -2500,6 +2577,18 @@
           "kind": "outside_declared_wilaya_polygon",
           "containing_commune": null,
           "containing_wilaya": "19",
+          "pre_existing": true
+        },
+        {
+          "id": "attraction-599",
+          "declared_wilaya": "46",
+          "declared_commune": null,
+          "lng": -1.1218304,
+          "lat": 35.7305783,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "31",
           "pre_existing": true
         },
         {
@@ -2599,6 +2688,30 @@
           "pre_existing": true
         },
         {
+          "id": "attraction-840",
+          "declared_wilaya": "15",
+          "declared_commune": null,
+          "lng": 4.2350833,
+          "lat": 36.4748611,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "10",
+          "pre_existing": true
+        },
+        {
+          "id": "attraction-841",
+          "declared_wilaya": "15",
+          "declared_commune": null,
+          "lng": 4.1528056,
+          "lat": 36.4688056,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "10",
+          "pre_existing": true
+        },
+        {
           "id": "attraction-898",
           "declared_wilaya": "15",
           "declared_commune": null,
@@ -2615,14 +2728,14 @@
     {
       "file": "packages/tourisme/data/historic.json",
       "package": "tourisme",
-      "count": 42,
-      "pre_existing": 42,
+      "count": 43,
+      "pre_existing": 43,
       "created_by_this_batch": 0,
       "kinds": {
-        "outside_declared_wilaya_polygon": 42
+        "outside_declared_wilaya_polygon": 43
       },
       "rules": {
-        "commune_outline": 42
+        "commune_outline": 43
       },
       "reason": "the attraction's wilaya comes from the source listing's own wilaya field while the coordinate is OpenStreetMap's, and for a natural feature that straddles a border the listing is often right and the polygon crude",
       "records": [
@@ -2876,6 +2989,18 @@
           "kind": "outside_declared_wilaya_polygon",
           "containing_commune": null,
           "containing_wilaya": "33",
+          "pre_existing": true
+        },
+        {
+          "id": "historic-296",
+          "declared_wilaya": "05",
+          "declared_commune": null,
+          "lng": 6.4018848,
+          "lat": 35.0799265,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "07",
           "pre_existing": true
         },
         {
@@ -3135,14 +3260,14 @@
     {
       "file": "packages/tourisme/data/lodging.json",
       "package": "tourisme",
-      "count": 13,
-      "pre_existing": 13,
+      "count": 14,
+      "pre_existing": 14,
       "created_by_this_batch": 0,
       "kinds": {
-        "outside_declared_wilaya_polygon": 13
+        "outside_declared_wilaya_polygon": 14
       },
       "rules": {
-        "commune_outline": 13
+        "commune_outline": 14
       },
       "reason": "the attraction's wilaya comes from the source listing's own wilaya field while the coordinate is OpenStreetMap's, and for a natural feature that straddles a border the listing is often right and the polygon crude",
       "records": [
@@ -3168,6 +3293,18 @@
           "kind": "outside_declared_wilaya_polygon",
           "containing_commune": null,
           "containing_wilaya": "10",
+          "pre_existing": true
+        },
+        {
+          "id": "lodging-1367",
+          "declared_wilaya": "43",
+          "declared_commune": null,
+          "lng": 5.9838574,
+          "lat": 36.0963361,
+          "rule": "commune_outline",
+          "kind": "outside_declared_wilaya_polygon",
+          "containing_commune": null,
+          "containing_wilaya": "19",
           "pre_existing": true
         },
         {
@@ -3359,14 +3496,14 @@
     {
       "file": "packages/tourisme/data/thermal-springs.json",
       "package": "tourisme",
-      "count": 26,
-      "pre_existing": 26,
+      "count": 25,
+      "pre_existing": 25,
       "created_by_this_batch": 0,
       "kinds": {
-        "outside_declared_wilaya_polygon": 26
+        "outside_declared_wilaya_polygon": 25
       },
       "rules": {
-        "commune_outline": 26
+        "commune_outline": 25
       },
       "reason": "the attraction's wilaya comes from the source listing's own wilaya field while the coordinate is OpenStreetMap's, and for a natural feature that straddles a border the listing is often right and the polygon crude",
       "records": [
@@ -3668,18 +3805,6 @@
           "kind": "outside_declared_wilaya_polygon",
           "containing_commune": null,
           "containing_wilaya": "48",
-          "pre_existing": true
-        },
-        {
-          "id": "thermal-spring-92",
-          "declared_wilaya": "51",
-          "declared_commune": null,
-          "lng": 5.211537,
-          "lat": 34.392428,
-          "rule": "commune_outline",
-          "kind": "outside_declared_wilaya_polygon",
-          "containing_commune": null,
-          "containing_wilaya": "57",
           "pre_existing": true
         }
       ]

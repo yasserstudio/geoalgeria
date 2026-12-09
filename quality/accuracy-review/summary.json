@@ -75,12 +75,12 @@
       "sha256": "36833cddb813b8b5f1fe48febcc6ca6aab2fd22c7bd9adca5b3abf0d04316f72"
     },
     {
-      "path": "packages/dataset/data/geojson/wilaya-boundaries.geojson",
-      "sha256": "e68bce7974307abf6cb625b68e0dcd7619300a73701e2b30dc1e09c0fb61f07c"
+      "path": "packages/dataset/data/geojson/wilaya-boundaries-detailed.geojson",
+      "sha256": "2db2004ce5c77b2e276ca00d0dc21be364dd17013735126b86b0e5f5398e8a76"
     },
     {
-      "path": "packages/dataset/data/geojson/wilaya-boundaries.metadata.json",
-      "sha256": "3e1811e932131a9c42edb8124b16a76b53f2e96e72dc6a961d14ed031fa05e3c"
+      "path": "packages/dataset/data/geojson/wilaya-boundaries-detailed.metadata.json",
+      "sha256": "c88306f907d02d54f16121b7ecd9e5dd2fc6aac39902ccb24856495d8e863b71"
     },
     {
       "path": "packages/djezzy/data/boutiques.json",
@@ -330,13 +330,13 @@
   "total_datasets": 26,
   "total_entities": 34,
   "total_records": 71316,
-  "candidates": 17331,
+  "candidates": 17187,
   "reasons": {
     "approximate_coordinate": 16491,
-    "inside_adjacent_wilaya": 190,
+    "inside_adjacent_wilaya": 149,
     "missing_coordinate": 491,
-    "outside_all_wilaya_boundaries": 200,
-    "outside_declared_wilaya": 390,
+    "outside_all_wilaya_boundaries": 65,
+    "outside_declared_wilaya": 214,
     "shared_coordinate": 1034
   },
   "datasets": [
@@ -476,13 +476,13 @@
     {
       "dataset": "banques",
       "total_records": 1704,
-      "candidates": 554,
+      "candidates": 551,
       "reasons": {
         "approximate_coordinate": 165,
         "inside_adjacent_wilaya": 4,
         "missing_coordinate": 379,
-        "outside_all_wilaya_boundaries": 6,
-        "outside_declared_wilaya": 10,
+        "outside_all_wilaya_boundaries": 3,
+        "outside_declared_wilaya": 7,
         "shared_coordinate": 60
       },
       "metadata_path": "packages/banques/data/metadata.json",
@@ -560,11 +560,11 @@
     {
       "dataset": "buses",
       "total_records": 1599,
-      "candidates": 15,
+      "candidates": 6,
       "reasons": {
         "approximate_coordinate": 3,
-        "outside_all_wilaya_boundaries": 12,
-        "outside_declared_wilaya": 12
+        "inside_adjacent_wilaya": 3,
+        "outside_declared_wilaya": 3
       },
       "metadata_path": "packages/buses/data/metadata.json",
       "metadata": {
@@ -777,12 +777,9 @@
     {
       "dataset": "cliniques",
       "total_records": 1914,
-      "candidates": 835,
+      "candidates": 831,
       "reasons": {
-        "approximate_coordinate": 831,
-        "inside_adjacent_wilaya": 1,
-        "outside_all_wilaya_boundaries": 6,
-        "outside_declared_wilaya": 7
+        "approximate_coordinate": 831
       },
       "metadata_path": "packages/cliniques/data/metadata.json",
       "metadata": {
@@ -840,12 +837,12 @@
     {
       "dataset": "culture",
       "total_records": 1083,
-      "candidates": 29,
+      "candidates": 17,
       "reasons": {
         "approximate_coordinate": 16,
-        "inside_adjacent_wilaya": 3,
-        "outside_all_wilaya_boundaries": 11,
-        "outside_declared_wilaya": 14,
+        "inside_adjacent_wilaya": 1,
+        "outside_all_wilaya_boundaries": 1,
+        "outside_declared_wilaya": 2,
         "shared_coordinate": 12
       },
       "metadata_path": "packages/culture/data/metadata.json",
@@ -955,12 +952,9 @@
     {
       "dataset": "ecoles",
       "total_records": 11849,
-      "candidates": 9019,
+      "candidates": 9011,
       "reasons": {
-        "approximate_coordinate": 9011,
-        "inside_adjacent_wilaya": 4,
-        "outside_all_wilaya_boundaries": 14,
-        "outside_declared_wilaya": 18
+        "approximate_coordinate": 9011
       },
       "metadata_path": "packages/ecoles/data/metadata.json",
       "metadata": {
@@ -1026,13 +1020,12 @@
     {
       "dataset": "emploi",
       "total_records": 331,
-      "candidates": 23,
+      "candidates": 21,
       "reasons": {
         "approximate_coordinate": 17,
         "inside_adjacent_wilaya": 2,
         "missing_coordinate": 2,
-        "outside_all_wilaya_boundaries": 2,
-        "outside_declared_wilaya": 4
+        "outside_declared_wilaya": 2
       },
       "metadata_path": "packages/emploi/data/metadata.json",
       "metadata": {
@@ -1089,11 +1082,9 @@
     {
       "dataset": "enseignement-superieur",
       "total_records": 171,
-      "candidates": 7,
+      "candidates": 6,
       "reasons": {
         "approximate_coordinate": 6,
-        "outside_all_wilaya_boundaries": 1,
-        "outside_declared_wilaya": 1,
         "shared_coordinate": 3
       },
       "metadata_path": "packages/enseignement-superieur/data/metadata.json",
@@ -1181,11 +1172,11 @@
     {
       "dataset": "ferroviaire",
       "total_records": 691,
-      "candidates": 4,
+      "candidates": 3,
       "reasons": {
         "approximate_coordinate": 2,
-        "outside_all_wilaya_boundaries": 2,
-        "outside_declared_wilaya": 2
+        "outside_all_wilaya_boundaries": 1,
+        "outside_declared_wilaya": 1
       },
       "metadata_path": "packages/ferroviaire/data/metadata.json",
       "metadata": {
@@ -1249,12 +1240,12 @@
     {
       "dataset": "formation-professionnelle",
       "total_records": 1963,
-      "candidates": 299,
+      "candidates": 298,
       "reasons": {
         "approximate_coordinate": 295,
         "missing_coordinate": 2,
-        "outside_all_wilaya_boundaries": 6,
-        "outside_declared_wilaya": 6,
+        "outside_all_wilaya_boundaries": 1,
+        "outside_declared_wilaya": 1,
         "shared_coordinate": 240
       },
       "metadata_path": "packages/formation-professionnelle/data/metadata.json",
@@ -1422,11 +1413,9 @@
     {
       "dataset": "jeunesse",
       "total_records": 2334,
-      "candidates": 92,
+      "candidates": 90,
       "reasons": {
         "approximate_coordinate": 90,
-        "outside_all_wilaya_boundaries": 2,
-        "outside_declared_wilaya": 2,
         "shared_coordinate": 37
       },
       "metadata_path": "packages/jeunesse/data/metadata.json",
@@ -1672,12 +1661,11 @@
     {
       "dataset": "mosquees",
       "total_records": 20759,
-      "candidates": 4578,
+      "candidates": 4535,
       "reasons": {
         "approximate_coordinate": 4534,
-        "inside_adjacent_wilaya": 39,
-        "outside_all_wilaya_boundaries": 19,
-        "outside_declared_wilaya": 58
+        "inside_adjacent_wilaya": 2,
+        "outside_declared_wilaya": 2
       },
       "metadata_path": "packages/mosquees/data/metadata.json",
       "metadata": {
@@ -1786,12 +1774,9 @@
     {
       "dataset": "pharmacies",
       "total_records": 3810,
-      "candidates": 311,
+      "candidates": 303,
       "reasons": {
-        "approximate_coordinate": 303,
-        "inside_adjacent_wilaya": 3,
-        "outside_all_wilaya_boundaries": 5,
-        "outside_declared_wilaya": 8
+        "approximate_coordinate": 303
       },
       "metadata_path": "packages/pharmacies/data/metadata.json",
       "metadata": {
@@ -1840,12 +1825,11 @@
     {
       "dataset": "poste",
       "total_records": 5930,
-      "candidates": 28,
+      "candidates": 18,
       "reasons": {
-        "inside_adjacent_wilaya": 7,
+        "inside_adjacent_wilaya": 4,
         "missing_coordinate": 14,
-        "outside_all_wilaya_boundaries": 7,
-        "outside_declared_wilaya": 14
+        "outside_declared_wilaya": 4
       },
       "metadata_path": "packages/poste/data/metadata.json",
       "metadata": {
@@ -1899,11 +1883,9 @@
     {
       "dataset": "protection-civile",
       "total_records": 880,
-      "candidates": 27,
+      "candidates": 21,
       "reasons": {
         "approximate_coordinate": 21,
-        "outside_all_wilaya_boundaries": 6,
-        "outside_declared_wilaya": 6,
         "shared_coordinate": 14
       },
       "metadata_path": "packages/protection-civile/data/metadata.json",
@@ -1976,8 +1958,6 @@
       "reasons": {
         "approximate_coordinate": 453,
         "missing_coordinate": 70,
-        "outside_all_wilaya_boundaries": 2,
-        "outside_declared_wilaya": 2,
         "shared_coordinate": 296
       },
       "metadata_path": "packages/sante/data/metadata.json",
@@ -2056,12 +2036,11 @@
     {
       "dataset": "sports",
       "total_records": 5234,
-      "candidates": 137,
+      "candidates": 135,
       "reasons": {
         "approximate_coordinate": 128,
-        "inside_adjacent_wilaya": 10,
-        "outside_all_wilaya_boundaries": 1,
-        "outside_declared_wilaya": 11,
+        "inside_adjacent_wilaya": 9,
+        "outside_declared_wilaya": 9,
         "shared_coordinate": 39
       },
       "metadata_path": "packages/sports/data/metadata.json",
@@ -2136,13 +2115,12 @@
     {
       "dataset": "telecom",
       "total_records": 4093,
-      "candidates": 224,
+      "candidates": 222,
       "reasons": {
         "approximate_coordinate": 185,
-        "inside_adjacent_wilaya": 12,
+        "inside_adjacent_wilaya": 13,
         "missing_coordinate": 24,
-        "outside_all_wilaya_boundaries": 3,
-        "outside_declared_wilaya": 15,
+        "outside_declared_wilaya": 13,
         "shared_coordinate": 2
       },
       "metadata_path": "packages/telecom/data/metadata.json",
@@ -2227,12 +2205,12 @@
     {
       "dataset": "tourisme",
       "total_records": 4321,
-      "candidates": 230,
+      "candidates": 200,
       "reasons": {
         "approximate_coordinate": 35,
-        "inside_adjacent_wilaya": 105,
-        "outside_all_wilaya_boundaries": 95,
-        "outside_declared_wilaya": 200,
+        "inside_adjacent_wilaya": 111,
+        "outside_all_wilaya_boundaries": 59,
+        "outside_declared_wilaya": 170,
         "shared_coordinate": 7
       },
       "metadata_path": "packages/tourisme/data/metadata.json",
@@ -2399,13 +2377,13 @@
       "dataset": "banques",
       "entity": "branches.json",
       "total_records": 1704,
-      "candidates": 554,
+      "candidates": 551,
       "reasons": {
         "approximate_coordinate": 165,
         "inside_adjacent_wilaya": 4,
         "missing_coordinate": 379,
-        "outside_all_wilaya_boundaries": 6,
-        "outside_declared_wilaya": 10,
+        "outside_all_wilaya_boundaries": 3,
+        "outside_declared_wilaya": 7,
         "shared_coordinate": 60
       },
       "path": "packages/banques/data/branches.json"
@@ -2414,11 +2392,11 @@
       "dataset": "buses",
       "entity": "stations.json",
       "total_records": 1599,
-      "candidates": 15,
+      "candidates": 6,
       "reasons": {
         "approximate_coordinate": 3,
-        "outside_all_wilaya_boundaries": 12,
-        "outside_declared_wilaya": 12
+        "inside_adjacent_wilaya": 3,
+        "outside_declared_wilaya": 3
       },
       "path": "packages/buses/data/stations.json"
     },
@@ -2426,12 +2404,9 @@
       "dataset": "cliniques",
       "entity": "cliniques.json",
       "total_records": 1914,
-      "candidates": 835,
+      "candidates": 831,
       "reasons": {
-        "approximate_coordinate": 831,
-        "inside_adjacent_wilaya": 1,
-        "outside_all_wilaya_boundaries": 6,
-        "outside_declared_wilaya": 7
+        "approximate_coordinate": 831
       },
       "path": "packages/cliniques/data/cliniques.json"
     },
@@ -2439,12 +2414,12 @@
       "dataset": "culture",
       "entity": "culture.json",
       "total_records": 1083,
-      "candidates": 29,
+      "candidates": 17,
       "reasons": {
         "approximate_coordinate": 16,
-        "inside_adjacent_wilaya": 3,
-        "outside_all_wilaya_boundaries": 11,
-        "outside_declared_wilaya": 14,
+        "inside_adjacent_wilaya": 1,
+        "outside_all_wilaya_boundaries": 1,
+        "outside_declared_wilaya": 2,
         "shared_coordinate": 12
       },
       "path": "packages/culture/data/culture.json"
@@ -2461,12 +2436,9 @@
       "dataset": "ecoles",
       "entity": "ecoles.json",
       "total_records": 11849,
-      "candidates": 9019,
+      "candidates": 9011,
       "reasons": {
-        "approximate_coordinate": 9011,
-        "inside_adjacent_wilaya": 4,
-        "outside_all_wilaya_boundaries": 14,
-        "outside_declared_wilaya": 18
+        "approximate_coordinate": 9011
       },
       "path": "packages/ecoles/data/ecoles.json"
     },
@@ -2474,13 +2446,12 @@
       "dataset": "emploi",
       "entity": "alem.json",
       "total_records": 273,
-      "candidates": 20,
+      "candidates": 18,
       "reasons": {
         "approximate_coordinate": 14,
         "inside_adjacent_wilaya": 2,
         "missing_coordinate": 2,
-        "outside_all_wilaya_boundaries": 2,
-        "outside_declared_wilaya": 4
+        "outside_declared_wilaya": 2
       },
       "path": "packages/emploi/data/alem.json"
     },
@@ -2498,11 +2469,9 @@
       "dataset": "enseignement-superieur",
       "entity": "institutions.json",
       "total_records": 171,
-      "candidates": 7,
+      "candidates": 6,
       "reasons": {
         "approximate_coordinate": 6,
-        "outside_all_wilaya_boundaries": 1,
-        "outside_declared_wilaya": 1,
         "shared_coordinate": 3
       },
       "path": "packages/enseignement-superieur/data/institutions.json"
@@ -2511,11 +2480,11 @@
       "dataset": "ferroviaire",
       "entity": "stations.json",
       "total_records": 691,
-      "candidates": 4,
+      "candidates": 3,
       "reasons": {
         "approximate_coordinate": 2,
-        "outside_all_wilaya_boundaries": 2,
-        "outside_declared_wilaya": 2
+        "outside_all_wilaya_boundaries": 1,
+        "outside_declared_wilaya": 1
       },
       "path": "packages/ferroviaire/data/stations.json"
     },
@@ -2523,12 +2492,12 @@
       "dataset": "formation-professionnelle",
       "entity": "establishments.json",
       "total_records": 1963,
-      "candidates": 299,
+      "candidates": 298,
       "reasons": {
         "approximate_coordinate": 295,
         "missing_coordinate": 2,
-        "outside_all_wilaya_boundaries": 6,
-        "outside_declared_wilaya": 6,
+        "outside_all_wilaya_boundaries": 1,
+        "outside_declared_wilaya": 1,
         "shared_coordinate": 240
       },
       "path": "packages/formation-professionnelle/data/establishments.json"
@@ -2558,11 +2527,9 @@
       "dataset": "jeunesse",
       "entity": "institutions.json",
       "total_records": 2334,
-      "candidates": 92,
+      "candidates": 90,
       "reasons": {
         "approximate_coordinate": 90,
-        "outside_all_wilaya_boundaries": 2,
-        "outside_declared_wilaya": 2,
         "shared_coordinate": 37
       },
       "path": "packages/jeunesse/data/institutions.json"
@@ -2592,12 +2559,11 @@
       "dataset": "mosquees",
       "entity": "mosquees.json",
       "total_records": 20759,
-      "candidates": 4578,
+      "candidates": 4535,
       "reasons": {
         "approximate_coordinate": 4534,
-        "inside_adjacent_wilaya": 39,
-        "outside_all_wilaya_boundaries": 19,
-        "outside_declared_wilaya": 58
+        "inside_adjacent_wilaya": 2,
+        "outside_declared_wilaya": 2
       },
       "path": "packages/mosquees/data/mosquees.json"
     },
@@ -2616,12 +2582,9 @@
       "dataset": "pharmacies",
       "entity": "pharmacies.json",
       "total_records": 3810,
-      "candidates": 311,
+      "candidates": 303,
       "reasons": {
-        "approximate_coordinate": 303,
-        "inside_adjacent_wilaya": 3,
-        "outside_all_wilaya_boundaries": 5,
-        "outside_declared_wilaya": 8
+        "approximate_coordinate": 303
       },
       "path": "packages/pharmacies/data/pharmacies.json"
     },
@@ -2629,12 +2592,9 @@
       "dataset": "poste",
       "entity": "atms.json",
       "total_records": 2023,
-      "candidates": 4,
+      "candidates": 1,
       "reasons": {
-        "inside_adjacent_wilaya": 1,
-        "missing_coordinate": 1,
-        "outside_all_wilaya_boundaries": 2,
-        "outside_declared_wilaya": 3
+        "missing_coordinate": 1
       },
       "path": "packages/poste/data/atms.json"
     },
@@ -2642,12 +2602,11 @@
       "dataset": "poste",
       "entity": "postoffices.json",
       "total_records": 3907,
-      "candidates": 24,
+      "candidates": 17,
       "reasons": {
-        "inside_adjacent_wilaya": 6,
+        "inside_adjacent_wilaya": 4,
         "missing_coordinate": 13,
-        "outside_all_wilaya_boundaries": 5,
-        "outside_declared_wilaya": 11
+        "outside_declared_wilaya": 4
       },
       "path": "packages/poste/data/postoffices.json"
     },
@@ -2655,11 +2614,9 @@
       "dataset": "protection-civile",
       "entity": "protection-civile.json",
       "total_records": 880,
-      "candidates": 27,
+      "candidates": 21,
       "reasons": {
         "approximate_coordinate": 21,
-        "outside_all_wilaya_boundaries": 6,
-        "outside_declared_wilaya": 6,
         "shared_coordinate": 14
       },
       "path": "packages/protection-civile/data/protection-civile.json"
@@ -2672,8 +2629,6 @@
       "reasons": {
         "approximate_coordinate": 453,
         "missing_coordinate": 70,
-        "outside_all_wilaya_boundaries": 2,
-        "outside_declared_wilaya": 2,
         "shared_coordinate": 296
       },
       "path": "packages/sante/data/sante.json"
@@ -2682,12 +2637,11 @@
       "dataset": "sports",
       "entity": "facilities.json",
       "total_records": 5234,
-      "candidates": 137,
+      "candidates": 135,
       "reasons": {
         "approximate_coordinate": 128,
-        "inside_adjacent_wilaya": 10,
-        "outside_all_wilaya_boundaries": 1,
-        "outside_declared_wilaya": 11,
+        "inside_adjacent_wilaya": 9,
+        "outside_declared_wilaya": 9,
         "shared_coordinate": 39
       },
       "path": "packages/sports/data/facilities.json"
@@ -2710,11 +2664,11 @@
       "dataset": "telecom",
       "entity": "5g-mobilis.json",
       "total_records": 2917,
-      "candidates": 9,
+      "candidates": 7,
       "reasons": {
+        "inside_adjacent_wilaya": 1,
         "missing_coordinate": 6,
-        "outside_all_wilaya_boundaries": 3,
-        "outside_declared_wilaya": 3
+        "outside_declared_wilaya": 1
       },
       "path": "packages/telecom/data/5g-mobilis.json"
     },
@@ -2732,12 +2686,12 @@
       "dataset": "tourisme",
       "entity": "attractions.json",
       "total_records": 1245,
-      "candidates": 82,
+      "candidates": 79,
       "reasons": {
         "approximate_coordinate": 4,
-        "inside_adjacent_wilaya": 21,
-        "outside_all_wilaya_boundaries": 57,
-        "outside_declared_wilaya": 78
+        "inside_adjacent_wilaya": 26,
+        "outside_all_wilaya_boundaries": 49,
+        "outside_declared_wilaya": 75
       },
       "path": "packages/tourisme/data/attractions.json"
     },
@@ -2745,12 +2699,12 @@
       "dataset": "tourisme",
       "entity": "historic.json",
       "total_records": 1180,
-      "candidates": 78,
+      "candidates": 62,
       "reasons": {
         "approximate_coordinate": 13,
-        "inside_adjacent_wilaya": 42,
-        "outside_all_wilaya_boundaries": 23,
-        "outside_declared_wilaya": 65
+        "inside_adjacent_wilaya": 43,
+        "outside_all_wilaya_boundaries": 6,
+        "outside_declared_wilaya": 49
       },
       "path": "packages/tourisme/data/historic.json"
     },
@@ -2758,11 +2712,11 @@
       "dataset": "tourisme",
       "entity": "lodging.json",
       "total_records": 1587,
-      "candidates": 26,
+      "candidates": 16,
       "reasons": {
-        "inside_adjacent_wilaya": 13,
-        "outside_all_wilaya_boundaries": 13,
-        "outside_declared_wilaya": 26
+        "inside_adjacent_wilaya": 14,
+        "outside_all_wilaya_boundaries": 2,
+        "outside_declared_wilaya": 16
       },
       "path": "packages/tourisme/data/lodging.json"
     },
@@ -2782,11 +2736,11 @@
       "dataset": "tourisme",
       "entity": "thermal-springs.json",
       "total_records": 282,
-      "candidates": 39,
+      "candidates": 38,
       "reasons": {
         "approximate_coordinate": 18,
-        "inside_adjacent_wilaya": 26,
-        "outside_declared_wilaya": 26,
+        "inside_adjacent_wilaya": 25,
+        "outside_declared_wilaya": 25,
         "shared_coordinate": 7
       },
       "path": "packages/tourisme/data/thermal-springs.json"
@@ -2891,19 +2845,19 @@
     }
   ],
   "boundaries": {
-    "path": "packages/dataset/data/geojson/wilaya-boundaries.geojson",
+    "path": "packages/dataset/data/geojson/wilaya-boundaries-detailed.geojson",
     "metadata": {
-      "file": "wilaya-boundaries.geojson",
-      "title_en": "Algeria: wilaya boundary polygons (69)",
-      "title_fr": "Algérie: polygones des limites de wilaya (69)",
-      "title_ar": "الجزائر: حدود الولايات (69)",
+      "file": "wilaya-boundaries-detailed.geojson",
+      "title_en": "Algeria: detailed wilaya outlines (69)",
+      "title_fr": "Algérie: contours détaillés des wilayas (69)",
+      "title_ar": "الجزائر: حدود الولايات المفصلة (69)",
       "feature_count": 69,
       "geometry_types": {
-        "Polygon": 68,
-        "MultiPolygon": 1
+        "Polygon": 62,
+        "MultiPolygon": 7
       },
       "properties": {
-        "code": "wilaya code as an integer 1–69 (join key to wilayas.json)"
+        "code": "wilaya code as an integer 1-69 (join key to wilayas.json)"
       },
       "bbox": [
         -8.669,
@@ -2914,14 +2868,6 @@
       "license": "ODbL-1.0",
       "sources": [
         {
-          "key": "osm",
-          "name": "OpenStreetMap: administrative boundaries (relation, boundary=administrative, admin_level=4) in Algeria",
-          "url": "https://www.openstreetmap.org",
-          "license": "ODbL 1.0 (© OpenStreetMap contributors)",
-          "retrieved": "2026-06-21",
-          "evidence_type": "crowdsourced"
-        },
-        {
           "key": "osm-communes",
           "name": "OpenStreetMap: commune boundaries (relation, boundary=administrative, admin_level=8) in Algeria, full geometry",
           "url": "https://www.openstreetmap.org",
@@ -2929,31 +2875,19 @@
           "retrieved": "2026-09-29",
           "timestamp_osm_base": "2026-09-29T13:04:54Z",
           "evidence_type": "crowdsourced",
-          "note": "Used only for the 2026-09-29 membership correction below, which redraws four of the 69 features. The outlines are recorded in research/_wilaya-boundaries/commune-outlines-2026-09-29.json."
+          "note": "Reached through data/geojson/commune-boundaries.geojson, which this file is dissolved from."
         }
       ],
       "simplification": {
-        "method": "mapshaper -simplify dp 2% keep-shapes; the four features the 2026-09-29 membership correction redrew carry a transferred part simplified with Douglas-Peucker at 0.005 degrees (~550 m) instead",
-        "coordinate_precision_dp": 3,
-        "vertices": 7797,
-        "rings": 70,
-        "vertex_spacing_m": {
-          "p25": 2116,
-          "median": 3337,
-          "p75": 5704,
-          "p90": 11716,
-          "max": 158315
-        }
+        "method": "None of its own. Each wilaya is the dissolve of its communes' outlines in commune-boundaries.geojson (4 decimals, one clean coverage), so every vertex is a commune vertex. Exterior rings counter-clockwise.",
+        "coordinate_precision_dp": 4,
+        "vertices": 53370,
+        "rings": 82
       },
       "provenance_notes": [
-        "CORRECTION 2026-09-29, the second place this file deliberately departs from upstream OSM: the territory of three communes was moved to the wilaya each of them declares. El Alia (5513) and El-Hadjira (5507) are communes of Touggourt (55) and 9,049 km2 of them was drawn as Ouargla (30); Mansoura (4713) is a commune of Ghardaia (47) and 4,783 km2 of it was drawn as El Meniaa (58). Same class of defect as the El Aricha correction below: Touggourt was carved out of Ouargla and El Meniaa out of Ghardaia by law 19-12 in 2019, OSM has the new admin_level=4 relations but never shrank the parents, and the commune relations still carry Ouargla-era ONS codes (El Alia is tagged ref:ONS=3020, El-Hadjira 3014), so re-sourcing from OSM reproduces it. Membership is not an OSM question: law 26-06 (JORA n° 25, 5 April 2026) re-states the commune list of the ten 2019 wilayas, decree 26-206 (JORA n° 40, 3 June 2026) fixes the names and chef-lieux, and the ONS code geographique 2021 (sources/dataset/ons-code-geo-2021.json) reads 55 for 5513 and 5507 and 47 for 4713, as does every commune table this package ships. Found by the 2026-09-27 commune-centre sweep (research/_commune-centres/), where all three communes' stored centre AND their OSM chef-lieu node were 5 to 53 km outside their declared wilaya. Owner decision of 2026-09-29: the commune membership decides the line and the polygons follow the communes. Computed by scripts/fix-wilaya-membership.mjs (polygon-clipping) from the commune outlines in research/_wilaya-boundaries/commune-outlines-2026-09-29.json (OSM admin_level=8, timestamp_osm_base 2026-09-29T13:04:54Z): the receiving wilaya is derived as the complement of the shrunken donor inside the pair's own union, so the two share one arc and no third wilaya gains or loses anything. Touggourt 9,775 km2 to 18,831 (published figure 17,428), Ouargla 144,496 to 135,440 (145,805), Ghardaia 21,218 to 26,008 (24,395), El Meniaa 63,353 to 58,563; each pair's total is unchanged to within 0.05 km2, the union of all 69 is unchanged to the same, and each redrawn polygon is within 2% of the union of its own member communes' outlines. A transferred OSM commune ring and this file's own simplified ring describe the same shared border about 30 m apart, so the boolean result carries a zero-width slit; the slits are collapsed at full precision, and the few vertices whose 3-decimal rounding would land inside an untouched wilaya keep full precision instead of opening a sliver or a hole of about 1 km2 along a border that did not move. Vertices 7,759 to 7,797. Two zero-width spikes that predate this file's corrections were removed at the same time, w18 idx 9-11 and w31 idx 2-4, which changes no border; apart from those, every other feature is byte-identical. Private tracker #171. Guarded by test/wilaya-membership.test.mjs and by test/wilaya-boundaries-disjoint.test.mjs, which now bounds every one of the 2,346 pairs at 0.01 km2 of overlap and requires every ring to be simple.",
-        "CORRECTION 2026-08-09, the first place this file deliberately departs from upstream OSM: El Aricha (63) was subtracted from Tlemcen (13). El Aricha became its own wilaya in the 2026 reform, carved out of Tlemcen; OSM added the new relation (20815946, ref 63) but never shrank the parent relation (1280702, ref 13), which still spans its pre-reform extent, so 100% of El Aricha also fell inside Tlemcen and a third of the area Tlemcen drew was really El Aricha. Verified against a live Overpass pull on 2026-08-09 (timestamp_osm_base 2026-08-08T16:16:37Z): re-sourcing from OSM reproduces the defect rather than fixing it, which is why the correction lives here. Computed as a polygon difference by scripts/fix-wilaya-overlap.mjs (polygon-clipping), reusing the 24 vertices the two rings already shared, so no sliver was introduced and no territory was lost or gained: Tlemcen 9,098 km2 to 6,083 km2 and El Aricha 3,015 km2 sum back to the original 9,098 km2. Tlemcen went from 127 to 135 vertices; every other feature is byte-identical. Reported by Karim OA (konfo.net) from the Sismoo mobile app, and submitted upstream to OSM. Guarded by test/wilaya-boundaries-disjoint.test.mjs, which fails on the pre-correction geometry.",
-        "Imported verbatim from the GeoAlgeria app repo, commit 300cb85 (main), blob 92642be34c678e243e664a55ca7a373dd1f08e94; byte-identical, geometry untouched.",
-        "The OSM extraction itself landed in the app repo on 2026-06-21 in commit f107d6a ('fix: replace GADM wilaya boundaries with OSM data (69 wilayas)'), which records the source (OSM admin_level=4 relations), the licence (ODbL) and the simplification (mapshaper dp 2%, keep-shapes). The bytes have not changed since.",
-        "retrieved = 2026-06-21 is the commit date of that extraction and therefore an UPPER BOUND on the Overpass pull date. The file carries no timestamp_osm_base or any other provenance field (properties are `code` only), and no fetch script for it exists in either repo, so the exact pull date cannot be established. It is not a guess at a narrower date.",
-        "The commonly quoted '~150 m' figure describes the COORDINATE QUANTISATION (3 decimal places ≈ 111 m in latitude, ≈ 96 m in longitude at 30°N), not the simplification error. Douglas-Peucker at 2% left a median vertex spacing of 3.4 km, so the polygon can depart from the true border by far more than 150 m along any simplified stretch. Treat these as display-grade boundaries (good to about z11), not as a survey-grade border test.",
-        "Superseded predecessor: the same file was built from GADM 4.1 before f107d6a; app-repo scripts/prepare-boundaries.mjs still builds that version and must never be re-run. An unverified OSM re-extraction is parked on the app-repo branch chore/osm-boundaries and was deliberately NOT used here.",
-        "Data licence is ODbL-1.0 while the compilation the geoalgeria npm package ships is MIT. The package also mirrors data/poste under Algérie Poste's own terms, so its data is under three sets of terms and no SPDX expression states them: the package declares SEE LICENSE IN LICENSE and its descriptor carries prose conditionsOfAccess rather than a licence URL. This file is one of the two ODbL carve-outs; the other is the 323 OpenStreetMap-derived commune centre coordinates."
+        "Derived, not drawn: a wilaya's outline is the union of the outlines of the communes the records place in it (wilaya_code), so the line follows commune membership, including the 2019 and 2026 reforms and the three communes moved to Touggourt and Ghardaia. Built by scripts/build-wilaya-boundaries.mjs with mapshaper -dissolve along the shared boundaries of the commune coverage (private tracker #567).",
+        "Every boundary between two wilayas is the commune boundaries under it, vertex for vertex, so a map can draw this file over the commune outlines without the two lines parting. wilaya-boundaries.geojson is the same dissolve simplified for small scales.",
+        "Licence: ODbL-1.0 is recorded, while the package itself declares SEE LICENSE IN LICENSE for its mixed terms, because the outlines are OpenStreetMap-derived; the package LICENSE and NOTICE list this file as an ODbL 1.0 part, (c) OpenStreetMap contributors. The three communes drawn from geoBoundaries ADM3 and the one derived gap (see commune-boundaries.metadata.json) are included in the unions."
       ]
     }
   }

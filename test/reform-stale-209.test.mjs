@@ -30,13 +30,21 @@
 // nearest centre, which re-placed 18 of its 33 rows. The 2026-10-27 sports refresh
 // retired @geoalgeria/sports `01835` (Messaad, listed under `commune_outline`): the
 // Ministry of Youth and Sports SIG no longer holds that facility, so the record left
-// the package rather than being corrected. It was 281 until #490 gave sports records
-// the commune their label names when the point is inside that commune's outline:
-// `02802` (EL AOUINET, listed under Médéa, `kept_low_precision`) now carries commune
-// 2657 and wilaya 67, the wilaya its point is in, and `04493` (OUED CHORFA, Aïn Defla)
-// is inside its commune's outline, which outranks the simplified Wilaya outline it
-// fell outside. The residual only ever goes down, and only with the record that left
-// it named here.
+// the package rather than being corrected. The residual only ever goes down, and only
+// with the record that left it named here.
+//
+// The one rise, 281 to 289 (2026-12-06, private tracker #567), is a change of ruler,
+// not of data: no record moved. The wilaya outlines became the exact dissolve of the
+// OSM commune coverage instead of a simplified admin_level=4 outline, so records within
+// metres of a boundary are judged against the commune line. Four left the list
+// (poste atms 14761, sports 04493, telecom djezzy-9af394aaf4, tourisme
+// thermal-spring-92) and twelve inherited ones became visible: three ETUSA bus stops in
+// Rouiba and Reghaia filed under 35, the Habibas islands filed under 46 but in the Oran
+// commune Ain El Kerma, and eight more 8 to 127 m over a boundary.
+//
+// 289 to 288: #490 gave sports records the commune their label names when the point is
+// inside that commune's outline, so `02802` (EL AOUINET, listed under Médéa,
+// `kept_low_precision`) now carries commune 2657 and wilaya 67, the wilaya its point is in.
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -81,7 +89,7 @@ const TOTAL = 57;
 // other two (16-048, 33-007) across a one-character spelling difference: in every one
 // of them the source names the commune and the reduced outline disputes it, and only
 // the DGPC can settle that. They stay under #209.
-const RESIDUAL = 279;
+const RESIDUAL = 288;
 // The Journal officiel each reform appears in, which its decisions have to cite.
 const REFORM_EVIDENCE = {
   2026: [
@@ -169,7 +177,7 @@ test("every correction still holds against the registry and the commune outlines
   }
 });
 
-test("the residual is the documented 279, and no corrected record is in it", () => {
+test(`the residual is the documented ${RESIDUAL}, and no corrected record is in it`, () => {
   assert.equal(exceptions.count, RESIDUAL);
   assert.equal(exceptions.pre_existing, RESIDUAL, "a residual row this batch created is not a residual");
   assert.equal(exceptions.created_by_this_batch, 0);
