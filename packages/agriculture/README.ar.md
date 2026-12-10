@@ -76,6 +76,9 @@ institutionsByWilaya(16).map((r) => r.name);
 - `data/geojson/agriculture.geojson` – `FeatureCollection` (كل السجلات)
 - `data/metadata.json` – الأعداد والمصادر وتاريخ التوليد
 
+**حالة الأحرف.** تُكتب أسماء المؤسسات بالحروف اللاتينية بحالة أحرف عادية
+("Filiale Sarbo")، وتبقى المختصرات مثل GVAPRO أو ANDI أو AGF بأحرف كبيرة.
+
 ## كيف بُنيت البيانات
 
 استُخرجت من دليل الوزارة (`madr.gov.dz/contact/دليل-الهاتف/`، النسخة العربية المحدَّثة؛ و`fr.madr.gov.dz/contact/annuaire/` للعناوين الثنائية للفئات)، ثم طُبِّعت إلى رموز الولايات الرسمية، ثم حُدِّدت مواقعها اعتمادًا على مجموعة بلديات geoalgeria. انظر `research/agriculture/` في المستودع.

@@ -13,6 +13,10 @@
 // place a record exclusion has to live so that a future refresh keeps it out instead
 // of re-publishing it.
 //
+// CASING. Latin names and addresses are cased (shared caseRecord, #536, #544) as
+// the committed rows are read, before the exclusions, the writer and its review
+// ledger; acronyms in LATIN_CASE_KEEP and every Arabic value stay as published.
+//
 // Usage: node scripts/build.mjs   (or `pnpm --filter @geoalgeria/tourisme build`)
 
 import { readFileSync } from "node:fs";
@@ -25,6 +29,7 @@ import {
   readRetiredMigrations,
   writePackageV2,
 } from "../../../scripts/lib/v2-transforms.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const DATA = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
 const read = (file) => JSON.parse(readFileSync(join(DATA, file), "utf-8"));
@@ -113,7 +118,7 @@ let dropped = 0;
 const files = cfg.files.map(({ file }) => {
   const excluded = EXCLUDED_OSM[file];
   const merged = MERGED_WIKIDATA[file] ?? {};
-  const all = read(file);
+  const all = read(file).map(caseRecord);
   const byId = new Map(all.map((row) => [row.id, row]));
   const rows = all.filter((row) => {
     const into = merged[row.refs?.wikidata ?? ""];

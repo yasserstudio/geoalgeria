@@ -21,6 +21,14 @@
  *     placement each row got: "campus" (geocoded point), or "wilaya" (centroid
  *     fallback). Names remain 100% MESRS; coordinates are a labelled enrichment.
  *
+ * CASING. Latin names are cased (shared caseRecord, #536, #544): words the MESRS
+ * listing writes in ALL CAPS read in normal case, while acronyms in
+ * LATIN_CASE_KEEP (EPSECG ...) and every Arabic value stay as published. "EP"
+ * (école préparatoire) reads "Ep": the shared keep-list cannot hold it while
+ * other packages use "EP" for "épouse" (as in poste, #539). Casing runs before
+ * the carry; carryKey's last fallback is the raw French name, so a future record
+ * with no website host and no name_ar would miss its committed key.
+ *
  * Usage: node scripts/fetch.mjs
  */
 
@@ -31,6 +39,7 @@ import {
   MIGRATIONS, writePackageV2, resolveDates, carryOverIds, readCommitted, readRetiredIds,
   readRetiredMigrations, forwardRetiredId,
 } from "../../../scripts/lib/v2-transforms.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 import { captureMeta } from "../../../scripts/lib/source-store.mjs";
 import { OWNER_CONFIRMATION_KM, COPY_RADIUS_M, AGREEMENT_KM } from "../../../scripts/review/thresholds.mjs";
 import { metresBetween } from "../../../scripts/lib/seat-evidence.mjs";
@@ -691,7 +700,9 @@ async function main() {
   const unusedCampus = Object.keys(campusSeed).filter((k) => !k.startsWith("_") && !usedCampus.has(k));
   if (unusedCampus.length) throw new Error(`seeds/campuses.json: no record reads ${unusedCampus.join(", ")}`);
 
-  const rows = records.map(cfg.map);
+  // Latin names cased (#536, #544) before the carry. Today every record carries a
+  // website host or name_ar, so carryKey never falls back to a (cased) name.
+  const rows = records.map(cfg.map).map(caseRecord);
   // The shared id-stability contract (v2 decision 10/11): pin every still-present
   // record back to the id it shipped under, reserve the id of one that is gone,
   // and refuse a duplicated carry key or a duplicated id. The ids above are

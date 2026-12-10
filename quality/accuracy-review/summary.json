@@ -4,7 +4,7 @@
   "inputs": [
     {
       "path": "packages/agriculture/data/agriculture.json",
-      "sha256": "8cea2b7101bfd1845665f1111f0556c7afcfa7df96e7541fb7350bd2c8ad2938"
+      "sha256": "bb524e934e37d54b90c6a3b0de5ee85dc3e167c126f84f3bdcfc80b8dce62b1a"
     },
     {
       "path": "packages/agriculture/data/metadata.json",
@@ -68,7 +68,7 @@
     },
     {
       "path": "packages/culture/data/culture.json",
-      "sha256": "bf88832787fde004c9f5f02fc50c2d448b10060f0a16ed43596933e82e58916d"
+      "sha256": "1fbf896859c6233197363f30990910db13af17e792da4fe8af2cf2e5c90c5dac"
     },
     {
       "path": "packages/culture/data/metadata.json",
@@ -92,7 +92,7 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "489cfbeeb05230e1e3f68054fd1968d3f7185916b45d2f6d6dd66c3e44310332"
+      "sha256": "403b54d1554677d627d44b1e2d1b06f89789bd46922adb49f327f9af9e694380"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
@@ -116,7 +116,7 @@
     },
     {
       "path": "packages/enseignement-superieur/data/institutions.json",
-      "sha256": "ff7107cd058d750558f107689982dd5afeeaade599785fe4dc601f2a4a12d39d"
+      "sha256": "676fe74c46d1ea1ab53d105b147b6c1aff1a27bd64c64ed7774f14549c1e19cb"
     },
     {
       "path": "packages/enseignement-superieur/data/metadata.json",
@@ -140,7 +140,7 @@
     },
     {
       "path": "packages/formation-professionnelle/data/establishments.json",
-      "sha256": "b44e926ba40af29c382f3fc00cc390287debf20114d2ebe8e524906d74441c5c"
+      "sha256": "485b521e42f6d55520bb0ae7a8ffdfebec3c154fa96b71650d09cfb28a51b286"
     },
     {
       "path": "packages/formation-professionnelle/data/metadata.json",
@@ -216,7 +216,7 @@
     },
     {
       "path": "packages/mosquees/data/mosquees.json",
-      "sha256": "07e6db8f7252c9b245429067e8bf1bcdb41d91ef3510e7c8174e9b39623749b9"
+      "sha256": "04b26e08440fd97523c997d12ab463177b25db5c115ca7a1f829fd89c7b42ee3"
     },
     {
       "path": "packages/ooredoo/data/metadata.json",
@@ -304,15 +304,15 @@
     },
     {
       "path": "packages/tourisme/data/attractions.json",
-      "sha256": "4de0f2219d2cc95e36708f777e6d622dabffd3a0aac3361b8f66ab6f83207ef1"
+      "sha256": "3ed113745004075e40fd3f2f369358fe8b241b4f0fdfb649906c9f2b143ad441"
     },
     {
       "path": "packages/tourisme/data/historic.json",
-      "sha256": "2cc128f0350478b0d3514185724d6f3c696a3263afb2510be4a14e901c84d508"
+      "sha256": "4bee41be03108b4f2fe08fd130207b0fe9db33e345258631dbde71b7074fa444"
     },
     {
       "path": "packages/tourisme/data/lodging.json",
-      "sha256": "5952b9e17b485f9159a2ca96c021e75aceb8327e6ce2b0247b7ff868e860a56d"
+      "sha256": "5db73da01b7cf1a141ed660f9ab385e112bc27529cefd96bda5c36b8146726e3"
     },
     {
       "path": "packages/tourisme/data/metadata.json",
@@ -320,11 +320,11 @@
     },
     {
       "path": "packages/tourisme/data/parks.json",
-      "sha256": "01bec6accdf1c450ec4f271f2a31a3c5c147ec8571733255c41e50c110bf8aff"
+      "sha256": "67771fd92b9882ce24eecf0f82f9dc5faf24796e94e4c02d3a19a07cb2ec22f6"
     },
     {
       "path": "packages/tourisme/data/thermal-springs.json",
-      "sha256": "aeaf550de16a54d2611ea439b0ed881452d9dc9c038e4a396717e1902d1c5945"
+      "sha256": "6da43f15ec0c75d0e466d8d8feee45270b576e17b4c663ac45865bddc6b53a67"
     }
   ],
   "total_datasets": 26,

@@ -187,6 +187,10 @@ bâtiment – `geo_method` précise lequel (`osm_node`/`osm_centroid`).
 > de l'inclusion polygonale ; la commune reste une proximité de centroïde au
 > sein de cette limite.
 
+**Casse.** Les noms et adresses des écoles en caractères latins sont écrits en
+casse normale (« CEM Hakkoumi Kaddour ») ; les sigles comme CEM, CFPA ou INSFP
+restent en majuscules.
+
 ## Besoin aussi des divisions administratives ?
 
 Pour les wilayas, daïras et communes, utilisez le paquet principal

@@ -147,7 +147,7 @@ Wikidata و100 سجلّ تحمل رابط Wikipedia.
 ```json
 {
   "id": "thermal-spring-1",
-  "name": "FORAGE DAR OUAD",
+  "name": "Forage Dar Ouad",
   "wilaya_code": "43",
   "commune_code": null,
   "commune": "BENI H'MIDENE",
@@ -171,6 +171,9 @@ Wikidata و100 سجلّ تحمل رابط Wikipedia.
 فارغًا إلا في المَنبع الذي أعاد تصحيح مُراجَع ربطه بولايته الحالية.
 
 `wilaya_code` مكمّل بصفر إلى رقمين في جميع الطبقات ويرتبط بولايات GeoAlgeria.
+
+**حالة الأحرف.** تُكتب أسماء الأماكن وعناوينها بالحروف اللاتينية بحالة أحرف
+عادية ("Hôtel Nakhil")، وتبقى المختصرات مثل APC أو CPIE أو SNVI بأحرف كبيرة.
 
 ## هل تحتاج التقسيمات الإدارية أيضا؟
 

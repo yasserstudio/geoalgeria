@@ -180,6 +180,9 @@ records which (`osm_node`/`osm_centroid`). `wilaya_code` joins to GeoAlgeria's
 > assignment is polygon-based; commune is best-effort centroid proximity within
 > that boundary.
 
+**Casing.** Latin school names and addresses are written in normal case ("CEM
+Hakkoumi Kaddour"); acronyms such as CEM, CFPA or INSFP stay in capitals.
+
 ## Need the administrative divisions too?
 
 For wilayas, dairas, and communes, use the main

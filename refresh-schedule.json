@@ -20,7 +20,7 @@
       "cadence": "manual",
       "last_retrieved": "2026-06-30",
       "next_due": null,
-      "note": "MADR directory has no coordinates (0/196 points placed); refreshing means a manual geocoding pass."
+      "note": "MADR directory has no coordinates (0/196 points placed); refreshing means a manual geocoding pass. packages/agriculture/scripts/build.mjs re-emits the package offline from its committed records (casing, mirrors, metadata); a refresh through the research/agriculture Python steps has to be followed by that build."
     },
     {
       "package": "@geoalgeria/aviation",

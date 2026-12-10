@@ -161,6 +161,9 @@ centroid. `refs.patrimoine` is the place's node id on the portal.
 > also yields `commune`/`commune_code`). Commune is best-effort (the flagship
 > ships centroids, not boundary polygons).
 
+**Casing.** Latin cultural place names are written in normal case ("Station Ain
+Mlila, CNRPAH"); acronyms such as CNRPAH, CNCA or CAREX stay in capitals.
+
 ## Need the administrative divisions too?
 
 For wilayas, dairas, and communes, use the main

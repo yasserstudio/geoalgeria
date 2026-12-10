@@ -190,6 +190,12 @@ en JSON, vide pour la plupart des lignes. Les points de campus viennent de
 `scripts/seeds/campuses.json`, et le build refuse un campus hors de la wilaya de l'établissement,
 à moins de 100 m de son point principal, ou sans seconde vérification.
 
+**Casse.** Les noms des établissements en caractères latins sont écrits en casse
+normale ; les sigles comme EPSECG restent en majuscules. Une exception : « EP »
+(école préparatoire) s'écrit « Ep » dans 5 anciens noms (« ex Ep SNV Mostaganem
+»), car la liste commune ne peut pas le garder alors que d'autres paquets
+utilisent « EP » pour « épouse ».
+
 ## Besoin des divisions administratives aussi ?
 
 Si vous avez aussi besoin des wilayas, daïras et communes pour effectuer des jointures, utilisez

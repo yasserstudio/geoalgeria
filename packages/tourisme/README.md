@@ -146,7 +146,7 @@ Wikidata QID and 100 a Wikipedia sitelink.
 ```json
 {
   "id": "thermal-spring-1",
-  "name": "FORAGE DAR OUAD",
+  "name": "Forage Dar Ouad",
   "wilaya_code": "43",
   "commune_code": null,
   "commune": "BENI H'MIDENE",
@@ -170,6 +170,9 @@ rather than an ONS `commune_code`, which stays null except on the one spring a r
 correction moved into its current wilaya.
 
 `wilaya_code` is zero-padded to two digits across all layers and joins GeoAlgeria's wilayas.
+
+**Casing.** Latin place names and addresses are written in normal case ("Hôtel
+Nakhil"); acronyms such as APC, CPIE or SNVI stay in capitals.
 
 ## Need the administrative divisions too?
 

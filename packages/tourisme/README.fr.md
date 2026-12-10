@@ -151,7 +151,7 @@ attribution. Au total, 236 enregistrements portent un QID Wikidata et 100 un lie
 ```json
 {
   "id": "thermal-spring-1",
-  "name": "FORAGE DAR OUAD",
+  "name": "Forage Dar Ouad",
   "wilaya_code": "43",
   "commune_code": null,
   "commune": "BENI H'MIDENE",
@@ -176,6 +176,10 @@ source qu'une correction revue a replacée dans sa wilaya actuelle.
 
 `wilaya_code` est complété à deux chiffres avec un zéro dans toutes les couches et rejoint les
 wilayas de GeoAlgeria.
+
+**Casse.** Les noms et adresses des lieux en caractères latins sont écrits en
+casse normale (« Hôtel Nakhil ») ; les sigles comme APC, CPIE ou SNVI restent en
+majuscules.
 
 ## Besoin aussi des divisions administratives ?
 
