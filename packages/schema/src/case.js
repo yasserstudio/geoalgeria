@@ -3,11 +3,16 @@
 // Many sources publish names in ALL CAPS ("ADRAR CENTRE RUE DES MARTYRS"). Each
 // package builder runs its Latin `name`, `name_fr`, `address` and `adresse_fr`
 // through caseLatin as it emits the data, so every format reads like a person
-// wrote it. Ported unchanged from the app's temporary display-case transform.
+// wrote it. Ported from the app's temporary display-case transform, then refined in
+// #586: a keep-list word after the article El/Al is a name ("Hai El Badr"), any
+// one-letter elision other than French d'/l' cases the word after it ("E'Chahid",
+// "M'Sila"), a word glued to a number is cased ("119Logements"), "CH-" reads
+// "Ch-", and a French ordinal is written joined to its number ("1 ER" to "1er").
 //
 // Conservative on purpose: only words written entirely in capitals change, so a
 // name the source already cased by hand ("MoKhtri", "cité Djamel") is kept, and
-// Arabic or any other non-Latin script is never matched, let alone changed.
+// Arabic or any other non-Latin script is never matched, let alone changed. The
+// ordinal join is the one change beyond case: it drops the space in "1 ER".
 //
 // Internal: exported for the GeoAlgeria builders, with no semver promise.
 
@@ -69,17 +74,31 @@ export function capitalize(word) {
   return lower.charAt(0).toLocaleUpperCase("fr") + lower.slice(1);
 }
 
-function casePart(part, first) {
+/** The Arabic article: a keep-list word right after it is a name ("Hai El BADR" is حي البدر), not an acronym. */
+const ARTICLE = /^(el|al)$/i;
+/** A French ordinal suffix written right after its number ("1ER", "4EME"). */
+// French ordinal suffixes, joined ("1ER") or spaced ("1 ER") after their number.
+const ORDINAL_SUFFIX = "ERE|ER|EME|EM|ÈRE|ÈME";
+const ORDINAL = new RegExp(`^(\\d+)(${ORDINAL_SUFFIX})$`);
+const SPACED_ORDINAL = new RegExp(`^(${ORDINAL_SUFFIX})$`);
+/** A letter run glued to a number is cased only from this length: shorter runs are codes ("SEC48", "ESO001016"). */
+const GLUED_MIN = 4;
+
+function casePart(part, first, afterArticle = false) {
   if (part.length <= 1) return part;
-  if (/[\d.]/.test(part)) return part;
+  if (part.includes(".")) return part;
   // Only words written entirely in capitals change.
   if (part !== part.toLocaleUpperCase("fr")) return part;
-  if (KEEP.has(part) || ROMAN.test(part) || !VOWEL.test(part)) return part;
+  if (/\d/.test(part)) return caseGlued(part);
+  if ((KEEP.has(part) && !afterArticle) || ROMAN.test(part) || !VOWEL.test(part)) return part;
 
-  const elision = /^([DL])(['’])(.+)$/.exec(part);
+  const elision = /^(\p{Lu})(['’])(.+)$/u.exec(part);
   if (elision) {
     const [, letter, mark, rest] = elision;
-    return `${first ? letter : letter.toLowerCase()}${mark}${casePart(rest, true)}`;
+    // French d'/l' keep an acronym after them ("l'APC"); any other letter is an
+    // Arabic article or particle before a name ("M'ZI", "E'CHAHID"), cased as a word.
+    const french = letter === "D" || letter === "L";
+    return `${french && !first ? letter.toLowerCase() : letter}${mark}${casePart(rest, true, !french)}`;
   }
 
   const lower = part.toLocaleLowerCase("fr");
@@ -87,14 +106,25 @@ function casePart(part, first) {
   return capitalize(part);
 }
 
+/** A word glued to a number: an ordinal suffix is lowered ("1er"), a long enough letter run is cased ("119Logements"). */
+function caseGlued(part) {
+  const ordinal = ORDINAL.exec(part);
+  if (ordinal) return ordinal[1] + ordinal[2].toLocaleLowerCase("fr");
+  return part.replace(/\p{Lu}+/gu, (run) => (run.length >= GLUED_MIN ? casePart(run, true) : run));
+}
+
 /** A code of capitals joined to a number by a hyphen: a bus line ("AD-1", "AT-3"). */
 const HYPHEN_CODE = /^\p{Lu}{1,4}-\d+$/u;
 
-function caseWord(word, first) {
-  if (KEEP.has(word) || HYPHEN_CODE.test(word)) return word;
-  return word
-    .split("-")
-    .map((part, i) => casePart(part, first && i === 0))
+function caseWord(word, first, afterArticle) {
+  if ((KEEP.has(word) && !afterArticle) || HYPHEN_CODE.test(word)) return word;
+  const parts = word.split("-");
+  return parts
+    .map((part, i) => {
+      // "CH-" abbreviates chahid (martyr) before a name: "Rue CH-ZEROUAL" reads "Rue Ch-Zeroual".
+      if (part === "CH" && i < parts.length - 1) return "Ch";
+      return casePart(part, first && i === 0, i === 0 ? afterArticle : ARTICLE.test(parts[i - 1]));
+    })
     .join("-");
 }
 
@@ -104,7 +134,17 @@ function words(value) {
   let first = true;
   for (const match of value.matchAll(LATIN_WORD)) {
     const word = match[0];
-    out.push({ index: match.index, from: word, to: caseWord(word, first) });
+    const prev = out.at(-1);
+    const spaced = prev !== undefined && /^\s+$/.test(value.slice(prev.index + prev.from.length, match.index));
+    // "1 ER NOVEMBRE": the ordinal joins its number, "1er".
+    if (spaced && /^\d+$/.test(prev.from) && SPACED_ORDINAL.test(word)) {
+      out.pop();
+      const from = value.slice(prev.index, match.index + word.length);
+      out.push({ index: prev.index, from, to: prev.from + word.toLocaleLowerCase("fr") });
+      continue;
+    }
+    const afterArticle = spaced && ARTICLE.test(prev.from);
+    out.push({ index: match.index, from: word, to: caseWord(word, first, afterArticle) });
     if (LATIN.test(word)) first = false;
   }
   return out;

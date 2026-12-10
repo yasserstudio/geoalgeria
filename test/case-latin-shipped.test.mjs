@@ -14,6 +14,10 @@ const shipped = [...new Set(shippedCasingValues().map((v) => v.value))];
 const allCaps = shipped.map((s) => s.toLocaleUpperCase("fr")).filter((s, i) => s.length === shipped[i].length);
 const values = [...new Set([...shipped, ...allCaps])];
 const NON_LATIN = /[^\p{Script=Latin}]/gu;
+// The one change that is not a change of case (#586): "1 ER NOVEMBRE" joins its
+// ordinal to the number, "1er Novembre". The properties below compare against the
+// input with that space taken out.
+const joinOrdinals = (s) => s.replace(/(?<![\p{L}\d'’.°-])(\d+)\s+(ERE|ER|EME|EM|ÈRE|ÈME)(?![\p{L}\d'’.°-])/gu, "$1$2");
 
 /** Up to 20 counter-examples, for a readable failure. */
 const failing = (predicate) => values.filter((value) => !predicate(value, caseLatin(value))).slice(0, 20);
@@ -25,20 +29,24 @@ test("the corpus is the real shipped data", () => {
 
 test("only case changes: the output lower-cased equals the input lower-cased", () => {
   const lower = (s) => s.toLocaleLowerCase("fr");
-  assert.deepEqual(failing((input, output) => lower(output) === lower(input)), []);
+  assert.deepEqual(failing((input, output) => lower(output) === lower(joinOrdinals(input))), []);
 });
 
 test("every non-Latin character is byte-identical, in place", () => {
   const nonLatin = (s) => [...s.matchAll(NON_LATIN)].map((m) => `${m.index}:${m[0]}`).join();
-  assert.deepEqual(failing((input, output) => output.length === input.length && nonLatin(output) === nonLatin(input)), []);
+  assert.deepEqual(
+    failing((input, output) => output.length === joinOrdinals(input).length && nonLatin(output) === nonLatin(joinOrdinals(input))),
+    [],
+  );
 });
 
 test("idempotent: casing a cased value changes nothing", () => {
   assert.deepEqual(failing((_input, output) => caseLatin(output) === output), []);
 });
 
-test("every keep-list word in the input is still there in capitals", () => {
-  const kept = (s) => new Set(s.match(WORD) ?? []);
+test("every keep-list word in the input is still there in capitals, unless it follows the article El/Al", () => {
+  // "Hai El BADR" is a neighbourhood, حي البدر, not the bank (#586).
+  const kept = (s) => new Set((s.match(WORD) ?? []).filter((word, i, all) => !/^(el|al)$/i.test(all[i - 1] ?? "")));
   assert.deepEqual(
     failing((input, output) => {
       const out = kept(output);

@@ -44,6 +44,49 @@ describe("caseLatin", () => {
     assert.equal(caseLatin("ETUS-C CONSTANTINE"), "ETUS-C Constantine");
   });
 
+  // #586: the cases below come from shipped values.
+  it("cases a keep-list word after the article El/Al as a name", () => {
+    assert.equal(caseLatin("STATION HAI EL BADR"), "Station Hai El Badr");
+    assert.equal(caseLatin("Hai El-BADR"), "Hai El-Badr");
+    assert.equal(caseLatin("RUE EL ALEM ABDEREZAK"), "Rue El Alem Abderezak");
+    assert.equal(caseLatin("AGENCE BADR ORAN"), "Agence BADR Oran");
+    assert.equal(caseLatin("ALEM M'CHEDELLAH"), "ALEM M'Chedellah");
+  });
+
+  it("capitalises the word after any one-letter elision", () => {
+    assert.equal(caseLatin("MAQUAM E'CHAHID"), "Maquam E'Chahid");
+    assert.equal(caseLatin("RUE Z'MIRLI"), "Rue Z'Mirli");
+    assert.equal(caseLatin("CHAMBRE D'AGRICULTURE DE M'SILA"), "Chambre d'Agriculture de M'Sila");
+    assert.equal(caseLatin("L'ECOLE"), "L'Ecole");
+    assert.equal(caseLatin("OUED M'ZI"), "Oued M'Zi");
+    assert.equal(caseLatin("RUE DE L'APC"), "Rue de l'APC");
+  });
+
+  it("writes French ordinals as 1er, joined to their number", () => {
+    assert.equal(caseLatin("RUE 1 ER NOVEMBRE"), "Rue 1er Novembre");
+    assert.equal(caseLatin("Cite 01 ERE Novembre"), "Cite 01ere Novembre");
+    assert.equal(caseLatin("AVENUE DU 1ER NOVEMBRE"), "Avenue du 1er Novembre");
+    assert.equal(caseLatin("CITE SAADA 4EME TRANCHE"), "Cite Saada 4eme Tranche");
+    assert.equal(caseLatin("1ERE PLAGE"), "1ere Plage");
+  assert.equal(caseLatin("1 ÈRE PLAGE"), "1ère Plage");
+  });
+
+  it("cases a word glued to a number and keeps short codes", () => {
+    assert.equal(caseLatin("CITE 119LOGEMENTS"), "Cite 119Logements");
+    assert.equal(caseLatin("RUE 1ER NOVEMBRE1954"), "Rue 1er Novembre1954");
+    assert.equal(caseLatin("CITE 5 JUILLET1962"), "Cite 5 Juillet1962");
+    assert.equal(caseLatin("ESO001016"), "ESO001016");
+    assert.equal(caseLatin("CITE BEIRA N61 SEC48"), "Cite Beira N61 SEC48");
+    assert.equal(caseLatin("SETIF RP LS1 RN06"), "Setif RP LS1 RN06");
+    assert.equal(caseLatin("EPLF2 UV06 OPGI3216"), "EPLF2 UV06 OPGI3216");
+    assert.equal(caseLatin("ROUTE N°06 W.MILA"), "Route N°06 W.MILA");
+  });
+
+  it("writes the chahid abbreviation CH- as Ch-", () => {
+    assert.equal(caseLatin("RUE CH-ZEROUAL TAHER"), "Rue Ch-Zeroual Taher");
+    assert.equal(caseLatin("CHU CH-GUEVARA"), "CHU Ch-Guevara");
+  });
+
   it("capitalises a particle that opens the name", () => {
     assert.equal(caseLatin("LES PINS"), "Les Pins");
   });
@@ -67,5 +110,9 @@ describe("caseLatinChanges", () => {
       { from: "KOUASMIA", to: "Kouasmia" },
     ]);
     assert.deepEqual(caseLatinChanges("Adrar Centre"), []);
+    assert.deepEqual(caseLatinChanges("RUE 1 ER"), [
+      { from: "RUE", to: "Rue" },
+      { from: "1 ER", to: "1er" },
+    ]);
   });
 });

@@ -32,7 +32,7 @@
     },
     {
       "path": "packages/banques/data/branches.json",
-      "sha256": "1ee297ce4abbf79b39604c3f4b1f709b6a414820bb5218e0f6616eabad427787"
+      "sha256": "4cfba58adcc4a6b02332c77937cfe5ff709ef9d29f44120d5ea2e067d3a77082"
     },
     {
       "path": "packages/banques/data/institutions.json",
@@ -52,11 +52,11 @@
     },
     {
       "path": "packages/buses/data/stations.json",
-      "sha256": "949df3401a472bdd4011f100a8b035d1736fcc6af225b3f4ea40841f50e4804f"
+      "sha256": "62d7b9281063a0b125e0c29b292d3bedd815317a7d036c557e4c8ced8c2a676d"
     },
     {
       "path": "packages/cliniques/data/cliniques.json",
-      "sha256": "f5b372e50863a822cfb110861d82944c8b7665c5134c8e14bf4fc1d379cc0fcc"
+      "sha256": "15e3fa7d7ae579927e549a79869afb26c6efb587700ff38ff135804938befe28"
     },
     {
       "path": "packages/cliniques/data/metadata.json",
@@ -68,7 +68,7 @@
     },
     {
       "path": "packages/culture/data/culture.json",
-      "sha256": "1fbf896859c6233197363f30990910db13af17e792da4fe8af2cf2e5c90c5dac"
+      "sha256": "e380e8dd117f28dd1c17832df5443b392c04f46b7fdf92563833028f39e58a09"
     },
     {
       "path": "packages/culture/data/metadata.json",
@@ -92,7 +92,7 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "403b54d1554677d627d44b1e2d1b06f89789bd46922adb49f327f9af9e694380"
+      "sha256": "94fe6e9fa137c1d683ce7cbf133fbcc58791e16131634b3f41f588f7001533fd"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
@@ -104,11 +104,11 @@
     },
     {
       "path": "packages/emploi/data/alem.json",
-      "sha256": "df690d465ae6995901757a9defd616db03780a98afe9cfea70f678fd3db10b13"
+      "sha256": "e0d69a537a33e4c24ab27d63cc4a1974568ae6c9179586ebba89325d5053678d"
     },
     {
       "path": "packages/emploi/data/awem.json",
-      "sha256": "6eda6ab5f3f48abebb04cdfda30b6fa2c3817ec2042433f87ebae0d55784af43"
+      "sha256": "52158d9deb75d3b3b6fc13e385e9f18a397a56724e3ac6288775ca1c28e047d7"
     },
     {
       "path": "packages/emploi/data/metadata.json",
@@ -140,7 +140,7 @@
     },
     {
       "path": "packages/formation-professionnelle/data/establishments.json",
-      "sha256": "485b521e42f6d55520bb0ae7a8ffdfebec3c154fa96b71650d09cfb28a51b286"
+      "sha256": "4cac254f4bb24807d40692f283b7a3eb9c835ca91f9ed53053414b1660a1741c"
     },
     {
       "path": "packages/formation-professionnelle/data/metadata.json",
@@ -160,7 +160,7 @@
     },
     {
       "path": "packages/gares-routieres/data/stations.json",
-      "sha256": "3fbd8cbb398a067425594ab0b4d7ad54cac3c576f5d6cc9773fbe858dc11509a"
+      "sha256": "5f927067978f398a8a957e56d4b8b44d21e6cfd494dfc51267f826c0181a140a"
     },
     {
       "path": "packages/industrie-pharmaceutique/data/industrie-pharmaceutique.json",
@@ -172,7 +172,7 @@
     },
     {
       "path": "packages/jeunesse/data/institutions.json",
-      "sha256": "da9529ec975a50af2203bbb1d6137091645a905a83abca495798f3948258f4f1"
+      "sha256": "efe17d02e8776468ce34f12b9cc5e6406b6d8d81897fac1027a7920401643d84"
     },
     {
       "path": "packages/jeunesse/data/metadata.json",
@@ -196,11 +196,11 @@
     },
     {
       "path": "packages/livraison/data/stopdesks.json",
-      "sha256": "cdb5f4616c76a6d9aee058d7de8b75c37ce631115cb04786ec19492ec56d36be"
+      "sha256": "dc0fe8ee2e3d3482cda615caf17b2877709b5ecc1fc98271300f4e2febb0fbd9"
     },
     {
       "path": "packages/mobilis/data/agences.json",
-      "sha256": "e1b06267e9df1fcce084f6e06ae40c2aca5d00c9195aef290c0ffb3b7221a8bd"
+      "sha256": "95c0a122063e71d4020483902defb0e95f91344b219d3d7f21d2be2bd6dac22f"
     },
     {
       "path": "packages/mobilis/data/metadata.json",
@@ -208,7 +208,7 @@
     },
     {
       "path": "packages/mobilis/data/pdv.json",
-      "sha256": "a9a0bffc0972b8834cb0e29a2786d1e98be33e8375e5117935375cb290a9afec"
+      "sha256": "ed1e9453b33128d44c4241a5b6358af0809f375868d77124a891ee94a518afd8"
     },
     {
       "path": "packages/mosquees/data/metadata.json",
@@ -216,7 +216,7 @@
     },
     {
       "path": "packages/mosquees/data/mosquees.json",
-      "sha256": "04b26e08440fd97523c997d12ab463177b25db5c115ca7a1f829fd89c7b42ee3"
+      "sha256": "ae40ae30f82a46f7418a7661ebc2e7cbc337609d4f83a54a4e70ee38e18e01b4"
     },
     {
       "path": "packages/ooredoo/data/metadata.json",
@@ -224,7 +224,7 @@
     },
     {
       "path": "packages/ooredoo/data/stores.json",
-      "sha256": "e9f939dce006542d5a07b904a75aefb0f83a87ad3d6592777090e882bf7f7332"
+      "sha256": "7b2954478332a22924a87e55f126c49a41e630a1c34947aefb290177e49dd3e6"
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
@@ -232,7 +232,7 @@
     },
     {
       "path": "packages/pharmacies/data/pharmacies.json",
-      "sha256": "41b41f64f23476b411c68f7177bf1a06198a3e547086450dc0c90b179d25a5c0"
+      "sha256": "1334a36ff4ec699d3ceab33fc8f055812f77cebb18d7f2f9eb0b7e89dd74db9e"
     },
     {
       "path": "packages/pharmacies/data/retired-ids.json",
@@ -240,7 +240,7 @@
     },
     {
       "path": "packages/poste/data/atms.json",
-      "sha256": "b6b5011ca6736914d83cc60f420f2ea7b5d7c8105bae8f1db00754f753440abb"
+      "sha256": "01a7c861704107d5238a15fee90a38c68d27b05bcdaa2d69312d89fb49a98fa7"
     },
     {
       "path": "packages/poste/data/metadata.json",
@@ -248,7 +248,7 @@
     },
     {
       "path": "packages/poste/data/postoffices.json",
-      "sha256": "6374f4df6374873cbb4c335da0087d5ecdccfa6d7236cf8e3d8878bd5b53c315"
+      "sha256": "936ff73c71f1044a99238b22dc20275bdbdb66e977d753f35aa0e73f7d5a5cb4"
     },
     {
       "path": "packages/protection-civile/data/metadata.json",
@@ -256,7 +256,7 @@
     },
     {
       "path": "packages/protection-civile/data/protection-civile.json",
-      "sha256": "63db9e229f37a7f1cce3206a667da5d7ae27c0931dc0ef3afb296ef5a9a511db"
+      "sha256": "7f0aa43856c8a9d7ddc561ff0ade0dbe2173738412272a09b88b215621d83f55"
     },
     {
       "path": "packages/protection-civile/data/retired-ids.json",
@@ -276,7 +276,7 @@
     },
     {
       "path": "packages/sports/data/facilities.json",
-      "sha256": "3adcfa707c4a11a552a3b12ff15815ee8beb3d9682463969f3b2f9d7b7ef189f"
+      "sha256": "e6f14d761f6066085d2f581ead35890f2a898e2581c5e690f25be3582c1d61b4"
     },
     {
       "path": "packages/sports/data/metadata.json",
@@ -288,7 +288,7 @@
     },
     {
       "path": "packages/telecom/data/5g-djezzy.json",
-      "sha256": "060cf6e130f59aca7c36e04860a6727651c5b518c4bbad74061f10f553ffcc41"
+      "sha256": "d7c46c89444c3a1d730ac2aef33680174c9ae77758766cbc1ee9bb9e775f88c4"
     },
     {
       "path": "packages/telecom/data/5g-mobilis.json",
@@ -296,7 +296,7 @@
     },
     {
       "path": "packages/telecom/data/5g-ooredoo.json",
-      "sha256": "f89500ac36f397ba9e4d2741b15a9b0d82b3859494a902822b4e9bc981ade7f9"
+      "sha256": "a6e2a445a3fd4762655466f090d0f7b697af4f7b607718060282454f803805b2"
     },
     {
       "path": "packages/telecom/data/metadata.json",
@@ -304,7 +304,7 @@
     },
     {
       "path": "packages/tourisme/data/attractions.json",
-      "sha256": "3ed113745004075e40fd3f2f369358fe8b241b4f0fdfb649906c9f2b143ad441"
+      "sha256": "a72f35e22dd249f5e3a82fc108a7ded242173fb3941036ed2ca81fd70ac8ca35"
     },
     {
       "path": "packages/tourisme/data/historic.json",
@@ -312,7 +312,7 @@
     },
     {
       "path": "packages/tourisme/data/lodging.json",
-      "sha256": "5db73da01b7cf1a141ed660f9ab385e112bc27529cefd96bda5c36b8146726e3"
+      "sha256": "619b74f5f21bc3aac65967095ec33cbad304ef13dbe9ab9405d7aa63e071152a"
     },
     {
       "path": "packages/tourisme/data/metadata.json",
@@ -324,7 +324,7 @@
     },
     {
       "path": "packages/tourisme/data/thermal-springs.json",
-      "sha256": "6da43f15ec0c75d0e466d8d8feee45270b576e17b4c663ac45865bddc6b53a67"
+      "sha256": "e9c5cfb8bfd25012f8c0a751c97de8bba2186e0f1ecb7adfe05f50ea638b0e86"
     }
   ],
   "total_datasets": 26,

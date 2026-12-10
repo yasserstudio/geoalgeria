@@ -24,6 +24,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { canonicalCommunes, padCommuneCode } from "./commune-index.mjs";
+import { caseLatin } from "../../packages/schema/index.js";
 
 const TRANSLATIONS = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "translations");
 
@@ -105,11 +106,12 @@ export function translationTable(pkg) {
 }
 
 /**
- * Source text as a table lookup compares it, ignoring case: casing names at the source
+ * Source text as a table lookup compares it, up to casing: casing names at the source
  * (private tracker #536, #537) never re-keys a table, so an entry written in capitals
- * still matches.
+ * still matches. The text goes through caseLatin first because casing also joins a
+ * spaced ordinal ("1 ER" to "1er", #586), the one change it makes beyond case.
  */
-export const textMatchKey = (text) => (typeof text === "string" ? text.toLowerCase() : text);
+export const textMatchKey = (text) => (typeof text === "string" ? caseLatin(text).toLowerCase() : text);
 
 // Checked entries of a table, by field and id, and by field and source text ignoring case.
 const indexes = new WeakMap();

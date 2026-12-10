@@ -132,7 +132,7 @@
       "record_id": "bdl-424",
       "status": "corrected",
       "publish_action": "patch",
-      "expect": { "name": "Sidi Ali", "address": "01, BVD du 1ER Novembre Sidi Ali", "bank_id": "bdl", "wilaya_code": "27", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "expect": { "name": "Sidi Ali", "address": "01, BVD du 1er Novembre Sidi Ali", "bank_id": "bdl", "wilaya_code": "27", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
       "patch": { "lat": 36.0974362, "lng": 0.4145834, "geo_precision": "exact", "geo_method": "osm_node" },
       "evidence": [
         { "url": "https://www.google.com/maps/d/viewer?mid=1wA-ijVkToyjzgG-d_EzHoC-GLU8", "checked_at": "2026-09-09", "note": "BDL's published branch map identifies agency 424 in Sidi Ali." },

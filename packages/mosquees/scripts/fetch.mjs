@@ -28,6 +28,7 @@
  *
  * Usage: node scripts/fetch.mjs            # live pull
  *        node scripts/fetch.mjs --cache    # rebuild from research/mosquees/{wikidata,osm}-raw.json
+ *        node scripts/fetch.mjs --reemit   # re-emit the committed records, no pull
  */
 
 import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
@@ -405,6 +406,10 @@ function assignIds(rows) {
 
 // --- main ------------------------------------------------------------------
 async function main() {
+  // --reemit runs the emit over the committed records, reading neither the network nor
+  // research/: how a shared rule change (casing, #586) lands while the staged pulls are
+  // not the ones the committed records were built from. Ids, links and points are kept.
+  if (process.argv.includes("--reemit")) return reemit();
   // Offline replay: rebuild from the committed Wikidata + OSM pulls with no network.
   const OFFLINE = process.argv.includes("--cache");
   const wdRaw = OFFLINE
@@ -455,6 +460,21 @@ async function main() {
     retiredIds,
   });
   console.log(`Wrote ${records.length} mosques → v2 (${metadata.named} named, ${metadata.wilayas_covered} wilayas).`);
+}
+
+function reemit() {
+  const cfg = MIGRATIONS.mosquees;
+  const { updated, retrieved } = resolveDates(OUT_DIR, true);
+  const { records, metadata } = writePackageV2({
+    pkg: "mosquees",
+    dir: OUT_DIR,
+    files: [{ file: "mosquees.json", rows: (readCommitted(OUT_DIR, "mosquees.json") ?? []).map(caseRecord) }],
+    meta: cfg.meta,
+    updated,
+    retrieved,
+    retiredIds: readRetiredIds(OUT_DIR),
+  });
+  console.log(`Re-emitted ${records.length} mosques → v2 (${metadata.named} named, ${metadata.wilayas_covered} wilayas).`);
 }
 
 main().catch((e) => {
