@@ -12,7 +12,7 @@
 
 </div>
 
-Les **165 agences commerciales** (*Agence Mobilis*) et les **12 180 points de
+Les **164 agences commerciales** (*Agence Mobilis*) et les **12 180 points de
 vente agréés** de **Mobilis** (ATM Mobilis), l'opérateur mobile public algérien.
 Les agences disposent de noms et adresses bilingues FR/AR ainsi que de
 coordonnées GPS ; les points de vente disposent du nom, de l'adresse et de la
@@ -26,7 +26,7 @@ npm install @geoalgeria/mobilis
 ```js
 import mobilis from "@geoalgeria/mobilis";
 
-const agences = mobilis.agences();   // 165 agences Mobilis géocodées
+const agences = mobilis.agences();   // 164 agences Mobilis géocodées
 const pdv = mobilis.pdv();           // 12 180 points de vente agréés
 const all = mobilis.all();           // tout (agences en premier)
 
@@ -39,7 +39,7 @@ const inBabEzzouar = pdv.filter((p) => p.commune === "BAB EZZOUAR");
 
 ## Ce que vous pouvez construire
 
-- **Localisateurs d'agences** – coordonnées de chacune des 165 agences, prêtes
+- **Localisateurs d'agences** – coordonnées de chacune des 164 agences, prêtes
   pour un tri par distance ou un affichage sur carte.
 - **Couverture par commune** – les points de vente sont associés à leur commune,
   ce qui permet de compter ou classer la présence de Mobilis par commune/wilaya.
@@ -49,7 +49,7 @@ const inBabEzzouar = pdv.filter((p) => p.commune === "BAB EZZOUAR");
 
 | Jeu de données | Nombre | Coordonnées | Notes |
 | --- | --- | --- | --- |
-| Agences (*Agence Mobilis*) | **165** | ✅ les 165 | bilingue FR/AR, 56/58 wilayas |
+| Agences (*Agence Mobilis*) | **164** | ✅ les 164 | bilingue FR/AR, 65/69 wilayas |
 | Points de vente agréés | **12 180** | ❌ aucune | nom FR + adresse + commune |
 
 > Les points de vente constituent un **annuaire au niveau communal** – la source
@@ -80,7 +80,7 @@ Les fichiers **CSV et GeoJSON** se trouvent dans le dépôt sous [`data/`](data)
 
 ```
 data/
-  agences.json              # 165 agences (tableau)
+  agences.json              # 164 agences (tableau)
   pdv.json                  # 12 180 points de vente (tableau)
   metadata.json             # source, comptages, generated_at
   csv/agences.csv           # dépôt + bundle Release (pas dans le tarball npm)
@@ -117,8 +117,8 @@ data/
   "id": "pdv-01-001",
   "code": "2955",
   "type": "pdv",
-  "name": "PDV LIBRAIRIE GAFA ABDERRAHMANE",
-  "address": "RUE 17 OCTOBRE CITE 20 AOUT N 03",
+  "name": "PDV  Librairie Gafa Abderrahmane",
+  "address": "Rue 17 Octobre Cite 20 Aout N 03",
   "commune": "ADRAR",
   "commune_code": "0101",
   "commune_ar": "أدرار",
@@ -160,12 +160,12 @@ Les données proviennent du localisateur de magasins de **Mobilis**
 (<https://mobilis.dz/mapagence>). Il n'existe pas d'API documentée – le
 localisateur appelle quelques endpoints JSON derrière un en-tête
 `X-Requested-With`, et le site est protégé par un WAF. Exécutez `npm run fetch`
-pour régénérer toutes les sorties : il initialise une session, parcourt les 58
-wilayas pour les deux catégories, analyse les chaînes de coordonnées
-`"lat, lng"` (en gérant les lignes avec virgule décimale) et normalise les codes
-de wilaya. Mobilis enregistre les données selon le **schéma à 58 wilayas**, donc
-les nouvelles wilayas 59–69 apparaissent actuellement sous leur wilaya mère –
-comme pour les données d'Algérie Poste et de l'ANEM.
+pour régénérer toutes les sorties : il initialise une session, parcourt les 69
+wilayas de la source pour les deux catégories, analyse les chaînes de coordonnées
+`"lat, lng"` (en gérant les lignes avec virgule décimale) et rattache les noms
+arabes des wilayas chez Mobilis aux codes canoniques de GeoAlgeria. Cette
+jointure par le nom est nécessaire, car les identifiants numériques 59 à 69 de
+Mobilis ne suivent pas l'ordre des codes officiels.
 `npm run fetch -- --cache` régénère les mêmes sorties hors ligne à partir des
 captures versionnées dans `sources/mobilis/`. Les noms et adresses en caractères
 latins sont écrits en casse normale à la génération (« Cite 200 Logts ») ; les
