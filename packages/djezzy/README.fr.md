@@ -83,7 +83,7 @@ data/
 ```json
 {
   "id": "01-001",
-  "name": "ADRAR",
+  "name": "Adrar",
   "wilaya_code": "01",
   "commune_code": "0101",
   "commune": "Adrar",
@@ -100,7 +100,7 @@ data/
   "type": "boutique",
   "category": "C",
   "address": "Groupe 74, Prés souk Dinar Tayeb, Adrar.",
-  "hours": "08H00 - 18H00",
+  "hours": "08H00 - 19H30",
   "code_ouverture": null
 }
 ```
@@ -118,6 +118,10 @@ porte une vraie coordonnée publiée par l'opérateur.
 > [`geoalgeria`](https://www.npmjs.com/package/geoalgeria). La wilaya est quasi
 > exacte ; la commune est une approximation (proximité de centroïde, non
 > inclusion dans le polygone).
+
+**Casse.** Les noms et adresses de boutiques en caractères latins sont écrits en
+casse normale (« Adrar », « Tlemcen - El Qods ») ; le nom de commune et les
+horaires restent tels que publiés.
 
 ## Besoin des divisions administratives ?
 

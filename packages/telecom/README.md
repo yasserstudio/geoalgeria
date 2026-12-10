@@ -110,7 +110,7 @@ coverage-specific fields:
   "source": "djezzy",
   "operator": "djezzy",
   "technology": "5G",
-  "address": "AIN BENIAN"
+  "address": "Ain Benian"
 }
 ```
 
@@ -128,6 +128,10 @@ no commune at all; Mobilis and Ooredoo publish a commune name but no street
 address). For Ooredoo,
 `name` is the covered commune and points are `approximate`
 (`operator_commune_point`), one point per covered commune, not a cell site.
+
+**Casing.** Latin site names and addresses are written in normal case
+("Ain Benian"); acronyms such as AADL or ZI stay in capitals, and the commune
+labels are kept exactly as each operator writes them.
 
 ## Need the administrative divisions too?
 

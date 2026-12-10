@@ -14,6 +14,8 @@
 // (so a partial fetch can't silently clobber good committed data). Raw payloads
 // are the exception: each operator's response is captured to sources/telecom/
 // the moment it arrives, so the evidence survives even an aborted run.
+// Casing: Latin names and addresses are cased (shared caseRecord, #536, #540)
+// at emit, after ids and the military filter; commune labels stay as published.
 // Run: node scripts/fetch.mjs            # live pull (captures to sources/telecom/)
 //      node scripts/fetch.mjs --cache    # offline rebuild from sources/telecom/
 
@@ -24,6 +26,7 @@ import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { MIGRATIONS, writePackageV2, resolveDates, readRetiredIds } from "../../../scripts/lib/v2-transforms.mjs";
 import { writeCapture, readCapture, stableStringify } from "../../../scripts/lib/source-store.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 import { reconcileCurrentWilayaByCommune } from "../../../scripts/lib/current-wilaya-by-commune.mjs";
 
 // Offline replay: rebuild from the committed captures with no network, a dead
@@ -375,11 +378,13 @@ async function main() {
 
   // Emit v2 via the shared writer, mapping each operator's v1-shaped rows
   // through the same per-file maps the cutover used (ids are content-
-  // deterministic, so no carry-over pass is needed).
+  // deterministic, so no carry-over pass is needed). Latin names and addresses
+  // are cased here, after the ids (hashed from source text) and the military
+  // filter, and before the review ledger; `commune` stays as the operator wrote it.
   const cfg = MIGRATIONS.telecom;
   const files = cfg.files.map((s) => {
     const op = s.file.replace(/^5g-/, "").replace(/\.json$/, "");
-    return { file: s.file, rows: perOperator[op].map(s.map) };
+    return { file: s.file, rows: perOperator[op].map(s.map).map(caseRecord) };
   });
   // A live pull stamps today; a --cache replay reuses the committed dates, so an
   // offline rebuild reproduces the committed files whatever day it runs on.

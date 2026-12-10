@@ -19,14 +19,23 @@
  * assignment is effectively exact (wilayas are large); commune is best-effort
  * (centroid proximity, not polygon containment): stated honestly in the README.
  *
- * Usage: node scripts/fetch.mjs
+ * CASING. Latin names (#536, #540) and addresses are cased (shared caseRecord) after id
+ * assignment and carry-over (both key on source codes) and before the review
+ * ledger; the commune label and hours stay as written.
+ *
+ * REPLAY. The locator page is live-only and no raw capture was ever stored, so
+ * `--cache` replays the committed boutiques.json through the same casing with
+ * the committed dates (no network, no re-join, ids untouched).
+ *
+ * Usage: node scripts/fetch.mjs [--cache]
  */
 
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import https from "node:https";
-import { MIGRATIONS, writePackageV2, carryOverIds, readCommitted, readRetiredIds } from "../../../scripts/lib/v2-transforms.mjs";
+import { MIGRATIONS, writePackageV2, carryOverIds, readCommitted, readRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "data");
@@ -218,8 +227,30 @@ function assignIds(rows) {
   return rows;
 }
 
+// --- emit ------------------------------------------------------------------
+// Case the v2 records (see CASING above) and emit them via the shared writer.
+function emit(v2, { updated, retrieved }, retiredIds) {
+  writePackageV2({
+    pkg: "djezzy",
+    dir: OUT_DIR,
+    files: [{ file: "boutiques.json", rows: v2.map(caseRecord) }],
+    meta: MIGRATIONS.djezzy.meta,
+    updated,
+    retrieved,
+    retiredIds,
+  });
+}
+
+// Replay the committed v2 records with the committed dates (see REPLAY above).
+function replay() {
+  const v2 = readCommitted(OUT_DIR, "boutiques.json");
+  emit(v2, resolveDates(OUT_DIR, true), readRetiredIds(OUT_DIR));
+  console.log(`Replayed ${v2.length} boutiques (no network).`);
+}
+
 // --- main ------------------------------------------------------------------
 async function main() {
+  if (process.argv.includes("--cache")) return replay();
   console.log("Fetching Djezzy boutiques…");
   const html = await getPage();
   const raw = extractStores(html);
@@ -249,16 +280,7 @@ async function main() {
   const v2 = rows.map(cfg.map);
   const retiredIds = readRetiredIds(OUT_DIR);
   carryOverIds(v2, readCommitted(OUT_DIR, "boutiques.json"), (r) => (r.refs?.djezzy ? `dz:${r.refs.djezzy}` : null), "djezzy", retiredIds);
-  const today = new Date().toISOString().slice(0, 10);
-  writePackageV2({
-    pkg: "djezzy",
-    dir: OUT_DIR,
-    files: [{ file: "boutiques.json", rows: v2 }],
-    meta: cfg.meta,
-    updated: today,
-    retrieved: today,
-    retiredIds,
-  });
+  emit(v2, resolveDates(OUT_DIR, false), retiredIds);
   const wilayas = new Set(v2.map((r) => r.wilaya_code).filter(Boolean)).size;
   console.log(`Wrote ${v2.length} boutiques (${wilayas} wilayas) → v2 to data/.`);
 }
