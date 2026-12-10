@@ -74,6 +74,10 @@ metadata().wilayas_covered; // 25
 | `commune_centroid` | 126 | Commune resolved; centroid of that commune |
 | `wilaya_centroid` | 45 | Only the wilaya is known; wilaya centroid |
 
+**Casing.** Latin manufacturer names are written in normal case ("EPE SPA
+Groupe Industriel Saidal Dar El Beida"); legal forms and acronyms such as SPA,
+SARL, EURL or EPE stay in capitals.
+
 ## Formats
 
 - `data/industrie-pharmaceutique.json` – full array (typed by `types/index.d.ts`)

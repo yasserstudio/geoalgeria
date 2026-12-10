@@ -16,7 +16,13 @@
  * effectively exact; commune best-effort). Useful contact tags (phone, hours,
  * operator) and a `dispensing` flag are kept where OSM has them.
  *
- * Usage: node scripts/fetch.mjs
+ * CASING. Latin names and addresses are cased (shared caseRecord, #536, #543)
+ * after the build pins ids and before the review ledger and the language pass;
+ * acronyms in LATIN_CASE_KEEP and every Arabic value stay as published.
+ *
+ * Usage: node scripts/fetch.mjs            # live pull
+ *        node scripts/fetch.mjs --cache    # rebuild from research/pharmacies/osm-raw.json
+ *        node scripts/fetch.mjs --reemit   # re-emit the committed records, no pull
  */
 
 import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
@@ -28,6 +34,7 @@ import { RESOLVE_RULES, describeLinkage, resolveCommune } from "../../../scripts
 import { TIFINAGH_LETTER, splitByScript, stripLeadingMarks } from "../../../scripts/lib/name-script.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
 import { looseKey } from "../../../packages/normalize/index.js";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 import { communeTable, languageFields } from "../../../scripts/lib/language-pass.mjs";
 import { mergeDoubleMappings } from "../../../scripts/lib/merge-double-mappings.mjs";
 import https from "node:https";
@@ -509,6 +516,9 @@ async function main() {
   const retiredIds = readRetiredIds(OUT_DIR);
   const migrations = readRetiredMigrations(OUT_DIR);
   let rows = REEMIT ? committed : await build(OFFLINE, committed, retiredIds, migrations);
+  // Latin names and addresses are cased once the ids are pinned (the build keys on
+  // source text) and before the ledger, whose expect values are in cased form.
+  rows = rows.map(caseRecord);
   // Reviewed corrections from quality/overrides/pharmacies.json, applied after ids
   // are pinned so a decision's record_id is the published id (geoalgeria#381), and
   // before the language pass so it fills from the reviewed names. The shared helper

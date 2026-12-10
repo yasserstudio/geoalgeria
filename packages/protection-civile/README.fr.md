@@ -56,6 +56,10 @@ metadata().wilayas_covered; // 69
 
 Chaque unité porte `tel`, `fax` et `address` ; **867** communes rattachées par le nom publié par la DGPC (**782** exactement, **85** à une différence d'orthographe de deux éditions au plus) et **13** par le contour communal qui contient le point ; l'une d'elles, `23-017`, est ensuite replacée par une décision de révision.
 
+**Casse.** Les adresses en caractères latins sont écrites en casse normale
+(« Zone Industrielle, Oued Smar ») ; les numéros de route comme RN06 restent en majuscules,
+et `statut` garde les libellés de la DGPC tels qu'elle les publie.
+
 ## Formats
 
 - `data/protection-civile.json`, tableau complet (typé par `types/index.d.ts`)

@@ -25,6 +25,11 @@
  * source carries no French name, so name_fr is left unset; nothing is
  * machine-translated.
  *
+ * CASING. Latin addresses are cased (shared caseRecord, #536, #543)
+ * after the v2 map and before id carry-over (keyed on the DGPC objectid) and the
+ * review ledger; statut labels, acronyms in LATIN_CASE_KEEP and every Arabic
+ * value stay as published.
+ *
  * Usage: node scripts/fetch.mjs            # live pull from dgpc.dz
  *        node scripts/fetch.mjs --if-changed # live pull, rebuild only on a new source hash
  *        node scripts/fetch.mjs --cache    # rebuild from sources/protection-civile/dgpc-units.json
@@ -45,6 +50,7 @@ import {
   dialableContact,
 } from "../../../scripts/lib/v2-transforms.mjs";
 import { communeResolver, WILAYA_BOUNDARIES_DETAILED_PATH } from "../../../scripts/lib/build-utils.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 import {
   COMMUNE_JOIN_CLAUSES,
   createCommuneJoin,
@@ -373,7 +379,7 @@ async function main() {
   // regeneration reproduces the same public join keys rather than re-sequencing.
   const cfg = MIGRATIONS["protection-civile"];
   const { updated, retrieved } = resolveDates(OUT_DIR, OFFLINE);
-  const v2 = rows.map(cfg.map);
+  const v2 = rows.map(cfg.map).map(caseRecord);
   // Carry public ids over by the DGPC objectid. KNOWN RISK: objectid is an
   // ArcGIS-style surrogate the DGPC could renumber server-side; if it ever does, a
   // whole regeneration silently misses its carry keys and re-mints ids. The

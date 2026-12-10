@@ -222,7 +222,7 @@
       "expect": {
         "lat": 21.3335,
         "lng": 0.958699,
-        "geo_precision": "approximate",
+        "geo_precision": "exact",
         "geo_method": "dgpc_map"
       },
       "patch": {
@@ -249,7 +249,7 @@
       "expect": {
         "lat": 21.3335,
         "lng": 0.958699,
-        "geo_precision": "approximate",
+        "geo_precision": "exact",
         "geo_method": "dgpc_map"
       },
       "patch": {
@@ -273,7 +273,7 @@
       "expect": {
         "lat": 34.436001,
         "lng": 5.06884,
-        "geo_precision": "approximate",
+        "geo_precision": "exact",
         "geo_method": "dgpc_map"
       },
       "patch": {
@@ -300,7 +300,7 @@
       "expect": {
         "lat": 34.436001,
         "lng": 5.06884,
-        "geo_precision": "approximate",
+        "geo_precision": "exact",
         "geo_method": "dgpc_map"
       },
       "patch": {
