@@ -83,11 +83,11 @@ data/
 ```json
 {
   "id": "16-01",
-  "name": "ALGER",
+  "name": "Alger",
   "wilaya_code": "16",
-  "commune_code": "1631",
-  "commune": "El Magharia",
-  "commune_ar": "المغارية",
+  "commune_code": "1617",
+  "commune": "Hussein Dey",
+  "commune_ar": "حسين داي",
   "commune_ar_source": "derived",
   "lat": 36.7425,
   "lng": 3.108,
@@ -99,7 +99,7 @@ data/
     "mahatati_agency": "1"
   },
   "official_name": "La gare routière des Grands Invalides de la guerre de libération nationale",
-  "address": "Avenue de L’ALN B.P n°412 – 16040 – Hussein Dey (Alger)",
+  "address": "Avenue de l’ALN B.P n°412 – 16040 – Hussein Dey (Alger)",
   "surface_total_m2": 13000,
   "surface_built_m2": 8000
 }

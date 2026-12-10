@@ -120,7 +120,7 @@ data/
 ```json
 {
   "id": "00053",
-  "name": "Université des sciences et de la technologie d'Alger, Houari Boumediène",
+  "name": "Université des sciences et de la technologie d’Alger, Houari Boumediène",
   "name_ar": "جامعة الجزائر هواري بومدين للعلوم و التكنولوجيا",
   "wilaya_code": "16",
   "commune_code": null,
