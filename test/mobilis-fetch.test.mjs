@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { applyReviewedOverrides } from "../packages/schema/src/review.js";
+import { readCapture } from "../scripts/lib/source-store.mjs";
 import {
   canonicalWilayaCodes,
 } from "../packages/mobilis/scripts/fetch.mjs";
@@ -46,6 +47,12 @@ test("Mobilis wilaya ids resolve through labels, not numeric coincidence", () =>
   assert.equal(codes.get(63), "60");
   assert.equal(codes.get(69), "66");
   assert.equal(new Set(codes.values()).size, 69);
+});
+
+test("the committed wilaya capture joins one-to-one, so a --cache rebuild runs", () => {
+  const codes = canonicalWilayaCodes(readCapture("mobilis", "map-wilayas"));
+  assert.equal(new Set(codes.values()).size, 69);
+  assert.equal(codes.get(53), "53"); // Mobilis writes عين صالح; the registry writes إن صالح
 });
 
 test("Mobilis wilaya joins fail closed on an unmatched label", () => {

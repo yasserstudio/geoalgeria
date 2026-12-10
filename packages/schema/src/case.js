@@ -19,11 +19,12 @@
  * per-package exception.
  */
 export const LATIN_CASE_KEEP = Object.freeze([
-  "AADL", "AEK", "AEP", "ALEM", "ANEM", "AP", "APC", "APW", "AWEM", "BADR",
-  "BDL", "BEA", "BNA", "CASNOS", "CEM", "CFPA", "CHU", "CNAS", "CNEP", "CPA",
-  "CSO", "DFEP", "EHS", "ENP", "ENSA", "EO", "EPA", "EPE", "EPH", "EPIC",
-  "EPSP", "ESO", "EURL", "INSFP", "OMS", "OPGI", "OPOW", "SARL", "SNTF", "SPA",
-  "UNESCO", "USTHB", "USTO", "ZHUN", "ZI",
+  "AADL", "AEK", "AEP", "ALEM", "ALN", "ANEM", "ANP", "AP", "APC", "APW",
+  "AWEM", "BADR", "BBA", "BDL", "BEA", "BNA", "CASNOS", "CEM", "CFPA", "CHU",
+  "CNAS", "CNEP", "CNRA", "CPA", "CSO", "DFEP", "EHS", "ENP", "ENSA", "EO",
+  "EPA", "EPE", "EPH", "EPIC", "EPSP", "ESO", "EURL", "INSFP", "LPA", "OMS",
+  "OPGI", "OPOW", "SARL", "SNTF", "SPA", "UNESCO", "USTHB", "USTO", "VIP", "VSA",
+  "ZHUN", "ZI",
 ]);
 
 const KEEP = new Set(LATIN_CASE_KEEP);
@@ -37,7 +38,8 @@ const VOWEL = /[AEIOUYÀÂÄÉÈÊËÎÏÔÖÙÛÜ]/;
 export const LATIN_WORD = /[\p{Script=Latin}\d'’.°-]+/gu;
 const LATIN = /\p{Script=Latin}/u;
 
-function capitalize(word) {
+/** A word in Title case ("Cite"), the form the rule writes for an ALL CAPS word. @internal */
+export function capitalize(word) {
   const lower = word.toLocaleLowerCase("fr");
   return lower.charAt(0).toLocaleUpperCase("fr") + lower.slice(1);
 }
