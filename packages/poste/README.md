@@ -156,6 +156,10 @@ reconciles each office through its canonical `commune_code`. It also reconciles
 90 ATMs where the exact French or Arabic commune name, mother-wilaya relationship, and
 sole polygon containment agree. `source_wilaya_code` preserves a differing
 provider value.
+`npm run fetch -- --cache` re-emits the committed records offline. Latin names
+and addresses are written in normal case as they are read ("Cite 20 Aout");
+acronyms such as APC or UPW stay in capitals, and Arabic is kept exactly as
+Algérie Poste writes it.
 
 ## Licence & attribution
 

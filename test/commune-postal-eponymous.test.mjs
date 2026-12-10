@@ -43,19 +43,19 @@ const tight = (s) =>
  * rule 2 holds in place, listed so that a NEW one is a failure.
  */
 const RULE_2_KEEPS = [
-  "114 Tamantit: 01021 BOUFADI, not 01029 TAMENTIT",
-  "231 Bouzeghaia: 02019 HEUMIS AIN BEIDA, not 02021 BOUZGHAIA",
-  "539 Gosbat: 05068 DJERIAT, not 05090 CHAABET EL GOSBAT",
-  "604 Taourit Ighil: 06035 TIZI EL KORN, not 06115 TAOURIRT IGHIL",
-  "1009 Taghzout: 10055 CHABET BRAHEM, not 10089 BOUIRA TAGHZOUT",
-  "1040 Ouled Rached: 10076 OUED EL KHMIS, not 10081 BOUIRA OULED RACHED",
-  "1602 Sidi M'hamed: 16007 ALGER 1ER MAI, not 16012 ALGER SIDI M'HAMED",
-  "1607 Casbah: 16001 ALGER 1ER NOVEMBRE, not 16022 ALGER HAUTE CASBAH",
-  "2406 Oued Ferragha: 24038 BOUKAMOUZA, not 24047 OUED FRAGHA",
-  "2732 Hassiane: 27033 BENI YAHI, not 27035 EL HASSIANE",
-  "4104 Machroha: 41010 AIN SEYNOUR, not 41017 MECHROHA",
-  "5504 Nezla: 55004 AIN SAHRA, not 55010 TOUGGOURT NEZLA",
-  "5505 Zaouia El Abidia: 55018 ZAOUIA SIDI LABED, not 55039 05 JUILLET ZAOUIA EL ABIDIA",
+  "114 Tamantit: 01021 Boufadi, not 01029 Tamentit",
+  "231 Bouzeghaia: 02019 Heumis Ain Beida, not 02021 Bouzghaia",
+  "539 Gosbat: 05068 Djeriat, not 05090 Chaabet El Gosbat",
+  "604 Taourit Ighil: 06035 Tizi El Korn, not 06115 Taourirt Ighil",
+  "1009 Taghzout: 10055 Chabet Brahem, not 10089 Bouira Taghzout",
+  "1040 Ouled Rached: 10076 Oued El Khmis, not 10081 Bouira Ouled Rached",
+  "1602 Sidi M'hamed: 16007 Alger 1ER Mai, not 16012 Alger Sidi M'hamed",
+  "1607 Casbah: 16001 Alger 1ER Novembre, not 16022 Alger Haute Casbah",
+  "2406 Oued Ferragha: 24038 Boukamouza, not 24047 Oued Fragha",
+  "2732 Hassiane: 27033 Beni Yahi, not 27035 El Hassiane",
+  "4104 Machroha: 41010 Ain Seynour, not 41017 Mechroha",
+  "5504 Nezla: 55004 Ain Sahra, not 55010 Touggourt Nezla",
+  "5505 Zaouia El Abidia: 55018 Zaouia Sidi Labed, not 55039 05 Juillet Zaouia El Abidia",
 ];
 
 test("a commune publishes its eponymous office's code wherever it has one", () => {

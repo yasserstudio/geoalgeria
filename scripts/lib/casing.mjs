@@ -22,7 +22,7 @@ export const CASING_FIELDS = Object.freeze(["name", "name_fr", "address", "adres
  * them, and the review takes no evidence from them. Each casing ticket (#538-#545)
  * adds its package; #546 deletes this list so the guard covers every package.
  */
-export const CASED_PACKAGES = Object.freeze(["mobilis"]);
+export const CASED_PACKAGES = Object.freeze(["mobilis", "poste"]);
 
 /** Files under a package's data/ that hold no records: metadata, retirements, bundles. */
 const notRecords = (file) =>

@@ -19,12 +19,14 @@
  * per-package exception.
  */
 export const LATIN_CASE_KEEP = Object.freeze([
-  "AADL", "AEK", "AEP", "ALEM", "ALN", "ANEM", "ANP", "AP", "APC", "APW",
-  "AWEM", "BADR", "BBA", "BDL", "BEA", "BNA", "CASNOS", "CEM", "CFPA", "CHU",
-  "CNAS", "CNEP", "CNRA", "CPA", "CSO", "DFEP", "EHS", "ENP", "ENSA", "EO",
-  "EPA", "EPE", "EPH", "EPIC", "EPSP", "ESO", "EURL", "INSFP", "LPA", "OMS",
-  "OPGI", "OPOW", "SARL", "SNTF", "SPA", "UNESCO", "USTHB", "USTO", "VIP", "VSA",
-  "ZHUN", "ZI",
+  "AADL", "ADDL", "AEH", "AEK", "AEP", "ALEM", "ALN", "ANEM", "ANP", "AP",
+  "APC", "APW", "AWEM", "BADR", "BBA", "BDL", "BEA", "BEO", "BNA", "CADM",
+  "CASNOS", "CED", "CEM", "CFPA", "CHU", "CIA", "CNAS", "CNEP", "CNRA", "CPA",
+  "CSO", "CTA", "DFEP", "DUPW", "EAK", "EHS", "EHU", "ENP", "ENSA", "EO", "EPA",
+  "EPE", "EPH", "EPI", "EPIC", "EPLF", "EPRS", "EPSP", "ESO", "EURL", "INSFP",
+  "ITFC", "LPA", "OEA", "OEB", "OEM", "OMS", "OPGI", "OPOW", "PELM", "RADP",
+  "RCU", "ROSF", "SARL", "SBA", "SNTF", "SPA", "UNESCO", "UPW", "USTHB", "USTO",
+  "VIP", "VSA", "ZHUN", "ZI",
 ]);
 
 const KEEP = new Set(LATIN_CASE_KEEP);
