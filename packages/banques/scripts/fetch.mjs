@@ -7,16 +7,25 @@
 // misconfigured, so we fetch via `curl -k` with a browser UA. Run scripts/build.mjs
 // afterwards to derive CSV + GeoJSON + metadata.
 //
-// Usage: node scripts/fetch.mjs
+// CASING. Latin names and addresses are cased as they are emitted, after the BNA/BEA
+// reviewed seeds have matched on the source text and before the review ledger sees them
+// (private tracker #536, #542): a ledger `expect` or `patch` on `name` or `address` is
+// written in the cased form. `--cache` replays the committed branches.json through the
+// same casing with no network; the casing is idempotent, so a replay of cased records is
+// byte-identical.
+//
+// Usage: node scripts/fetch.mjs [--cache]
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 import { MIGRATIONS } from "../../../scripts/lib/v2-transforms.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 const SCRIPTS = dirname(fileURLToPath(import.meta.url));
 const DATA = join(SCRIPTS, "..", "data");
 const REF = join(SCRIPTS, "..", "..", "dataset", "data", "geojson");
+const OFFLINE = process.argv.includes("--cache");
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36";
 
 // ---- geo reference (from the flagship dataset) ---------------------------
@@ -499,6 +508,20 @@ const SOURCES = [
   { bank_id: "hsbc", kind: "seed", seed: "hsbc.json" },
 ];
 
+// Emit branches.json in the canonical v2 GeoRecord shape, Latin names and addresses cased
+// (see CASING above), sorted by id. Run `node scripts/build.mjs` afterwards to refresh the
+// CSV/GeoJSON/metadata.
+const byId = (a, b) => (String(a.id) < String(b.id) ? -1 : String(a.id) > String(b.id) ? 1 : 0);
+const emit = (v2) => writeFileSync(join(DATA, "branches.json"), JSON.stringify(v2.map(caseRecord).sort(byId), null, 2) + "\n");
+
+if (OFFLINE) {
+  console.log("Replaying the committed branches.json (no network)…");
+  const committed = JSON.parse(readFileSync(join(DATA, "branches.json"), "utf8"));
+  emit(committed);
+  console.log(`total ${committed.length}`);
+  process.exit(0);
+}
+
 const reviewedBna = JSON.parse(readFileSync(join(SCRIPTS, "seeds", "bna-reviewed.json"), "utf8"));
 const reviewedById = new Map(reviewedBna.map((x) => [x.id, x]));
 const reviewedBea = JSON.parse(readFileSync(join(SCRIPTS, "seeds", "bea-reviewed.json"), "utf8"));
@@ -538,11 +561,8 @@ for (const r of records) {
   if (n > 0) r.id = `${r.id}-${n}`;
 }
 
-// Emit branches.json in the canonical v2 GeoRecord shape (the shared branches map).
-// Run `node scripts/build.mjs` afterwards to refresh the CSV/GeoJSON/metadata.
-const branchMap = MIGRATIONS.banques.files.find((f) => f.file === "branches.json").map;
-const v2 = records.map(branchMap).sort((a, b) => (String(a.id) < String(b.id) ? -1 : String(a.id) > String(b.id) ? 1 : 0));
-writeFileSync(join(DATA, "branches.json"), JSON.stringify(v2, null, 2) + "\n");
+// The shared branches map gives the v2 shape; emit() cases, sorts and writes.
+emit(records.map(MIGRATIONS.banques.files.find((f) => f.file === "branches.json").map));
 
 // inspection summary
 const byBank = {};

@@ -4,7 +4,7 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
-import { caseLatinChanges } from "../../packages/schema/index.js";
+import { caseLatin, caseLatinChanges } from "../../packages/schema/index.js";
 import { LATIN_WORD, capitalize } from "../../packages/schema/src/case.js";
 
 const REPO_ROOT = fileURLToPath(new URL("../..", import.meta.url));
@@ -17,12 +17,18 @@ const PACKAGES = join(REPO_ROOT, "packages");
  */
 export const CASING_FIELDS = Object.freeze(["name", "name_fr", "address", "adresse_fr"]);
 
+/** Case a record's CASING_FIELDS in place with caseLatin (idempotent) and return it. */
+export function caseRecord(record) {
+  for (const field of CASING_FIELDS) if (typeof record[field] === "string") record[field] = caseLatin(record[field]);
+  return record;
+}
+
 /**
  * Packages whose builders case their names and addresses: the casing guard covers
  * them, and the review takes no evidence from them. Each casing ticket (#538-#545)
  * adds its package; #546 deletes this list so the guard covers every package.
  */
-export const CASED_PACKAGES = Object.freeze(["mobilis", "poste"]);
+export const CASED_PACKAGES = Object.freeze(["banques", "mobilis", "poste"]);
 
 /** Files under a package's data/ that hold no records: metadata, retirements, bundles. */
 const notRecords = (file) =>
