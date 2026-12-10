@@ -288,16 +288,17 @@ export function bbox(rows: GeoRecord[]): BBox | null;
 export const LATIN_CASE_KEEP: readonly string[];
 /**
  * A Latin name or address with its ALL CAPS words written with a leading capital: keep-list acronyms,
- * roman numerals, dotted initials, vowel-less tokens and tokens with a digit kept;
- * French particles lower case inside a name; Arabic and other scripts untouched.
+ * roman numerals, dotted initials, vowel-less tokens and tokens with a digit kept
+ * (plus `keep`, extra acronyms for this call); French particles lower case inside a
+ * name; Arabic and other scripts untouched.
  * @internal Exported for the GeoAlgeria package builders; no semver promise.
  */
-export function caseLatin(value: string): string;
+export function caseLatin(value: string, keep?: readonly string[]): string;
 /**
  * The words caseLatin changes in `value`, in order.
  * @internal Exported for the GeoAlgeria package builders; no semver promise.
  */
-export function caseLatinChanges(value: string): { from: string; to: string }[];
+export function caseLatinChanges(value: string, keep?: readonly string[]): { from: string; to: string }[];
 
 export function pointInGeometry(
   lng: number,

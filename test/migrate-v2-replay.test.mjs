@@ -520,7 +520,7 @@ for (const [pkg, file, map] of SPECS) {
       // touched 486 names.
       // writePackageV2 cases every Latin name and address it emits (#536, #546);
       // the frozen v1 rows predate that, so replay it here too. test/casing-guard keeps the shipped files cased.
-      const produced = foldNameDashes(caseRecord(map(v1)));
+      const produced = foldNameDashes(caseRecord(map(v1), pkg));
       if (produced.geo_precision === "exact" && shared.has(`${produced.lat},${produced.lng}`))
         produced.geo_precision = "approximate";
       // A key may name the file ("atms.json/1513") where ids repeat across files.

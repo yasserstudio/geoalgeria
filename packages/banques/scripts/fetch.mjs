@@ -512,7 +512,7 @@ const SOURCES = [
 // (see CASING above), sorted by id. Run `node scripts/build.mjs` afterwards to refresh the
 // CSV/GeoJSON/metadata.
 const byId = (a, b) => (String(a.id) < String(b.id) ? -1 : String(a.id) > String(b.id) ? 1 : 0);
-const emit = (v2) => writeFileSync(join(DATA, "branches.json"), JSON.stringify(v2.map(caseRecord).sort(byId), null, 2) + "\n");
+const emit = (v2) => writeFileSync(join(DATA, "branches.json"), JSON.stringify(v2.map((r) => caseRecord(r, "banques")).sort(byId), null, 2) + "\n");
 
 if (OFFLINE) {
   console.log("Replaying the committed branches.json (no network)…");

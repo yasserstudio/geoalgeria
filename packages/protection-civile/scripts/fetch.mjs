@@ -381,7 +381,7 @@ async function main() {
   const { updated, retrieved } = resolveDates(OUT_DIR, OFFLINE);
   // Cased here as well as in the writer: the refresh safety gate below compares
   // `name` and `address` with the committed (cased) units.
-  const v2 = rows.map(cfg.map).map(caseRecord);
+  const v2 = rows.map(cfg.map).map((r) => caseRecord(r, "protection-civile"));
   // Carry public ids over by the DGPC objectid. KNOWN RISK: objectid is an
   // ArcGIS-style surrogate the DGPC could renumber server-side; if it ever does, a
   // whole regeneration silently misses its carry keys and re-mints ids. The

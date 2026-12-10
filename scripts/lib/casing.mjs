@@ -8,6 +8,7 @@ import { caseLatin, caseLatinChanges } from "../../packages/schema/index.js";
 
 const REPO_ROOT = fileURLToPath(new URL("../..", import.meta.url));
 const PACKAGES = join(REPO_ROOT, "packages");
+const PACKAGE_NAMES = new Set(readdirSync(PACKAGES).filter((pkg) => statSync(join(PACKAGES, pkg)).isDirectory()));
 
 /**
  * The fields the casing rule owns (Owner, 5 Dec): Latin names and addresses only.
@@ -17,13 +18,41 @@ const PACKAGES = join(REPO_ROOT, "packages");
 export const CASING_FIELDS = Object.freeze(["name", "name_fr", "address", "adresse_fr"]);
 
 /**
- * A copy of the record with its CASING_FIELDS cased by caseLatin (idempotent).
+ * Acronyms a package keeps in capitals on top of LATIN_CASE_KEEP: words that are an
+ * acronym there and a word elsewhere, so they cannot join the shared list (EP is a
+ * primary school in ecoles, a post office in poste, "épouse" in mobilis and pharmacies; EM a
+ * middle school; ITE a teacher training institute, in ecoles and sports). The writer and the guard both
+ * read this table; add a package here, never a patch in a builder.
+ */
+export const PACKAGE_CASE_KEEP = Object.freeze({
+  ecoles: Object.freeze(["EM", "EP", "ITE"]),
+  "enseignement-superieur": Object.freeze(["EP"]),
+  poste: Object.freeze(["EP"]),
+  sports: Object.freeze(["ITE"]),
+});
+
+/**
+ * The package acronyms a shipped value keeps: its package's, or for a dataset copy
+ * (packages/dataset/data/poste/...) the package it copies.
+ * @param {{ pkg: string, file?: string }} value
+ */
+export function packageCaseKeep({ pkg, file }) {
+  const copied = pkg === "dataset" ? /^packages\/dataset\/data\/([^/]+)\//.exec(file ?? "")?.[1] : undefined;
+  return PACKAGE_CASE_KEEP[copied ?? pkg];
+}
+
+/**
+ * A copy of the record with its CASING_FIELDS cased by caseLatin (idempotent), with
+ * `pkg`'s own acronyms (PACKAGE_CASE_KEEP) kept.
  * writePackageV2 runs it on every row it emits; a builder calls it itself only
  * where it emits outside that writer, or reads a name before it.
  */
-export function caseRecord(record) {
+export function caseRecord(record, pkg) {
+  // A mistyped package would silently drop its acronyms.
+  if (!PACKAGE_NAMES.has(pkg)) throw new Error(`caseRecord: unknown package "${pkg}"`);
+  const keep = PACKAGE_CASE_KEEP[pkg];
   const out = { ...record };
-  for (const field of CASING_FIELDS) if (typeof out[field] === "string") out[field] = caseLatin(out[field]);
+  for (const field of CASING_FIELDS) if (typeof out[field] === "string") out[field] = caseLatin(out[field], keep);
   return out;
 }
 
@@ -85,7 +114,7 @@ function* fileValues(node, path = "", owner = null) {
  * @param {string[]} [packages] package directory names; all of them when omitted
  */
 export function shippedCasingValues(packages) {
-  const names = packages ?? readdirSync(PACKAGES).filter((pkg) => statSync(join(PACKAGES, pkg)).isDirectory());
+  const names = packages ?? [...PACKAGE_NAMES];
   const out = [];
   for (const pkg of names) {
     let files;
@@ -111,14 +140,14 @@ export function shippedCasingValues(packages) {
 export function casingViolations(values) {
   const out = [];
   for (const { pkg, file, field, id, value } of values) {
-    for (const { from, to } of caseLatinChanges(value)) out.push({ pkg, file, field, id, word: from, cased: to });
+    for (const { from, to } of caseLatinChanges(value, packageCaseKeep({ pkg, file }))) out.push({ pkg, file, field, id, word: from, cased: to });
   }
   return out;
 }
 
 /** One guard finding as the line its failure prints. */
 export const describeViolation = ({ pkg, file, field, id, word, cased }) =>
-  `${pkg}: ${file} ${id} ${field}: "${word}" is ALL CAPS (cased: "${cased}"); case it at the source with caseLatin, or add a real acronym to LATIN_CASE_KEEP`;
+  `${pkg}: ${file} ${id} ${field}: "${word}" is ALL CAPS (cased: "${cased}"); case it at the source with caseLatin, or add a real acronym to LATIN_CASE_KEEP (PACKAGE_CASE_KEEP if it is a word elsewhere)`;
 
 /** How many Latin letters a word has, for the 2 to 4 letter acronym-candidate flag. */
 const latinLetterCount = (word) => (word.match(/\p{Script=Latin}/gu) ?? []).length;
@@ -128,13 +157,13 @@ const latinLetterCount = (word) => (word.match(/\p{Script=Latin}/gu) ?? []).leng
  * distinct changed word with its count, and the lowered 2 to 4 letter words, the
  * acronym candidates the Owner checks (Owner, 9 Dec). A particle the rule writes in
  * lower case ("DE" to "de") is not a candidate.
- * @param {{ value: string }[]} values
+ * @param {{ pkg?: string, file?: string, value: string }[]} values
  */
 export function casingReview(values) {
   const words = new Map();
   let changed = 0;
-  for (const { value } of values) {
-    const changes = caseLatinChanges(value);
+  for (const { pkg, file, value } of values) {
+    const changes = caseLatinChanges(value, pkg && packageCaseKeep({ pkg, file }));
     if (changes.length === 0) continue;
     changed += 1;
     for (const { from, to } of changes) {

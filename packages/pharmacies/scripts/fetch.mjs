@@ -518,7 +518,7 @@ async function main() {
   let rows = REEMIT ? committed : await build(OFFLINE, committed, retiredIds, migrations);
   // Latin names and addresses are cased once the ids are pinned (the build keys on
   // source text) and before the ledger, whose expect values are in cased form.
-  rows = rows.map(caseRecord);
+  rows = rows.map((r) => caseRecord(r, "pharmacies"));
   // Reviewed corrections from quality/overrides/pharmacies.json, applied after ids
   // are pinned so a decision's record_id is the published id (geoalgeria#381), and
   // before the language pass so it fills from the reviewed names. The shared helper

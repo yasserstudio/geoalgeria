@@ -20,8 +20,11 @@
  * Official abbreviations that stay in capitals. Tokens with no vowel (CNL, BP),
  * dotted initials (C.E.M, M.A), roman numerals and anything with a digit are kept
  * without being listed; this list holds the ones a vowel would otherwise turn into
- * a word ("Apc", "Epsp"). A wrongly lowered acronym is added here, never as a
- * per-package exception.
+ * a word ("Apc", "Epsp"). A wrongly lowered acronym is added here. The one
+ * exception is a word that is an acronym in one package and a word in another
+ * ("EP" is a primary school in ecoles, "épouse" in mobilis): it is passed as
+ * `keep` by that package's builder, from one declared table (PACKAGE_CASE_KEEP in
+ * the repository's scripts/lib/casing.mjs), never patched in place.
  */
 export const LATIN_CASE_KEEP = Object.freeze([
   "AADL", "ABK", "ABP", "ADDL", "ADL", "AEH", "AEK", "AEP", "AGB", "AGF", "AJ",
@@ -84,13 +87,13 @@ const SPACED_ORDINAL = new RegExp(`^(${ORDINAL_SUFFIX})$`);
 /** A letter run glued to a number is cased only from this length: shorter runs are codes ("SEC48", "ESO001016"). */
 const GLUED_MIN = 4;
 
-function casePart(part, first, afterArticle = false) {
+function casePart(part, first, afterArticle, keep) {
   if (part.length <= 1) return part;
   if (part.includes(".")) return part;
   // Only words written entirely in capitals change.
   if (part !== part.toLocaleUpperCase("fr")) return part;
-  if (/\d/.test(part)) return caseGlued(part);
-  if ((KEEP.has(part) && !afterArticle) || ROMAN.test(part) || !VOWEL.test(part)) return part;
+  if (/\d/.test(part)) return caseGlued(part, keep);
+  if ((keep.has(part) && !afterArticle) || ROMAN.test(part) || !VOWEL.test(part)) return part;
 
   const elision = /^(\p{Lu})(['’])(.+)$/u.exec(part);
   if (elision) {
@@ -98,7 +101,7 @@ function casePart(part, first, afterArticle = false) {
     // French d'/l' keep an acronym after them ("l'APC"); any other letter is an
     // Arabic article or particle before a name ("M'ZI", "E'CHAHID"), cased as a word.
     const french = letter === "D" || letter === "L";
-    return `${french && !first ? letter.toLowerCase() : letter}${mark}${casePart(rest, true, !french)}`;
+    return `${french && !first ? letter.toLowerCase() : letter}${mark}${casePart(rest, true, !french, keep)}`;
   }
 
   const lower = part.toLocaleLowerCase("fr");
@@ -107,29 +110,30 @@ function casePart(part, first, afterArticle = false) {
 }
 
 /** A word glued to a number: an ordinal suffix is lowered ("1er"), a long enough letter run is cased ("119Logements"). */
-function caseGlued(part) {
+function caseGlued(part, keep) {
   const ordinal = ORDINAL.exec(part);
   if (ordinal) return ordinal[1] + ordinal[2].toLocaleLowerCase("fr");
-  return part.replace(/\p{Lu}+/gu, (run) => (run.length >= GLUED_MIN ? casePart(run, true) : run));
+  return part.replace(/\p{Lu}+/gu, (run) => (run.length >= GLUED_MIN ? casePart(run, true, false, keep) : run));
 }
 
 /** A code of capitals joined to a number by a hyphen: a bus line ("AD-1", "AT-3"). */
 const HYPHEN_CODE = /^\p{Lu}{1,4}-\d+$/u;
 
-function caseWord(word, first, afterArticle) {
-  if ((KEEP.has(word) && !afterArticle) || HYPHEN_CODE.test(word)) return word;
+function caseWord(word, first, afterArticle, keep) {
+  if ((keep.has(word) && !afterArticle) || HYPHEN_CODE.test(word)) return word;
   const parts = word.split("-");
   return parts
     .map((part, i) => {
       // "CH-" abbreviates chahid (martyr) before a name: "Rue CH-ZEROUAL" reads "Rue Ch-Zeroual".
       if (part === "CH" && i < parts.length - 1) return "Ch";
-      return casePart(part, first && i === 0, i === 0 ? afterArticle : ARTICLE.test(parts[i - 1]));
+      return casePart(part, first && i === 0, i === 0 ? afterArticle : ARTICLE.test(parts[i - 1]), keep);
     })
     .join("-");
 }
 
 /** Each Latin word of `value` with its cased form, in order. */
-function words(value) {
+function words(value, extraKeep) {
+  const keep = extraKeep?.length ? new Set([...KEEP, ...extraKeep]) : KEEP;
   const out = [];
   let first = true;
   for (const match of value.matchAll(LATIN_WORD)) {
@@ -144,7 +148,7 @@ function words(value) {
       continue;
     }
     const afterArticle = spaced && ARTICLE.test(prev.from);
-    out.push({ index: match.index, from: word, to: caseWord(word, first, afterArticle) });
+    out.push({ index: match.index, from: word, to: caseWord(word, first, afterArticle, keep) });
     if (LATIN.test(word)) first = false;
   }
   return out;
@@ -153,13 +157,15 @@ function words(value) {
 /**
  * The Latin name or address as it should read: ALL CAPS words written with a leading capital, acronyms
  * and particles handled, every other character (Arabic included) exactly as the
- * source wrote it.
+ * source wrote it. `keep` adds acronyms to LATIN_CASE_KEEP for this call.
+ * @param {string} value
+ * @param {readonly string[]} [keep]
  * @internal
  */
-export function caseLatin(value) {
+export function caseLatin(value, keep) {
   let out = "";
   let at = 0;
-  for (const { index, from, to } of words(value)) {
+  for (const { index, from, to } of words(value, keep)) {
     out += value.slice(at, index) + to;
     at = index + from.length;
   }
@@ -169,10 +175,12 @@ export function caseLatin(value) {
 /**
  * The words caseLatin changes in `value`, in order, as `{ from, to }`: what the
  * casing guard reports and what a package review lists.
+ * @param {string} value
+ * @param {readonly string[]} [keep]
  * @internal
  */
-export function caseLatinChanges(value) {
-  return words(value)
+export function caseLatinChanges(value, keep) {
+  return words(value, keep)
     .filter(({ from, to }) => from !== to)
     .map(({ from, to }) => ({ from, to }));
 }

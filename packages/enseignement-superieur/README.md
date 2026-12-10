@@ -184,9 +184,8 @@ points come from `scripts/seeds/campuses.json`, and the build refuses one outsid
 institution's wilaya, closer than 100 m to its main point, or without a second check.
 
 **Casing.** Latin institution names are written in normal case; acronyms such as
-EPSECG stay in capitals. One exception: "EP" (école préparatoire) is written
-"Ep" in 5 former names ("ex Ep SNV Mostaganem"), because the shared keep-list
-cannot hold it while other packages use "EP" for "épouse".
+EPSECG, and "EP" (école préparatoire) in former names such as "ex EP SNV
+Mostaganem", stay in capitals.
 
 ## Need the administrative divisions too?
 

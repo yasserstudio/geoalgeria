@@ -1138,7 +1138,7 @@ export function writePackageV2({
     // Latin names and addresses are cased here, once, for every package (private
     // tracker #536, #546), for the reasons the dash fold below gives. It runs before
     // the review ledger because the ledger's `expect` values are written cased.
-    const reviewed = reviewer.apply(f.file, f.rows.map(caseRecord));
+    const reviewed = reviewer.apply(f.file, f.rows.map((row) => caseRecord(row, pkg)));
     for (const key of Object.keys(review)) review[key] += reviewed.stats[key];
     // No published name carries an em dash or an en dash as a separator: each
     // becomes " - ", a range between two digits is left alone, and nothing but a

@@ -521,7 +521,7 @@ const shapes = osm.line_shapes.map((shape) => {
     terminus2: line.terminus2, terminus2_fr: line.terminus2_fr, terminus2_ar: line.terminus2_ar,
     last_confirmed: line.last_confirmed, source: "osm",
     osm_relation_ids: shape.relation_ids, geometry: shape.geometry,
-  });
+  }, "buses");
 });
 
 const counts = { lines: lines.length, shapes: shapes.length, directions: directions.length, stations: stations.length, memberships: memberships.length };
