@@ -32,7 +32,7 @@ const all = emploi.agencies();      // جميع الـ 331 (AWEM أولاً)
 const inAlger = all.filter((a) => a.wilaya_code === "16");
 
 // البحث عن وكالة محلية بالاسم
-const reggane = alem.filter((a) => a.name.includes("REGGANE"));
+const reggane = alem.filter((a) => a.name.includes("Reggane"));
 ```
 
 ## ما يمكنك بناؤه
@@ -47,6 +47,10 @@ const reggane = alem.filter((a) => a.name.includes("REGGANE"));
 | --- | --- | --- |
 | AWEM (وكالات التشغيل الولائية) | **58** | واحدة لكل ولاية |
 | ALEM (وكالات التشغيل المحلية) | **273** | مكاتب دون مستوى الولاية، مسمّاة حسب المحلّة |
+
+**حالة الأحرف.** تُكتب أسماء الوكالات وعناوينها بالحروف اللاتينية بحالة أحرف
+عادية ("ALEM Reggane")، وتبقى المختصرات مثل ALEM أو AWEM بأحرف كبيرة، وتبقى
+أسماء المسؤولين والبلديات المخدومة كما تكتبها الوكالة الوطنية للتشغيل.
 
 ## الصيغ
 
@@ -89,7 +93,7 @@ data/
 ```json
 {
   "id": "01-02",
-  "name": "ALEM REGGANE",
+  "name": "ALEM Reggane",
   "wilaya_code": "01",
   "commune_code": null,
   "commune": null,
@@ -104,7 +108,8 @@ data/
   "phone": "(049) 320 - 373",
   "fax": "(049) 320 - 372",
   "email": "alem.reggane@anem.dz",
-  "manager": "BELHADJ ABBELKADER"
+  "manager": "BELHADJ ABBELKADER",
+  "communes": "REGGANE,SALI"
 }
 ```
 

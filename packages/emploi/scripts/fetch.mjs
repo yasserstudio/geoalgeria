@@ -19,18 +19,34 @@
  *   2. In the source, `X` is LATITUDE and `Y` is LONGITUDE (inverted from the
  *      usual convention). We map X→lat, Y→lng.
  *
- * Usage: node scripts/fetch.mjs
+ * CASING. Latin names and addresses (`name`, `address`) are cased with the shared
+ * caseLatin rule (private tracker #536, #542) as the v2 records are mapped: after
+ * the id numbering and WILAYA_FIX, which read the source text, and before the
+ * review ledger, which keys on id and reads only codes and coordinates. Manager
+ * names and the `communes` served-list stay as ANEM writes them.
+ *
+ * REPLAY. Most `--cache` modes in this repo replay a raw capture under `sources/`.
+ * ANEM's agencies live only inside the portal's Angular bundle, which changes hash
+ * on every redeploy, and no capture of it was ever stored. So `--cache` here
+ * replays the committed alem.json and awem.json (already mapped and reviewed; the
+ * ledger accepts a patch it already applied) through the same casing with no
+ * network, reusing the committed dates (resolveDates with offline=true). The
+ * casing is idempotent, so a replay of cased records is byte-identical.
+ *
+ * Usage: node scripts/fetch.mjs [--cache]
  */
 
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import https from "node:https";
-import { MIGRATIONS, writePackageV2 } from "../../../scripts/lib/v2-transforms.mjs";
+import { MIGRATIONS, readCommitted, resolveDates, writePackageV2 } from "../../../scripts/lib/v2-transforms.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "data");
 const ORIGIN = "https://www.anem.dz";
 const HEADERS = { "User-Agent": "Mozilla/5.0 (geoalgeria-emploi dataset builder)" };
+const OFFLINE = process.argv.includes("--cache");
 
 // (1) ANEM serves an incomplete TLS chain → Node rejects it. Relax verification
 // for this host only (the data is static & public). Scoped to this agent: we
@@ -221,8 +237,33 @@ function assignAlemIds(rows) {
   return rows;
 }
 
+// --- emit ------------------------------------------------------------------
+// Case the v2 records (see CASING above) and emit them via the shared writer.
+function emit(awem, alem, { updated, retrieved }) {
+  writePackageV2({
+    pkg: "emploi",
+    dir: OUT_DIR,
+    files: [
+      { file: "awem.json", rows: awem.map(caseRecord) },
+      { file: "alem.json", rows: alem.map(caseRecord) },
+    ],
+    meta: MIGRATIONS.emploi.meta,
+    updated,
+    retrieved,
+  });
+}
+
+// Replay the committed v2 records with the committed dates (see REPLAY above).
+function replay() {
+  const awem = readCommitted(OUT_DIR, "awem.json");
+  const alem = readCommitted(OUT_DIR, "alem.json");
+  emit(awem, alem, resolveDates(OUT_DIR, true));
+  console.log(`Replayed ${awem.length} AWEM + ${alem.length} ALEM (no network).`);
+}
+
 // --- main ------------------------------------------------------------------
 async function main() {
+  if (OFFLINE) return replay();
   console.log("Reading bundle hash from ANEM…");
   const index = await getText(`${ORIGIN}/`);
   // Anchor to a real <script src=…> so we never pick the pattern out of a
@@ -258,22 +299,10 @@ async function main() {
   const awem = awemRaw.map(normAwem);
   console.log(`  ${awem.length} AWEM (wilaya) + ${alem.length} ALEM (local) agencies`);
 
-  // Emit v2 via the shared writer (live-only source, so stamp the run's date). The
-  // alem map keeps the `communes` served-list; awem has none.
-  const cfg = MIGRATIONS.emploi;
-  const mapOf = (f) => cfg.files.find((s) => s.file === f).map;
-  const today = new Date().toISOString().slice(0, 10);
-  writePackageV2({
-    pkg: "emploi",
-    dir: OUT_DIR,
-    files: [
-      { file: "awem.json", rows: awem.map(mapOf("awem.json")) },
-      { file: "alem.json", rows: alem.map(mapOf("alem.json")) },
-    ],
-    meta: cfg.meta,
-    updated: today,
-    retrieved: today,
-  });
+  // Live-only source, so stamp the run's date. The alem map keeps the `communes`
+  // served-list; awem has none.
+  const mapOf = (f) => MIGRATIONS.emploi.files.find((s) => s.file === f).map;
+  emit(awem.map(mapOf("awem.json")), alem.map(mapOf("alem.json")), resolveDates(OUT_DIR, false));
   console.log(`Wrote ${awem.length} AWEM + ${alem.length} ALEM → v2.`);
 }
 

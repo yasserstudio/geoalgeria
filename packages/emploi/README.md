@@ -32,7 +32,7 @@ const all = emploi.agencies();      // all 331 (AWEM first)
 const inAlger = all.filter((a) => a.wilaya_code === "16");
 
 // Find a local agency by name
-const reggane = alem.filter((a) => a.name.includes("REGGANE"));
+const reggane = alem.filter((a) => a.name.includes("Reggane"));
 ```
 
 ## What you can build
@@ -47,6 +47,10 @@ const reggane = alem.filter((a) => a.name.includes("REGGANE"));
 | --- | --- | --- |
 | AWEM (wilaya agencies) | **58** | one per wilaya |
 | ALEM (local agencies) | **273** | sub-wilaya offices, named by locality |
+
+**Casing.** Latin agency names and addresses are written in normal case
+("ALEM Reggane"); acronyms such as ALEM or AWEM stay in capitals, and manager
+names and served communes are kept exactly as ANEM writes them.
 
 ## Formats
 
@@ -89,7 +93,7 @@ data/
 ```json
 {
   "id": "01-02",
-  "name": "ALEM REGGANE",
+  "name": "ALEM Reggane",
   "wilaya_code": "01",
   "commune_code": null,
   "commune": null,
@@ -104,7 +108,8 @@ data/
   "phone": "(049) 320 - 373",
   "fax": "(049) 320 - 372",
   "email": "alem.reggane@anem.dz",
-  "manager": "BELHADJ ABBELKADER"
+  "manager": "BELHADJ ABBELKADER",
+  "communes": "REGGANE,SALI"
 }
 ```
 

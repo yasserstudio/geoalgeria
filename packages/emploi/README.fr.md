@@ -32,7 +32,7 @@ const all = emploi.agencies();      // les 331 (AWEM en premier)
 const inAlger = all.filter((a) => a.wilaya_code === "16");
 
 // Trouver une agence locale par son nom
-const reggane = alem.filter((a) => a.name.includes("REGGANE"));
+const reggane = alem.filter((a) => a.name.includes("Reggane"));
 ```
 
 ## Ce que vous pouvez construire
@@ -47,6 +47,11 @@ const reggane = alem.filter((a) => a.name.includes("REGGANE"));
 | --- | --- | --- |
 | AWEM (agences de wilaya) | **58** | une par wilaya |
 | ALEM (agences locales) | **273** | bureaux infra-wilaya, nommés par localité |
+
+**Casse.** Les noms et adresses d'agences en caractères latins sont écrits en
+casse normale (« ALEM Reggane ») ; les sigles comme ALEM ou AWEM restent en
+majuscules, et les noms des responsables et les communes desservies restent tels
+que l'ANEM les écrit.
 
 ## Formats
 
@@ -89,7 +94,7 @@ data/
 ```json
 {
   "id": "01-02",
-  "name": "ALEM REGGANE",
+  "name": "ALEM Reggane",
   "wilaya_code": "01",
   "commune_code": null,
   "commune": null,
@@ -104,7 +109,8 @@ data/
   "phone": "(049) 320 - 373",
   "fax": "(049) 320 - 372",
   "email": "alem.reggane@anem.dz",
-  "manager": "BELHADJ ABBELKADER"
+  "manager": "BELHADJ ABBELKADER",
+  "communes": "REGGANE,SALI"
 }
 ```
 
