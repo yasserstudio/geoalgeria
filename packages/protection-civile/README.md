@@ -61,6 +61,10 @@ metadata().wilayas_covered; // 69
 
 Every unit carries `tel`, `fax` and `address`; **867** communes were matched by the DGPC's own name (**782** exactly, **85** across a spelling difference of up to two edits) and **13** by the commune outline that contains the point; one of them, `23-017`, is then re-placed by a reviewed ledger decision.
 
+**Casing.** Latin addresses are written in normal case ("Zone Industrielle,
+Oued Smar"); road numbers such as RN06 stay in capitals, and `statut` keeps the
+DGPC's own labels as published.
+
 ## Formats
 
 - `data/protection-civile.json`, full array (typed by `types/index.d.ts`)

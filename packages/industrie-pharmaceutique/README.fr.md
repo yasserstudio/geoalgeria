@@ -49,6 +49,10 @@ metadata().wilayas_covered; // 25
 Les 171 enregistrements portent tous `geo_precision: "approximate"` (le registre n'a pas de
 coordonnées réelles ; chaque point est un centroïde, jamais exact).
 
+**Casse.** Les noms de fabricants en caractères latins sont écrits en casse
+normale (« EPE SPA Groupe Industriel Saidal Dar El Beida ») ; les formes
+juridiques et sigles comme SPA, SARL, EURL ou EPE restent en majuscules.
+
 ## Formats
 
 - `data/industrie-pharmaceutique.json` – tableau complet (typé par `types/index.d.ts`)

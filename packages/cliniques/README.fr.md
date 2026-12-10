@@ -143,6 +143,10 @@ La plupart des cliniques sont privées en pratique, mais la carte ne le dit pas.
 enregistrements tagués `emergency=yes`, jamais `false` : un silence de la carte
 n'est pas une affirmation d'absence d'urgences).
 
+**Casse.** Les noms et adresses des structures de soins en caractères latins sont
+écrits en casse normale (« Clinique ORL ») ; les sigles comme EPH, EHS, CHU ou
+SEMEP restent en majuscules.
+
 ## Formats
 
 Le paquet npm livre le **JSON** (importable directement) :

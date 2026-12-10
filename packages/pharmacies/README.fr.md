@@ -45,6 +45,10 @@ metadata().wilayas_covered; // 67
 
 - **Nommées :** 2 473 · **avec téléphone :** 146 · **avec horaires :** 259 · **avec adresse :** 1 162 · **avec `dispensing` :** 536
 
+**Casse.** Les noms et adresses de pharmacies en caractères latins sont écrits
+en casse normale (« pharmacie Kazi ») ; les sigles comme CNAS restent en
+majuscules.
+
 ## Formats
 
 - `data/pharmacies.json` – tableau complet (typé par `types/index.d.ts`)

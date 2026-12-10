@@ -49,6 +49,10 @@ metadata().wilayas_covered; // 25
 جميع السجلات الـ171 تحمل `geo_precision: "approximate"` (لا يتضمّن السجل إحداثيات حقيقية؛
 كل نقطة هي مركز جغرافي، وليست دقيقة أبدًا).
 
+**حالة الأحرف.** تُكتب أسماء المصنّعين بالحروف اللاتينية بحالة أحرف عادية
+("EPE SPA Groupe Industriel Saidal Dar El Beida")، وتبقى الأشكال القانونية
+والمختصرات مثل SPA أو SARL أو EURL أو EPE بأحرف كبيرة.
+
 ## الصيغ
 
 - `data/industrie-pharmaceutique.json` – المصفوفة الكاملة (مُنمّطة عبر `types/index.d.ts`)

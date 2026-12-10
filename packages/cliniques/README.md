@@ -141,6 +141,9 @@ records), `address` (from `addr:*` tags, on 652), `phone` (on 116),
 `emergency=yes`, never `false`: a silent map is not a claim that there is no
 emergency service).
 
+**Casing.** Latin care facility names and addresses are written in normal case
+("Clinique ORL"); acronyms such as EPH, EHS, CHU or SEMEP stay in capitals.
+
 ## Formats
 
 The npm package ships the **JSON** (importable directly):

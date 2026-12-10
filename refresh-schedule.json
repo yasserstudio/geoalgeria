@@ -188,7 +188,7 @@
       "cadence": "manual",
       "last_retrieved": "2026-07-05",
       "next_due": null,
-      "note": "The MIP fabrication register carries no coordinates; records are placed at commune or wilaya centroid by hand."
+      "note": "The MIP fabrication register carries no coordinates; records are placed at commune or wilaya centroid by hand. packages/industrie-pharmaceutique/scripts/build.mjs re-emits the package offline from its committed records (casing, mirrors, metadata); a refresh still has to re-pull the register."
     },
     {
       "package": "@geoalgeria/jeunesse",
