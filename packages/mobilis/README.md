@@ -161,6 +161,10 @@ session, walks all 69 source wilayas for both categories, parses the
 Mobilis's Arabic wilaya labels to GeoAlgeria's canonical codes. That name join
 is required because Mobilis's numeric ids 59–69 use a different ordering from
 the official codes.
+`npm run fetch -- --cache` rebuilds the same outputs offline from the committed
+captures in `sources/mobilis/`. Latin names and addresses are written in normal
+case as they are emitted ("Cite 200 Logts"); acronyms such as APC or LPA stay in
+capitals, and Arabic is kept exactly as Mobilis writes it.
 
 ## Licence & attribution
 

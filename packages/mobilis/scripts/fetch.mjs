@@ -33,7 +33,8 @@
  * `wil=0` returns []; you must loop wilayas. `cat` must be the English name;
  * the numeric category id returns [].
  *
- * Usage: node scripts/fetch.mjs
+ * Usage: node scripts/fetch.mjs            # live pull (needs an Algerian vantage point)
+ *        node scripts/fetch.mjs --cache    # rebuild from the committed sources/mobilis captures
  */
 
 import { readFileSync } from "node:fs";
@@ -45,11 +46,14 @@ import {
   carryOverIds,
   readCommitted,
   readRetiredIds,
+  resolveDates,
   writePackageV2,
 } from "../../../scripts/lib/v2-transforms.mjs";
 import {
+  caseLatin,
   containingWilayaCode,
 } from "../../../scripts/lib/build-utils.mjs";
+import { readCapture } from "../../../scripts/lib/source-store.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "data");
@@ -66,8 +70,8 @@ const UA =
   "(KHTML, like Gecko) Chrome/120 Safari/537.36";
 
 const CATEGORIES = [
-  { cat: "Mobilis Agency", type: "agence", file: "agences" }, // category id 4
-  { cat: "Approved Agency", type: "pdv", file: "pdv" }, //        category id 5
+  { cat: "Mobilis Agency", type: "agence", file: "agences", capture: "map-agences" }, // category id 4
+  { cat: "Approved Agency", type: "pdv", file: "pdv", capture: "map-pdv" }, //          category id 5
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -151,6 +155,11 @@ async function getJSON(path, tries = 6) {
 
 // --- helpers ---------------------------------------------------------------
 const str = (v) => (typeof v === "string" && v.trim() !== "" ? v.trim() : null);
+// Latin names and addresses are cased as they are emitted (private tracker #536, #538).
+const cased = (v) => {
+  const s = str(v);
+  return s === null ? null : caseLatin(s);
+};
 // wilaya_id is a number 1..58; the ecosystem keys wilayas as "01".
 const wcode = (v) => {
   const n = Number(v);
@@ -179,6 +188,7 @@ const WILAYA_ALIASES = new Map([
   [arabicKey("عين تيموشنت"), "46"],
   [arabicKey("غيليزان"), "48"],
   [arabicKey("برج باجي المختار"), "50"],
+  [arabicKey("عين صالح"), "53"], // the registry spells In Salah إن صالح (292974c7)
   [arabicKey("تقرت"), "55"],
 ]);
 
@@ -239,9 +249,9 @@ function normAgence(a, wilayaCodes) {
     id: null, // assigned in assignIds()
     code: a.id != null ? String(a.id) : null,
     type: "agence",
-    name: str(a.name),
+    name: cased(a.name),
     name_ar: str(a.name_ar),
-    address: str(a.adress), // source spells it "adress"
+    address: cased(a.adress), // source spells it "adress"
     address_ar: str(a.adress_ar),
     wilaya_code: containingWilayaCode(lat, lng) ?? sourceWilayaCode,
     lat,
@@ -257,8 +267,8 @@ function normPdv(a, wilayaCodes) {
     id: null,
     code: a.id != null ? String(a.id) : null,
     type: "pdv",
-    name: str(a.name),
-    address: str(a.adress),
+    name: cased(a.name),
+    address: cased(a.adress),
     commune: str(a.communes),
     wilaya_code: wilayaCodes.get(Number(a.wilaya_id)) ?? null,
     lat,
@@ -293,7 +303,30 @@ function assignIds(rows) {
 }
 
 // --- main ------------------------------------------------------------------
-async function main() {
+/** One category's source rows, deduplicated by Mobilis id, normalized, with ids. */
+function buildRows(type, data, wilayaCodes) {
+  const seen = new Set();
+  const rows = [];
+  for (const a of data) {
+    if (a.id == null || seen.has(a.id)) continue;
+    seen.add(a.id);
+    rows.push(type === "agence" ? normAgence(a, wilayaCodes) : normPdv(a, wilayaCodes));
+  }
+  return assignIds(rows);
+}
+
+/** The source rows of every category, read from the committed captures. */
+function readCaptures() {
+  const wilayaCodes = canonicalWilayaCodes(readCapture("mobilis", "map-wilayas"));
+  const out = {};
+  for (const { type, file, capture } of CATEGORIES) {
+    out[file] = buildRows(type, readCapture("mobilis", capture), wilayaCodes);
+    console.log(`  ${file}: ${out[file].length} records from sources/mobilis/${capture}.json`);
+  }
+  return out;
+}
+
+async function fetchLive() {
   console.log("Priming Mobilis session (WAF cookies)…");
   await prime();
   console.log(`  cookies: ${[...jar.keys()].join(", ") || "(none)"}`);
@@ -316,38 +349,31 @@ async function main() {
   const out = {};
   for (const { cat, type, file } of CATEGORIES) {
     const q = encodeURIComponent(cat).replace(/%20/g, "+");
-    const seen = new Set();
-    const rows = [];
+    const data = [];
     for (const wil of ids) {
-      const data = await getJSON(`agencies?cat=${q}&wil=${wil}&com=0`);
+      data.push(...(await getJSON(`agencies?cat=${q}&wil=${wil}&com=0`)));
       await sleep(600);
-      for (const a of data) {
-        if (a.id == null || seen.has(a.id)) continue;
-        seen.add(a.id);
-        rows.push(
-          type === "agence"
-            ? normAgence(a, wilayaCodes)
-            : normPdv(a, wilayaCodes),
-        );
-      }
-      process.stdout.write(`\r  [${file}] wilaya ${wil}/${ids.at(-1)}: ${rows.length} records   `);
+      process.stdout.write(`\r  [${file}] wilaya ${wil}/${ids.at(-1)}: ${data.length} rows   `);
     }
     process.stdout.write("\n");
-    assignIds(rows);
-    const geocoded = rows.filter((r) => r.lat != null).length;
-    out[file] = { rows, geocoded };
-    console.log(`  ${file}: ${rows.length} records (${geocoded} geocoded)`);
+    out[file] = buildRows(type, data, wilayaCodes);
+    const geocoded = out[file].filter((r) => r.lat != null).length;
+    console.log(`  ${file}: ${out[file].length} records (${geocoded} geocoded)`);
   }
+  return out;
+}
 
-  const agences = out.agences.rows;
-  const pdv = out.pdv.rows;
+async function main() {
+  const offline = process.argv.includes("--cache");
+  const { agences, pdv } = offline ? readCaptures() : await fetchLive();
 
-  // Emit v2 via the shared writer (live-only source, so stamp the run's date).
-  // The map prefixes ids ag-/pdv-. Only the agencies are geocoded → they get a
-  // GeoJSON; the 12k PDV carry no coordinates and ship JSON/CSV only (geojson:false).
+  // Emit v2 via the shared writer. A live pull stamps the run's date; a `--cache`
+  // replay keeps the committed dates. The map prefixes ids ag-/pdv-. Only the
+  // agencies are geocoded → they get a GeoJSON; the 12k PDV carry no coordinates
+  // and ship JSON/CSV only (geojson:false).
   const cfg = MIGRATIONS.mobilis;
   const mapOf = (f) => cfg.files.find((s) => s.file === f).map;
-  const today = new Date().toISOString().slice(0, 10);
+  const { updated, retrieved } = resolveDates(OUT_DIR, offline);
   const agencesV2 = agences.map(mapOf("agences.json"));
   const pdvV2 = pdv.map(mapOf("pdv.json"));
   const retiredIds = readRetiredIds(OUT_DIR);
@@ -373,8 +399,8 @@ async function main() {
       { file: "pdv.json", geojson: false, rows: pdvV2 },
     ],
     meta: cfg.meta,
-    updated: today,
-    retrieved: today,
+    updated,
+    retrieved,
     retiredIds,
   });
   console.log(`Wrote ${agences.length} agences + ${pdv.length} PDV → v2.`);

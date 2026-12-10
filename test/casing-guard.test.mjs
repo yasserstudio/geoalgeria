@@ -2,17 +2,18 @@
 // keep-list reaches a shipped name or address of a migrated package.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { CASING_FIELDS, casingReview, casingViolations, describeViolation, shippedCasingValues } from "../scripts/lib/casing.mjs";
-
-/**
- * Packages whose builders case their names and addresses. Each casing ticket
- * (#538-#545) adds its package; #546 deletes this list so the guard covers every
- * package.
- */
-const MIGRATED = [];
+import {
+  CASING_FIELDS,
+  CASED_PACKAGES,
+  casingReview,
+  casingViolations,
+  describeViolation,
+  knownWords,
+  shippedCasingValues,
+} from "../scripts/lib/casing.mjs";
 
 test("migrated packages ship no ALL CAPS Latin word in a name or address", () => {
-  const found = casingViolations(shippedCasingValues(MIGRATED));
+  const found = casingViolations(shippedCasingValues(CASED_PACKAGES));
   assert.deepEqual(found.map(describeViolation), []);
 });
 
@@ -47,6 +48,27 @@ test("the review counts changed words and flags lowered 2 to 4 letter words", ()
     { from: "RUE", to: "Rue", count: 1 },
   ]);
   assert.deepEqual(review.flagged.map((w) => w.from), ["OSRA", "RUE"]);
+});
+
+test("a word is known when two packages the rule has not cased already write it cased", () => {
+  const values = [
+    { pkg: "a", value: "Rue Didouche, cité Ben Ali" },
+    { pkg: "b", value: "Rue des Martyrs" },
+    { pkg: "b", value: "Ben Mhidi" },
+    { pkg: "a", value: "lpa 200 logts" },
+    { pkg: "c", value: "Lot lpa" },
+    { pkg: "cased", value: "Cite Lpa Lot" },
+    { pkg: "d", value: "Cite" },
+  ];
+  const known = knownWords(values, ["cased"]);
+  assert.deepEqual([...known].sort(), ["Ben", "Rue"]);
+});
+
+test("the review sets known words apart from the acronym candidates", () => {
+  const values = ["RUE OSRA", "CITE TCOM"].map((value) => ({ value }));
+  const review = casingReview(values, new Set(["Rue", "Cite"]));
+  assert.deepEqual(review.flagged.map((w) => w.from), ["OSRA", "TCOM"]);
+  assert.deepEqual(review.vouched.map((w) => w.from), ["CITE", "RUE"]);
 });
 
 test("the shipped reader finds names and addresses in record files only", () => {

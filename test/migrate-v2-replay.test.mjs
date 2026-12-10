@@ -33,9 +33,10 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { MIGRATIONS } from "../scripts/migrate-to-v2.mjs";
 import { afterReviewFor } from "../scripts/lib/v2-transforms.mjs";
-import { sharedPoints } from "../packages/schema/index.js";
+import { caseLatin, sharedPoints } from "../packages/schema/index.js";
 import { foldNameDashes } from "../scripts/lib/no-em-dash.mjs";
 import { communeTable, languageFields, translationTable } from "../scripts/lib/language-pass.mjs";
+import { CASED_PACKAGES, CASING_FIELDS } from "../scripts/lib/casing.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf-8"));
@@ -491,6 +492,13 @@ const COMMUNE_CODE_ENRICHED = new Set([
   "sante",
 ]);
 
+const CASED = new Set(CASED_PACKAGES);
+function caseMigrated(pkg, record) {
+  if (!CASED.has(pkg)) return record;
+  for (const field of CASING_FIELDS) if (typeof record[field] === "string") record[field] = caseLatin(record[field]);
+  return record;
+}
+
 for (const [pkg, file, map] of SPECS) {
   test(`migrate-to-v2 replay: ${pkg}/${file} reproduces the committed records`, () => {
     const sample = FIXTURE.packages[pkg].files[file];
@@ -516,7 +524,10 @@ for (const [pkg, file, map] of SPECS) {
       // replay calls, so replay it here as demoteSharedPoints is replayed below.
       // Per-record CORRECTIONS entries would be the alternative, and the fold
       // touched 486 names.
-      const produced = foldNameDashes(map(v1));
+      // A casing-migrated builder cases its Latin names and addresses as it emits
+      // them (#536), before the per-record transform; the frozen v1 rows predate
+      // that, so replay it here too. test/casing-guard keeps the shipped files cased.
+      const produced = foldNameDashes(caseMigrated(pkg, map(v1)));
       if (produced.geo_precision === "exact" && shared.has(`${produced.lat},${produced.lng}`))
         produced.geo_precision = "approximate";
       // A key may name the file ("atms.json/1513") where ids repeat across files.

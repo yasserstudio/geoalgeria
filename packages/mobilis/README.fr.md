@@ -166,6 +166,11 @@ wilayas pour les deux catégories, analyse les chaînes de coordonnées
 de wilaya. Mobilis enregistre les données selon le **schéma à 58 wilayas**, donc
 les nouvelles wilayas 59–69 apparaissent actuellement sous leur wilaya mère –
 comme pour les données d'Algérie Poste et de l'ANEM.
+`npm run fetch -- --cache` régénère les mêmes sorties hors ligne à partir des
+captures versionnées dans `sources/mobilis/`. Les noms et adresses en caractères
+latins sont écrits en casse normale à la génération (« Cite 200 Logts ») ; les
+sigles comme APC ou LPA restent en majuscules, et l'arabe reste tel que Mobilis
+l'écrit.
 
 ## Licence et attribution
 
