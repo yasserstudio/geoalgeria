@@ -7,7 +7,12 @@ import { caseLatin, LATIN_CASE_KEEP } from "../packages/schema/index.js";
 import { LATIN_WORD as WORD } from "../packages/schema/src/case.js";
 import { shippedCasingValues } from "../scripts/lib/casing.mjs";
 
-const values = [...new Set(shippedCasingValues().map((v) => v.value))];
+const shipped = [...new Set(shippedCasingValues().map((v) => v.value))];
+// Every package is cased now (#545), so the shipped values alone leave the rule
+// nothing to do. Their ALL CAPS copies (where upper-casing keeps the length) put it
+// back to work on real names: "Rue Bahloul Brahim" becomes "RUE BAHLOUL BRAHIM".
+const allCaps = shipped.map((s) => s.toLocaleUpperCase("fr")).filter((s, i) => s.length === shipped[i].length);
+const values = [...new Set([...shipped, ...allCaps])];
 const NON_LATIN = /[^\p{Script=Latin}]/gu;
 
 /** Up to 20 counter-examples, for a readable failure. */

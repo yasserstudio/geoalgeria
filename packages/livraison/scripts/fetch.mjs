@@ -29,6 +29,11 @@
  * Every source pull is committed under sources/livraison/ (see the capture section
  * below), so the package rebuilds offline from the store with --cache.
  *
+ * CASING. Stop-desk names and addresses are cased (shared caseRecord, #536, #545)
+ * after the v2 map, on a live run and on a --cache replay; ids never read a name.
+ * Acronyms in LATIN_CASE_KEEP (APC, ONA, SAA ...) and every Arabic value stay as
+ * published. carriers.json is the hand-written seed and is not cased.
+ *
  * Usage: node scripts/fetch.mjs          # live pull from every carrier
  *        node scripts/fetch.mjs --cache  # rebuild from sources/livraison/, no network
  */
@@ -40,6 +45,7 @@ import { dirname, join } from "node:path";
 import { MIGRATIONS, writePackageV2, readCommitted, readRetiredIds, readPendingIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
 import { wcode } from "../../../scripts/lib/commune-resolver.mjs";
 import { readCapture, writeCapture } from "../../../scripts/lib/source-store.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA = join(__dirname, "..", "data");
@@ -1332,7 +1338,7 @@ async function main() {
   writePackageV2({
     pkg: "livraison",
     dir: DATA,
-    files: [{ file: "stopdesks.json", rows: stopdesks.map(cfg.map) }],
+    files: [{ file: "stopdesks.json", rows: stopdesks.map(cfg.map).map(caseRecord) }],
     meta: cfg.meta,
     updated,
     retrieved,

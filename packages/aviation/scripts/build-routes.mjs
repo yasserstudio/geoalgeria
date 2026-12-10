@@ -32,6 +32,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { toCSV } from "../../schema/index.js";
 import { foldNameDashes } from "../../../scripts/lib/no-em-dash.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA = join(__dirname, "..", "data");
@@ -75,7 +76,9 @@ function main() {
   // script writes route-endpoints.json and the route GeoJSON itself rather than
   // through writePackageV2, so it folds the separator here, the one place both files
   // and the from_name/to_name they carry are read from (#294).
-  const endpoints = foldNameDashes(rawEndpoints);
+  // The endpoint `name` is cased too (shared caseRecord, #536, #545), here for the
+  // same reason: from_name/to_name are copied from it.
+  const endpoints = foldNameDashes(rawEndpoints).map(caseRecord);
   const ep = Object.fromEntries(endpoints.map((e) => [e.iata, e]));
 
   // One flat table: planned routes are marked rather than split into a second

@@ -60,6 +60,10 @@ import stations from "@geoalgeria/ferroviaire/data/stations.json" with { type: "
 **CSV et GeoJSON** sont dans le dépôt sous [`data/`](data) et joints à chaque
 [GitHub Release](https://github.com/yasserstudio/geoalgeria/releases).
 
+**Casse.** Les noms des gares en caractères latins sont écrits en casse
+normale : « Cité Universitaire CUBE 1 » devient « Cité Universitaire Cube 1 ».
+Les sigles comme SNTF, IGMO ou USTO restent en majuscules.
+
 ## Source & licence
 
 Composite de **Wikidata** (CC0) et **OpenStreetMap** (© contributeurs OpenStreetMap,

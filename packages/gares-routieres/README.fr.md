@@ -81,6 +81,11 @@ data/
   geojson/stations.geojson # entités Point (74 géocodées)
 ```
 
+**Casse.** Les noms et adresses des gares routières en caractères latins
+sont écrits en casse normale : « CONSTANTINE - POLE D'ECHANGE » devient
+« Constantine - Pole d'Echange ». Les sigles comme BBA ou ALN restent en
+majuscules.
+
 ## Source
 
 Données de **SOGRAL – EPE SOGRAL Spa** (Société de Gestion des Gares Routières d'Algérie),

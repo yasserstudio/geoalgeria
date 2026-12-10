@@ -88,6 +88,10 @@ Unnamed OSM Stations keep `name`, `name_fr`, and `name_ar` as `null`. Twelve ETU
 Station nodes without a spatial Wilaya assignment are explicitly derived to Wilaya 16
 through the reviewed ETUSA Operator scope and marked `wilaya_method: "operator_scope"`.
 
+**Casing.** Latin Station names are written in normal case: "DOMAINE SI BOUALEM"
+becomes "Domaine Si Boualem". Operator acronyms such as ETUSA or ETUS and line
+codes such as "AD-1" stay in capitals.
+
 ## Sources and licences
 
 ETUSA Line attributes come from French Wikipedia under **CC BY-SA 4.0**. Shapes,

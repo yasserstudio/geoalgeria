@@ -52,6 +52,10 @@ const alger = ferroviaire.stationsByWilaya(16);
 تغطي **50 ولاية**، وكلها مُحدّدة جغرافيًا. يرتبط `wilaya_code` بنموذج الـ69 ولاية في
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
 
+**حالة الأحرف.** تُكتب أسماء المحطات بالحروف اللاتينية بحالة أحرف عادية: "Cité
+Universitaire CUBE 1" يصبح "Cité Universitaire Cube 1". وتبقى المختصرات مثل SNTF
+أو IGMO أو USTO بأحرف كبيرة.
+
 ## المصدر والرخصة
 
 تجميعة من **Wikidata** (CC0) و**OpenStreetMap** (© مساهمو OpenStreetMap، ODbL 1.0)، مع
