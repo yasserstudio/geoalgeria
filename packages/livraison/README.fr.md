@@ -162,6 +162,10 @@ utilisez le package principal
 complet des 69 wilayas auquel `wilaya_code` se rattache ici. Utilisez `@geoalgeria/livraison`
 quand vous avez *uniquement* besoin des données de livraison.
 
+**Casse.** Les noms et adresses des bureaux de retrait en caractères latins sont
+écrits en casse normale : « RUE BAHLOUL BRAHIM » devient « Rue Bahloul Brahim ».
+Les sigles comme APC, CNAS ou ONA restent en majuscules.
+
 ## Sources
 
 Les bureaux de retrait proviennent des transporteurs qui publient des données d'agences ouvertes :

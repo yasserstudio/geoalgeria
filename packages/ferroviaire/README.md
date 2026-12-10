@@ -118,6 +118,10 @@ nearest-centroid join against `geoalgeria`. `id` is an opaque string, unique wit
 records are geocoded, so `null` doesn't occur here); `geo_method` records how the
 coordinate was sourced (e.g. `osm_node`, `wikidata`). External ids live under `refs`.
 
+**Casing.** Latin station names are written in normal case: "Cité Universitaire
+CUBE 1" becomes "Cité Universitaire Cube 1". Acronyms such as SNTF, IGMO or USTO
+stay in capitals.
+
 ## Source & licence
 
 A composite of **Wikidata** (CC0) and **OpenStreetMap** (© OpenStreetMap contributors,

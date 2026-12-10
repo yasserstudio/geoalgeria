@@ -4,6 +4,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { MIGRATIONS, writePackageV2 } from "../../../scripts/lib/v2-transforms.mjs";
 import { readCapture } from "../../../scripts/lib/source-store.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..", "..", "..");
@@ -504,10 +505,17 @@ const stations = osm.stations.map((source) => {
 const fullPositionMissed = Object.keys(NODE_FULL_POSITION).filter((key) => !fullPositionHit.has(key));
 if (fullPositionMissed.length) throw new Error(`buses: NODE_FULL_POSITION ${fullPositionMissed.join(", ")} matched no captured node`);
 
+// CASING. Line and Station names are cased (shared caseRecord, #536, #545) here,
+// before the Shapes copy them, so every file agrees; ids are built from refs and OSM
+// ids, never a name. Acronyms in LATIN_CASE_KEEP (ETUSA, ETUS, ETO ...), line codes
+// ("AD-1") and every Arabic value stay as published. caseRecord cases in place; the
+// Lines are cased again after the v2 map, which composes a name for a nameless Line.
+for (const row of [...lines, ...stations]) caseRecord(row);
+
 const shapes = osm.line_shapes.map((shape) => {
   const labels = operatorLabels[shape.operator_id];
   const line = lines.find((item) => item.id === lineId(shape.operator_id, shape.ref));
-  return {
+  return caseRecord({
     id: shapeId(shape.operator_id, shape.ref), line_id: line.id,
     operator_id: shape.operator_id, operator: labels.operator, network: labels.network,
     line: shape.ref, name: line.name ?? shape.name ?? null, wilaya_code: shape.wilaya_code,
@@ -515,7 +523,7 @@ const shapes = osm.line_shapes.map((shape) => {
     terminus2: line.terminus2, terminus2_fr: line.terminus2_fr, terminus2_ar: line.terminus2_ar,
     last_confirmed: line.last_confirmed, source: "osm",
     osm_relation_ids: shape.relation_ids, geometry: shape.geometry,
-  };
+  });
 });
 
 const counts = { lines: lines.length, shapes: shapes.length, directions: directions.length, stations: stations.length, memberships: memberships.length };
@@ -530,7 +538,7 @@ const cfg = MIGRATIONS.buses;
 const { metadata } = writePackageV2({
   pkg: "buses", dir: DATA,
   files: [
-    { file: "lines.json", geojson: false, rows: lines.map(cfg.map),
+    { file: "lines.json", geojson: false, rows: lines.map(cfg.map).map(caseRecord),
       sortRows: (a, b) => Number(a.wilaya_code) - Number(b.wilaya_code)
         || String(a.name_fr ?? a.id).localeCompare(String(b.name_fr ?? b.id), "fr", { numeric: true }) },
     { file: "stations.json", rows: stations },

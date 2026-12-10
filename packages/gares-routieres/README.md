@@ -135,6 +135,10 @@ For wilayas, dairas, and communes to join against, use the main
 **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** package, it ships the full
 69-wilaya division dataset that `wilaya_code` here links to.
 
+**Casing.** Latin station names and addresses are written in normal case:
+"CONSTANTINE - POLE D'ECHANGE" becomes "Constantine - Pole d'Echange". Acronyms
+such as BBA or ALN stay in capitals.
+
 ## Source
 
 Data comes from **SOGRAL – EPE SOGRAL Spa** (Société de Gestion des Gares Routières

@@ -69,6 +69,11 @@ Wikipédia ou OpenStreetMap nomment (celles d'ETUSA et de Mostaganem). Un `null`
 signifie pas que la ligne a cessé de circuler, et une mise à jour OSM ne modifie jamais
 la date.
 
+**Casse.** Les noms des stations en caractères latins sont écrits en casse
+normale : « DOMAINE SI BOUALEM » devient « Domaine Si Boualem ». Les sigles
+d'opérateurs comme ETUSA ou ETUS et les codes de ligne comme « AD-1 » restent en
+majuscules.
+
 ## Source & licence
 
 Les attributs ETUSA issus de **fr.wikipedia** sont sous **CC BY-SA 4.0**. Les tracés,

@@ -4,6 +4,11 @@
 // research/gares-routieres/. Here we fix 3 bad coords, spatial-join commune/wilaya
 // against the geoalgeria commune set (which also reconciles SOGRAL's legacy
 // 48-wilaya codes to the 58/69 model), assign ids, and emit JSON/CSV/GeoJSON.
+//
+// CASING. Latin names and addresses are cased (shared caseRecord, #536, #545) at
+// emit. The linkage and the id carry-over are keyed on the station name, so both
+// compare caseLatin(name) on each side: idempotent, it matches a cased or an uncased
+// committed record alike. The MAHATATI lookup reads the raw source name.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -16,6 +21,8 @@ import {
   readCommitted,
   readRetiredIds,
 } from "../../../scripts/lib/v2-transforms.mjs";
+import { caseLatin } from "../../schema/index.js";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..", "..", "..");
@@ -120,11 +127,11 @@ const records = raw.map((r) => {
 // OpenStreetMap ships no outline for such as Dhayet Bendhahoua 4703, a point outside
 // every wilaya polygon). Keyed on the station name, as carryOverIds is below.
 const publishedStations = new Map(
-  (readCommitted(DATA, "stations.json") ?? []).filter((r) => r.name).map((r) => [r.name, r]),
+  (readCommitted(DATA, "stations.json") ?? []).filter((r) => r.name).map((r) => [caseLatin(r.name), r]),
 );
 console.log(
   `gares-routieres linkage: ${describeLinkage(
-    attachCommuneWithRules(records, communes, (r) => publishedStations.get(r.name) ?? r),
+    attachCommuneWithRules(records, communes, (r) => publishedStations.get(caseLatin(r.name)) ?? r),
   )}`,
 );
 
@@ -183,7 +190,7 @@ const retiredIds = readRetiredIds(DATA);
 carryOverIds(
   records,
   readCommitted(DATA, "stations.json"),
-  (r) => r.name,
+  (r) => caseLatin(r.name),
   "gares-routieres",
   retiredIds,
 );
@@ -195,7 +202,7 @@ const { updated, retrieved } = committedDates(DATA);
 const { records: final, metadata } = writePackageV2({
   pkg: "gares-routieres",
   dir: DATA,
-  files: [{ file: "stations.json", rows: records.map(cfg.map) }],
+  files: [{ file: "stations.json", rows: records.map(cfg.map).map(caseRecord) }],
   meta: cfg.meta,
   updated,
   retrieved,

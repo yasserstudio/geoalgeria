@@ -37,6 +37,13 @@ describe("caseLatin", () => {
     assert.equal(caseLatin("ECOLE D'AIN-TEMOUCHENT"), "Ecole d'Ain-Temouchent");
   });
 
+  it("keeps a code of capitals joined to a number by a hyphen", () => {
+    assert.equal(caseLatin("Ligne AD-1"), "Ligne AD-1");
+    assert.equal(caseLatin("LIGNE AT-3 GARE"), "Ligne AT-3 Gare");
+    assert.equal(caseLatin("DJANET / TISKA-DJANET"), "Djanet / Tiska-Djanet");
+    assert.equal(caseLatin("ETUS-C CONSTANTINE"), "ETUS-C Constantine");
+  });
+
   it("capitalises a particle that opens the name", () => {
     assert.equal(caseLatin("LES PINS"), "Les Pins");
   });

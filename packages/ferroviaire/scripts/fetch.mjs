@@ -4,6 +4,10 @@
 // Operators stamped by mode/wilaya: SNTF (rail), SETRAM (tram), SEMA (metro).
 // Bus stations are out of scope (see @geoalgeria/gares-routieres).
 // Raws staged in research/ferroviaire/. Run: node scripts/fetch.mjs
+//
+// CASING. Latin names are cased (shared caseRecord, #536, #545) after the v2 map
+// and before id carry-over (keyed on the Wikidata or OSM id, never a name);
+// acronyms in LATIN_CASE_KEEP (IGMO ...) and every Arabic value stay as published.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -17,6 +21,7 @@ import {
   readRetiredMigrations,
   writePackageV2,
 } from "../../../scripts/lib/v2-transforms.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..", "..", "..");
@@ -261,7 +266,7 @@ if (unmatchedFix.length) throw new Error(`ferroviaire: WILAYA_FIX key(s) [${unma
 // Raws are staged (no live fetch), so the dates are always the committed ones.
 const cfg = MIGRATIONS.ferroviaire;
 const { updated, retrieved } = committedDates(DATA);
-const v2 = records.map(cfg.map);
+const v2 = records.map(cfg.map).map(caseRecord);
 const copiedHit = new Set();
 for (const r of v2) {
   if (!COPIED_POINT.has(r.refs?.wikidata) || r.geo_precision == null) continue;

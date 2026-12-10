@@ -158,6 +158,10 @@ If you also need wilayas, dairas, and communes to join against, use the main
 69-wilaya division dataset that `wilaya_code` here links to. Use `@geoalgeria/livraison`
 when you *only* need delivery data.
 
+**Casing.** Latin stop-desk names and addresses are written in normal case: "RUE
+BAHLOUL BRAHIM" becomes "Rue Bahloul Brahim". Acronyms such as APC, CNAS or ONA
+stay in capitals.
+
 ## Source
 
 Stop-desks come from the carriers that publish open agency data:

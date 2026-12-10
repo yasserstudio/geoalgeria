@@ -19,35 +19,37 @@
  * per-package exception.
  */
 export const LATIN_CASE_KEEP = Object.freeze([
-  "AADL", "ABK", "ABP", "ADDL", "ADL", "AEH", "AEK", "AEP", "AGF", "AJ", "ALEM",
-  "ALN", "AMC", "AMG", "AMTC", "ANDI", "ANEM", "ANP", "AP", "APC", "APMA",
-  "APN", "APTI", "APW", "ASL", "ATCO", "AVM", "AWEM", "AWIT", "BADR", "BBA",
-  "BDL", "BEA", "BEO", "BNA", "CAAT", "CACEG", "CADM", "CAMSP", "CAREX",
-  "CASNOS", "CBA", "CCI", "CEA", "CED", "CEFAST", "CEG", "CEJ", "CEM", "CEP",
-  "CES", "CESI", "CET", "CETI", "CFE", "CFPA", "CGSA", "CHU", "CIA", "CIC",
-  "CIEES", "CIM", "CIR", "CMA", "CMCI", "CMPA", "CNAC", "CNAS", "CNCA", "CNEG",
-  "CNEMPN", "CNEP", "CNEPS", "CNFEPD", "CNRA", "CNRPAH", "COJAAL", "CPA",
-  "CPIE", "CPPA", "CPPEHM", "CRAAG", "CREPS", "CRRPTES", "CSO", "CTA", "CTRI",
-  "DAT", "DFEP", "DPA", "DPE", "DRE", "DSA", "DUPW", "EAK", "EBRC", "ECTI",
-  "EFAG", "EFC", "EFCO", "EFED", "EFP", "EFPP", "EFR", "EFTPA", "EGAOGEP",
-  "EGIC", "EHDEC", "EHP", "EHS", "EHU", "EIFCM", "EJAS", "EMEB", "ENGCB",
-  "ENGTP", "ENP", "ENPI", "ENSA", "ENSET", "ENSP", "ENTP", "ENTV", "EO", "EPA",
-  "EPDM", "EPE", "EPFEP", "EPFP", "EPH", "EPI", "EPIC", "EPITA", "EPLF", "EPRS",
-  "EPSECG", "EPSIMA", "EPSP", "EPW", "EREPEV", "ESG", "ESGI", "ESMRE", "ESO",
-  "ESP", "ESRS", "ETFP", "ETHT", "ETRAVIA", "EURL", "FAJ", "FOSC", "GCA", "GFA",
+  "AADL", "ABK", "ABP", "ADDL", "ADL", "AEH", "AEK", "AEP", "AGB", "AGF", "AJ",
+  "ALEM", "ALN", "AMC", "AMG", "AMTC", "ANDI", "ANEM", "ANP", "AP", "APC",
+  "APMA", "APN", "APTI", "APW", "ASL", "ATCO", "AVA", "AVM", "AWEM", "AWIT",
+  "BADR", "BBA", "BDL", "BEA", "BEO", "BNA", "CAAT", "CACEG", "CADM", "CAMSP",
+  "CAREX", "CASNOS", "CBA", "CCI", "CDER", "CEA", "CED", "CEFAST", "CEG", "CEJ",
+  "CEM", "CEP", "CES", "CESI", "CET", "CETI", "CFE", "CFPA", "CGSA", "CHU",
+  "CIA", "CIC", "CIEES", "CIM", "CIR", "CMA", "CMCI", "CMPA", "CNAC", "CNAS",
+  "CNCA", "CNEG", "CNEMPN", "CNEP", "CNEPS", "CNFEPD", "CNRA", "CNRPAH",
+  "COJAAL", "CPA", "CPIE", "CPPA", "CPPEHM", "CRAAG", "CREPS", "CRRPTES", "CSO",
+  "CTA", "CTRI", "DAT", "DFEP", "DPA", "DPE", "DRE", "DSA", "DUPW", "EAK",
+  "EBRC", "ECTI", "EFAG", "EFC", "EFCO", "EFED", "EFP", "EFPP", "EFR", "EFTPA",
+  "EGAOGEP", "EGIC", "EHDEC", "EHP", "EHS", "EHU", "EIFCM", "EJAS", "EMEB",
+  "ENGCB", "ENGTP", "ENNA", "ENP", "ENPI", "ENSA", "ENSET", "ENSP", "ENTP",
+  "ENTV", "EO", "EPA", "EPDM", "EPE", "EPFEP", "EPFP", "EPH", "EPI", "EPIC",
+  "EPITA", "EPLF", "EPRS", "EPSECG", "EPSIMA", "EPSP", "EPW", "EREPEV", "ESG",
+  "ESGI", "ESMRE", "ESO", "ESP", "ESRS", "ETFP", "ETHT", "ETO", "ETRAVIA",
+  "ETUL", "ETUS", "ETUSA", "ETUSTO", "EURL", "FAJ", "FOSC", "GCA", "GFA",
   "GIAP", "GMCE", "GVAPRO", "IAP", "IBM", "IBMI", "IBSA", "ICG", "ICT", "IDL",
   "IECI", "IEMA", "IEP", "IFB", "IFDP", "IFEP", "IFIG", "IFPP", "IFPS", "IFPSM",
-  "IFTGC", "IFTGIE", "IGCO", "IGS", "IHS", "IMC", "IME", "IMGSA", "INCG", "IND",
-  "INFS", "INH", "INSC", "INSFP", "INSIM", "ISEC", "ISGT", "ISILIC", "ISLM",
-  "ISM", "ISNA", "ISTAM", "IT", "ITAD", "ITAS", "ITEEM", "ITFC", "ITM", "ITMA",
-  "KPMA", "LAD", "LCI", "LPA", "LSA", "MBA", "MEF", "MGAPC", "MGI", "OBP",
-  "OCT", "ODEJ", "OEA", "OEB", "OEM", "OGEBC", "OGX", "OMS", "ONAAPH", "ONAB",
-  "ONEFD", "ONF", "OPGI", "OPOW", "ORL", "ORVE", "OSPA", "OTA", "PELM", "PMA",
-  "PME", "PMI", "PO", "POS", "RADP", "RAP", "RCU", "ROSF", "SAFEX", "SAP",
-  "SARL", "SAS", "SATO", "SBA", "SCAS", "SEMEP", "SMA", "SMI", "SNTF", "SNVI",
-  "SOC", "SPA", "TCE", "TDA", "TEMA", "TIC", "UDS", "UFC", "UFD", "UMC",
-  "UMDAS", "UNESCO", "UNII", "UNV", "UPW", "URBACO", "USC", "USTHB", "USTO",
-  "UTMB", "UV", "VIP", "VSA", "WTCA", "YWS", "ZHUN", "ZI",
+  "IFTGC", "IFTGIE", "IGCO", "IGMO", "IGS", "IHS", "IMC", "IME", "IMGSA",
+  "INCG", "IND", "INFS", "INH", "INSC", "INSFP", "INSIM", "ISEC", "ISFF",
+  "ISGT", "ISILIC", "ISLM", "ISM", "ISNA", "ISTAM", "IT", "ITAD", "ITAS",
+  "ITEEM", "ITFC", "ITM", "ITMA", "KPMA", "LAD", "LCI", "LPA", "LSA", "MBA",
+  "MEF", "MGAPC", "MGI", "OBP", "OCT", "ODEJ", "OEA", "OEB", "OEM", "OGEBC",
+  "OGX", "OMS", "ONA", "ONAAPH", "ONAB", "ONEFD", "ONF", "OPGI", "OPOW", "ORL",
+  "ORVE", "OSPA", "OTA", "PELM", "PMA", "PME", "PMI", "PO", "POS", "RADP",
+  "RAP", "RCU", "ROSF", "SAA", "SAFEX", "SAP", "SARL", "SAS", "SATO", "SBA",
+  "SCAS", "SEAAL", "SEMEP", "SMA", "SMI", "SNTF", "SNVI", "SOC", "SPA", "TCE",
+  "TDA", "TEMA", "TIC", "UDES", "UDS", "UFC", "UFD", "UMC", "UMDAS", "UNESCO",
+  "UNII", "UNV", "UPS", "UPW", "URBACO", "USC", "USTHB", "USTO", "UTMB", "UV",
+  "VIP", "VSA", "WTCA", "YWS", "ZHUN", "ZI",
 ]);
 
 const KEEP = new Set(LATIN_CASE_KEEP);
@@ -85,8 +87,11 @@ function casePart(part, first) {
   return capitalize(part);
 }
 
+/** A code of capitals joined to a number by a hyphen: a bus line ("AD-1", "AT-3"). */
+const HYPHEN_CODE = /^\p{Lu}{1,4}-\d+$/u;
+
 function caseWord(word, first) {
-  if (KEEP.has(word)) return word;
+  if (KEEP.has(word) || HYPHEN_CODE.test(word)) return word;
   return word
     .split("-")
     .map((part, i) => casePart(part, first && i === 0))

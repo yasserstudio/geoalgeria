@@ -149,6 +149,10 @@ If you also need wilayas, dairas, and communes to join against, use the main
 69-wilaya division dataset that `wilaya_code` here links to. Use `@geoalgeria/aviation`
 when you *only* need airport data.
 
+**Casing.** Latin airport names and addresses are written in normal case:
+"Aéroport de JIJEL/FERHAT ABBAS" becomes "Aéroport de Jijel/Ferhat Abbas", and
+the route endpoint names follow. Acronyms such as ENNA or AVA stay in capitals.
+
 ## Source
 
 Data comes from **ANAC – Autorité Nationale de l'Aviation Civile**, via the public

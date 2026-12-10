@@ -149,6 +149,11 @@ le package principal **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)*
 le jeu de données complet des 69 wilayas auquel `wilaya_code` fait référence ici. Utilisez
 `@geoalgeria/aviation` quand vous avez *uniquement* besoin des données aéroportuaires.
 
+**Casse.** Les noms et adresses des aéroports en caractères latins sont écrits
+en casse normale : « Aéroport de JIJEL/FERHAT ABBAS » devient « Aéroport de
+Jijel/Ferhat Abbas », et les noms des extrémités des liaisons suivent. Les
+sigles comme ENNA ou AVA restent en majuscules.
+
 ## Source
 
 Les données proviennent de l'**ANAC – Autorité Nationale de l'Aviation Civile**, via la carte
