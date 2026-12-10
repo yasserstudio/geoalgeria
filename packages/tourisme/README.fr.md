@@ -12,7 +12,7 @@
 
 </div>
 
-4 321 sites touristiques géocodés à travers les 69 wilayas d'Algérie, **hôtels**, attractions,
+4 299 sites touristiques géocodés à travers les 69 wilayas d'Algérie, **hôtels**, attractions,
 sites historiques, sources thermales et espaces protégés – chacun avec coordonnées, rattachement
 à la wilaya et attribution de la source. Sources : **ASAL Geoportail** (sources thermales),
 **OpenStreetMap** (hôtels, attractions, sites historiques, parcs) et **Wikidata** (sites
@@ -26,8 +26,8 @@ npm install @geoalgeria/tourisme
 ```js
 import tourisme from "@geoalgeria/tourisme";
 
-const everything = tourisme.all();               // 4 321
-const hotels = tourisme.lodging();               // 1 587
+const everything = tourisme.all();               // 4 299
+const hotels = tourisme.lodging();               // 1 586
 const springs = tourisme.thermalSprings();        // 282
 const inTipaza = tourisme.byWilaya(42);           // tous les sites touristiques de la wilaya 42
 const ruins = tourisme.byLayer("historic");       // 1 180 sites historiques
@@ -47,12 +47,12 @@ const ruins = tourisme.byLayer("historic");       // 1 180 sites historiques
 
 | Couche | Fonction | Nombre | Notes |
 | --- | --- | --- | --- |
-| Hébergement | `lodging()` | **1 587** | hôtels, auberges, maisons d'hôtes, chalets, refuges |
-| Attractions | `attractions()` | **1 245** | musées, points de vue, grottes, cascades, zoos |
+| Hébergement | `lodging()` | **1 586** | hôtels, auberges, maisons d'hôtes, chalets, refuges |
+| Attractions | `attractions()` | **1 224** | musées, points de vue, grottes, cascades, zoos |
 | Historique | `historic()` | **1 180** | sites archéologiques, ruines, monuments, forts, châteaux |
 | Sources thermales | `thermalSprings()` | **282** | température, débit, altitude, minéralité |
 | Parcs | `parks()` | **27** | parcs nationaux, réserves naturelles, espaces protégés |
-| **Total** | `all()` | **4 321** | |
+| **Total** | `all()` | **4 299** | |
 
 Couvrant **69 wilayas**. `wilaya_code` est lié au modèle 69 wilayas de
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
@@ -66,6 +66,11 @@ unités de gendarmerie que la couche attractions avait reprises. Leurs identifia
 réservés définitivement dans [`data/retired-ids.json`](data/retired-ids.json). Le
 patrimoine militaire de l'époque coloniale reste publié : vieux forts, remparts, casernes
 et anciens camps de l'armée française figurent au titre du patrimoine.
+
+**Les points sans vrai nom sont retirés aussi.** 22 points OpenStreetMap, 20 à Alger et 2 à Boumerdès,
+21 œuvres d'art et un appartement, ont été retirés le 2026-12-10 : leur seul nom était un
+code d'inventaire (« 112PA123456,87,IN,INV ») ou un simple nombre (« 213406 »), et aucune
+autre balise ne nommait le lieu. Leurs identifiants sont réservés dans le même fichier.
 
 ## Formats
 
@@ -90,8 +95,8 @@ Les formats **CSV et GeoJSON** sont dans le dépôt sous [`data/`](data) et incl
 
 ```
 data/
-  lodging.json            # 1 587 hébergements
-  attractions.json        # 1 245 attractions
+  lodging.json            # 1 586 hébergements
+  attractions.json        # 1 224 attractions
   historic.json           # 1 180 sites historiques
   thermal-springs.json    # 282 sources thermales
   parks.json              # 27 parcs

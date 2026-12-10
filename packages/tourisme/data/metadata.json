@@ -4,11 +4,11 @@
   "title_fr": "Tourisme en Algérie",
   "title_ar": "السياحة في الجزائر",
   "title_en": "Algeria tourism",
-  "record_count": 4321,
-  "geocoded_count": 4321,
+  "record_count": 4299,
+  "geocoded_count": 4299,
   "geocoded_pct": 100,
   "precision": {
-    "exact": 4286,
+    "exact": 4264,
     "approximate": 35
   },
   "estimated_universe": null,
@@ -24,7 +24,7 @@
   "entities": [
     {
       "file": "attractions.json",
-      "count": 1245
+      "count": 1224
     },
     {
       "file": "historic.json",
@@ -32,7 +32,7 @@
     },
     {
       "file": "lodging.json",
-      "count": 1587
+      "count": 1586
     },
     {
       "file": "parks.json",
@@ -72,7 +72,7 @@
   "license": "Attractions, historic sites, lodging and parks from OpenStreetMap (ODbL 1.0, © OpenStreetMap contributors) and Wikidata (CC0); thermal springs are a factual public listing (ASAL). Per-source terms in citation.",
   "updated": "2026-06-21",
   "by_type": {
-    "artwork": 243,
+    "artwork": 222,
     "museum": 174,
     "theme_park": 78,
     "tourist_attraction": 3,
@@ -127,7 +127,7 @@
     "hotel": 983,
     "guest_house": 137,
     "motel": 66,
-    "apartment": 76,
+    "apartment": 75,
     "chalet": 77,
     "forage": 6,
     "source": 117,

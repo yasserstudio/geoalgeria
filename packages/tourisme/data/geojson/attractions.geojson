@@ -8809,58 +8809,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.4646944,
-          36.644485
-        ]
-      },
-      "properties": {
-        "id": "attraction-170",
-        "name": "112pa341234,654",
-        "wilaya_code": "35",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.644485,
-        "lng": 3.4646944,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5146032721"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.4658237,
-          36.6459813
-        ]
-      },
-      "properties": {
-        "id": "attraction-171",
-        "name": "114pa876544,7777",
-        "wilaya_code": "35",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.6459813,
-        "lng": 3.4658237,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5146032821"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.4647046,
           36.643403
         ]
@@ -15465,32 +15413,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.1920098,
-          36.7494751
-        ]
-      },
-      "properties": {
-        "id": "attraction-39",
-        "name": "112PA123456,87,In,Inv",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7494751,
-        "lng": 3.1920098,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6722818451"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.2465363,
           36.8134301
         ]
@@ -15787,33 +15709,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.2691765,
-          36.732642
-        ]
-      },
-      "properties": {
-        "id": "attraction-40",
-        "name": "116pa466551",
-        "name_ar": "116pa466551",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.732642,
-        "lng": 3.2691765,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5024894921"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.0318031,
           36.8098431
         ]
@@ -16080,32 +15975,6 @@
           "osm": "12133859819"
         },
         "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.1941958,
-          36.7450875
-        ]
-      },
-      "properties": {
-        "id": "attraction-41",
-        "name": "118PA611425",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7450875,
-        "lng": 3.1941958,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "7215855485"
-        },
-        "type": "artwork"
       }
     },
     {
@@ -16391,32 +16260,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.2810327,
-          36.7361313
-        ]
-      },
-      "properties": {
-        "id": "attraction-42",
-        "name": "213406",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7361313,
-        "lng": 3.2810327,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5162614231"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.0992035,
           34.834753
         ]
@@ -16693,32 +16536,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.2828165,
-          36.7377179
-        ]
-      },
-      "properties": {
-        "id": "attraction-43",
-        "name": "214145",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7377179,
-        "lng": 3.2828165,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5162577040"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.6931665,
           36.8197104
         ]
@@ -16982,32 +16799,6 @@
           "osm": "3649038607"
         },
         "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.2844147,
-          36.7201946
-        ]
-      },
-      "properties": {
-        "id": "attraction-44",
-        "name": "216484",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7201946,
-        "lng": 3.2844147,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5162577042"
-        },
-        "type": "artwork"
       }
     },
     {
@@ -17289,32 +17080,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.3453712,
-          36.7450313
-        ]
-      },
-      "properties": {
-        "id": "attraction-45",
-        "name": "225618",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7450313,
-        "lng": 3.3453712,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6241211788"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.6725187,
           36.1552921
         ]
@@ -17587,32 +17352,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.3363597,
-          36.7228212
-        ]
-      },
-      "properties": {
-        "id": "attraction-46",
-        "name": "231660",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7228212,
-        "lng": 3.3363597,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6241211785"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.0406581,
           36.6347927
         ]
@@ -17875,33 +17614,6 @@
           "osm": "11851488369"
         },
         "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.1124141,
-          36.6105979
-        ]
-      },
-      "properties": {
-        "id": "attraction-47",
-        "name": "3",
-        "name_ar": "3",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.6105979,
-        "lng": 3.1124141,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5493747021"
-        },
-        "type": "artwork"
       }
     },
     {
@@ -18483,32 +18195,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.3502666,
-          36.7354996
-        ]
-      },
-      "properties": {
-        "id": "attraction-49",
-        "name": "619553",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7354996,
-        "lng": 3.3502666,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6241211787"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.7685114,
           36.3425829
         ]
@@ -18798,32 +18484,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.3080122,
-          36.7871433
-        ]
-      },
-      "properties": {
-        "id": "attraction-50",
-        "name": "666666",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7871433,
-        "lng": 3.3080122,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5537786922"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.2975454,
           35.9823599
         ]
@@ -19100,32 +18760,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.3448988,
-          36.7299898
-        ]
-      },
-      "properties": {
-        "id": "attraction-51",
-        "name": "772864",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7299898,
-        "lng": 3.3448988,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6241211789"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.2937013,
           31.9855361
         ]
@@ -19385,32 +19019,6 @@
           "osm": "5684440721"
         },
         "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.3529427,
-          36.7573431
-        ]
-      },
-      "properties": {
-        "id": "attraction-52",
-        "name": "854469",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7573431,
-        "lng": 3.3529427,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6241211786"
-        },
-        "type": "artwork"
       }
     },
     {
@@ -19678,32 +19286,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.3390814,
-          36.7460635
-        ]
-      },
-      "properties": {
-        "id": "attraction-53",
-        "name": "861710",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7460635,
-        "lng": 3.3390814,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6241182286"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.4614202,
           32.0182113
         ]
@@ -19957,32 +19539,6 @@
           "osm": "5722597223"
         },
         "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.2807953,
-          36.736377
-        ]
-      },
-      "properties": {
-        "id": "attraction-54",
-        "name": "922383",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.736377,
-        "lng": 3.2807953,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5162577039"
-        },
-        "type": "artwork"
       }
     },
     {
@@ -20247,33 +19803,6 @@
           "osm": "5240204921"
         },
         "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.2854469,
-          36.7117036
-        ]
-      },
-      "properties": {
-        "id": "attraction-55",
-        "name": "934532",
-        "name_ar": "934532",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7117036,
-        "lng": 3.2854469,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5024236723"
-        },
-        "type": "artwork"
       }
     },
     {
@@ -20558,33 +20087,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.2689424,
-          36.7324526
-        ]
-      },
-      "properties": {
-        "id": "attraction-56",
-        "name": "937605",
-        "name_ar": "937605",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7324526,
-        "lng": 3.2689424,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5024147321"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.6800568,
           35.6771325
         ]
@@ -20849,33 +20351,6 @@
           "osm": "8158276218"
         },
         "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.2693212,
-          36.7326742
-        ]
-      },
-      "properties": {
-        "id": "attraction-57",
-        "name": "937606",
-        "name_ar": "937606",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7326742,
-        "lng": 3.2693212,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5024236722"
-        },
-        "type": "artwork"
       }
     },
     {
@@ -21156,32 +20631,6 @@
           "osm": "6784918785"
         },
         "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.3336895,
-          36.7252076
-        ]
-      },
-      "properties": {
-        "id": "attraction-58",
-        "name": "971310",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7252076,
-        "lng": 3.3336895,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6241211685"
-        },
-        "type": "artwork"
       }
     },
     {

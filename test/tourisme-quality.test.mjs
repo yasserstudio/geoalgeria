@@ -54,6 +54,21 @@ describe("tourisme data quality floor", () => {
     }
   });
 
+  it("publishes no register code or bare number as a place name", () => {
+    // OSM points in Algiers and Boumerdès named only by an inventory code ("112PA123456,87,IN,INV")
+    // or a bare number ("213406"), tagged as artworks or an apartment with nothing
+    // else to name them from, left on 2026-12-10. Such a name names no place, so a
+    // refresh must not bring one back.
+    const codes = rows.filter((row) => {
+      const name = String(row.name ?? "");
+      return /^\d{3}PA\d{6}\b/i.test(name) || (row.type === "artwork" && /^\d+$/.test(name));
+    });
+    assert.deepEqual(
+      codes.map((row) => `${row.id} ${row.name}`),
+      [],
+    );
+  });
+
   it("keeps cross-category OSM references bounded and visible", () => {
     const byRef = new Map();
     for (const row of rows) {

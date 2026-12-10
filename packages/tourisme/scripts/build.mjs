@@ -91,6 +91,44 @@ const EXCLUDED_OSM = {
 };
 
 /**
+ * OpenStreetMap points this package does not publish because their name is not a name,
+ * keyed by element, per layer file. Each one carries only `tourism` and a `name` that is
+ * an inventory code ("112PA123456,87,IN,INV") or a bare number ("213406"), sometimes
+ * copied into `name:ar`, with no other tag to name the place from. Twenty sit in Algiers
+ * (wilaya 16) and two in Boumerdès (35). Decided 2026-12-10: they leave and their ids
+ * retire, as a removal, not a merge. test/tourisme-quality.test.mjs keeps any such name
+ * out after a refresh.
+ */
+const EXCLUDED_UNNAMED_OSM = {
+  "lodging.json": new Set([
+    "6544598490", // lodging-465     113PA223569,848,EX,INV
+  ]),
+  "attractions.json": new Set([
+    "6722818451", // attraction-39   112PA123456,87,IN,INV
+    "5024894921", // attraction-40   116pa466551
+    "7215855485", // attraction-41   118PA611425
+    "5146032721", // attraction-170  112pa341234,654
+    "5146032821", // attraction-171  114pa876544,7777
+    "5162614231", // attraction-42   213406
+    "5162577040", // attraction-43   214145
+    "5162577042", // attraction-44   216484
+    "6241211788", // attraction-45   225618
+    "6241211785", // attraction-46   231660
+    "5493747021", // attraction-47   3
+    "6241211787", // attraction-49   619553
+    "5537786922", // attraction-50   666666
+    "6241211789", // attraction-51   772864
+    "6241211786", // attraction-52   854469
+    "6241182286", // attraction-53   861710
+    "5162577039", // attraction-54   922383
+    "5024236723", // attraction-55   934532
+    "5024147321", // attraction-56   937605
+    "5024236722", // attraction-57   937606
+    "6241211685", // attraction-58   971310
+  ]),
+};
+
+/**
  * Wikidata records that duplicate a place this package already ships from
  * OpenStreetMap, keyed by the Wikidata item, per layer file, with the record that
  * carries the place. Owner decision of 2026-10-29: the duplicate leaves and its id
@@ -116,7 +154,7 @@ const retiredMigrations = readRetiredMigrations(DATA);
 
 let dropped = 0;
 const files = cfg.files.map(({ file }) => {
-  const excluded = EXCLUDED_OSM[file];
+  const excluded = new Set([...(EXCLUDED_OSM[file] ?? []), ...(EXCLUDED_UNNAMED_OSM[file] ?? [])]);
   const merged = MERGED_WIKIDATA[file] ?? {};
   const all = read(file).map((r) => caseRecord(r, "tourisme"));
   const byId = new Map(all.map((row) => [row.id, row]));
@@ -139,7 +177,7 @@ const files = cfg.files.map(({ file }) => {
       dropped += 1;
       return false;
     }
-    if (!excluded?.has(String(row.refs?.osm ?? ""))) return true;
+    if (!excluded.has(String(row.refs?.osm ?? ""))) return true;
     // A published id is a join key: it is reserved for good and never reused, and
     // carries no forward because the place was removed, not merged (RELEASING.md,
     // "Retiring a published id").
