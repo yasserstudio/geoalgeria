@@ -158,6 +158,10 @@ enregistrements selon le schéma à 58 wilayas. GeoAlgeria rattache les bureaux 
 leur `commune_code` canonique et 90 DAB lorsque le nom français ou arabe exact de la
 commune, la relation avec la wilaya mère et l'unique polygone contenant le point
 concordent. `source_wilaya_code` conserve la valeur fournisseur différente.
+`npm run fetch -- --cache` réémet hors ligne les enregistrements versionnés. Les
+noms et adresses en caractères latins sont écrits en casse normale à la lecture
+(« Cite 20 Aout ») ; les sigles comme APC ou UPW restent en majuscules, et l'arabe
+reste tel qu'Algérie Poste l'écrit.
 
 ## Licence et attribution
 

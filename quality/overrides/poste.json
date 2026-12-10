@@ -74,7 +74,7 @@
       "notes": "BaridiMap glues a dash to a word inside the Arabic name instead of separating two halves of it, so the dash fold would publish a false separator. The name is corrected to the place the record's own fields name instead. Here the dash sits inside the commune name: the record's own commune_ar reads عين الزانة and its Latin name reads AIN ZANA, one place and not two.",
       "expect": {
         "name_ar": "عين –الزانة",
-        "name": "AIN ZANA",
+        "name": "Ain Zana",
         "commune_ar": "عين الزانة",
         "commune_code": "4117",
         "postal_code": "41027"
@@ -100,7 +100,7 @@
       "notes": "BaridiMap glues a dash to a word inside the Arabic name instead of separating two halves of it, so the dash fold would publish a false separator. The name is corrected to the place the record's own fields name instead. Here it splits the wilaya name in two and a hyphen joins what is left: the record's own commune_ar reads برج بوعريريج and its Latin name reads BORDJ BOU ARRERIDJ AKHROUF, so the commune is one word group and the only real separator is the one before the farm, أخروف.",
       "expect": {
         "name_ar": "برج –بو-عريريج - أخروف",
-        "name": "BORDJ BOU ARRERIDJ AKHROUF",
+        "name": "Bordj Bou Arreridj Akhrouf",
         "commune_ar": "برج بوعريريج",
         "commune_code": "3401",
         "postal_code": "34076"
@@ -126,7 +126,7 @@
       "notes": "BaridiMap glues a dash to a word inside the Arabic name instead of separating two halves of it, so the dash fold would publish a false separator. The name is corrected to the place the record's own fields name instead. Here the commune and the office are two halves, so the separator is real and the stray marks are the dash glued to درايعية and a trailing hyphen after أحمد. Both go, the source word order is kept, and the commune_ar سوق أهراس leads as upstream wrote it.",
       "expect": {
         "name_ar": "سوق أهراس –درايعية أحمد-",
-        "name": "AHMED DRAIA",
+        "name": "Ahmed Draia",
         "commune_ar": "سوق أهراس",
         "commune_code": "4101",
         "postal_code": "41022"
@@ -209,10 +209,10 @@
       "status": "corrected",
       "publish_action": "patch",
       "expect": {
-        "address": "BT I N?Â‚Ã‚Â°1 CITE 500 LOGTS"
+        "address": "BT I N?Â‚Ã‚Â°1 Cite 500 Logts"
       },
       "patch": {
-        "address": "BT I N°1 CITE 500 LOGTS"
+        "address": "BT I N°1 Cite 500 Logts"
       },
       "reviewer": "geoalgeria-maintainers",
       "reviewed_at": "2026-12-03",
@@ -230,10 +230,10 @@
       "status": "corrected",
       "publish_action": "patch",
       "expect": {
-        "address": "CITE 20 AO?Â›T"
+        "address": "Cite 20 Ao?Â›T"
       },
       "patch": {
-        "address": "CITE 20 AOUT"
+        "address": "Cite 20 Aout"
       },
       "reviewer": "geoalgeria-maintainers",
       "reviewed_at": "2026-12-03",

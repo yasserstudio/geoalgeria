@@ -20,6 +20,12 @@
  * (resolveDates with offline=true) so a replay never stamps a `retrieved` no
  * request was made on. A replay with nothing excluded is byte-identical to what
  * it read, which is what makes it safe to use to apply a removal.
+ *
+ * CASING. Latin names and addresses are cased as they are read, on a live run
+ * and on a replay alike, before the review ledger sees them (private tracker
+ * #536, #539): a ledger `expect` or `patch` on `name` or `address` is written
+ * in the cased form. The replay casing is idempotent, so a replay of cased
+ * records is still byte-identical.
  */
 
 import { fileURLToPath } from "node:url";
@@ -36,6 +42,8 @@ import {
   normalizeProviderCommune,
 } from "../../../scripts/lib/commune-index.mjs";
 import { reconcileCurrentWilayaByCommune } from "../../../scripts/lib/current-wilaya-by-commune.mjs";
+import { caseLatin } from "../../../scripts/lib/build-utils.mjs";
+import { CASING_FIELDS } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 // Canonical output for this package, plus the byte-identical mirror inside the
@@ -128,6 +136,12 @@ const num = (v) => {
   return Number.isFinite(n) ? n : null;
 };
 const clean = (v) => (v === undefined ? null : v);
+// Latin names and addresses in normal case (see CASING above); Arabic is untouched.
+const cased = (v) => (typeof v === "string" ? caseLatin(v) : (v ?? null));
+const caseRecord = (r) => {
+  for (const field of CASING_FIELDS) if (typeof r[field] === "string") r[field] = cased(r[field]);
+  return r;
+};
 const padWilayaCode = (value) =>
   value == null || value === "" ? null : String(value).padStart(2, "0");
 
@@ -157,12 +171,12 @@ export function normPostOffice(o) {
   );
   return {
     id: o.id,
-    name: o.nom ?? null,
+    name: cased(o.nom),
     name_ar: o.intitule_ar ?? null,
     class: o.classe ?? null,
     postal_code: o.cp ?? null,
     postal_code_old: o.cp_old ?? null,
-    address: o.adresse ?? null,
+    address: cased(o.adresse),
     ...communeCodes,
     ...(Number(currentWilayaCode) !== Number(sourceWilayaCode)
       ? { source_wilaya_code: sourceWilayaCode }
@@ -180,11 +194,11 @@ export function normPostOffice(o) {
 export function normAtm(a) {
   const record = {
     id: clean(a.atm_id),
-    name: a.name ?? null,
+    name: cased(a.name),
     status: clean(a.status),
     postal_code: a.cp ?? null,
     postal_code_old: a.cp_old ?? null,
-    address: a.adresse ?? null,
+    address: cased(a.adresse),
     commune_fr: a.commune_fr ?? null,
     commune_ar: a.commune_ar ?? null,
     wilaya_code: a.wilaya_id ?? null,
@@ -225,8 +239,8 @@ async function main() {
   let atms;
   if (OFFLINE) {
     console.log("Replaying the committed records (no network)…");
-    offices = withoutMilitary(readCommitted(OUT_DIR, "postoffices.json"), "postoffices.json");
-    atms = withoutMilitary(readCommitted(OUT_DIR, "atms.json"), "atms.json");
+    offices = withoutMilitary(readCommitted(OUT_DIR, "postoffices.json").map(caseRecord), "postoffices.json");
+    atms = withoutMilitary(readCommitted(OUT_DIR, "atms.json").map(caseRecord), "atms.json");
   } else {
     console.log("Fetching post offices…");
     offices = withoutMilitary(
