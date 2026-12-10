@@ -1,20 +1,50 @@
 // The casing guard (private tracker #536, #537): no ALL CAPS Latin word outside the
-// keep-list reaches a shipped name or address of a migrated package.
+// keep-list reaches a shipped name or address of any package.
 import test from "node:test";
 import assert from "node:assert/strict";
+import { caseLatin } from "../packages/schema/index.js";
 import {
   CASING_FIELDS,
-  CASED_PACKAGES,
+  PACKAGE_CASE_KEEP,
+  packageCaseKeep,
+  caseRecord,
   casingReview,
   casingViolations,
   describeViolation,
-  knownWords,
   shippedCasingValues,
 } from "../scripts/lib/casing.mjs";
 
-test("migrated packages ship no ALL CAPS Latin word in a name or address", () => {
-  const found = casingViolations(shippedCasingValues(CASED_PACKAGES));
+test("no package ships an ALL CAPS Latin word in a name or address", () => {
+  const found = casingViolations(shippedCasingValues());
   assert.deepEqual(found.map(describeViolation), []);
+});
+
+test("caseLatin keeps the extra acronyms it is given, and only those", () => {
+  assert.equal(caseLatin("EP BEN SI KHALED", ["EP"]), "EP Ben Si Khaled");
+  assert.equal(caseLatin("EP BEN SI KHALED"), "Ep Ben Si Khaled");
+});
+
+test("a package's own acronyms stay in capitals there and nowhere else", () => {
+  // EP is a school or post office in ecoles and poste, "épouse" in mobilis.
+  assert.equal(caseRecord({ name: "JIJEL EP ITINERANT 1" }, "poste").name, "Jijel EP Itinerant 1");
+  assert.equal(caseRecord({ name: "MORCELI FATMA EP BEDERIAT" }, "mobilis").name, "Morceli Fatma Ep Bederiat");
+  assert.throws(() => caseRecord({ name: "X" }, "postes"), /unknown package "postes"/);
+  const value = (pkg) => ({ pkg, file: "f", field: "name", id: `${pkg}:1`, value: "EP Ben Si Khaled" });
+  assert.deepEqual(casingViolations([value("ecoles")]), []);
+  assert.equal(casingViolations([value("mobilis")]).length, 1);
+  // The dataset copy of a package follows that package's acronyms.
+  assert.deepEqual(casingViolations([{ ...value("dataset"), file: "packages/dataset/data/poste/postoffices.json" }]), []);
+});
+
+test("a package's own acronyms ship in capitals, never lowered", () => {
+  const lowered = [];
+  for (const { pkg, file, id, field, value } of shippedCasingValues([...Object.keys(PACKAGE_CASE_KEEP), "dataset"])) {
+    for (const word of packageCaseKeep({ pkg, file }) ?? []) {
+      const cased = word[0] + word.slice(1).toLowerCase();
+      if (new RegExp(`(^|[^\\p{L}])${cased}($|[^\\p{L}])`, "u").test(value)) lowered.push(`${pkg} ${file} ${id} ${field}: ${value}`);
+    }
+  }
+  assert.deepEqual(lowered, []);
 });
 
 test("a finding names package, file, field, record id and word", () => {
@@ -24,7 +54,7 @@ test("a finding names package, file, field, record id and word", () => {
   assert.equal(rest.length, 0);
   assert.equal(
     describeViolation(finding),
-    'poste: packages/poste/data/postoffices.json poste:01-001 name: "ADRAR" is ALL CAPS (cased: "Adrar"); case it at the source with caseLatin, or add a real acronym to LATIN_CASE_KEEP',
+    'poste: packages/poste/data/postoffices.json poste:01-001 name: "ADRAR" is ALL CAPS (cased: "Adrar"); case it at the source with caseLatin, or add a real acronym to LATIN_CASE_KEEP (PACKAGE_CASE_KEEP if it is a word elsewhere)',
   );
 });
 
@@ -48,27 +78,6 @@ test("the review counts changed words and flags lowered 2 to 4 letter words", ()
     { from: "RUE", to: "Rue", count: 1 },
   ]);
   assert.deepEqual(review.flagged.map((w) => w.from), ["OSRA", "RUE"]);
-});
-
-test("a word is known when two packages the rule has not cased already write it cased", () => {
-  const values = [
-    { pkg: "a", value: "Rue Didouche, cité Ben Ali" },
-    { pkg: "b", value: "Rue des Martyrs" },
-    { pkg: "b", value: "Ben Mhidi" },
-    { pkg: "a", value: "lpa 200 logts" },
-    { pkg: "c", value: "Lot lpa" },
-    { pkg: "cased", value: "Cite Lpa Lot" },
-    { pkg: "d", value: "Cite" },
-  ];
-  const known = knownWords(values, ["cased"]);
-  assert.deepEqual([...known].sort(), ["Ben", "Rue"]);
-});
-
-test("the review sets known words apart from the acronym candidates", () => {
-  const values = ["RUE OSRA", "CITE TCOM"].map((value) => ({ value }));
-  const review = casingReview(values, new Set(["Rue", "Cite"]));
-  assert.deepEqual(review.flagged.map((w) => w.from), ["OSRA", "TCOM"]);
-  assert.deepEqual(review.vouched.map((w) => w.from), ["CITE", "RUE"]);
 });
 
 test("the shipped reader finds names and addresses in record files only", () => {

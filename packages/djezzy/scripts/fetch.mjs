@@ -19,9 +19,9 @@
  * assignment is effectively exact (wilayas are large); commune is best-effort
  * (centroid proximity, not polygon containment): stated honestly in the README.
  *
- * CASING. Latin names (#536, #540) and addresses are cased (shared caseRecord) after id
- * assignment and carry-over (both key on source codes) and before the review
- * ledger; the commune label and hours stay as written.
+ * CASING. Latin names and addresses are cased by writePackageV2 (#536, #546), after
+ * id assignment and carry-over (both key on source codes); the commune label and
+ * hours stay as written.
  *
  * REPLAY. The locator page is live-only and no raw capture was ever stored, so
  * `--cache` replays the committed boutiques.json through the same casing with
@@ -35,7 +35,6 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import https from "node:https";
 import { MIGRATIONS, writePackageV2, carryOverIds, readCommitted, readRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "data");
@@ -228,12 +227,12 @@ function assignIds(rows) {
 }
 
 // --- emit ------------------------------------------------------------------
-// Case the v2 records (see CASING above) and emit them via the shared writer.
+// Emit the v2 records via the shared writer, which cases them (see CASING above).
 function emit(v2, { updated, retrieved }, retiredIds) {
   writePackageV2({
     pkg: "djezzy",
     dir: OUT_DIR,
-    files: [{ file: "boutiques.json", rows: v2.map(caseRecord) }],
+    files: [{ file: "boutiques.json", rows: v2 }],
     meta: MIGRATIONS.djezzy.meta,
     updated,
     retrieved,

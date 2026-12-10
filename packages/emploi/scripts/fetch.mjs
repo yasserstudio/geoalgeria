@@ -19,11 +19,9 @@
  *   2. In the source, `X` is LATITUDE and `Y` is LONGITUDE (inverted from the
  *      usual convention). We map X→lat, Y→lng.
  *
- * CASING. Latin names and addresses (`name`, `address`) are cased with the shared
- * caseLatin rule (private tracker #536, #542) as the v2 records are mapped: after
- * the id numbering and WILAYA_FIX, which read the source text, and before the
- * review ledger, which keys on id and reads only codes and coordinates. Manager
- * names and the `communes` served-list stay as ANEM writes them.
+ * CASING. Latin names and addresses (`name`, `address`) are cased by writePackageV2
+ * (private tracker #536, #546): after the id numbering and WILAYA_FIX, which read
+ * the source text. Manager names and the `communes` served-list stay as ANEM writes them.
  *
  * REPLAY. Most `--cache` modes in this repo replay a raw capture under `sources/`.
  * ANEM's agencies live only inside the portal's Angular bundle, which changes hash
@@ -40,7 +38,6 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import https from "node:https";
 import { MIGRATIONS, readCommitted, resolveDates, writePackageV2 } from "../../../scripts/lib/v2-transforms.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "data");
@@ -238,14 +235,14 @@ function assignAlemIds(rows) {
 }
 
 // --- emit ------------------------------------------------------------------
-// Case the v2 records (see CASING above) and emit them via the shared writer.
+// Emit the v2 records via the shared writer, which cases them (see CASING above).
 function emit(awem, alem, { updated, retrieved }) {
   writePackageV2({
     pkg: "emploi",
     dir: OUT_DIR,
     files: [
-      { file: "awem.json", rows: awem.map(caseRecord) },
-      { file: "alem.json", rows: alem.map(caseRecord) },
+      { file: "awem.json", rows: awem },
+      { file: "alem.json", rows: alem },
     ],
     meta: MIGRATIONS.emploi.meta,
     updated,

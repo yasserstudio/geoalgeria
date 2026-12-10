@@ -390,7 +390,7 @@ async function main() {
   // Pin every record to the id it shipped under (see carryKeyFor), reserve the
   // id of one that is gone, and mint a new record's id above every id ever used.
   // Latin names and addresses cased (see CASING above).
-  const rows = institutions.map(cfg.map).map(caseRecord);
+  const rows = institutions.map(cfg.map).map((r) => caseRecord(r, "jeunesse"));
   const committed = readCommitted(DATA, "institutions.json") ?? [];
   const retiredIds = readRetiredIds(DATA);
   const keyOf = carryKeyFor(committed);

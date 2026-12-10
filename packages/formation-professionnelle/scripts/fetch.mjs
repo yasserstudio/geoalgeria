@@ -41,9 +41,9 @@
  * no coordinate is invented.
  *
  * CASING. Latin names and addresses (`name`, `name_fr`, `adresse_fr`) are cased with
- * the shared caseLatin rule (private tracker #536, #542) as the v2 records are mapped:
- * after the sort, the id numbering and the single-axis cross-check, which read the
- * source text, and before ids are carried, which read only code and type. `name` is
+ * the shared caseLatin rule by writePackageV2 (private tracker #536, #546): after the
+ * sort, the id numbering and the single-axis cross-check, which read the source text;
+ * ids are carried on code and type only. `name` is
  * the portal's Arabic field, and caseLatin touches only the Latin words some rows
  * write in it. The casing is idempotent, so a replay of the same capture is
  * byte-identical.
@@ -65,7 +65,6 @@ import {
 import { containingWilayaCode } from "../../../scripts/lib/build-utils.mjs";
 import { captureMeta, readCapture } from "../../../scripts/lib/source-store.mjs";
 import { NAME_AR_REPAIRS } from "../../../scripts/lib/commune-name-ar-repairs.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "data");
@@ -731,8 +730,8 @@ function main() {
   const cfg = MIGRATIONS["formation-professionnelle"];
   const captured = captureMeta("formation-professionnelle", "takwin-etab").retrieved;
   const { updated, retrieved } = { updated: captured, retrieved: captured };
-  // Latin names and addresses cased (see CASING above).
-  const v2 = records.map(cfg.map).map(caseRecord);
+  // The writer cases Latin names and addresses (see CASING above).
+  const v2 = records.map(cfg.map);
   const committed = readCommitted(OUT_DIR, "establishments.json");
   const retiredIds = readRetiredIds(OUT_DIR);
   // The ledger's forwards are append-only: read what is there, carry it back out

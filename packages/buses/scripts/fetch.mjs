@@ -505,12 +505,10 @@ const stations = osm.stations.map((source) => {
 const fullPositionMissed = Object.keys(NODE_FULL_POSITION).filter((key) => !fullPositionHit.has(key));
 if (fullPositionMissed.length) throw new Error(`buses: NODE_FULL_POSITION ${fullPositionMissed.join(", ")} matched no captured node`);
 
-// CASING. Line and Station names are cased (shared caseRecord, #536, #545) here,
-// before the Shapes copy them, so every file agrees; ids are built from refs and OSM
-// ids, never a name. Acronyms in LATIN_CASE_KEEP (ETUSA, ETUS, ETO ...), line codes
-// ("AD-1") and every Arabic value stay as published. caseRecord cases in place; the
-// Lines are cased again after the v2 map, which composes a name for a nameless Line.
-for (const row of [...lines, ...stations]) caseRecord(row);
+// CASING. Line and Station names are cased by writePackageV2 (#536, #546). Shapes
+// are written outside it, so each is cased here as it copies its Line's name; ids
+// are built from refs and OSM ids, never a name. Acronyms in LATIN_CASE_KEEP (ETUSA,
+// ETUS, ETO ...), line codes ("AD-1") and every Arabic value stay as published.
 
 const shapes = osm.line_shapes.map((shape) => {
   const labels = operatorLabels[shape.operator_id];
@@ -523,7 +521,7 @@ const shapes = osm.line_shapes.map((shape) => {
     terminus2: line.terminus2, terminus2_fr: line.terminus2_fr, terminus2_ar: line.terminus2_ar,
     last_confirmed: line.last_confirmed, source: "osm",
     osm_relation_ids: shape.relation_ids, geometry: shape.geometry,
-  });
+  }, "buses");
 });
 
 const counts = { lines: lines.length, shapes: shapes.length, directions: directions.length, stations: stations.length, memberships: memberships.length };
@@ -538,7 +536,7 @@ const cfg = MIGRATIONS.buses;
 const { metadata } = writePackageV2({
   pkg: "buses", dir: DATA,
   files: [
-    { file: "lines.json", geojson: false, rows: lines.map(cfg.map).map(caseRecord),
+    { file: "lines.json", geojson: false, rows: lines.map(cfg.map),
       sortRows: (a, b) => Number(a.wilaya_code) - Number(b.wilaya_code)
         || String(a.name_fr ?? a.id).localeCompare(String(b.name_fr ?? b.id), "fr", { numeric: true }) },
     { file: "stations.json", rows: stations },

@@ -124,3 +124,24 @@ test("no ledger applies nothing", () => {
   assert.deepEqual(applied.records, [row]);
   assert.deepEqual(applied.stats, { reviewed: 0, patched: 0, excluded: 0, kept: 0 });
 });
+
+// Casing runs once, in the writer, for every package (private tracker #546), the
+// way the dash fold does: before the review ledger, whose `expect` values are
+// written cased, and without touching the caller's rows.
+test("canonical writer cases Latin names and addresses before the review ledger", () => {
+  const dir = mkdtempSync(join(tmpdir(), "geoalgeria-review-writer-"));
+  const input = { ...row, name: "OLD NAME", address: "RUE DES MARTYRS APC" };
+  writePackageV2({
+    pkg: "sante",
+    dir,
+    files: [{ file: "sante.json", rows: [input] }],
+    meta: { sources: [{ key: "msp", name: "Ministry of Health", license: "Open data", evidence_type: "official" }], license: "Open data" },
+    updated: "2026-08-28",
+    retrieved: "2026-08-28",
+    reviewLedger: ledger({ name: "Old Name" }),
+  });
+  const [emitted] = JSON.parse(readFileSync(join(dir, "sante.json"), "utf8"));
+  assert.equal(emitted.name, "Reviewed name");
+  assert.equal(emitted.address, "Rue des Martyrs APC");
+  assert.equal(input.name, "OLD NAME");
+});

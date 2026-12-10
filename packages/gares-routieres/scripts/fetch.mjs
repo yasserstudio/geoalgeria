@@ -5,7 +5,7 @@
 // against the geoalgeria commune set (which also reconciles SOGRAL's legacy
 // 48-wilaya codes to the 58/69 model), assign ids, and emit JSON/CSV/GeoJSON.
 //
-// CASING. Latin names and addresses are cased (shared caseRecord, #536, #545) at
+// CASING. Latin names and addresses are cased by writePackageV2 (#536, #546) at
 // emit. The linkage and the id carry-over are keyed on the station name, matched
 // (lowercase, no whitespace) on each side so a casing rule change (#586: "M'sila" to
 // "M'Sila", "1 Er" to "1er") never retires an id. The MAHATATI lookup reads the raw
@@ -22,7 +22,6 @@ import {
   readCommitted,
   readRetiredIds,
 } from "../../../scripts/lib/v2-transforms.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..", "..", "..");
@@ -204,7 +203,7 @@ const { updated, retrieved } = committedDates(DATA);
 const { records: final, metadata } = writePackageV2({
   pkg: "gares-routieres",
   dir: DATA,
-  files: [{ file: "stations.json", rows: records.map(cfg.map).map(caseRecord) }],
+  files: [{ file: "stations.json", rows: records.map(cfg.map) }],
   meta: cfg.meta,
   updated,
   retrieved,

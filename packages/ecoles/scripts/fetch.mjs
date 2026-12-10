@@ -25,8 +25,8 @@
  * point-in-polygon for the wilaya, then nearest-centroid join within that wilaya
  * for the commune (wilaya effectively exact; commune best-effort).
  *
- * CASING. Latin names and addresses are cased (shared caseRecord, #536, #544)
- * after the v2 map and before id carry-over (keyed on the OSM id); acronyms in
+ * CASING. Latin names and addresses are cased by writePackageV2 (#536, #546); id
+ * carry-over keys on the OSM id, never a name; acronyms in
  * LATIN_CASE_KEEP (CEM, CEG, EFTPA ...) and every Arabic value stay as published.
  *
  * Usage: node scripts/fetch.mjs            # live pull
@@ -38,7 +38,6 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join } from "node:path";
 import https from "node:https";
 import { MIGRATIONS, writePackageV2, resolveDates, carryOverIds, readCommitted, readRetiredIds } from "../../../scripts/lib/v2-transforms.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 import { attachCommuneWithRules, describeLinkage, loadCommunes } from "../../../scripts/lib/build-utils.mjs";
 import { writeCapture, readCapture } from "../../../scripts/lib/source-store.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
@@ -577,7 +576,7 @@ async function main() {
   // preserved from the committed metadata (meta.preserve).
   const cfg = MIGRATIONS.ecoles;
   const { updated, retrieved } = resolveDates(OUT_DIR, OFFLINE);
-  const v2 = rows.map(cfg.map).map(caseRecord);
+  const v2 = rows.map(cfg.map);
   const committed = readCommitted(OUT_DIR, "ecoles.json");
   // Normalize both sides of known OSM primitive migrations for id carry-over.
   // A synthetic committed row also makes this deterministic when rebuilding on

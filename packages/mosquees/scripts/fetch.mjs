@@ -22,9 +22,9 @@
  * attached by nearest-centroid join against the flagship geoalgeria commune set
  * (wilaya effectively exact; commune best-effort).
  *
- * CASING. Latin names are cased (shared caseRecord, #536, #544)
- * after the v2 map and before id carry-over (keyed on the OSM or Wikidata id);
- * acronyms in LATIN_CASE_KEEP and every Arabic value stay as published.
+ * CASING. Latin names are cased by writePackageV2 (#536, #546), on a live run and
+ * on --reemit; id carry-over keys on the OSM or Wikidata id, never a name; acronyms
+ * in LATIN_CASE_KEEP and every Arabic value stay as published.
  *
  * Usage: node scripts/fetch.mjs            # live pull
  *        node scripts/fetch.mjs --cache    # rebuild from research/mosquees/{wikidata,osm}-raw.json
@@ -36,7 +36,6 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import https from "node:https";
 import { MIGRATIONS, writePackageV2, resolveDates, carryOverIds, readCommitted, readRetiredIds, readCacheFile } from "../../../scripts/lib/v2-transforms.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 import { RESOLVE_RULES, describeLinkage, resolveCommune } from "../../../scripts/lib/build-utils.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -443,7 +442,7 @@ async function main() {
   // the commune re-scoping shows up as corrected wilaya/commune, not id churn.
   const cfg = MIGRATIONS.mosquees;
   const { updated, retrieved } = resolveDates(OUT_DIR, OFFLINE);
-  const v2 = rows.map(cfg.map).map(caseRecord);
+  const v2 = rows.map(cfg.map);
   const retiredIds = readRetiredIds(OUT_DIR);
   carryOverIds(v2, readCommitted(OUT_DIR, "mosquees.json"), (r) =>
     r.refs?.osm ? `osm:${r.refs.osm}` : r.refs?.wikidata ? `wd:${r.refs.wikidata}` : null,
@@ -468,7 +467,7 @@ function reemit() {
   const { records, metadata } = writePackageV2({
     pkg: "mosquees",
     dir: OUT_DIR,
-    files: [{ file: "mosquees.json", rows: (readCommitted(OUT_DIR, "mosquees.json") ?? []).map(caseRecord) }],
+    files: [{ file: "mosquees.json", rows: readCommitted(OUT_DIR, "mosquees.json") ?? [] }],
     meta: cfg.meta,
     updated,
     retrieved,

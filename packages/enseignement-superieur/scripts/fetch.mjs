@@ -23,9 +23,9 @@
  *
  * CASING. Latin names are cased (shared caseRecord, #536, #544): words the MESRS
  * listing writes in ALL CAPS read in normal case, while acronyms in
- * LATIN_CASE_KEEP (EPSECG ...) and every Arabic value stay as published. "EP"
- * (école préparatoire) reads "Ep": the shared keep-list cannot hold it while
- * other packages use "EP" for "épouse" (as in poste, #539). Casing runs before
+ * LATIN_CASE_KEEP (EPSECG ...), "EP" (école préparatoire, kept for this package in
+ * PACKAGE_CASE_KEEP since other packages use "Ep" for "épouse") and every Arabic
+ * value stay as published. Casing runs before
  * the carry; carryKey's last fallback is the raw French name, so a future record
  * with no website host and no name_ar would miss its committed key.
  *
@@ -702,7 +702,7 @@ async function main() {
 
   // Latin names cased (#536, #544) before the carry. Today every record carries a
   // website host or name_ar, so carryKey never falls back to a (cased) name.
-  const rows = records.map(cfg.map).map(caseRecord);
+  const rows = records.map(cfg.map).map((r) => caseRecord(r, "enseignement-superieur"));
   // The shared id-stability contract (v2 decision 10/11): pin every still-present
   // record back to the id it shipped under, reserve the id of one that is gone,
   // and refuse a duplicated carry key or a duplicated id. The ids above are

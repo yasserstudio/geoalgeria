@@ -78,7 +78,7 @@ function main() {
   // and the from_name/to_name they carry are read from (#294).
   // The endpoint `name` is cased too (shared caseRecord, #536, #545), here for the
   // same reason: from_name/to_name are copied from it.
-  const endpoints = foldNameDashes(rawEndpoints).map(caseRecord);
+  const endpoints = foldNameDashes(rawEndpoints).map((r) => caseRecord(r, "aviation"));
   const ep = Object.fromEntries(endpoints.map((e) => [e.iata, e]));
 
   // One flat table: planned routes are marked rather than split into a second

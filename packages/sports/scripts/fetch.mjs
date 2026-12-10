@@ -791,7 +791,7 @@ async function main() {
   const updated = capture.retrieved;
   const retrieved = capture.retrieved;
   // Latin names and addresses cased (see CASING above).
-  const v2 = facilities.map(cfg.map).map(caseRecord);
+  const v2 = facilities.map(cfg.map).map((r) => caseRecord(r, "sports"));
   const committed = readCommitted(DATA, "facilities.json");
   const retiredIds = readRetiredIds(DATA);
   // The ledger's forwards are append-only: read what is there and carry it back

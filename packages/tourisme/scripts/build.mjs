@@ -118,7 +118,7 @@ let dropped = 0;
 const files = cfg.files.map(({ file }) => {
   const excluded = EXCLUDED_OSM[file];
   const merged = MERGED_WIKIDATA[file] ?? {};
-  const all = read(file).map(caseRecord);
+  const all = read(file).map((r) => caseRecord(r, "tourisme"));
   const byId = new Map(all.map((row) => [row.id, row]));
   const rows = all.filter((row) => {
     const into = merged[row.refs?.wikidata ?? ""];
