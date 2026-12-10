@@ -132,6 +132,10 @@ préférence, sinon arabe) et vaut `null` pour les points OSM sans nom.
 > exacte ; la commune est une approximation (proximité de centroïde, non inclusion
 > dans le polygone).
 
+**Casse.** Les noms des mosquées en caractères latins sont écrits en casse
+normale (« Mosquée de Beni-Haoua ») ; les sigles comme AADL ou USTHB restent en
+majuscules.
+
 ## Besoin des divisions administratives ?
 
 Pour les wilayas, dairas et communes, utilisez le paquet principal

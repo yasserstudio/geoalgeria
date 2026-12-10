@@ -162,6 +162,10 @@ est le point publié par le portail lui-même, pas un centroïde dérivé.
 > (qui fournit aussi `commune`/`commune_code`). La commune est approximative (le
 > paquet principal fournit des centroïdes, pas des polygones de limites).
 
+**Casse.** Les noms des lieux culturels en caractères latins sont écrits en
+casse normale (« Station Ain Mlila, CNRPAH ») ; les sigles comme CNRPAH, CNCA ou
+CAREX restent en majuscules.
+
 ## Besoin des divisions administratives ?
 
 Pour les wilayas, dairas et communes, utilisez le paquet principal

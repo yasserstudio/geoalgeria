@@ -94,6 +94,9 @@ import data from "@geoalgeria/agriculture/data/agriculture.json" with { type: "j
 import type { AgricultureInstitution } from "@geoalgeria/agriculture";
 ```
 
+**Casing.** Latin institution names are written in normal case ("Filiale
+Sarbo"); acronyms such as GVAPRO, ANDI or AGF stay in capitals.
+
 ## How the data is built
 
 Extracted from the MADR directory (`madr.gov.dz/contact/دليل-الهاتف/`, Arabic, the up-to-date side; `fr.madr.gov.dz/contact/annuaire/` for the bilingual category labels), normalized to official wilaya codes, then geocoded against the geoalgeria commune set. See `research/agriculture/` in the monorepo for the full pipeline (`parse.py` → `normalize.py` → `geocode.py`).

@@ -130,6 +130,9 @@ GeoAlgeria's `wilaya_code`.
 > set. Wilaya assignment is effectively exact; commune is best-effort (centroid
 > proximity, not polygon containment).
 
+**Casing.** Latin mosque names are written in normal case ("Mosquée de
+Beni-Haoua"); acronyms such as AADL or USTHB stay in capitals.
+
 ## Need the administrative divisions too?
 
 For wilayas, dairas, and communes, use the main

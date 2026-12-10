@@ -76,6 +76,10 @@ institutionsByWilaya(16).map((r) => r.name);
 - `data/geojson/agriculture.geojson` – `FeatureCollection` (tous les enregistrements)
 - `data/metadata.json` – comptes, sources, date de génération
 
+**Casse.** Les noms des institutions en caractères latins sont écrits en casse
+normale (« Filiale Sarbo ») ; les sigles comme GVAPRO, ANDI ou AGF restent en
+majuscules.
+
 ## Comment les données sont construites
 
 Extraites de l'annuaire du MADR (`madr.gov.dz/contact/دليل-الهاتف/`, arabe – la version à jour ; `fr.madr.gov.dz/contact/annuaire/` pour les libellés bilingues des catégories), normalisées vers les codes wilaya officiels, puis géocodées sur l'ensemble des communes de geoalgeria. Voir `research/agriculture/` dans le monorepo.
