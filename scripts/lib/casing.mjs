@@ -28,7 +28,7 @@ export function caseRecord(record) {
  * them, and the review takes no evidence from them. Each casing ticket (#538-#545)
  * adds its package; #546 deletes this list so the guard covers every package.
  */
-export const CASED_PACKAGES = Object.freeze(["banques", "jeunesse", "mobilis", "poste", "sports"]);
+export const CASED_PACKAGES = Object.freeze(["banques", "formation-professionnelle", "jeunesse", "mobilis", "poste", "sports"]);
 
 /** Files under a package's data/ that hold no records: metadata, retirements, bundles. */
 const notRecords = (file) =>

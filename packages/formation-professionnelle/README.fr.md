@@ -74,6 +74,10 @@ minutes entières sans les secondes ; ceux-là gardent `geo_method` `"takwin"` 
 sur le centroïde de leur commune et 31 sur celui de leur wilaya, tous deux `"approximate"` et
 signalés dans `geo_method`.
 
+**Casse.** Les noms et adresses d'établissements en caractères latins sont
+écrits en casse normale (« DFEP Adrar ») ; les sigles comme DFEP ou INSFP restent
+en majuscules, et l'arabe reste tel que le ministère l'écrit.
+
 ## Formats
 
 Le package npm fournit le **JSON** (importable directement) :
@@ -107,15 +111,15 @@ data/
 ```json
 {
   "id": "00001",
-  "name": "مديرية التكوينو التعليم المهنيينأدرار",
-  "name_fr": "DFEPADRAR",
+  "name": "مديرية التكوين و التعليم المهنيين  أدرار",
+  "name_fr": "DFEP Adrar",
   "wilaya_code": "01",
   "commune_code": null,
   "commune": "أدرار",
-  "lat": 27.87429,
-  "lng": -0.297222,
-  "geo_precision": "approximate",
-  "geo_method": "commune",
+  "lat": 27.871612,
+  "lng": -0.276403,
+  "geo_precision": "exact",
+  "geo_method": "takwin",
   "source": "mfep",
   "type": "dfep",
   "type_label": "مديرية التكوين والتعليم المهنيين",
@@ -126,8 +130,8 @@ data/
   "abreviation": "DFEP ADRAR",
   "code": "0100",
   "secteur": "public",
-  "adresse": "حي 103مسكن أدرار",
-  "adresse_fr": "Cité 103 logtAdrar",
+  "adresse": "حي 103 مسكن أدرار",
+  "adresse_fr": "Cité 103 logt Adrar",
   "telephone": "049364333",
   "fax": "049364332",
   "email": "dfpadrar@gmail.com",
