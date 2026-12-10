@@ -9,9 +9,9 @@
 // count and its as-of stamp come back through `meta.preserve`. The routes themselves
 // are scripts/build-routes.mjs's files and are not touched. A second run is a no-op.
 //
-// CASING. Airport names and addresses are cased (shared caseRecord, #536, #545) before
-// the writer; acronyms in LATIN_CASE_KEEP (ENNA, AVA ...) and every Arabic value stay
-// as published. A live fetch cases the same way.
+// CASING. Airport names and addresses are cased by writePackageV2 (#536, #546), here
+// and on a live fetch; acronyms in LATIN_CASE_KEEP (ENNA, AVA ...) and every Arabic
+// value stay as published.
 //
 // Offline by construction: it reads `data/`, never the network.
 //
@@ -21,7 +21,6 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { MIGRATIONS, committedDates, writePackageV2 } from "../../../scripts/lib/v2-transforms.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const DATA = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
 const read = (file) => JSON.parse(readFileSync(join(DATA, file), "utf-8"));
@@ -34,7 +33,7 @@ const snapshots = Object.fromEntries(
 const { records, metadata } = writePackageV2({
   pkg: "aviation",
   dir: DATA,
-  files: [{ file: cfg.file, rows: read(cfg.file).map(caseRecord) }],
+  files: [{ file: cfg.file, rows: read(cfg.file) }],
   meta: cfg.meta,
   // The committed dates: re-emitting the same records is not a new capture.
   ...committedDates(DATA),

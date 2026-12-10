@@ -356,7 +356,7 @@ The Q item (`Q` then digits) an upstream OpenStreetMap relation is tagged with, 
 _Avoid_: QID, wikidata id, concept id
 
 **Casing rule**:
-The one rule (`caseLatin` in `@geoalgeria/schema`) every builder applies to a record's Latin `name`, `name_fr`, `address` and `adresse_fr` as it emits data: words written entirely in capitals get a leading capital and the rest in lower case, the keep-list acronyms, roman numerals, dotted initials, vowel-less tokens and tokens with a digit stay as written, and non-Latin script is never touched. The casing guard fails the build when a word the rule would still change reaches a shipped name or address. Commune and daira labels, people's names, codes and Arabic fields are outside it.
+The one rule (`caseLatin` in `@geoalgeria/schema`) the shared writer (`writePackageV2`) applies to a record's Latin `name`, `name_fr`, `address` and `adresse_fr` as it emits data, and the few builders that emit outside it apply themselves: words written entirely in capitals get a leading capital and the rest in lower case, the keep-list acronyms, roman numerals, dotted initials, vowel-less tokens and tokens with a digit stay as written, and non-Latin script is never touched. The casing guard fails the build when a word the rule would still change reaches a shipped name or address. Commune and daira labels, people's names, codes and Arabic fields are outside it.
 _Avoid_: title case, display case, normalization (that is the Search key fold)
 
 ### Search and normalization

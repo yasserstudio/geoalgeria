@@ -15,8 +15,8 @@
  *   best-effort a commune code. geo_precision is "exact" (surveyed API points),
  *   except for the handful of points COORD_FIX pins to a commune centroid.
  *
- * CASING. Latin names and addresses are cased (shared caseRecord, #536, #540)
- * after id sequencing and before carry-over and the review ledger; store codes,
+ * CASING. Latin names and addresses are cased by writePackageV2 (#536, #546);
+ * carry-over keys on the store code, never a name; store codes,
  * type acronyms, operator_wilaya and type labels stay as published.
  *
  * Usage: node scripts/fetch.mjs            # live pull
@@ -37,7 +37,6 @@ import {
   writePackageV2,
 } from "../../../scripts/lib/v2-transforms.mjs";
 import { resolveCommune } from "../../../scripts/lib/build-utils.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "data");
@@ -372,9 +371,9 @@ async function main() {
   const cfg = MIGRATIONS.ooredoo;
   const OFFLINE = process.argv.includes("--cache");
   const { updated, retrieved } = resolveDates(OUT_DIR, OFFLINE);
-  // Latin names and addresses are cased after the id sequencing (it reads source
-  // text); store codes (ESO001016) and type acronyms stay in capitals.
-  const v2 = rows.map(cfg.map).map(caseRecord);
+  // The writer cases Latin names and addresses after the id sequencing (it reads
+  // source text); store codes (ESO001016) and type acronyms stay in capitals.
+  const v2 = rows.map(cfg.map);
   const fixed = applyCoordFix(v2, communes);
   if (fixed) console.log(`  ${fixed} known-bad source coordinate(s) pinned to their commune centroid`);
   // Carry ids over by Ooredoo's own store id, the one identifier that survives a

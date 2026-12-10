@@ -63,9 +63,9 @@
  * point-in-polygon, commune by nearest centroid WITHIN that wilaya), so the join
  * can never cross a wilaya boundary.
  *
- * CASING. Latin names and addresses are cased (shared caseRecord, #536, #543)
- * after the v2 map and before id carry-over (keyed on the OSM id) and the review
- * ledger; acronyms in LATIN_CASE_KEEP and every Arabic value stay as published.
+ * CASING. Latin names and addresses are cased by writePackageV2 (#536, #546);
+ * id carry-over keys on the OSM id, never a name; acronyms in LATIN_CASE_KEEP and
+ * every Arabic value stay as published.
  *
  * Usage: node scripts/fetch.mjs            # live pull
  *        node scripts/fetch.mjs --cache    # rebuild from sources/cliniques/osm.json
@@ -80,7 +80,6 @@ import { writeCapture, readCapture } from "../../../scripts/lib/source-store.mjs
 import { stripLeadingMarks, looseNameKeys } from "../../../scripts/lib/name-script.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
 import { attachCommuneWithRules, describeLinkage, haversine } from "../../../scripts/lib/build-utils.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "data");
@@ -696,7 +695,7 @@ async function main() {
   // as a re-sequencing of every id in the affected wilayas.
   const cfg = MIGRATIONS.cliniques;
   const { updated, retrieved } = resolveDates(OUT_DIR, OFFLINE);
-  const v2 = rows.map(cfg.map).map(caseRecord);
+  const v2 = rows.map(cfg.map);
   const retiredIds = readRetiredIds(OUT_DIR);
   carryOverIds(v2, readCommitted(OUT_DIR, "cliniques.json"), (r) => (r.refs?.osm ? `osm:${r.refs.osm}` : null), "cliniques", retiredIds);
   let oldMeta = {};

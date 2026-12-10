@@ -379,6 +379,8 @@ async function main() {
   // regeneration reproduces the same public join keys rather than re-sequencing.
   const cfg = MIGRATIONS["protection-civile"];
   const { updated, retrieved } = resolveDates(OUT_DIR, OFFLINE);
+  // Cased here as well as in the writer: the refresh safety gate below compares
+  // `name` and `address` with the committed (cased) units.
   const v2 = rows.map(cfg.map).map(caseRecord);
   // Carry public ids over by the DGPC objectid. KNOWN RISK: objectid is an
   // ArcGIS-style surrogate the DGPC could renumber server-side; if it ever does, a

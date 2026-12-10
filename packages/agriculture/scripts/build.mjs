@@ -10,8 +10,8 @@
 // published-name rules, the shared-point demotion, the mirrors, the language pass and
 // the derived metadata. A second run is a no-op.
 //
-// CASING. Latin names and addresses are cased (shared caseRecord, #536, #544) before
-// the writer; acronyms in LATIN_CASE_KEEP (GVAPRO, ANDI, AGF ...) and every Arabic
+// CASING. Latin names and addresses are cased by writePackageV2 (#536, #546);
+// acronyms in LATIN_CASE_KEEP (GVAPRO, ANDI, AGF ...) and every Arabic
 // value stay as published. A refresh through the Python steps in research/agriculture
 // has to be followed by this build, which is where the casing happens.
 //
@@ -23,7 +23,6 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { MIGRATIONS, committedDates, writePackageV2 } from "../../../scripts/lib/v2-transforms.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const DATA = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
 const read = (file) => JSON.parse(readFileSync(join(DATA, file), "utf-8"));
@@ -33,7 +32,7 @@ const oldMeta = read("metadata.json");
 const { records, metadata } = writePackageV2({
   pkg: "agriculture",
   dir: DATA,
-  files: [{ file: cfg.file, rows: read(cfg.file).map(caseRecord) }],
+  files: [{ file: cfg.file, rows: read(cfg.file) }],
   meta: cfg.meta,
   // The committed dates: re-emitting the same records is not a new capture.
   ...committedDates(DATA),

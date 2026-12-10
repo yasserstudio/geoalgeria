@@ -20,8 +20,8 @@
  * incl. the 2019 + Law 26-06 reorganizations). The repo ships only centroids, not
  * boundary polygons, so commune is best-effort.
  *
- * CASING. Latin names are cased (shared caseRecord, #536, #544)
- * after the v2 map and before id carry-over (keyed on the portal node); acronyms
+ * CASING. Latin names are cased by writePackageV2 (#536, #546); id carry-over
+ * keys on the portal node, never a name; acronyms
  * in LATIN_CASE_KEEP (CNRPAH, OGEBC ...) and every Arabic value stay as published.
  *
  * Usage: node scripts/fetch.mjs
@@ -31,7 +31,6 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { MIGRATIONS, writePackageV2, committedDates, carryOverIds, readCommitted, readRetiredIds } from "../../../scripts/lib/v2-transforms.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 import { resolveCommune } from "../../../scripts/lib/build-utils.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -230,7 +229,7 @@ function main() {
   const { updated, retrieved } = committedDates(OUT_DIR);
   // Carry ids over by the stable portal node id so the root commune fix shows up as
   // corrected wilaya/commune, not as a re-sequencing of every id in those wilayas.
-  const v2 = rows.map(cfg.map).map(caseRecord);
+  const v2 = rows.map(cfg.map);
   const retiredIds = readRetiredIds(OUT_DIR);
   carryOverIds(v2, readCommitted(OUT_DIR, "culture.json"), (r) => (r.refs?.patrimoine ? `p:${r.refs.patrimoine}` : null), "culture", retiredIds);
   const { records, metadata } = writePackageV2({

@@ -5,7 +5,6 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { caseLatin, caseLatinChanges } from "../../packages/schema/index.js";
-import { LATIN_WORD, capitalize } from "../../packages/schema/src/case.js";
 
 const REPO_ROOT = fileURLToPath(new URL("../..", import.meta.url));
 const PACKAGES = join(REPO_ROOT, "packages");
@@ -17,18 +16,16 @@ const PACKAGES = join(REPO_ROOT, "packages");
  */
 export const CASING_FIELDS = Object.freeze(["name", "name_fr", "address", "adresse_fr"]);
 
-/** Case a record's CASING_FIELDS in place with caseLatin (idempotent) and return it. */
-export function caseRecord(record) {
-  for (const field of CASING_FIELDS) if (typeof record[field] === "string") record[field] = caseLatin(record[field]);
-  return record;
-}
-
 /**
- * Packages whose builders case their names and addresses: the casing guard covers
- * them, and the review takes no evidence from them. Each casing ticket (#538-#545)
- * adds its package; #546 deletes this list so the guard covers every package.
+ * A copy of the record with its CASING_FIELDS cased by caseLatin (idempotent).
+ * writePackageV2 runs it on every row it emits; a builder calls it itself only
+ * where it emits outside that writer, or reads a name before it.
  */
-export const CASED_PACKAGES = Object.freeze(["agriculture", "aviation", "banques", "buses", "cliniques", "culture", "djezzy", "ecoles", "emploi", "enseignement-superieur", "ferroviaire", "formation-professionnelle", "gares-routieres", "industrie-pharmaceutique", "jeunesse", "livraison", "mobilis", "mosquees", "ooredoo", "pharmacies", "poste", "protection-civile", "sports", "telecom", "tourisme"]);
+export function caseRecord(record) {
+  const out = { ...record };
+  for (const field of CASING_FIELDS) if (typeof out[field] === "string") out[field] = caseLatin(out[field]);
+  return out;
+}
 
 /** Files under a package's data/ that hold no records: metadata, retirements, bundles. */
 const notRecords = (file) =>
@@ -127,41 +124,13 @@ export const describeViolation = ({ pkg, file, field, id, word, cased }) =>
 const latinLetterCount = (word) => (word.match(/\p{Script=Latin}/gu) ?? []).length;
 
 /**
- * Words the data already writes cased by hand ("Rue", "Sidi", "Ben"): each Title-case
- * Latin word found in the values of at least two packages. A package in `migrated` is
- * cased by the rule itself, so it is no evidence: a wrongly lowered acronym there
- * ("Lpa") must not hide the same acronym in the next review.
- * @param {{ pkg: string, value: string }[]} values
- * @param {readonly string[]} [migrated]
- * @returns {Set<string>}
- */
-export function knownWords(values, migrated = CASED_PACKAGES) {
-  const skip = new Set(migrated);
-  const seenIn = new Map();
-  for (const { pkg, value } of values) {
-    if (skip.has(pkg)) continue;
-    for (const [word] of value.matchAll(LATIN_WORD)) {
-      for (const part of word.split("-")) {
-        if (part.length < 2 || part !== capitalize(part) || part === part.toLocaleUpperCase("fr")) continue;
-        if (!seenIn.has(part)) seenIn.set(part, new Set());
-        seenIn.get(part).add(pkg);
-      }
-    }
-  }
-  return new Set([...seenIn].filter(([, pkgs]) => pkgs.size >= 2).map(([part]) => part));
-}
-
-/**
  * The review a casing PR carries for one package: how many values change, every
  * distinct changed word with its count, and the lowered 2 to 4 letter words, the
  * acronym candidates the Owner checks (Owner, 9 Dec). A particle the rule writes in
- * lower case ("DE" to "de") is not a candidate. A lowered word whose cased form is
- * in `known` (see knownWords) is listed apart as `vouched`, so the candidates the
- * Owner reads are the words nothing in the data vouches for.
+ * lower case ("DE" to "de") is not a candidate.
  * @param {{ value: string }[]} values
- * @param {Set<string>} [known]
  */
-export function casingReview(values, known = new Set()) {
+export function casingReview(values) {
   const words = new Map();
   let changed = 0;
   for (const { value } of values) {
@@ -179,10 +148,9 @@ export function casingReview(values, known = new Set()) {
       return { from, to, count };
     })
     .sort((a, b) => b.count - a.count || a.from.localeCompare(b.from));
-  const lowered = rows.filter(({ from, to }) => {
+  const flagged = rows.filter(({ from, to }) => {
     const n = latinLetterCount(from);
     return n >= 2 && n <= 4 && to !== to.toLowerCase();
   });
-  const flagged = lowered.filter(({ to }) => !known.has(to));
-  return { values: values.length, changed, words: rows, flagged, vouched: lowered.filter(({ to }) => known.has(to)) };
+  return { values: values.length, changed, words: rows, flagged };
 }

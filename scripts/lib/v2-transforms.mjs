@@ -36,6 +36,7 @@ import { withCommuneByName } from "./commune-by-name.mjs";
 import { foldNameDashes } from "./no-em-dash.mjs";
 import { communeTable, languageFields, translationTable } from "./language-pass.mjs";
 import { postOfficeArabicFields } from "./poste-arabic.mjs";
+import { caseRecord } from "./casing.mjs";
 
 /** Write via a temp sibling + rename so a reader never sees a torn file. Not a
  *  whole-directory transaction; a crash between renames can still leave a mix of
@@ -1134,7 +1135,10 @@ export function writePackageV2({
       continue;
     }
     const base = f.file.replace(/\.json$/, "");
-    const reviewed = reviewer.apply(f.file, f.rows);
+    // Latin names and addresses are cased here, once, for every package (private
+    // tracker #536, #546), for the reasons the dash fold below gives. It runs before
+    // the review ledger because the ledger's `expect` values are written cased.
+    const reviewed = reviewer.apply(f.file, f.rows.map(caseRecord));
     for (const key of Object.keys(review)) review[key] += reviewed.stats[key];
     // No published name carries an em dash or an en dash as a separator: each
     // becomes " - ", a range between two digits is left alone, and nothing but a

@@ -29,10 +29,9 @@
  * point to check against, so they are checked against a coarse pinned anchor
  * instead (ANCHOR_MAX_KM). See SUPPLEMENTS for why that is not optional.
  *
- * CASING. Airport names and addresses are cased (shared caseRecord, #536, #545)
- * after the v2 map; acronyms in LATIN_CASE_KEEP (ENNA, AVA ...) and every Arabic
- * value stay as published. `pnpm build` re-emits the committed airports offline
- * through the same casing.
+ * CASING. Airport names and addresses are cased by writePackageV2 (#536, #546),
+ * here and in `pnpm build`'s offline re-emit; acronyms in LATIN_CASE_KEEP (ENNA,
+ * AVA ...) and every Arabic value stay as published.
  *
  * Usage: node scripts/fetch.mjs
  */
@@ -42,7 +41,6 @@ import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { MIGRATIONS, writePackageV2 } from "../../../scripts/lib/v2-transforms.mjs";
-import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA = join(__dirname, "..", "data");
@@ -500,7 +498,7 @@ async function main() {
   const { records } = writePackageV2({
     pkg: "aviation",
     dir: DATA,
-    files: [{ file: "airports.json", rows: airports.map(cfg.map).map(caseRecord) }],
+    files: [{ file: "airports.json", rows: airports.map(cfg.map) }],
     meta: cfg.meta,
     updated: today,
     retrieved: today,

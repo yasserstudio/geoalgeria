@@ -39,9 +39,8 @@ ships. It makes no decision of its own, and a second run is a no-op.
   on 2026-10-30 when the parks they named merged into their OpenStreetMap twins.
 - Every patched field includes its old value in `expect`; exclusions snapshot the
   complete old record. A build stops if any affected upstream value changed.
-- In a package whose builder cases its Latin names and addresses (`CASED_PACKAGES`
-  in `scripts/lib/casing.mjs`), `expect` and `patch` values for `name` and
-  `address` are written in the cased form: the casing runs before the ledger.
+- `expect` and `patch` values for `name`, `name_fr`, `address` and `adresse_fr`
+  are written in the cased form: `writePackageV2` cases them before the ledger.
 - To add a missing shared optional field, list it in `expect_absent`; publication
   stops if upstream has since added that field. Arbitrary new fields are rejected.
 - `patch` and `exclude` require a public evidence URL and check date. Local,
