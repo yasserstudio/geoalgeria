@@ -650,6 +650,21 @@ reads as further along than it is.
 
 ## Recently closed
 
+- **Release batch 2026-19** (2026-12-06, Version PR #385, merge `53b789f0`):
+  `geoalgeria` 2.8.0 (wilaya outlines dissolved from the commune coverage,
+  #388) and `@geoalgeria/pharmacies` 2.5.0; PyPI `geoalgeria` 0.2.3 on
+  2026-12-07 (#391). Its tooling upgrades (#386) and three languages phase 1
+  (#387) merged on 2026-12-09 and release with batch 2026-20 (Version PR #393,
+  release planned 2026-12-15).
+
+- **Release batch 2026-18** (2026-12-01, Version PR #374, merge `3179d172`):
+  `geoalgeria` 2.7.0, `@geoalgeria/poste` 2.4.0, `@geoalgeria/telecom` 3.1.1,
+  `@geoalgeria/aviation` 2.11.0; PyPI 0.2.2.
+
+- **Release batch 2026-17** (2026-11-21, Version PRs #350 and #367):
+  `geoalgeria` 2.5.0 and 2.6.0, `@geoalgeria/aviation` 2.10.0 and 2.10.1,
+  `@geoalgeria/buses` 2.3.0; PyPI 0.2.0 and 0.2.1.
+
 - **Release batch 2026-16** (2026-11-15, data main `ab4f73d7`): PR #343
   merged, with CHU Béjaïa's three sites in `@geoalgeria/sante` 2.4.0 (the new
   `site_of` field), the Targa Ouzemour campus in

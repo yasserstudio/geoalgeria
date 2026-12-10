@@ -10,7 +10,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { languageFields, languageProblems, translationTable } from "../scripts/lib/language-pass.mjs";
+import { languageFields, languageProblems, textMatchKey, translationTable } from "../scripts/lib/language-pass.mjs";
 
 const communes = new Map();
 
@@ -216,4 +216,42 @@ test("a table field scoped to one file leaves the package's other files alone (#
   assert.deepEqual(languageFields(atm, communes, table, "atms.json"), atm);
   assert.deepEqual(languageProblems(atm, { enabled: [], translations: table, file: "atms.json" }), []);
   assert.equal(languageProblems({ id: "1", name: "X" }, { enabled: [], translations: table, file: "postoffices.json" }).length, 1);
+});
+
+// Casing at the source (#536, #537) never re-keys a table: lookup by text ignores case.
+const capitalsTable = {
+  package: "poste",
+  fields: [{ field: "name", source: "name", lang: "fr", fill: { ar: "name_ar" } }],
+  entries: [
+    { field: "name", text: "ADRAR RP", ar: "أدرار القباضة الرئيسية", review: "checked" },
+    { field: "name", id: "poste:01-002", text: "REGGANE CENTRE", ar: "رقان المركز", review: "checked" },
+  ],
+};
+
+test("a cased source value finds its table entry written in capitals", () => {
+  const row = languageFields({ id: "poste:01-001", name: "Adrar RP" }, communes, capitalsTable);
+  assert.equal(row.name_ar, "أدرار القباضة الرئيسية");
+  assert.equal(row.name_ar_source, "translation");
+  assert.deepEqual(languageProblems(row, { enabled: [], translations: capitalsTable }), []);
+});
+
+test("an entry keyed by id still applies once its source text is cased", () => {
+  const row = languageFields({ id: "poste:01-002", name: "Reggane Centre" }, communes, capitalsTable);
+  assert.equal(row.name_ar, "رقان المركز");
+});
+
+test("checked text entries that differ only by case agree on every language, since lookup ignores case", () => {
+  const dir = join(dirname(fileURLToPath(import.meta.url)), "..", "translations");
+  const conflicts = [];
+  for (const file of readdirSync(dir).filter((f) => f.endsWith(".json") && f !== "glossary.json")) {
+    const seen = new Map();
+    for (const entry of JSON.parse(readFileSync(join(dir, file), "utf8")).entries ?? []) {
+      if (entry.id != null || entry.review !== "checked") continue;
+      const key = `${entry.field}\u0000${textMatchKey(entry.text)}`;
+      const langs = JSON.stringify([entry.ar, entry.fr, entry.en]);
+      if (seen.has(key) && seen.get(key) !== langs) conflicts.push(`${file} ${entry.field}: ${entry.text}`);
+      seen.set(key, langs);
+    }
+  }
+  assert.deepEqual(conflicts, []);
 });

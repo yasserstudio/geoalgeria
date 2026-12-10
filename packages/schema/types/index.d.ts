@@ -281,6 +281,24 @@ export function toGeoJSON(rows: GeoRecord[]): {
 export function haversine(aLat: number, aLng: number, bLat: number, bLng: number): number;
 export function bbox(rows: GeoRecord[]): BBox | null;
 
+/**
+ * Official abbreviations the casing rule keeps in capitals.
+ * @internal Exported for the GeoAlgeria package builders; no semver promise.
+ */
+export const LATIN_CASE_KEEP: readonly string[];
+/**
+ * A Latin name or address with its ALL CAPS words written with a leading capital: keep-list acronyms,
+ * roman numerals, dotted initials, vowel-less tokens and tokens with a digit kept;
+ * French particles lower case inside a name; Arabic and other scripts untouched.
+ * @internal Exported for the GeoAlgeria package builders; no semver promise.
+ */
+export function caseLatin(value: string): string;
+/**
+ * The words caseLatin changes in `value`, in order.
+ * @internal Exported for the GeoAlgeria package builders; no semver promise.
+ */
+export function caseLatinChanges(value: string): { from: string; to: string }[];
+
 export function pointInGeometry(
   lng: number,
   lat: number,

@@ -23,6 +23,7 @@ export {
   onArcminuteGrid,
   sharedPoints,
 } from "./src/geo.js";
+export { caseLatin, caseLatinChanges, LATIN_CASE_KEEP } from "./src/case.js";
 export { validateRecords, validateMetadata } from "./src/validate.js";
 export { buildMetadata, buildManifest, buildDcat, evidenceForSourceKey } from "./src/build.js";
 export {
