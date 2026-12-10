@@ -43,7 +43,7 @@ import {
 } from "../../../scripts/lib/commune-index.mjs";
 import { reconcileCurrentWilayaByCommune } from "../../../scripts/lib/current-wilaya-by-commune.mjs";
 import { caseLatin } from "../../../scripts/lib/build-utils.mjs";
-import { CASING_FIELDS } from "../../../scripts/lib/casing.mjs";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 // Canonical output for this package, plus the byte-identical mirror inside the
@@ -138,10 +138,6 @@ const num = (v) => {
 const clean = (v) => (v === undefined ? null : v);
 // Latin names and addresses in normal case (see CASING above); Arabic is untouched.
 const cased = (v) => (typeof v === "string" ? caseLatin(v) : (v ?? null));
-const caseRecord = (r) => {
-  for (const field of CASING_FIELDS) if (typeof r[field] === "string") r[field] = cased(r[field]);
-  return r;
-};
 const padWilayaCode = (value) =>
   value == null || value === "" ? null : String(value).padStart(2, "0");
 

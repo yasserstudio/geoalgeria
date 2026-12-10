@@ -85,6 +85,10 @@ Every record carries `wilaya_code` (head office) linked to the
   against independent code-banque tables, no single official public register
   exists. BNH and Ziraat (both newly licensed) have no published code yet →
   `null`. Financial institutions are non-deposit, so they carry no `bank_code`.
+- **Casing.** Latin branch names and addresses are written in normal case
+  ("Rue Attir Salah"); acronyms such as CNEP or SNVI stay in capitals, and Arabic
+  is kept exactly as each bank writes it. `node scripts/fetch.mjs --cache`
+  re-emits the committed branches offline.
 
 ## Roadmap (this package)
 

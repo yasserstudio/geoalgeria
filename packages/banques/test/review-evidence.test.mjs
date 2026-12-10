@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 // The contract package by path, not by name: banques declares no devDependencies,
 // so "@geoalgeria/schema" does not resolve from here. round6 is imported rather
 // than reimplemented, so this test rounds exactly as the writers do.
-import { applyReviewedOverrides, round6 } from "../../schema/index.js";
+import { applyReviewedOverrides, caseLatin, round6 } from "../../schema/index.js";
 import { MIGRATIONS } from "../../../scripts/lib/v2-transforms.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
@@ -15,6 +15,8 @@ const ledger = read("quality/overrides/banques.json");
 const candidates = read("research/banques/osm/candidates.json").records;
 const byUrl = new Map(candidates.map((record) => [record.source_url, record]));
 
+// The seeds hold the source text the fetcher matches on; the published branch is that
+// text cased (#542), so the binding compares the cased form.
 test("reviewed BNA corrections remain bound to the audited source rows", () => {
   const seeds = read("packages/banques/scripts/seeds/bna-reviewed.json");
   const branches = read("packages/banques/data/branches.json");
@@ -24,8 +26,8 @@ test("reviewed BNA corrections remain bound to the audited source rows", () => {
   for (const seed of seeds) {
     const branch = byId.get(seed.id);
     assert.ok(branch, `${seed.id}: missing canonical branch`);
-    assert.equal(seed.expected_name, branch.name);
-    assert.equal(seed.expected_address, branch.address);
+    assert.equal(caseLatin(seed.expected_name), branch.name);
+    assert.equal(caseLatin(seed.expected_address), branch.address);
   }
 });
 

@@ -95,6 +95,10 @@ Chaque enregistrement porte un `wilaya_code` (siège social) rattaché au modèl
   agréées) n'ont pas encore de code publié → `null`. Les établissements
   financiers, n'étant pas des établissements de dépôt, ne portent pas de
   `bank_code`.
+- **Casse.** Les noms et adresses d'agences en caractères latins sont écrits en
+  casse normale (« Rue Attir Salah ») ; les sigles comme CNEP ou SNVI restent en
+  majuscules, et l'arabe reste tel que chaque banque l'écrit.
+  `node scripts/fetch.mjs --cache` réémet hors ligne les agences versionnées.
 
 ## Feuille de route (ce paquet)
 
