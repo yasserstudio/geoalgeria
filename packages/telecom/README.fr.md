@@ -113,7 +113,7 @@ propres à la couverture :
   "source": "djezzy",
   "operator": "djezzy",
   "technology": "5G",
-  "address": "AIN BENIAN"
+  "address": "Ain Benian"
 }
 ```
 
@@ -132,6 +132,10 @@ pas sont `null` (Djezzy ne publie aucune commune ; Mobilis et Ooredoo publient 
 nom de commune mais pas d'adresse). Pour Ooredoo, `name` est la commune couverte et les
 points sont `approximate` (`operator_commune_point`) : un point par commune
 couverte, pas un site cellulaire.
+
+**Casse.** Les noms et adresses de sites en caractères latins sont écrits en
+casse normale (« Ain Benian ») ; les sigles comme AADL ou ZI restent en
+majuscules, et les noms de commune restent tels que chaque opérateur les écrit.
 
 ## Besoin des divisions administratives ?
 

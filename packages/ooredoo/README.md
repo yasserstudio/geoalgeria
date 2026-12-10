@@ -66,6 +66,10 @@ metadata().wilayas_covered; // 63
 | `ESO` | 436 | Espace Services Ooredoo |
 | `CSO` | 36 | City Shop Ooredoo |
 
+**Casing.** Latin store names and addresses are written in normal case
+("EO Tizi Ouzou 1"); store codes (ESO001016) and acronyms such as EO, ESO or CSO
+stay in capitals.
+
 ## Formats
 
 - `data/stores.json` – full array (typed by `types/index.d.ts`)

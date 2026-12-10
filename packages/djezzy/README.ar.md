@@ -82,7 +82,7 @@ data/
 ```json
 {
   "id": "01-001",
-  "name": "ADRAR",
+  "name": "Adrar",
   "wilaya_code": "01",
   "commune_code": "0101",
   "commune": "Adrar",
@@ -99,7 +99,7 @@ data/
   "type": "boutique",
   "category": "C",
   "address": "Groupe 74, Prés souk Dinar Tayeb, Adrar.",
-  "hours": "08H00 - 18H00",
+  "hours": "08H00 - 19H30",
   "code_ouverture": null
 }
 ```
@@ -114,6 +114,10 @@ data/
 > و`commune` عبر **الربط بأقرب مركز ثقل** لمجموعة بلديات
 > [`geoalgeria`](https://www.npmjs.com/package/geoalgeria). تعيين الولاية دقيق
 > عمليًّا؛ أما البلدية فتقريبية (قرب المركز، لا الاحتواء داخل المضلّع).
+
+**حالة الأحرف.** تُكتب أسماء الوكالات التجارية وعناوينها بالحروف اللاتينية بحالة
+أحرف عادية ("Adrar"، "Tlemcen - El Qods")، ويبقى اسم البلدية وأوقات العمل كما
+نُشرت.
 
 ## تحتاج التقسيمات الإدارية أيضًا؟
 

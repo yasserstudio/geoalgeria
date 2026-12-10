@@ -42,6 +42,10 @@ metadata().wilayas_covered; // 63
 
 Coordonnées : les 572 géocodées (546 en `exact`, 26 en `approximate`).
 
+**Casse.** Les noms et adresses de points de vente en caractères latins sont
+écrits en casse normale (« EO Tizi Ouzou 1 ») ; les codes de magasin (ESO001016)
+et les sigles comme EO, ESO ou CSO restent en majuscules.
+
 ## Formats
 
 - `data/stores.json` – tableau complet (typé par `types/index.d.ts`)

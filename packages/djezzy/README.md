@@ -83,7 +83,7 @@ data/
 ```json
 {
   "id": "01-001",
-  "name": "ADRAR",
+  "name": "Adrar",
   "wilaya_code": "01",
   "commune_code": "0101",
   "commune": "Adrar",
@@ -100,7 +100,7 @@ data/
   "type": "boutique",
   "category": "C",
   "address": "Groupe 74, Prés souk Dinar Tayeb, Adrar.",
-  "hours": "08H00 - 18H00",
+  "hours": "08H00 - 19H30",
   "code_ouverture": null
 }
 ```
@@ -117,6 +117,10 @@ carries a real Djezzy-published coordinate.
 > join** against the [`geoalgeria`](https://www.npmjs.com/package/geoalgeria)
 > commune set. Wilaya assignment is effectively exact; commune is best-effort
 > (centroid proximity, not polygon containment).
+
+**Casing.** Latin boutique names and addresses are written in normal case
+("Adrar", "Tlemcen - El Qods"); the commune label and opening hours are kept as
+published.
 
 ## Need the administrative divisions too?
 
