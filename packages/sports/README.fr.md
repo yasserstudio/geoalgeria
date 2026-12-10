@@ -77,6 +77,10 @@ Couvrant **69 wilayas**, chaque infrastructure géolocalisée – 5 106 sur un p
 `exact`, les 128 restantes `approximate`. `wilaya_code` est relié au modèle de
 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
 
+**Casse.** Les noms et adresses d'infrastructures en caractères latins sont
+écrits en casse normale (« Ain Sidi Ali ») ; les sigles comme APC ou OPOW restent
+en majuscules, et l'arabe reste tel que le ministère l'écrit.
+
 `commune_code` est renseigné sur 5 054 infrastructures : 270 dont le libellé de commune et le point
 concordent, 14 corrections relues, et 4 770 dont le libellé désigne une seule commune de la wilaya
 (à une petite différence d'orthographe près) et dont le point est dans le contour de cette commune.

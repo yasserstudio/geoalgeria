@@ -60,6 +60,10 @@ const houses = jeunesse.institutionsByType("MJ");     // every maison de jeunes
 Spanning **69 wilayas**, every establishment geocoded. `wilaya_code` is linked against the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) wilaya model.
 
+**Casing.** Latin establishment names and addresses are written in normal case
+("Auberge de Jeunes 19 Mars"); acronyms such as AJ or ODEJ stay in capitals, and
+Arabic names are kept exactly as they are.
+
 ## Formats
 
 The npm package ships the **JSON** (importable directly):

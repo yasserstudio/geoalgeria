@@ -26,6 +26,12 @@
  * captured under sources/jeunesse/ and the package rebuilds from that capture
  * offline. The capture's exact shape: scripts/lib/mjs-sig.mjs.
  *
+ * CASING. Latin names and addresses are cased with the shared caseLatin rule (private
+ * tracker #536, #541) after the sort, so the sort and the id numbering read the
+ * source text, and before ids are carried, so the transition's content key compares cased
+ * text with the cased committed records. Ids are carried on refs.mjs, which casing never touches.
+ * The casing is idempotent, so a `--cache` replay of the same capture is byte-identical.
+ *
  * Usage: node scripts/fetch.mjs
  *        node scripts/fetch.mjs --cache    # rebuild from sources/jeunesse/sig-etablissements.json
  */
@@ -38,6 +44,7 @@ import { fetchMjsLayer, readMjsCapture, MJS_SOURCE } from "../../../scripts/lib/
 import { captureMeta } from "../../../scripts/lib/source-store.mjs";
 import { foldNameDashes, withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
 import { pathToFileURL } from "node:url";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA = join(__dirname, "..", "data");
@@ -231,7 +238,7 @@ function buildNameArFinder(seed) {
  *
  * The one release before that, the published records carry no UUID, so that
  * transition is keyed on what the establishment is and where: its type, its
- * point, its names (folded exactly as the writer folds them) and its address
+ * point, its names (folded exactly as the writer folds them, and cased; see CASING above) and its address
  * (dash-folded the same way, as the fetcher now publishes it).
  * That key cannot be the permanent one: any edit to those fields would retire an
  * id. It is unique over the published records and the 2026-10-27 rebuild and
@@ -382,7 +389,8 @@ async function main() {
   const retrieved = updated;
   // Pin every record to the id it shipped under (see carryKeyFor), reserve the
   // id of one that is gone, and mint a new record's id above every id ever used.
-  const rows = institutions.map(cfg.map);
+  // Latin names and addresses cased (see CASING above).
+  const rows = institutions.map(cfg.map).map(caseRecord);
   const committed = readCommitted(DATA, "institutions.json") ?? [];
   const retiredIds = readRetiredIds(DATA);
   const keyOf = carryKeyFor(committed);
