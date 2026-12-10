@@ -19,15 +19,17 @@
  * per-package exception.
  */
 export const LATIN_CASE_KEEP = Object.freeze([
-  "AADL", "ADDL", "AEH", "AEK", "AEP", "ALEM", "ALN", "ANEM", "ANP", "AP",
-  "APC", "APW", "AWEM", "BADR", "BBA", "BDL", "BEA", "BEO", "BNA", "CADM",
-  "CASNOS", "CED", "CEM", "CFPA", "CHU", "CIA", "CMA", "CNAS", "CNEP", "CNRA",
-  "CPA", "CSO", "CTA", "DFEP", "DRE", "DUPW", "EAK", "EHS", "EHU", "ENP",
-  "ENSA", "EO", "EPA", "EPE", "EPH", "EPI", "EPIC", "EPLF", "EPRS", "EPSP",
-  "ESO", "EURL", "INSFP", "ITFC", "LPA", "OEA", "OEB", "OEM", "OMS", "OPGI",
-  "OPOW", "PELM", "PO", "RADP", "RAP", "RCU", "ROSF", "SAFEX", "SARL", "SBA",
-  "SNTF", "SNVI", "SPA", "UNESCO", "UPW", "USTHB", "USTO", "UV", "VIP", "VSA",
-  "ZHUN", "ZI",
+  "AADL", "ABK", "ADDL", "AEH", "AEK", "AEP", "AJ", "ALEM", "ALN", "ANEM",
+  "ANP", "AP", "APC", "APW", "ATCO", "AWEM", "BADR", "BBA", "BDL", "BEA",
+  "BEO", "BNA", "CADM", "CASNOS", "CED", "CEM", "CFPA", "CHU", "CIA", "CMA",
+  "CNAC", "CNAS", "CNEP", "CNRA", "CPA", "CREPS", "CRRPTES", "CSO", "CTA",
+  "CTRI", "DFEP", "DRE", "DSA", "DUPW", "EAK", "EBRC", "EHS", "EHU", "ENP",
+  "ENSA", "ENTP", "EO", "EPA", "EPDM", "EPE", "EPH", "EPI", "EPIC", "EPLF",
+  "EPRS", "EPSP", "ESO", "EURL", "FAJ", "IGCO", "IND", "INFS", "INH", "INSFP",
+  "ITAS", "ITFC", "LPA", "ODEJ", "OEA", "OEB", "OEM", "OMS", "OPGI", "OPOW",
+  "PELM", "PO", "POS", "RADP", "RAP", "RCU", "ROSF", "SAFEX", "SARL", "SBA",
+  "SNTF", "SNVI", "SPA", "UNESCO", "UNV", "UPW", "USTHB", "USTO", "UV", "VIP",
+  "VSA", "ZHUN", "ZI",
 ]);
 
 const KEEP = new Set(LATIN_CASE_KEEP);

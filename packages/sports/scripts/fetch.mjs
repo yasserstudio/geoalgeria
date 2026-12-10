@@ -21,6 +21,12 @@
  * captured under sources/sports/ and the package rebuilds from that capture
  * offline. The capture's exact shape: scripts/lib/mjs-sig.mjs.
  *
+ * CASING. Latin names and addresses are cased with the shared caseLatin rule (private
+ * tracker #536, #541) after the sort, so the sort and the id numbering read the
+ * source text, and before ids are carried, so the place match compares cased text with
+ * the cased committed records. Ids are carried on refs.mjs, which casing never touches.
+ * The casing is idempotent, so a `--cache` replay of the same capture is byte-identical.
+ *
  * Usage: node scripts/fetch.mjs
  *        node scripts/fetch.mjs --cache    # rebuild from sources/sports/sig-infrastructures.json
  */
@@ -28,6 +34,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join } from "node:path";
+import { caseRecord } from "../../../scripts/lib/casing.mjs";
 import {
   MIGRATIONS,
   writePackageV2,
@@ -200,13 +207,14 @@ function parseSurface(v) {
 // value against a published one and retire an id on a rebuild that changed
 // nothing (empirically: `wilaya_code` cost 27 ids, 13 of them the reviewed
 // corrections themselves, which then aborted the build at "review overrides:
-// unknown record 02725"). Three things keep the two sides comparable:
+// unknown record 02725"). Four things keep the two sides comparable:
 // `wilaya_code` is out of the key, being GeoAlgeria-derived rather than ministry
 // data (reconcileCurrentWilayaByCommune re-decides it from the commune index and
 // the boundaries on every run); the name is folded exactly as the writer folds
-// it; and the committed side is read through asGenerated below, which undoes the
-// review ledger, so a reviewed coordinate or name correction cannot churn the id
-// it corrected either.
+// it; the name and address are cased on both sides (see CASING above); and the
+// committed side is read through asGenerated below, which undoes the review
+// ledger, so a reviewed coordinate or name correction cannot churn the id it
+// corrected either.
 const PLACE_FIELDS = ["commune", "type", "name", "address", "lat", "lng"];
 
 /** The place a v2 sports record stands for, as a carry key. */
@@ -782,7 +790,8 @@ async function main() {
   const capture = captureMeta("sports", CAPTURE);
   const updated = capture.retrieved;
   const retrieved = capture.retrieved;
-  const v2 = facilities.map(cfg.map);
+  // Latin names and addresses cased (see CASING above).
+  const v2 = facilities.map(cfg.map).map(caseRecord);
   const committed = readCommitted(DATA, "facilities.json");
   const retiredIds = readRetiredIds(DATA);
   // The ledger's forwards are append-only: read what is there and carry it back

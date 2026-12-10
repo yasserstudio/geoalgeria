@@ -79,6 +79,10 @@ Spanning **69 wilayas**, every facility geocoded, 5,106 to an `exact` point, the
 remaining 128 `approximate`. `wilaya_code` is linked against the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) wilaya model.
 
+**Casing.** Latin facility names and addresses are written in normal case
+("Ain Sidi Ali"); acronyms such as APC or OPOW stay in capitals, and Arabic
+is kept exactly as the ministry writes it.
+
 ## Formats
 
 The npm package ships the **JSON** (importable directly):
