@@ -25,6 +25,7 @@ import {
   assignStableIds,
   formationCarryKey,
 } from "../packages/formation-professionnelle/scripts/fetch.mjs";
+import { caseLatin } from "../packages/schema/index.js";
 import establishments from "../packages/formation-professionnelle/data/establishments.json" with { type: "json" };
 import retiredLedger from "../packages/formation-professionnelle/data/retired-ids.json" with { type: "json" };
 
@@ -237,6 +238,7 @@ test("the shipped data carries the severance out", () => {
   );
   const successor = establishments.filter((r) => r.code === entry.code && r.type === entry.type);
   assert.equal(successor.length, 1);
-  assert.equal(successor[0].name_fr, entry.now.name_fr);
+  // The ledger records the capture's raw text; the shipped name is cased (#542).
+  assert.equal(successor[0].name_fr, caseLatin(entry.now.name_fr));
   assert.notEqual(successor[0].id, severed);
 });

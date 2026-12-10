@@ -19,17 +19,25 @@
  * per-package exception.
  */
 export const LATIN_CASE_KEEP = Object.freeze([
-  "AADL", "ABK", "ADDL", "AEH", "AEK", "AEP", "AJ", "ALEM", "ALN", "ANEM",
-  "ANP", "AP", "APC", "APW", "ATCO", "AWEM", "BADR", "BBA", "BDL", "BEA",
-  "BEO", "BNA", "CADM", "CASNOS", "CED", "CEM", "CFPA", "CHU", "CIA", "CMA",
-  "CNAC", "CNAS", "CNEP", "CNRA", "CPA", "CREPS", "CRRPTES", "CSO", "CTA",
-  "CTRI", "DFEP", "DRE", "DSA", "DUPW", "EAK", "EBRC", "EHS", "EHU", "ENP",
-  "ENSA", "ENTP", "EO", "EPA", "EPDM", "EPE", "EPH", "EPI", "EPIC", "EPLF",
-  "EPRS", "EPSP", "ESO", "EURL", "FAJ", "IGCO", "IND", "INFS", "INH", "INSFP",
-  "ITAS", "ITFC", "LPA", "ODEJ", "OEA", "OEB", "OEM", "OMS", "OPGI", "OPOW",
-  "PELM", "PO", "POS", "RADP", "RAP", "RCU", "ROSF", "SAFEX", "SARL", "SBA",
-  "SNTF", "SNVI", "SPA", "UNESCO", "UNV", "UPW", "USTHB", "USTO", "UV", "VIP",
-  "VSA", "ZHUN", "ZI",
+  "AADL", "ABK", "ABP", "ADDL", "ADL", "AEH", "AEK", "AEP", "AJ", "ALEM",
+  "ALN", "AMTC", "ANEM", "ANP", "AP", "APC", "APTI", "APW", "ATCO", "AWEM",
+  "BADR", "BBA", "BDL", "BEA", "BEO", "BNA", "CACEG", "CADM", "CASNOS", "CED",
+  "CEFAST", "CEM", "CESI", "CETI", "CFE", "CFPA", "CHU", "CIA", "CMA", "CNAC",
+  "CNAS", "CNEP", "CNFEPD", "CNRA", "CPA", "CREPS", "CRRPTES", "CSO", "CTA",
+  "CTRI", "DFEP", "DRE", "DSA", "DUPW", "EAK", "EBRC", "ECTI", "EFAG", "EFC",
+  "EFCO", "EFED", "EFP", "EFPP", "EGAOGEP", "EGIC", "EHDEC", "EHS", "EHU",
+  "EMEB", "ENP", "ENSA", "ENTP", "EO", "EPA", "EPDM", "EPE", "EPFEP", "EPFP",
+  "EPH", "EPI", "EPIC", "EPITA", "EPLF", "EPRS", "EPSP", "ESG", "ESGI", "ESO",
+  "ETFP", "ETHT", "EURL", "FAJ", "GFA", "GMCE", "IBM", "IBMI", "IBSA", "ICG",
+  "ICT", "IDL", "IECI", "IEMA", "IEP", "IFDP", "IFEP", "IFIG", "IFPP", "IFPS",
+  "IFPSM", "IFTGC", "IFTGIE", "IGCO", "IGS", "IHS", "IME", "INCG", "IND",
+  "INFS", "INH", "INSC", "INSFP", "INSIM", "ISEC", "ISGT", "ISILIC", "ISLM",
+  "ISM", "ITAD", "ITAS", "ITEEM", "ITFC", "ITM", "LCI", "LPA", "MBA", "MEF",
+  "MGI", "OCT", "ODEJ", "OEA", "OEB", "OEM", "OGX", "OMS", "ONF", "OPGI",
+  "OPOW", "PELM", "PO", "POS", "RADP", "RAP", "RCU", "ROSF", "SAFEX", "SARL",
+  "SBA", "SMI", "SNTF", "SNVI", "SPA", "TEMA", "UFD", "UMDAS", "UNESCO",
+  "UNV", "UPW", "USTHB", "USTO", "UV", "VIP", "VSA", "WTCA", "YWS", "ZHUN",
+  "ZI",
 ]);
 
 const KEEP = new Set(LATIN_CASE_KEEP);

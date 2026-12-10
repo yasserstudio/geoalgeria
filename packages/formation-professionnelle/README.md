@@ -72,6 +72,10 @@ seconds dropped, so those keep `geo_method` `"takwin"` but read `"approximate"`;
 leaves the coordinate empty on the rest, so 250 sit on their commune's centroid and 31 on
 their wilaya's, both `"approximate"` and labelled in `geo_method`.
 
+**Casing.** Latin establishment names and addresses are written in normal case
+("DFEP Adrar"); acronyms such as DFEP or INSFP stay in capitals, and Arabic
+is kept exactly as the ministry writes it.
+
 ## Formats
 
 The npm package ships the **JSON** (importable directly):
@@ -105,15 +109,15 @@ data/
 ```json
 {
   "id": "00001",
-  "name": "مديرية التكوينو التعليم المهنيينأدرار",
-  "name_fr": "DFEPADRAR",
+  "name": "مديرية التكوين و التعليم المهنيين  أدرار",
+  "name_fr": "DFEP Adrar",
   "wilaya_code": "01",
   "commune_code": null,
   "commune": "أدرار",
-  "lat": 27.87429,
-  "lng": -0.297222,
-  "geo_precision": "approximate",
-  "geo_method": "commune",
+  "lat": 27.871612,
+  "lng": -0.276403,
+  "geo_precision": "exact",
+  "geo_method": "takwin",
   "source": "mfep",
   "type": "dfep",
   "type_label": "مديرية التكوين والتعليم المهنيين",
@@ -124,8 +128,8 @@ data/
   "abreviation": "DFEP ADRAR",
   "code": "0100",
   "secteur": "public",
-  "adresse": "حي 103مسكن أدرار",
-  "adresse_fr": "Cité 103 logtAdrar",
+  "adresse": "حي 103 مسكن أدرار",
+  "adresse_fr": "Cité 103 logt Adrar",
   "telephone": "049364333",
   "fax": "049364332",
   "email": "dfpadrar@gmail.com",

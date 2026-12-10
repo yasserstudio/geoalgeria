@@ -72,6 +72,10 @@ const one = fp.establishmentById("00001");          // سجل واحد حسب ا
 تترك إحداثياتها فارغة، لذلك وُضع 250 منها على مركز بلديتها و31 على مركز ولايتها، وكلاهما
 `"approximate"` ومُوضّح في `geo_method`.
 
+**حالة الأحرف.** تُكتب أسماء المؤسسات وعناوينها بالحروف اللاتينية بحالة أحرف
+عادية ("DFEP Adrar")، وتبقى المختصرات مثل DFEP أو INSFP بأحرف كبيرة، ويبقى
+النص العربي كما تكتبه الوزارة.
+
 ## الصيغ
 
 حزمة npm توفر صيغة **JSON** (قابلة للاستيراد مباشرة):
@@ -105,15 +109,15 @@ data/
 ```json
 {
   "id": "00001",
-  "name": "مديرية التكوينو التعليم المهنيينأدرار",
-  "name_fr": "DFEPADRAR",
+  "name": "مديرية التكوين و التعليم المهنيين  أدرار",
+  "name_fr": "DFEP Adrar",
   "wilaya_code": "01",
   "commune_code": null,
   "commune": "أدرار",
-  "lat": 27.87429,
-  "lng": -0.297222,
-  "geo_precision": "approximate",
-  "geo_method": "commune",
+  "lat": 27.871612,
+  "lng": -0.276403,
+  "geo_precision": "exact",
+  "geo_method": "takwin",
   "source": "mfep",
   "type": "dfep",
   "type_label": "مديرية التكوين والتعليم المهنيين",
@@ -124,8 +128,8 @@ data/
   "abreviation": "DFEP ADRAR",
   "code": "0100",
   "secteur": "public",
-  "adresse": "حي 103مسكن أدرار",
-  "adresse_fr": "Cité 103 logtAdrar",
+  "adresse": "حي 103 مسكن أدرار",
+  "adresse_fr": "Cité 103 logt Adrar",
   "telephone": "049364333",
   "fax": "049364332",
   "email": "dfpadrar@gmail.com",

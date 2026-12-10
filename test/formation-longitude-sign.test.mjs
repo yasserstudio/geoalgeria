@@ -56,6 +56,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
+import { caseLatin } from "../packages/schema/index.js";
 import { containingWilayaCode } from "../scripts/lib/build-utils.mjs";
 import {
   MIRROR_COMMUNE_KM,
@@ -122,11 +123,12 @@ const trimOrNull = (v) => {
   return s.length ? s : null;
 };
 
-/** The published name the generator emits: `Nom`, then `Code`, then a synthetic id.
- *  The fallback matters: row `4715A` ships no `Nom`, and keying on the raw field alone
- *  silently dropped it from this guard (fetch.mjs, the `name:` field of the record). */
+/** The published name the generator emits: `Nom`, then `Code`, then a synthetic id,
+ *  with its Latin words cased (#542). The fallback matters: row `4715A` ships no `Nom`,
+ *  and keying on the raw field alone silently dropped it from this guard (fetch.mjs,
+ *  the `name:` field of the record). */
 const publishedName = (raw) =>
-  trimOrNull(raw.Nom) || trimOrNull(raw.Code) || `ID-${raw.IDetablissement}`;
+  caseLatin(trimOrNull(raw.Nom) || trimOrNull(raw.Code) || `ID-${raw.IDetablissement}`);
 
 const published = new Map(establishments.map((r) => [`${r.code}|${r.name}`, r]));
 const publishedFor = (raw) => published.get(`${raw.Code}|${publishedName(raw)}`);
