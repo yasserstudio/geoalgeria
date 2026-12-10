@@ -1,0 +1,64 @@
+import { describe, it } from "node:test";
+import assert from "node:assert/strict";
+import { caseLatin, caseLatinChanges, LATIN_CASE_KEEP } from "../index.js";
+
+// The app's display-case examples (geoalgeria.com apps/web/lib/display-case.test.ts),
+// ported unchanged: the rule moves to the source without changing behaviour.
+describe("caseLatin", () => {
+  it("title-cases ALL CAPS words", () => {
+    assert.equal(caseLatin("ADRAR CENTRE RUE DES MARTYRS"), "Adrar Centre Rue des Martyrs");
+    assert.equal(caseLatin("BENSOUNA H"), "Bensouna H");
+  });
+
+  it("leaves words that are already mixed or lower case alone", () => {
+    assert.equal(caseLatin("Pharmacie Echefaa"), "Pharmacie Echefaa");
+    assert.equal(caseLatin("MoKhtri M"), "MoKhtri M");
+    assert.equal(caseLatin("cité Djamel 3"), "cité Djamel 3");
+  });
+
+  it("keeps acronyms, dotted initials, roman numerals and vowel-less tokens", () => {
+    assert.equal(caseLatin("C.E.M BELLAZREG MOHAMED"), "C.E.M Bellazreg Mohamed");
+    assert.equal(caseLatin("EPSP DE KOUASMIA"), "EPSP de Kouasmia");
+    assert.equal(caseLatin("APC ORAN II"), "APC Oran II");
+    assert.equal(caseLatin("REZKI M.A"), "Rezki M.A");
+    assert.equal(caseLatin("ZI NEDJMA CNL"), "ZI Nedjma CNL");
+    assert.equal(caseLatin("ROUTE NATIONALE N°06"), "Route Nationale N°06");
+  });
+
+  it("keeps the abbreviations found across the sector names", () => {
+    assert.equal(caseLatin("STADE OMS AOULEF"), "Stade OMS Aoulef");
+    assert.equal(caseLatin("EO ADRAR"), "EO Adrar");
+    assert.equal(caseLatin("DFEP ADRAR"), "DFEP Adrar");
+    assert.equal(caseLatin("OPOW CHLEF"), "OPOW Chlef");
+  });
+
+  it("handles elisions and hyphens", () => {
+    assert.equal(caseLatin("RUE DE L'INDEPENDANCE"), "Rue de l'Independance");
+    assert.equal(caseLatin("ECOLE D'AIN-TEMOUCHENT"), "Ecole d'Ain-Temouchent");
+  });
+
+  it("capitalises a particle that opens the name", () => {
+    assert.equal(caseLatin("LES PINS"), "Les Pins");
+  });
+
+  it("never touches Arabic script", () => {
+    assert.equal(caseLatin("مدرسة المعلام"), "مدرسة المعلام");
+    assert.equal(caseLatin("PHARMACIE BELHACANE;صيدلية بلحسان"), "Pharmacie Belhacane;صيدلية بلحسان");
+  });
+
+  it("keeps every keep-list acronym as written", () => {
+    for (const acronym of LATIN_CASE_KEEP) {
+      assert.equal(caseLatin(`ECOLE ${acronym} ORAN`), `Ecole ${acronym} Oran`);
+    }
+  });
+});
+
+describe("caseLatinChanges", () => {
+  it("lists each word the rule changes, in order, and nothing else", () => {
+    assert.deepEqual(caseLatinChanges("EPSP DE KOUASMIA 3 مدرسة"), [
+      { from: "DE", to: "de" },
+      { from: "KOUASMIA", to: "Kouasmia" },
+    ]);
+    assert.deepEqual(caseLatinChanges("Adrar Centre"), []);
+  });
+});

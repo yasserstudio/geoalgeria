@@ -104,7 +104,14 @@ export function translationTable(pkg) {
   return tables.get(pkg);
 }
 
-// Checked entries of a table, by field and id, and by field and source text.
+/**
+ * Source text as a table lookup compares it, ignoring case: casing names at the source
+ * (private tracker #536, #537) never re-keys a table, so an entry written in capitals
+ * still matches.
+ */
+export const textMatchKey = (text) => (typeof text === "string" ? text.toLowerCase() : text);
+
+// Checked entries of a table, by field and id, and by field and source text ignoring case.
 const indexes = new WeakMap();
 function tableIndex(table) {
   let index = indexes.get(table);
@@ -113,7 +120,7 @@ function tableIndex(table) {
     for (const entry of table.entries ?? []) {
       if (entry.review !== "checked") continue;
       if (entry.id != null) index.byId.set(`${entry.field}\u0000${entry.id}`, entry);
-      else index.byText.set(`${entry.field}\u0000${entry.text}`, entry);
+      else index.byText.set(`${entry.field}\u0000${textMatchKey(entry.text)}`, entry);
     }
     indexes.set(table, index);
   }
@@ -123,14 +130,14 @@ function tableIndex(table) {
 /**
  * The checked entry for one record's field: an entry keyed by the record's id wins
  * while its `text` still equals the record's source text (a changed source makes it
- * outdated), then an entry keyed by the source text itself.
+ * outdated), then an entry keyed by the source text itself. Both compare ignoring case.
  */
 function entryFor(table, spec, record) {
   const text = record[spec.source];
   const index = tableIndex(table);
   const byId = index.byId.get(`${spec.field}\u0000${record.id}`);
-  if (byId && byId.text === text) return byId;
-  return index.byText.get(`${spec.field}\u0000${text}`) ?? null;
+  if (byId && textMatchKey(byId.text) === textMatchKey(text)) return byId;
+  return index.byText.get(`${spec.field}\u0000${textMatchKey(text)}`) ?? null;
 }
 
 /**

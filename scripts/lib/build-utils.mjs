@@ -16,6 +16,8 @@ import {
 } from "./commune-resolver.mjs";
 
 export { RESOLVE_RULES, haversine, wcode };
+// The casing rule for Latin names and addresses (#536): builders case at emit time.
+export { caseLatin, LATIN_CASE_KEEP } from "../../packages/schema/index.js";
 export { OUTLINE_LESS_RADIUS_M, isTooCoarseToJoin } from "./commune-resolver.mjs";
 
 const REPO_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");

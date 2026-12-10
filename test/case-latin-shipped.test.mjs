@@ -1,0 +1,57 @@
+// Properties of the casing rule over every Latin name and address the packages ship
+// today (private tracker #536, #537): the rule only ever changes the case of whole
+// ALL CAPS Latin words.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { caseLatin, LATIN_CASE_KEEP } from "../packages/schema/index.js";
+import { LATIN_WORD as WORD } from "../packages/schema/src/case.js";
+import { shippedCasingValues } from "../scripts/lib/casing.mjs";
+
+const values = [...new Set(shippedCasingValues().map((v) => v.value))];
+const NON_LATIN = /[^\p{Script=Latin}]/gu;
+
+/** Up to 20 counter-examples, for a readable failure. */
+const failing = (predicate) => values.filter((value) => !predicate(value, caseLatin(value))).slice(0, 20);
+
+test("the corpus is the real shipped data", () => {
+  assert.ok(values.length > 50000, `only ${values.length} distinct values`);
+  assert.ok(values.some((value) => caseLatin(value) !== value), "nothing to case: the corpus is wrong");
+});
+
+test("only case changes: the output lower-cased equals the input lower-cased", () => {
+  const lower = (s) => s.toLocaleLowerCase("fr");
+  assert.deepEqual(failing((input, output) => lower(output) === lower(input)), []);
+});
+
+test("every non-Latin character is byte-identical, in place", () => {
+  const nonLatin = (s) => [...s.matchAll(NON_LATIN)].map((m) => `${m.index}:${m[0]}`).join();
+  assert.deepEqual(failing((input, output) => output.length === input.length && nonLatin(output) === nonLatin(input)), []);
+});
+
+test("idempotent: casing a cased value changes nothing", () => {
+  assert.deepEqual(failing((_input, output) => caseLatin(output) === output), []);
+});
+
+test("every keep-list word in the input is still there in capitals", () => {
+  const kept = (s) => new Set(s.match(WORD) ?? []);
+  assert.deepEqual(
+    failing((input, output) => {
+      const out = kept(output);
+      return LATIN_CASE_KEEP.every((acronym) => !kept(input).has(acronym) || out.has(acronym));
+    }),
+    [],
+  );
+});
+
+test("a word that was not entirely in capitals never changes", () => {
+  // Words line up because casing keeps every length; hyphen parts are cased one by one.
+  const parts = (s) => (s.match(WORD) ?? []).flatMap((word) => word.split("-"));
+  const upper = (s) => s === s.toLocaleUpperCase("fr");
+  assert.deepEqual(
+    failing((input, output) => {
+      const out = parts(output);
+      return parts(input).every((part, i) => upper(part) || out[i] === part);
+    }),
+    [],
+  );
+});
