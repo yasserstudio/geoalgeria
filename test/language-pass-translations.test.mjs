@@ -225,6 +225,7 @@ const capitalsTable = {
   entries: [
     { field: "name", text: "ADRAR RP", ar: "أدرار القباضة الرئيسية", review: "checked" },
     { field: "name", id: "poste:01-002", text: "REGGANE CENTRE", ar: "رقان المركز", review: "checked" },
+    { field: "name", text: "RUE 1 ER NOVEMBRE", ar: "شارع أول نوفمبر", review: "checked" },
   ],
 };
 
@@ -238,6 +239,11 @@ test("a cased source value finds its table entry written in capitals", () => {
 test("an entry keyed by id still applies once its source text is cased", () => {
   const row = languageFields({ id: "poste:01-002", name: "Reggane Centre" }, communes, capitalsTable);
   assert.equal(row.name_ar, "رقان المركز");
+});
+
+test("a cased value whose ordinal was joined (1 ER to 1er, #586) finds its entry in capitals", () => {
+  const row = languageFields({ id: "poste:01-003", name: "Rue 1er Novembre" }, communes, capitalsTable);
+  assert.equal(row.name_ar, "شارع أول نوفمبر");
 });
 
 test("checked text entries that differ only by case agree on every language, since lookup ignores case", () => {

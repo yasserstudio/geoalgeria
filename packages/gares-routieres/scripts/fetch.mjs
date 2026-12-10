@@ -6,9 +6,10 @@
 // 48-wilaya codes to the 58/69 model), assign ids, and emit JSON/CSV/GeoJSON.
 //
 // CASING. Latin names and addresses are cased (shared caseRecord, #536, #545) at
-// emit. The linkage and the id carry-over are keyed on the station name, so both
-// compare caseLatin(name) on each side: idempotent, it matches a cased or an uncased
-// committed record alike. The MAHATATI lookup reads the raw source name.
+// emit. The linkage and the id carry-over are keyed on the station name, matched
+// (lowercase, no whitespace) on each side so a casing rule change (#586: "M'sila" to
+// "M'Sila", "1 Er" to "1er") never retires an id. The MAHATATI lookup reads the raw
+// source name.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -21,7 +22,6 @@ import {
   readCommitted,
   readRetiredIds,
 } from "../../../scripts/lib/v2-transforms.mjs";
-import { caseLatin } from "../../schema/index.js";
 import { caseRecord } from "../../../scripts/lib/casing.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -126,12 +126,14 @@ const records = raw.map((r) => {
 // wherever geometry cannot contradict it (a coordinate too coarse to join, a commune
 // OpenStreetMap ships no outline for such as Dhayet Bendhahoua 4703, a point outside
 // every wilaya polygon). Keyed on the station name, as carryOverIds is below.
+// Matching key for a station name (lowercase, no whitespace), shared by both maps below.
+const matchKey = (name) => name.toLocaleLowerCase("fr").replace(/\s+/g, "");
 const publishedStations = new Map(
-  (readCommitted(DATA, "stations.json") ?? []).filter((r) => r.name).map((r) => [caseLatin(r.name), r]),
+  (readCommitted(DATA, "stations.json") ?? []).filter((r) => r.name).map((r) => [matchKey(r.name), r]),
 );
 console.log(
   `gares-routieres linkage: ${describeLinkage(
-    attachCommuneWithRules(records, communes, (r) => publishedStations.get(caseLatin(r.name)) ?? r),
+    attachCommuneWithRules(records, communes, (r) => publishedStations.get(matchKey(r.name)) ?? r),
   )}`,
 );
 
@@ -190,7 +192,7 @@ const retiredIds = readRetiredIds(DATA);
 carryOverIds(
   records,
   readCommitted(DATA, "stations.json"),
-  (r) => caseLatin(r.name),
+  (r) => matchKey(r.name),
   "gares-routieres",
   retiredIds,
 );
