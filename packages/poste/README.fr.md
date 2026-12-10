@@ -91,7 +91,7 @@ data/
 ```json
 {
   "id": "1",
-  "name": "ADRAR RP",
+  "name": "Adrar RP",
   "name_ar": "أدرار م ر",
   "name_ar_source": "publisher",
   "wilaya_code": "01",
@@ -107,7 +107,7 @@ data/
   "class": "CE",
   "postal_code": "01000",
   "postal_code_old": null,
-  "address": "ADRAR CENTRE RUE DES MARYTIM",
+  "address": "Adrar Centre Rue des Marytim",
   "address_ar": "مركز أدرار شارع الشهداء",
   "address_ar_source": "translation"
 }

@@ -111,7 +111,7 @@ data/
 ```json
 {
   "id": "daag",
-  "name": "Aéroport d’Alger – Houari Boumediene",
+  "name": "Aéroport d’Alger - Houari Boumediene",
   "wilaya_code": "16",
   "commune_code": null,
   "commune": null,
@@ -123,7 +123,7 @@ data/
   "refs": { "icao": "DAAG", "iata": "ALG" },
   "icao": "DAAG",
   "iata": "ALG",
-  "address": "Alger BP 164 DAR EL BEIDA",
+  "address": "Alger BP 164 Dar El Beida",
   "phone": "+21323199230",
   "website": "https://www.aeroportalger.dz/"
 }
