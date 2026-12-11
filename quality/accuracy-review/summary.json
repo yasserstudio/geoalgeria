@@ -68,11 +68,15 @@
     },
     {
       "path": "packages/culture/data/culture.json",
-      "sha256": "e380e8dd117f28dd1c17832df5443b392c04f46b7fdf92563833028f39e58a09"
+      "sha256": "1c883013f3de796b33a54edc7dc8e0ea69c630bafd0c5da45398881c2fb09d0b"
     },
     {
       "path": "packages/culture/data/metadata.json",
-      "sha256": "36833cddb813b8b5f1fe48febcc6ca6aab2fd22c7bd9adca5b3abf0d04316f72"
+      "sha256": "fe02badf84dd7b49d5b5c1f34ae16b062319091aea82a3e1ab70efba6c38e3db"
+    },
+    {
+      "path": "packages/culture/data/retired-ids.json",
+      "sha256": "b364fa757ed5f9aa687665590c9ca4bd6a8beca5fb1c42554afe377fbcfc5b64"
     },
     {
       "path": "packages/dataset/data/geojson/wilaya-boundaries-detailed.geojson",
@@ -248,7 +252,7 @@
     },
     {
       "path": "packages/poste/data/postoffices.json",
-      "sha256": "2a87e022bcb1c7a9ee879cb035a8e514444326cea6a0c760ccb0214af86a612a"
+      "sha256": "039f885cc31c0b37635bded500575f3986abd1f6e284e51ff02bda3420fa372f"
     },
     {
       "path": "packages/protection-civile/data/metadata.json",
@@ -288,7 +292,7 @@
     },
     {
       "path": "packages/telecom/data/5g-djezzy.json",
-      "sha256": "d7c46c89444c3a1d730ac2aef33680174c9ae77758766cbc1ee9bb9e775f88c4"
+      "sha256": "0dc2f191f261e3b042f6c2bce1a6d798fde1e7ce8a320cc262c0d40df809787f"
     },
     {
       "path": "packages/telecom/data/5g-mobilis.json",
@@ -329,7 +333,7 @@
   ],
   "total_datasets": 26,
   "total_entities": 34,
-  "total_records": 71294,
+  "total_records": 71292,
   "candidates": 17187,
   "reasons": {
     "approximate_coordinate": 16491,
@@ -836,7 +840,7 @@
     },
     {
       "dataset": "culture",
-      "total_records": 1083,
+      "total_records": 1081,
       "candidates": 17,
       "reasons": {
         "approximate_coordinate": 16,
@@ -852,11 +856,11 @@
         "title_fr": "Patrimoine culturel d'Algérie",
         "title_ar": "التراث الثقافي الجزائري",
         "title_en": "Algeria cultural heritage",
-        "record_count": 1083,
-        "geocoded_count": 1083,
+        "record_count": 1081,
+        "geocoded_count": 1081,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 1067,
+          "exact": 1065,
           "approximate": 16
         },
         "estimated_universe": null,
@@ -882,7 +886,7 @@
         "license": "Factual public listing (Ministry of Culture); commune linkage from the GeoAlgeria set",
         "updated": "2026-06-28",
         "by_type": {
-          "protected-cultural-property": 580,
+          "protected-cultural-property": 578,
           "cultural-center": 15,
           "library": 257,
           "cultural-house": 51,
@@ -895,7 +899,7 @@
           "museum-moudjahid": 13
         },
         "by_category": {
-          "heritage": 943,
+          "heritage": 941,
           "establishment": 140
         },
         "virtual_tours": 22,
@@ -2413,7 +2417,7 @@
     {
       "dataset": "culture",
       "entity": "culture.json",
-      "total_records": 1083,
+      "total_records": 1081,
       "candidates": 17,
       "reasons": {
         "approximate_coordinate": 16,
@@ -2769,6 +2773,10 @@
     },
     {
       "path": "packages/cliniques/data/retired-ids.json",
+      "reason": "Not a geospatial record array"
+    },
+    {
+      "path": "packages/culture/data/retired-ids.json",
       "reason": "Not a geospatial record array"
     },
     {
