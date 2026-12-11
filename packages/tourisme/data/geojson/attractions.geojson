@@ -60,32 +60,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.2311592,
-          36.7303076
-        ]
-      },
-      "properties": {
-        "id": "attraction-100",
-        "name": "Îlot 661",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7303076,
-        "lng": 3.2311592,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6062724102"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.3459715,
           36.1094602
         ]
@@ -353,32 +327,6 @@
           "osm": "1464592735"
         },
         "type": "museum"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.2331888,
-          36.7380075
-        ]
-      },
-      "properties": {
-        "id": "attraction-101",
-        "name": "Îlot 616",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7380075,
-        "lng": 3.2331888,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6874188286"
-        },
-        "type": "artwork"
       }
     },
     {
@@ -32415,32 +32363,6 @@
           "osm": "3215105086"
         },
         "type": "museum"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.2310762,
-          36.7303096
-        ]
-      },
-      "properties": {
-        "id": "attraction-99",
-        "name": "ilot 661",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7303096,
-        "lng": 3.2310762,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6127222785"
-        },
-        "type": "artwork"
       }
     },
     {

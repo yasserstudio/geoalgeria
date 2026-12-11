@@ -12,7 +12,7 @@
 
 </div>
 
-4 272 sites touristiques géocodés à travers les 69 wilayas d'Algérie, **hôtels**, attractions,
+4 269 sites touristiques géocodés à travers les 69 wilayas d'Algérie, **hôtels**, attractions,
 sites historiques, sources thermales et espaces protégés – chacun avec coordonnées, rattachement
 à la wilaya et attribution de la source. Sources : **ASAL Geoportail** (sources thermales),
 **OpenStreetMap** (hôtels, attractions, sites historiques, parcs) et **Wikidata** (sites
@@ -26,7 +26,7 @@ npm install @geoalgeria/tourisme
 ```js
 import tourisme from "@geoalgeria/tourisme";
 
-const everything = tourisme.all();               // 4 272
+const everything = tourisme.all();               // 4 269
 const hotels = tourisme.lodging();               // 1 579
 const springs = tourisme.thermalSprings();        // 282
 const inTipaza = tourisme.byWilaya(42);           // tous les sites touristiques de la wilaya 42
@@ -48,11 +48,11 @@ const ruins = tourisme.byLayer("historic");       // 1 179 sites historiques
 | Couche | Fonction | Nombre | Notes |
 | --- | --- | --- | --- |
 | Hébergement | `lodging()` | **1 579** | hôtels, auberges, maisons d'hôtes, chalets, refuges |
-| Attractions | `attractions()` | **1 205** | musées, points de vue, grottes, cascades, zoos |
+| Attractions | `attractions()` | **1 202** | musées, points de vue, grottes, cascades, zoos |
 | Historique | `historic()` | **1 179** | sites archéologiques, ruines, monuments, forts, châteaux |
 | Sources thermales | `thermalSprings()` | **282** | température, débit, altitude, minéralité |
 | Parcs | `parks()` | **27** | parcs nationaux, réserves naturelles, espaces protégés |
-| **Total** | `all()` | **4 272** | |
+| **Total** | `all()` | **4 269** | |
 
 Couvrant **69 wilayas**. `wilaya_code` est lié au modèle 69 wilayas de
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
@@ -74,8 +74,9 @@ autre balise ne nommait le lieu. Leurs identifiants sont réservés dans le mêm
 Huit autres ont suivi le 2026-12-12 : trois parcelles de palmiers à Ouargla numérotées
 « 2-10 » à « 2-12 », un hôtel nommé « 2015 » et quatre cités étiquetées comme œuvres d'art
 ou attractions (« 435 logts », « Cité 96 logts », « Cite 800 log chahmi »,
-« logement lpp -chantier- »). Dix-neuf autres sont partis le même jour, nommés seulement par
-une étiquette de bloc, de parcelle ou de relevé comme « A1 », « CS2 », « D1 » ou « HR001 ».
+« logement lpp -chantier- »). Vingt-deux autres sont partis le même jour, nommés seulement
+par une étiquette de bloc, de parcelle ou de relevé comme « A1 », « CS2 », « D1 », « HR001 »
+ou « Îlot 616 ».
 
 ## Formats
 
@@ -101,7 +102,7 @@ Les formats **CSV et GeoJSON** sont dans le dépôt sous [`data/`](data) et incl
 ```
 data/
   lodging.json            # 1 579 hébergements
-  attractions.json        # 1 205 attractions
+  attractions.json        # 1 202 attractions
   historic.json           # 1 179 sites historiques
   thermal-springs.json    # 282 sources thermales
   parks.json              # 27 parcs

@@ -109,7 +109,9 @@ const EXCLUDED_OSM = {
  * survey label with no other tag: seven artworks "A1" to "B2" in Annaba (23), five points
  * "CS1" to "Cs8" in Illizi (33), apartments "D1" to "D3", a chalet "F29" and a guest house
  * "A13" in Algiers (16), a chalet "C5" in Oran (31) and a monument "HR001" in Laghouat (03).
- * Eight of them were already deleted or stripped of tags upstream.
+ * Eight of them were already deleted or stripped of tags upstream. Three artworks in
+ * Algiers (16) named only by a housing block followed (private tracker #602): "ilot 661",
+ * "Îlot 661" and "Îlot 616".
  */
 const EXCLUDED_UNNAMED_OSM = {
   "lodging.json": new Set([
@@ -163,6 +165,9 @@ const EXCLUDED_UNNAMED_OSM = {
     "6313089587", // attraction-165  CS5
     "6313089288", // attraction-166  CS7
     "6313089686", // attraction-167  Cs8
+    "6127222785", // attraction-99   ilot 661
+    "6062724102", // attraction-100  Îlot 661
+    "6874188286", // attraction-101  Îlot 616
   ]),
   "historic.json": new Set([
     "1145621674", // historic-715    HR001

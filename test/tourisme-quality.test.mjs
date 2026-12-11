@@ -93,7 +93,12 @@ describe("tourisme data quality floor", () => {
     // block, plot or survey label ("A1" to "B2" in Annaba, "CS1" to "Cs8" in Illizi, "D1" to
     // "D3", "F29", "A13", "C5", "HR001"), with no other tag to name them from. Letters run
     // straight into digits; a spaced name such as "Les 400" is a real name and stays.
-    const codes = rows.filter((row) => /^[A-Za-z]{1,3}\d{1,4}$/.test(String(row.name ?? "")));
+    // Three artworks in Algiers named only by a housing block ("ilot 661", "Îlot 616") left the
+    // same day (private tracker #602); an islet such as "3 Ilots" keeps its name.
+    const codes = rows.filter((row) => {
+      const name = String(row.name ?? "");
+      return /^[A-Za-z]{1,3}\d{1,4}$/.test(name) || /^(?:[iî]lots?|blocs?)\s+\d+$/i.test(name);
+    });
     assert.deepEqual(
       codes.map((row) => `${row.id} ${row.name}`),
       [],
