@@ -308,7 +308,7 @@
     },
     {
       "path": "packages/tourisme/data/attractions.json",
-      "sha256": "10a83dd6745553f73ffed96c0f6eb047cc115cebbaf5ff73178c6c740c846c09"
+      "sha256": "e104821c815072d94d94f8a04d4d340080e9820674b2b137a88324bb987a9e0c"
     },
     {
       "path": "packages/tourisme/data/historic.json",
@@ -316,11 +316,11 @@
     },
     {
       "path": "packages/tourisme/data/lodging.json",
-      "sha256": "be87cc68ae107afc9c1cfbee94460eb7098199ec177d0345f07b9be7908a0762"
+      "sha256": "ec50b8123c7e189e19423f08763c58dc8c21615fb0a645aa9ace8de8911b9ebf"
     },
     {
       "path": "packages/tourisme/data/metadata.json",
-      "sha256": "6cb685edf39309d015c0c6a0f83c286c2e9d308feabf5531043b8a702747d8f5"
+      "sha256": "bd1430a91e8717e064241270b0316824ef88e2e5c5ab8065c1a928d34c573105"
     },
     {
       "path": "packages/tourisme/data/parks.json",
@@ -333,7 +333,7 @@
   ],
   "total_datasets": 26,
   "total_entities": 34,
-  "total_records": 71292,
+  "total_records": 71284,
   "candidates": 17187,
   "reasons": {
     "approximate_coordinate": 16491,
@@ -2208,7 +2208,7 @@
     },
     {
       "dataset": "tourisme",
-      "total_records": 4299,
+      "total_records": 4291,
       "candidates": 200,
       "reasons": {
         "approximate_coordinate": 35,
@@ -2224,11 +2224,11 @@
         "title_fr": "Tourisme en Algérie",
         "title_ar": "السياحة في الجزائر",
         "title_en": "Algeria tourism",
-        "record_count": 4299,
-        "geocoded_count": 4299,
+        "record_count": 4291,
+        "geocoded_count": 4291,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 4264,
+          "exact": 4256,
           "approximate": 35
         },
         "estimated_universe": null,
@@ -2244,7 +2244,7 @@
         "entities": [
           {
             "file": "attractions.json",
-            "count": 1224
+            "count": 1217
           },
           {
             "file": "historic.json",
@@ -2252,7 +2252,7 @@
           },
           {
             "file": "lodging.json",
-            "count": 1586
+            "count": 1585
           },
           {
             "file": "parks.json",
@@ -2292,14 +2292,14 @@
         "license": "Attractions, historic sites, lodging and parks from OpenStreetMap (ODbL 1.0, © OpenStreetMap contributors) and Wikidata (CC0); thermal springs are a factual public listing (ASAL). Per-source terms in citation.",
         "updated": "2026-06-21",
         "by_type": {
-          "artwork": 222,
+          "artwork": 219,
           "museum": 174,
           "theme_park": 78,
           "tourist_attraction": 3,
           "viewpoint": 113,
           "waterfall": 3,
           "zoo": 24,
-          "attraction": 591,
+          "attraction": 587,
           "cave": 16,
           "aircraft": 1,
           "archaeological_site": 249,
@@ -2344,7 +2344,7 @@
           "powder_magazine": 1,
           "alpine_hut": 32,
           "hostel": 216,
-          "hotel": 983,
+          "hotel": 982,
           "guest_house": 137,
           "motel": 66,
           "apartment": 75,
@@ -2689,7 +2689,7 @@
     {
       "dataset": "tourisme",
       "entity": "attractions.json",
-      "total_records": 1224,
+      "total_records": 1217,
       "candidates": 79,
       "reasons": {
         "approximate_coordinate": 4,
@@ -2715,7 +2715,7 @@
     {
       "dataset": "tourisme",
       "entity": "lodging.json",
-      "total_records": 1586,
+      "total_records": 1585,
       "candidates": 16,
       "reasons": {
         "inside_adjacent_wilaya": 14,

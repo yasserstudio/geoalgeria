@@ -251,6 +251,53 @@
       "notes": "One open source with a name tie (ADR 0001): OSM node 5579190621 (version 2), \"Hammam zatout\" / حمام زطوط, 468 m from the two-decimal ASAL point.",
       "reviewer": "geoalgeria-maintainers",
       "reviewed_at": "2026-10-29"
+    },
+    {
+      "file": "attractions.json",
+      "record_id": "attraction-847",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": {
+        "name": "Q138820394"
+      },
+      "patch": {
+        "name": "Dahredj"
+      },
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Special:EntityData/Q138820394.json",
+          "checked_at": "2026-12-12",
+          "note": "label (pl) Dahredj; P31 cave, P625 36.4416667, 7.675 matches the published point"
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Dahredj",
+          "checked_at": "2026-12-12",
+          "note": "gypsum karst cave in the Tell Atlas, 212 m deep, 2,450 m long"
+        }
+      ],
+      "notes": "The record carried its Wikidata item id as its name because the item has no English, French or Arabic label. Its only label, Polish, is the cave's name, Dahredj, which reads the same in English and French. No Arabic spelling has a source, so name_ar stays empty (private tracker #589).",
+      "reviewer": "geoalgeria-maintainers",
+      "reviewed_at": "2026-12-12"
+    },
+    {
+      "file": "historic.json",
+      "record_id": "historic-667",
+      "status": "verified",
+      "publish_action": "keep",
+      "expect": {
+        "name": "1954-1962",
+        "type": "memorial"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/240195845",
+          "checked_at": "2026-12-12",
+          "note": "historic=memorial, name=1954-1962, no other tag"
+        }
+      ],
+      "notes": "Placeholder candidate closed (private tracker #589): a memorial named by the years of the War of Independence, 1954 to 1962, is a real memorial name, so the record ships as it is.",
+      "reviewer": "geoalgeria-maintainers",
+      "reviewed_at": "2026-12-12"
     }
   ]
 }

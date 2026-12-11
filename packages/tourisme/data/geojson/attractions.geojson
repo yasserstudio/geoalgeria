@@ -8264,33 +8264,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.2965839,
-          31.9256325
-        ]
-      },
-      "properties": {
-        "id": "attraction-152",
-        "name": "logement lpp -chantier-",
-        "name_fr": "logement lpp -chantier-",
-        "wilaya_code": "30",
-        "commune_code": null,
-        "commune": null,
-        "lat": 31.9256325,
-        "lng": 5.2965839,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5619253722"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.3376012,
           31.9483628
         ]
@@ -17753,33 +17726,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.7226467,
-          36.830255
-        ]
-      },
-      "properties": {
-        "id": "attraction-475",
-        "name": "Cite 800 log chahmi",
-        "name_fr": "Cite 800 log chahmi",
-        "wilaya_code": "23",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.830255,
-        "lng": 7.7226467,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "4602427597"
-        },
-        "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.7145724,
           36.8750497
         ]
@@ -17881,32 +17827,6 @@
           "osm": "316743940"
         },
         "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.3289103,
-          36.7678592
-        ]
-      },
-      "properties": {
-        "id": "attraction-48",
-        "name": "435 logts",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7678592,
-        "lng": 3.3289103,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6069128686"
-        },
-        "type": "artwork"
       }
     },
     {
@@ -18725,90 +18645,6 @@
           "osm": "7461675785"
         },
         "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.2914599,
-          31.9895484
-        ]
-      },
-      "properties": {
-        "id": "attraction-509",
-        "name": "2-10",
-        "name_ar": "2-10",
-        "wilaya_code": "30",
-        "commune_code": null,
-        "commune": null,
-        "lat": 31.9895484,
-        "lng": 5.2914599,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5720117522"
-        },
-        "type": "attraction",
-        "description": "palms"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.2937013,
-          31.9855361
-        ]
-      },
-      "properties": {
-        "id": "attraction-510",
-        "name": "2-11",
-        "name_ar": "2-11",
-        "wilaya_code": "30",
-        "commune_code": null,
-        "commune": null,
-        "lat": 31.9855361,
-        "lng": 5.2937013,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5720151322"
-        },
-        "type": "attraction",
-        "description": "palms"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.2932157,
-          31.9849512
-        ]
-      },
-      "properties": {
-        "id": "attraction-511",
-        "name": "2-12",
-        "name_ar": "2-12",
-        "wilaya_code": "30",
-        "commune_code": null,
-        "commune": null,
-        "lat": 31.9849512,
-        "lng": 5.2932157,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5722419223"
-        },
-        "type": "attraction",
-        "description": "palms"
       }
     },
     {
@@ -24772,32 +24608,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.2408845,
-          36.805375
-        ]
-      },
-      "properties": {
-        "id": "attraction-72",
-        "name": "Cité 96 logts",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.805375,
-        "lng": 3.2408845,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6062724103"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.9429835,
           23.9939565
         ]
@@ -28633,7 +28443,7 @@
       },
       "properties": {
         "id": "attraction-847",
-        "name": "Q138820394",
+        "name": "Dahredj",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": null,
@@ -28645,7 +28455,14 @@
         "refs": {
           "wikidata": "Q138820394"
         },
-        "type": "cave"
+        "type": "cave",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-maintainers",
+        "review_evidence": [
+          "https://www.wikidata.org/wiki/Special:EntityData/Q138820394.json",
+          "https://pl.wikipedia.org/wiki/Dahredj"
+        ]
       }
     },
     {

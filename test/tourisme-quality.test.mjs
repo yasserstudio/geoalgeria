@@ -69,6 +69,25 @@ describe("tourisme data quality floor", () => {
     );
   });
 
+  it("publishes no placeholder in place of a name", () => {
+    // Left or renamed on 2026-12-12 (private tracker #589): palm plots numbered "2-10" to "2-12",
+    // a hotel named "2015", housing estates ("435 logts", "Cité 800 log chahmi", a
+    // "logement lpp" building site) tagged as artworks or attractions, and a cave named
+    // by its bare Wikidata item. Lodging may be named after its estate, so it is exempt. A memorial may carry the
+    // years it remembers ("1954-1962"), so memorials keep a digits-and-dashes name.
+    const placeholders = rows.filter((row) => {
+      const name = String(row.name ?? "");
+      if (/^Q\d+$/.test(name)) return true;
+      const sight = row.type === "artwork" || row.type === "attraction";
+      if (sight && /\b(?:logts?|log|logements?|lpp)\b/i.test(name)) return true;
+      return row.type !== "memorial" && /^[\d\s-]+$/.test(name);
+    });
+    assert.deepEqual(
+      placeholders.map((row) => `${row.id} ${row.name}`),
+      [],
+    );
+  });
+
   it("keeps cross-category OSM references bounded and visible", () => {
     const byRef = new Map();
     for (const row of rows) {

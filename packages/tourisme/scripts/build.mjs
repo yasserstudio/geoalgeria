@@ -98,10 +98,17 @@ const EXCLUDED_OSM = {
  * (wilaya 16) and two in Boumerdès (35). Decided 2026-12-10: they leave and their ids
  * retire, as a removal, not a merge. test/tourisme-quality.test.mjs keeps any such name
  * out after a refresh.
+ *
+ * Eight more left on 2026-12-12 (private tracker #589), each with no other tag to name it
+ * from: three palm plots in Ouargla (30) numbered "2-10" to "2-12" and described only as
+ * "palms", a hotel in Mostaganem (27) named "2015", and four housing estates tagged as
+ * sights: "435 logts" and "Cité 96 logts" in Algiers (16), "Cite 800 log chahmi" in
+ * Annaba (23), and a "logement lpp" building site in Ouargla (30).
  */
 const EXCLUDED_UNNAMED_OSM = {
   "lodging.json": new Set([
     "6544598490", // lodging-465     113PA223569,848,EX,INV
+    "4470352991", // lodging-994     2015
   ]),
   "attractions.json": new Set([
     "6722818451", // attraction-39   112PA123456,87,IN,INV
@@ -125,6 +132,13 @@ const EXCLUDED_UNNAMED_OSM = {
     "5024147321", // attraction-56   937605
     "5024236722", // attraction-57   937606
     "6241211685", // attraction-58   971310
+    "6069128686", // attraction-48   435 logts
+    "6062724103", // attraction-72   Cité 96 logts
+    "5720117522", // attraction-509  2-10
+    "5720151322", // attraction-510  2-11
+    "5722419223", // attraction-511  2-12
+    "5619253722", // attraction-152  logement lpp -chantier-
+    "4602427597", // attraction-475  Cite 800 log chahmi
   ]),
 };
 
