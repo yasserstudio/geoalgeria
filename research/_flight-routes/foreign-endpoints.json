@@ -61,6 +61,19 @@
     "note": "Queen Alia. Nonstop ALG-AMM stays excluded, the probes return Royal Jordanian metal and no Air Algerie leg, but the announced Algiers-Kuwait-Amman-Algiers triangle makes AMM-ALG an Air Algerie leg, so the endpoint is in scope in that direction from 26 Oct 2026."
   },
   {
+    "iata": "ATH",
+    "icao": "LGAV",
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "municipality": "Spata-Artemida",
+    "country": "GR",
+    "lat": 37.936401,
+    "lng": 23.9445,
+    "type": "large_airport",
+    "airline_city_label": "Athens",
+    "source": "ourairports",
+    "note": "Athens International Eleftherios Venizelos, the city's only commercial airport. Not on the airline's destination page: added for the filed weekly Algiers-Athens nonstop from 24 Dec 2026, planned on the Owner's decision of 11 Dec 2026 (collection-rules.md section 41)."
+  },
+  {
     "iata": "AYT",
     "icao": "LTAI",
     "name": "Antalya International Airport",
@@ -560,6 +573,19 @@
     "source": "ourairports"
   },
   {
+    "iata": "MCT",
+    "icao": "OOMS",
+    "name": "Muscat International Airport",
+    "municipality": "Muscat/Seeb",
+    "country": "OM",
+    "lat": 23.600218,
+    "lng": 58.285268,
+    "type": "large_airport",
+    "airline_city_label": "Muscat",
+    "source": "ourairports",
+    "note": "Muscat International, Oman's main civil airport. Not on the airline's destination page: added for the filed weekly Algiers-Muscat-Doha-Algiers triangle and its reverse from 17 and 19 Jun 2027, planned on the Owner's decision of 11 Dec 2026 (collection-rules.md section 41)."
+  },
+  {
     "iata": "MED",
     "icao": "OEMA",
     "name": "Prince Mohammad Bin Abdulaziz Airport",
@@ -851,8 +877,8 @@
     "name": "Sheremetyevo International Airport",
     "municipality": "Moscow",
     "country": "RU",
-    "lat": 55.976858,
-    "lng": 37.41121,
+    "lat": 55.977486,
+    "lng": 37.386677,
     "type": "large_airport",
     "airline_city_label": "MOSCOU",
     "source": "ourairports",
@@ -921,6 +947,19 @@
     "airline_city_label": "VALENCE",
     "source": "ourairports",
     "note": "Ambiguous in French: Valence (Drome, FR) and Valencia (ES) are the same word. Read as Valencia because the page's country list carries Espagne and Valence FR has no scheduled Algerian service. Worth re-checking if a probe ever returns a French Valence leg."
+  },
+  {
+    "iata": "WAW",
+    "icao": "EPWA",
+    "name": "Warsaw Chopin Airport",
+    "municipality": "Warsaw",
+    "country": "PL",
+    "lat": 52.165699,
+    "lng": 20.9671,
+    "type": "large_airport",
+    "airline_city_label": "Warsaw",
+    "source": "ourairports",
+    "note": "Warsaw Chopin, the capital's main airport (Modlin is the low-cost field). Not on the airline's destination page: added for the two filed weekly Budapest-Warsaw triangles from 28 and 30 Mar 2027, planned on the Owner's decision of 11 Dec 2026 (collection-rules.md section 41)."
   },
   {
     "iata": "YUL",

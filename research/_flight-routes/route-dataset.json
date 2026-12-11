@@ -2946,6 +2946,23 @@
   ],
   "planned": [
     {
+      "id": "alg-ath",
+      "from": "ALG",
+      "to": "ATH",
+      "carrier": "AH",
+      "flight": "AH 3040",
+      "status": "unclear",
+      "days": [
+        "thu"
+      ],
+      "evidence": "listed",
+      "source": "https://www.aeroroutes.com/eng/261118-ahdec26ath",
+      "sources": [
+        "https://www.aeroroutes.com/eng/261118-ahdec26ath"
+      ],
+      "great_circle_km": 1835
+    },
+    {
       "id": "alg-bko",
       "from": "ALG",
       "to": "BKO",
@@ -3023,6 +3040,23 @@
       "great_circle_km": 4219
     },
     {
+      "id": "alg-mct",
+      "from": "ALG",
+      "to": "MCT",
+      "carrier": "AH",
+      "flight": "AH 4080",
+      "status": "unclear",
+      "days": [
+        "thu"
+      ],
+      "evidence": "listed",
+      "source": "https://www.aeroroutes.com/eng/261208-ahjun27mct",
+      "sources": [
+        "https://www.aeroroutes.com/eng/261208-ahjun27mct"
+      ],
+      "great_circle_km": 5416
+    },
+    {
       "id": "alg-svo",
       "from": "ALG",
       "to": "SVO",
@@ -3040,7 +3074,24 @@
         "https://www.visa-algerie.com/air-algerie-le-retour-des-vols-vers-moscou-se-precise-voici-la-date-annoncee/",
         "https://ratanews.ru/turindustriya/reisy-iz-rossii-v-alzir-mogut-vozobnovitsia-v-nacale-2027-goda"
       ],
-      "great_circle_km": 3332
+      "great_circle_km": 3330
+    },
+    {
+      "id": "alg-waw",
+      "from": "ALG",
+      "to": "WAW",
+      "carrier": "AH",
+      "flight": "AH 2080",
+      "status": "unclear",
+      "days": [
+        "tue"
+      ],
+      "evidence": "listed",
+      "source": "https://www.aeroroutes.com/eng/261127-ahns27waw",
+      "sources": [
+        "https://www.aeroroutes.com/eng/261127-ahns27waw"
+      ],
+      "great_circle_km": 2211
     },
     {
       "id": "amm-alg",
@@ -3058,6 +3109,23 @@
         "https://www.algerie360.com/air-algerie-reprise-vols-alger-amman-2027/"
       ],
       "great_circle_km": 3050
+    },
+    {
+      "id": "ath-alg",
+      "from": "ATH",
+      "to": "ALG",
+      "carrier": "AH",
+      "flight": "AH 3041",
+      "status": "unclear",
+      "days": [
+        "thu"
+      ],
+      "evidence": "listed",
+      "source": "https://www.aeroroutes.com/eng/261118-ahdec26ath",
+      "sources": [
+        "https://www.aeroroutes.com/eng/261118-ahdec26ath"
+      ],
+      "great_circle_km": 1835
     },
     {
       "id": "bko-alg",
@@ -3082,6 +3150,23 @@
       "great_circle_km": 2909
     },
     {
+      "id": "bud-waw",
+      "from": "BUD",
+      "to": "WAW",
+      "carrier": "AH",
+      "flight": "AH 2080",
+      "status": "unclear",
+      "days": [
+        "sun"
+      ],
+      "evidence": "listed",
+      "source": "https://www.aeroroutes.com/eng/261127-ahns27waw",
+      "sources": [
+        "https://www.aeroroutes.com/eng/261127-ahns27waw"
+      ],
+      "great_circle_km": 541
+    },
+    {
       "id": "del-alg",
       "from": "DEL",
       "to": "ALG",
@@ -3103,6 +3188,23 @@
         "https://www.algerie360.com/air-algerie-repousse-lancement-vol-direct-alger-delhi/"
       ],
       "great_circle_km": 6810
+    },
+    {
+      "id": "doh-mct",
+      "from": "DOH",
+      "to": "MCT",
+      "carrier": "AH",
+      "flight": "AH 4080",
+      "status": "unclear",
+      "days": [
+        "sun"
+      ],
+      "evidence": "listed",
+      "source": "https://www.aeroroutes.com/eng/261208-ahjun27mct",
+      "sources": [
+        "https://www.aeroroutes.com/eng/261208-ahjun27mct"
+      ],
+      "great_circle_km": 701
     },
     {
       "id": "icn-alg",
@@ -3137,6 +3239,40 @@
       "great_circle_km": 1180
     },
     {
+      "id": "mct-alg",
+      "from": "MCT",
+      "to": "ALG",
+      "carrier": "AH",
+      "flight": "AH 4080",
+      "status": "unclear",
+      "days": [
+        "sun"
+      ],
+      "evidence": "listed",
+      "source": "https://www.aeroroutes.com/eng/261208-ahjun27mct",
+      "sources": [
+        "https://www.aeroroutes.com/eng/261208-ahjun27mct"
+      ],
+      "great_circle_km": 5416
+    },
+    {
+      "id": "mct-doh",
+      "from": "MCT",
+      "to": "DOH",
+      "carrier": "AH",
+      "flight": "AH 4080",
+      "status": "unclear",
+      "days": [
+        "fri"
+      ],
+      "evidence": "listed",
+      "source": "https://www.aeroroutes.com/eng/261208-ahjun27mct",
+      "sources": [
+        "https://www.aeroroutes.com/eng/261208-ahjun27mct"
+      ],
+      "great_circle_km": 701
+    },
+    {
       "id": "svo-alg",
       "from": "SVO",
       "to": "ALG",
@@ -3150,7 +3286,41 @@
         "https://www.visa-algerie.com/air-algerie-le-retour-des-vols-vers-moscou-se-precise-voici-la-date-annoncee/",
         "https://ratanews.ru/turindustriya/reisy-iz-rossii-v-alzir-mogut-vozobnovitsia-v-nacale-2027-goda"
       ],
-      "great_circle_km": 3332
+      "great_circle_km": 3330
+    },
+    {
+      "id": "waw-alg",
+      "from": "WAW",
+      "to": "ALG",
+      "carrier": "AH",
+      "flight": "AH 2080",
+      "status": "unclear",
+      "days": [
+        "sun"
+      ],
+      "evidence": "listed",
+      "source": "https://www.aeroroutes.com/eng/261127-ahns27waw",
+      "sources": [
+        "https://www.aeroroutes.com/eng/261127-ahns27waw"
+      ],
+      "great_circle_km": 2211
+    },
+    {
+      "id": "waw-bud",
+      "from": "WAW",
+      "to": "BUD",
+      "carrier": "AH",
+      "flight": "AH 2080",
+      "status": "unclear",
+      "days": [
+        "tue"
+      ],
+      "evidence": "listed",
+      "source": "https://www.aeroroutes.com/eng/261127-ahns27waw",
+      "sources": [
+        "https://www.aeroroutes.com/eng/261127-ahns27waw"
+      ],
+      "great_circle_km": 541
     }
   ],
   "endpoints": [
@@ -3216,6 +3386,15 @@
       "lat": 31.7226009369,
       "lng": 35.9931983948,
       "country": "JO"
+    },
+    {
+      "iata": "ATH",
+      "name": "Aéroport international d'Athènes Elefthérios-Venizélos",
+      "name_en": "Athens International Airport \"Eleftherios Venizelos\"",
+      "name_ar": "مطار أثينا الدولي",
+      "lat": 37.936401,
+      "lng": 23.9445,
+      "country": "GR"
     },
     {
       "iata": "AYT",
@@ -3614,6 +3793,15 @@
       "country": "GB"
     },
     {
+      "iata": "MCT",
+      "name": "Aéroport international de Mascate",
+      "name_en": "Muscat International Airport",
+      "name_ar": "مطار مسقط الدولي",
+      "lat": 23.600218,
+      "lng": 58.285268,
+      "country": "OM"
+    },
+    {
       "iata": "MED",
       "name": "Aéroport international Prince Mohammad Bin Abdulaziz",
       "name_en": "Prince Mohammad Bin Abdulaziz International Airport",
@@ -3807,8 +3995,8 @@
       "name": "Aéroport de Moscou-Chérémétiévo",
       "name_en": "Sheremetyevo International Airport",
       "name_ar": "مطار شيريميتييفو الدولي",
-      "lat": 55.976858,
-      "lng": 37.41121,
+      "lat": 55.977486,
+      "lng": 37.386677,
       "country": "RU"
     },
     {
@@ -3864,6 +4052,15 @@
       "lat": 39.489162,
       "lng": -0.480961,
       "country": "ES"
+    },
+    {
+      "iata": "WAW",
+      "name": "Aéroport de Varsovie-Chopin",
+      "name_en": "Warsaw Chopin Airport",
+      "name_ar": "مطار وارسو فريدريك شوبان",
+      "lat": 52.165699,
+      "lng": 20.9671,
+      "country": "PL"
     },
     {
       "iata": "YUL",

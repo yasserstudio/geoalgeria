@@ -1112,8 +1112,32 @@ under section 36. A withdrawal removes them under section 32.
 - Doha-Seoul `QR858/AH4916` and `QR859/AH4917`, from 5 Dec 2026 (AeroRoutes, 8 Dec):
   a codeshare on Qatar metal that does not touch Algeria. Section 16: a codeshare
   is never drawn. `ALG-ICN` stays planned on traffic rights alone (section 30).
-- Algiers-Muscat-Doha-Algiers and the reverse, `AH4080`, one weekly each way from
-  17 and 19 Jun 2027 on the A330-200 (AeroRoutes, 8 Dec 2026): a filing with no
-  bookings and no airline announcement. Section 10 keeps it out, and section 37's
-  exception covers Delhi only. Waits for an Owner decision or for bookings to open.
+- Algiers-Muscat-Doha-Algiers and the reverse, `AH4080`: held here for want of an
+  announcement, then planned the same day on the Owner's decision (section 41).
+
+## 41. Muscat, Athens and Warsaw are planned on filings alone (Owner decision, 2026-12-11)
+
+An Owner decision that bends section 10 the way section 37 did for Delhi, and for
+the same reason: an AeroRoutes schedule filing is the Reported tier of section 9,
+not a rumour, but no airline announcement was found for any of the three.
+
+| Route | Filing | Rows |
+| --- | --- | --- |
+| Athens | 18 Nov 2026: `AH3040` ALG 16:05, ATH 20:00; `AH3041` ATH 21:00, ALG 23:15; Thursday, 737-800, from 24 Dec 2026 | `alg-ath`, `ath-alg` |
+| Muscat | 8 Dec 2026, reservations not yet open: `AH4080` ALG-MCT-DOH-ALG Thursday from 17 Jun 2027 and ALG-DOH-MCT-ALG Saturday from 19 Jun 2027, A330-200 | `alg-mct` thu, `mct-doh` fri, `doh-mct` sun, `mct-alg` sun |
+| Warsaw | 27 Nov 2026: `AH2080` ALG-BUD-WAW-ALG Sunday from 28 Mar 2027 (737-700) and ALG-WAW-BUD-ALG Tuesday from 30 Mar 2027 (737-600) | `bud-waw` sun, `waw-alg` sun, `alg-waw` tue, `waw-bud` tue |
+
+**How the rows are graded.** `listed` and `unclear`, never `verified`: a filing
+with no announcement and, for Muscat, no bookings is not "confirmed end to end".
+`days` and `flight` are as the filing prints them; a night departure's next-day
+legs carry the next day. Each triangle prints one flight number for both
+directions, and that one number is what ships (section 33).
+
+**Legs that get no row.** A triangle's Algeria-touching legs on a pair that already
+operates (`alg-doh`, `doh-alg`, `alg-bud`, `bud-alg`) are extra frequencies on an
+existing route, and section 35's duplicate guard refuses a second row for a pair.
+
+**What would change it.** An airline announcement or open bookings raise a row to
+`verified`. The first Landed rotation promotes it under section 36. A withdrawal
+removes it under section 32.
 
