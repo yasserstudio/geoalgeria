@@ -301,22 +301,6 @@
     "great_circle_km": 2934
   },
   {
-    "id": "alg-bko",
-    "from": "ALG",
-    "to": "BKO",
-    "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
-    "days": null,
-    "evidence": "listed",
-    "planned": false,
-    "source": "https://www.visa-algerie.com/air-algerie-apres-pekin-et-guangzhou-une-autre-grande-ville-en-chine-dans-le-viseur/",
-    "sources": [
-      "https://www.visa-algerie.com/air-algerie-apres-pekin-et-guangzhou-une-autre-grande-ville-en-chine-dans-le-viseur/"
-    ],
-    "great_circle_km": 2909
-  },
-  {
     "id": "alg-bod",
     "from": "ALG",
     "to": "BOD",
@@ -3058,6 +3042,29 @@
     "great_circle_km": 6275
   },
   {
+    "id": "alg-bko",
+    "from": "ALG",
+    "to": "BKO",
+    "carrier": "AH",
+    "flight": "AH 5326",
+    "status": "unclear",
+    "days": [
+      "mon",
+      "wed",
+      "thu",
+      "sat",
+      "sun"
+    ],
+    "evidence": "verified",
+    "planned": true,
+    "source": "https://www.aeroroutes.com/eng/261202-ahns27bko",
+    "sources": [
+      "https://www.aeroroutes.com/eng/261202-ahns27bko",
+      "https://www.tsa-algerie.com/air-algerie-ouvre-les-reservations-pour-alger-bamako-des-69-935-da/"
+    ],
+    "great_circle_km": 2909
+  },
+  {
     "id": "alg-del",
     "from": "ALG",
     "to": "DEL",
@@ -3153,6 +3160,29 @@
       "https://www.algerie360.com/air-algerie-reprise-vols-alger-amman-2027/"
     ],
     "great_circle_km": 3050
+  },
+  {
+    "id": "bko-alg",
+    "from": "BKO",
+    "to": "ALG",
+    "carrier": "AH",
+    "flight": "AH 5327",
+    "status": "unclear",
+    "days": [
+      "mon",
+      "tue",
+      "thu",
+      "fri",
+      "sun"
+    ],
+    "evidence": "verified",
+    "planned": true,
+    "source": "https://www.aeroroutes.com/eng/261202-ahns27bko",
+    "sources": [
+      "https://www.aeroroutes.com/eng/261202-ahns27bko",
+      "https://www.tsa-algerie.com/air-algerie-ouvre-les-reservations-pour-alger-bamako-des-69-935-da/"
+    ],
+    "great_circle_km": 2909
   },
   {
     "id": "del-alg",

@@ -1084,3 +1084,36 @@ flew.
 **What would change it.** A second Landed rotation on a repeating weekday gives
 `days` and `active`. A dated report that the flight was a one-off charter moves the
 row out under section 32.
+
+## 40. Bamako resumes, and a resumption is planned until it flies (2026-12-11)
+
+**What happened.** Air Algérie stopped serving Algiers-Bamako in October 2024. On
+8 Dec 2026 the airline announced its return on its own Facebook page, with fares,
+and bookings opened from 2 Jan 2027 (TSA, 9 Dec). The AeroRoutes filing of 2 Dec
+gives the NS27 schedule from 28 Mar 2027: `AH 5326` ALG 21:00, BKO 00:35 next day,
+x25; `AH 5327` BKO 01:35, ALG 06:50, x36; five weekly on 737s.
+
+**The decision.** Both legs ship in `plannedRoutes()` as `verified` / `unclear`.
+The bar of section 10 is met by the airline's own announcement with bookings open,
+and the filing carries operator, legs, times and numbers, the Kuwait-Amman reading
+of `verified`. The old `alg-bko` row from the Wikipedia pass leaves `routes()`: its
+last flight is outside section 2's 24-month window, and a curated row now names the
+pair.
+
+**Why `days` is the NS27 filing although service starts on 2 Jan.** It is the only
+published schedule. If the January flights run on other days, `days` goes null on
+both rows until a tracker history shows the pattern (section 38's reasoning).
+
+**What would change it.** The first Landed rotation promotes both rows to `routes()`
+under section 36. A withdrawal removes them under section 32.
+
+**Not recorded on the same pass, and why.**
+
+- Doha-Seoul `QR858/AH4916` and `QR859/AH4917`, from 5 Dec 2026 (AeroRoutes, 8 Dec):
+  a codeshare on Qatar metal that does not touch Algeria. Section 16: a codeshare
+  is never drawn. `ALG-ICN` stays planned on traffic rights alone (section 30).
+- Algiers-Muscat-Doha-Algiers and the reverse, `AH4080`, one weekly each way from
+  17 and 19 Jun 2027 on the A330-200 (AeroRoutes, 8 Dec 2026): a filing with no
+  bookings and no airline announcement. Section 10 keeps it out, and section 37's
+  exception covers Delhi only. Waits for an Owner decision or for bookings to open.
+
