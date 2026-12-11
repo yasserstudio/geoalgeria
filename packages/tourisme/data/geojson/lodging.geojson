@@ -3215,32 +3215,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.5882741,
-          35.7123148
-        ]
-      },
-      "properties": {
-        "id": "lodging-1107",
-        "name": "C5",
-        "wilaya_code": "31",
-        "commune_code": null,
-        "commune": null,
-        "lat": 35.7123148,
-        "lng": -0.5882741,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "1177511831"
-        },
-        "type": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.3060775,
           35.8137111
         ]
@@ -27336,84 +27310,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.9507125,
-          36.7424659
-        ]
-      },
-      "properties": {
-        "id": "lodging-471",
-        "name": "D1",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7424659,
-        "lng": 2.9507125,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "8618828617"
-        },
-        "type": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.9506199,
-          36.7421664
-        ]
-      },
-      "properties": {
-        "id": "lodging-472",
-        "name": "D2",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7421664,
-        "lng": 2.9506199,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "8618828518"
-        },
-        "type": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.9505388,
-          36.7418975
-        ]
-      },
-      "properties": {
-        "id": "lodging-473",
-        "name": "D3",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7418975,
-        "lng": 2.9505388,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "8618828517"
-        },
-        "type": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.9941056,
           36.7176196
         ]
@@ -27864,32 +27760,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.2416723,
-          36.7925256
-        ]
-      },
-      "properties": {
-        "id": "lodging-490",
-        "name": "F29",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7925256,
-        "lng": 3.2416723,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6517191885"
-        },
-        "type": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.2379177,
           36.776735
         ]
@@ -27910,32 +27780,6 @@
           "osm": "6795541391"
         },
         "type": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.0810845,
-          36.7053961
-        ]
-      },
-      "properties": {
-        "id": "lodging-492",
-        "name": "A13",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7053961,
-        "lng": 3.0810845,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5993215086"
-        },
-        "type": "guest_house"
       }
     },
     {

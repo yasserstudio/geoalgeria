@@ -88,6 +88,18 @@ describe("tourisme data quality floor", () => {
     );
   });
 
+  it("publishes no short label code as a name", () => {
+    // Left on 2026-12-12 (private tracker #600): 19 OpenStreetMap points named only by a
+    // block, plot or survey label ("A1" to "B2" in Annaba, "CS1" to "Cs8" in Illizi, "D1" to
+    // "D3", "F29", "A13", "C5", "HR001"), with no other tag to name them from. Letters run
+    // straight into digits; a spaced name such as "Les 400" is a real name and stays.
+    const codes = rows.filter((row) => /^[A-Za-z]{1,3}\d{1,4}$/.test(String(row.name ?? "")));
+    assert.deepEqual(
+      codes.map((row) => `${row.id} ${row.name}`),
+      [],
+    );
+  });
+
   it("keeps cross-category OSM references bounded and visible", () => {
     const byRef = new Map();
     for (const row of rows) {

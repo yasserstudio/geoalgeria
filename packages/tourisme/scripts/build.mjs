@@ -104,11 +104,23 @@ const EXCLUDED_OSM = {
  * "palms", a hotel in Mostaganem (27) named "2015", and four housing estates tagged as
  * sights: "435 logts" and "Cité 96 logts" in Algiers (16), "Cite 800 log chahmi" in
  * Annaba (23), and a "logement lpp" building site in Ouargla (30).
+ *
+ * Nineteen more left the same day (private tracker #600), named only by a block, plot or
+ * survey label with no other tag: seven artworks "A1" to "B2" in Annaba (23), five points
+ * "CS1" to "Cs8" in Illizi (33), apartments "D1" to "D3", a chalet "F29" and a guest house
+ * "A13" in Algiers (16), a chalet "C5" in Oran (31) and a monument "HR001" in Laghouat (03).
+ * Eight of them were already deleted or stripped of tags upstream.
  */
 const EXCLUDED_UNNAMED_OSM = {
   "lodging.json": new Set([
     "6544598490", // lodging-465     113PA223569,848,EX,INV
     "4470352991", // lodging-994     2015
+    "8618828617", // lodging-471     D1
+    "8618828518", // lodging-472     D2
+    "8618828517", // lodging-473     D3
+    "6517191885", // lodging-490     F29
+    "5993215086", // lodging-492     A13
+    "1177511831", // lodging-1107    C5
   ]),
   "attractions.json": new Set([
     "6722818451", // attraction-39   112PA123456,87,IN,INV
@@ -139,6 +151,21 @@ const EXCLUDED_UNNAMED_OSM = {
     "5722419223", // attraction-511  2-12
     "5619253722", // attraction-152  logement lpp -chantier-
     "4602427597", // attraction-475  Cite 800 log chahmi
+    "9716395717", // attraction-128  A1
+    "9716607717", // attraction-129  A1
+    "9716607917", // attraction-130  A2
+    "9716608017", // attraction-131  A3
+    "9716608117", // attraction-132  A4
+    "9716608317", // attraction-133  B1
+    "9716608417", // attraction-134  B2
+    "6313089287", // attraction-563  CS1
+    "6313089585", // attraction-164  CS2
+    "6313089587", // attraction-165  CS5
+    "6313089288", // attraction-166  CS7
+    "6313089686", // attraction-167  Cs8
+  ]),
+  "historic.json": new Set([
+    "1145621674", // historic-715    HR001
   ]),
 };
 

@@ -2019,22 +2019,6 @@
     "type": "apartment"
   },
   {
-    "id": "lodging-1107",
-    "name": "C5",
-    "wilaya_code": "31",
-    "commune_code": null,
-    "commune": null,
-    "lat": 35.7123148,
-    "lng": -0.5882741,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "1177511831"
-    },
-    "type": "chalet"
-  },
-  {
     "id": "lodging-1108",
     "name": "Camp 8",
     "wilaya_code": "31",
@@ -17280,54 +17264,6 @@
     "type": "apartment"
   },
   {
-    "id": "lodging-471",
-    "name": "D1",
-    "wilaya_code": "16",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.7424659,
-    "lng": 2.9507125,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "8618828617"
-    },
-    "type": "apartment"
-  },
-  {
-    "id": "lodging-472",
-    "name": "D2",
-    "wilaya_code": "16",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.7421664,
-    "lng": 2.9506199,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "8618828518"
-    },
-    "type": "apartment"
-  },
-  {
-    "id": "lodging-473",
-    "name": "D3",
-    "wilaya_code": "16",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.7418975,
-    "lng": 2.9505388,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "8618828517"
-    },
-    "type": "apartment"
-  },
-  {
     "id": "lodging-474",
     "name": "Oued tarfa maison",
     "wilaya_code": "16",
@@ -17608,22 +17544,6 @@
     "type": "hotel"
   },
   {
-    "id": "lodging-490",
-    "name": "F29",
-    "wilaya_code": "16",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.7925256,
-    "lng": 3.2416723,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "6517191885"
-    },
-    "type": "chalet"
-  },
-  {
     "id": "lodging-491",
     "name": "حي ع 48 مسكن",
     "name_ar": "حي ع 48 مسكن",
@@ -17639,22 +17559,6 @@
       "osm": "6795541391"
     },
     "type": "chalet"
-  },
-  {
-    "id": "lodging-492",
-    "name": "A13",
-    "wilaya_code": "16",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.7053961,
-    "lng": 3.0810845,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "5993215086"
-    },
-    "type": "guest_house"
   },
   {
     "id": "lodging-493",
