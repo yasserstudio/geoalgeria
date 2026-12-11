@@ -18691,8 +18691,8 @@
     "commune_code": "0929",
     "source_commune_code": "0924",
     "commune": "DJEBABRA",
-    "commune_ar": "عين الرمانة",
-    "commune_ar_source": "publisher",
+    "commune_ar": "جبابرة",
+    "commune_ar_source": "derived",
     "lat": 36.5842632,
     "lng": 3.2686661,
     "geo_precision": "exact",
@@ -18703,7 +18703,14 @@
     "postal_code_old": null,
     "address": "Centre Djebabra",
     "address_ar": "مركز جبابرة",
-    "address_ar_source": "translation"
+    "address_ar_source": "translation",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-11",
+    "reviewed_by": "geoalgeria-maintainers",
+    "review_evidence": [
+      "https://baridimap.poste.dz",
+      "https://www.wikidata.org/wiki/Q1649286"
+    ]
   },
   {
     "id": "1769",
@@ -33523,8 +33530,8 @@
     "commune_code": "0928",
     "source_commune_code": "0925",
     "commune": "AIN ROMANA",
-    "commune_ar": "جبابرة",
-    "commune_ar_source": "publisher",
+    "commune_ar": "عين الرمانة",
+    "commune_ar_source": "derived",
     "lat": 36.4078314,
     "lng": 2.6899589,
     "geo_precision": "exact",
@@ -33535,7 +33542,14 @@
     "postal_code_old": null,
     "address": "Centre Ain-Romana",
     "address_ar": "مركز عين الرمانة",
-    "address_ar_source": "translation"
+    "address_ar_source": "translation",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-11",
+    "reviewed_by": "geoalgeria-maintainers",
+    "review_evidence": [
+      "https://baridimap.poste.dz",
+      "https://www.wikidata.org/wiki/Q1648596"
+    ]
   },
   {
     "id": "2387",
