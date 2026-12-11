@@ -244,6 +244,68 @@
           "checked_at": "2026-12-03"
         }
       ]
+    },
+    {
+      "file": "postoffices.json",
+      "record_id": "1768",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": {
+        "commune": "DJEBABRA",
+        "commune_code": "0929",
+        "commune_ar": "عين الرمانة",
+        "commune_ar_source": "publisher"
+      },
+      "patch": {
+        "commune_ar": "جبابرة",
+        "commune_ar_source": "derived"
+      },
+      "evidence": [
+        {
+          "url": "https://baridimap.poste.dz",
+          "checked_at": "2026-12-03",
+          "note": "BaridiMap publishes this office in DJEBABRA with the Arabic commune name عين الرمانة, which is the Arabic name of Ain Romana (0928)."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q1649286",
+          "checked_at": "2026-12-11",
+          "note": "The commune 0929 (DJEBABRA) is جبابرة in Arabic, as in our commune table."
+        }
+      ],
+      "notes": "Publisher swap (private tracker #525): Algérie Poste gives offices 1768 (Djebabra, 0929) and 2386 (Ain Romana, 0928), both in Blida, each other's Arabic commune name. commune_ar takes the name from our commune table for commune_code instead, so commune_ar_source becomes derived. Of 3,907 offices these are the only two whose commune_ar is another commune of the same wilaya; the other differences are spelling variants and stay as published.",
+      "reviewer": "geoalgeria-maintainers",
+      "reviewed_at": "2026-12-11"
+    },
+    {
+      "file": "postoffices.json",
+      "record_id": "2386",
+      "status": "corrected",
+      "publish_action": "patch",
+      "expect": {
+        "commune": "AIN ROMANA",
+        "commune_code": "0928",
+        "commune_ar": "جبابرة",
+        "commune_ar_source": "publisher"
+      },
+      "patch": {
+        "commune_ar": "عين الرمانة",
+        "commune_ar_source": "derived"
+      },
+      "evidence": [
+        {
+          "url": "https://baridimap.poste.dz",
+          "checked_at": "2026-12-03",
+          "note": "BaridiMap publishes this office in AIN ROMANA with the Arabic commune name جبابرة, which is the Arabic name of Djebabra (0929)."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q1648596",
+          "checked_at": "2026-12-11",
+          "note": "The commune 0928 (AIN ROMANA) is عين الرمانة in Arabic, as in our commune table."
+        }
+      ],
+      "notes": "Publisher swap (private tracker #525): Algérie Poste gives offices 1768 (Djebabra, 0929) and 2386 (Ain Romana, 0928), both in Blida, each other's Arabic commune name. commune_ar takes the name from our commune table for commune_code instead, so commune_ar_source becomes derived. Of 3,907 offices these are the only two whose commune_ar is another commune of the same wilaya; the other differences are spelling variants and stay as published.",
+      "reviewer": "geoalgeria-maintainers",
+      "reviewed_at": "2026-12-11"
     }
   ]
 }

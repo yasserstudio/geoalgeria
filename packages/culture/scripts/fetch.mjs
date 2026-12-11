@@ -119,10 +119,22 @@ function nearestCommune(lat, lng, communes, publishedWilayaCode = null) {
 const DESERT_FIX = { 1535: 1, 1365: 37, 1539: 37, 1538: 37 };
 const desertFixMatched = new Set(); // guard: every key must hit ≥1 record (see main)
 
+// Military locations, by AR patrimoine node id (nid_ar only, as DESERT_FIX: the FR
+// and AR id spaces are disjoint). Owner decision of 2026-10-29: no military location anywhere in the
+// project. Named heritage barracks and army museums stay; these two generic
+// listings name a barracks whose use today is unknown, so they leave the package
+// (Owner, 11 Dec 2026, private tracker #534) and their ids stay reserved in
+// data/retired-ids.json.
+//   - 961  "Caserne militaire", Sidi Mezghiche (published as 21-bcp-01)
+//   - 1424 "Caserne militaire et place d'armes", Sour El Ghozlane (published as 10-bcp-05)
+const MILITARY_NODE_IDS = new Set([961, 1424]);
+const militaryMatched = new Set(); // guard: every key must hit a record (see main)
+
 // --- build -----------------------------------------------------------------
 function build(curated, wilByCode, communes, stats, published) {
   const rows = [];
   for (const r of curated) {
+    if (MILITARY_NODE_IDS.has(Number(r.nid_ar))) { militaryMatched.add(Number(r.nid_ar)); stats.military++; continue; }
     const t = TYPES[r.layer];
     if (!t) { stats.unknown_type++; continue; }
     const lat = num(r.lat), lng = num(r.lng);
@@ -212,9 +224,10 @@ function main() {
   const wilByCode = loadWilayas();
   const communes = loadCommunes();
 
-  const stats = { unknown_type: 0, unknown_wilaya: 0, no_coords: 0, dropped_dup: 0, rescoped: 0 };
+  const stats = { military: 0, unknown_type: 0, unknown_wilaya: 0, no_coords: 0, dropped_dup: 0, rescoped: 0 };
+  const committed = readCommitted(OUT_DIR, "culture.json") ?? [];
   const published = new Map();
-  for (const r of readCommitted(OUT_DIR, "culture.json") ?? []) {
+  for (const r of committed) {
     if (r.refs?.patrimoine && r.wilaya_code) published.set(`p:${r.refs.patrimoine}`, r);
   }
   let rows = build(curated, wilByCode, communes, stats, published);
@@ -222,6 +235,8 @@ function main() {
   // patrimoine node id was renamed/retired upstream and the pin silently reverted.
   const unmatched = Object.keys(DESERT_FIX).filter((k) => !desertFixMatched.has(Number(k)));
   if (unmatched.length) throw new Error(`culture: DESERT_FIX key(s) [${unmatched.join(", ")}] matched no record: the patrimoine node id was renamed or retired upstream; update DESERT_FIX in scripts/fetch.mjs.`);
+  const militaryUnmatched = [...MILITARY_NODE_IDS].filter((k) => !militaryMatched.has(k));
+  if (militaryUnmatched.length) throw new Error(`culture: MILITARY_NODE_IDS key(s) [${militaryUnmatched.join(", ")}] matched no record: the patrimoine node id was renamed or retired upstream; update MILITARY_NODE_IDS in scripts/fetch.mjs.`);
   rows = dedupe(rows, stats);
   assignIds(rows);
 
@@ -230,8 +245,14 @@ function main() {
   // Carry ids over by the stable portal node id so the root commune fix shows up as
   // corrected wilaya/commune, not as a re-sequencing of every id in those wilayas.
   const v2 = rows.map(cfg.map);
+  // A military place that shipped once keeps its id reserved, so no later build
+  // can hand that public join key to another place.
   const retiredIds = readRetiredIds(OUT_DIR);
-  carryOverIds(v2, readCommitted(OUT_DIR, "culture.json"), (r) => (r.refs?.patrimoine ? `p:${r.refs.patrimoine}` : null), "culture", retiredIds);
+  // The record's url names its AR node only when it has no FR node, so this
+  // matches the AR id space the exclusion keys on.
+  for (const r of committed)
+    if (MILITARY_NODE_IDS.has(Number(r.refs?.patrimoine)) && r.url === `${PORTAL}/ar/node/${r.refs.patrimoine}`) retiredIds.add(r.id);
+  carryOverIds(v2, committed, (r) => (r.refs?.patrimoine ? `p:${r.refs.patrimoine}` : null), "culture", retiredIds);
   const { records, metadata } = writePackageV2({
     pkg: "culture",
     dir: OUT_DIR,
@@ -243,7 +264,7 @@ function main() {
   });
   console.log(
     `Wrote ${records.length} cultural places → v2 (${metadata.wilayas_covered} wilayas); ` +
-      `${stats.rescoped} rescoped; dropped ${stats.dropped_dup} dup, ${stats.no_coords} no-coords, ` +
+      `${stats.rescoped} rescoped; dropped ${stats.military} military, ${stats.dropped_dup} dup, ${stats.no_coords} no-coords, ` +
       `${stats.unknown_type} unknown-type, ${stats.unknown_wilaya} unknown-wilaya.`,
   );
 }

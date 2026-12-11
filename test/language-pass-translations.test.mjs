@@ -193,7 +193,7 @@ test("every published label field is translated by its package's table", () => {
     }
   }
   assert.deepEqual(uncovered, []);
-  assert.ok(rows >= 26146, `checked ${rows} labelled rows`);
+  assert.ok(rows >= 26144, `checked ${rows} labelled rows`);
 });
 
 test("a draft table is not applied, so a half-written table never empties published fields (#492)", () => {

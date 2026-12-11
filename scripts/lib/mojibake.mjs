@@ -36,6 +36,29 @@ function undoOnce(text) {
   }
 }
 
+/** JSON pointer and value of every garbled string in `value`. */
+function garbledHits(value, pointer = "") {
+  if (isGarbled(value)) return [[pointer, value]];
+  if (Array.isArray(value)) return value.flatMap((v, i) => garbledHits(v, `${pointer}/${i}`));
+  if (value && typeof value === "object")
+    return Object.entries(value).flatMap(([k, v]) => garbledHits(v, `${pointer}/${k}`));
+  return [];
+}
+
+/**
+ * The validator gate (private tracker #524): one error per published string, in any field, that
+ * still holds garbled text.
+ * @param {{ label: string, json: unknown }[]} files parsed published documents
+ * @returns {string[]} empty when clean
+ */
+export const garbledErrors = (files) =>
+  files.flatMap(({ label, json }) =>
+    garbledHits(json).map(
+      ([pointer, found]) =>
+        `${label}: garbled text at ${pointer} ${JSON.stringify(found)}, repair it or correct it in quality/overrides/`,
+    ),
+  );
+
 /** The text with every layer of garbling undone, or unchanged when it cannot be. */
 export function repairMojibake(value) {
   if (!isGarbled(value)) return value;

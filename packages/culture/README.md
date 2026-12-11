@@ -12,7 +12,7 @@
 
 </div>
 
-**1,083 cultural places** across **66 of Algeria's 69 wilayas**, protected
+**1,081 cultural places** across **66 of Algeria's 69 wilayas**, protected
 heritage sites, museums, theatres, libraries and cultural establishments (maisons
 & palais de la culture, cinemas, culture directorates, arts schools) from the
 **Ministry of Culture's** *Cartes du Patrimoine Culturel Algérien* atlas,
@@ -27,7 +27,7 @@ npm install @geoalgeria/culture
 ```js
 import culture from "@geoalgeria/culture";
 
-const all = culture.culture();          // 1,083 cultural places
+const all = culture.culture();          // 1,081 cultural places
 
 // Museums in a wilaya (joins GeoAlgeria's wilaya_code)
 const museumsAlger = all.filter((p) => p.wilaya_code === "16" && p.type === "museum");
@@ -41,7 +41,7 @@ const tours = all.filter((p) => p.has_virtual_tour);
 
 ## What you can build
 
-- **Cultural maps & nearest-place search** – every one of the 1,083 places has
+- **Cultural maps & nearest-place search** – every one of the 1,081 places has
   coordinates, ready for a map or a "what's near me" feature.
 - **Bilingual cultural directories** – French and Arabic names, official type and
   wilaya for every place; filter heritage vs. operating establishments.
@@ -52,20 +52,20 @@ const tours = all.filter((p) => p.has_virtual_tour);
 
 | Dataset | Count | Coordinates | Notes |
 | --- | --- | --- | --- |
-| Cultural places | **1,083** | 1,083 geocoded | 66 wilayas, 100% bilingual, 22 with 360° tours |
+| Cultural places | **1,081** | 1,081 geocoded | 66 wilayas, 100% bilingual, 22 with 360° tours |
 
 **By category**
 
 | Category | Count | Meaning |
 | --- | --- | --- |
-| `heritage` | 943 | protected sites, museums, theatres, libraries |
+| `heritage` | 941 | protected sites, museums, theatres, libraries |
 | `establishment` | 140 | operating cultural venues & directorates |
 
 **By type**
 
 | Type | Count | Meaning |
 | --- | --- | --- |
-| `protected-cultural-property` | 580 | Bien culturel protégé – protected monument/site |
+| `protected-cultural-property` | 578 | Bien culturel protégé – protected monument/site |
 | `library` | 257 | Bibliothèque – public reading library |
 | `museum` | 48 | Musée – museum |
 | `theatre` | 45 | Théâtre – theatre |
@@ -104,7 +104,7 @@ const all: CulturalSite[] = culture.culture();
 
 ```
 data/
-  culture.json              # 1,083 cultural places (array)
+  culture.json              # 1,081 cultural places (array)
   metadata.json             # sources, counts, coverage, license, updated
   csv/culture.csv           # repo + Release bundle
   geojson/culture.geojson   # Point features (every record)
@@ -148,7 +148,7 @@ data/
 file, treat it as opaque. `name` is the French name where available, else
 Arabic. `type` is the place's layer on the portal; `category` groups the 11
 types into `heritage` vs. `establishment`. `has_virtual_tour` is true for the
-22 places with a 360° tour. `geo_precision` is `"exact"` for 1,067 records and
+22 places with a 360° tour. `geo_precision` is `"exact"` for 1,065 records and
 `"approximate"` for 16, every place has a coordinate, but 16 don't meet the
 precision bar for `"exact"`. `geo_method` is `"source_point"` for every
 record: the coordinate is the portal's own published point, not a derived

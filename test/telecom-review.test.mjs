@@ -53,8 +53,11 @@ test("reviewed Mobilis conflicts retain the coverage record but withhold false c
   }
 });
 
+// The one Djezzy decision that corrects a label rather than withholding a point.
+const LABEL_FIX = "djezzy-286cf94803";
+
 test("reviewed Djezzy conflicts retain the coverage record but withhold false coordinates", () => {
-  const decisions = ledger.decisions.filter((item) => item.file === "5g-djezzy.json");
+  const decisions = ledger.decisions.filter((item) => item.file === "5g-djezzy.json" && item.record_id !== LABEL_FIX);
   assert.equal(decisions.length, 18);
   for (const decision of decisions) {
     const published = djezzyRecords.find((row) => row.id === decision.record_id);
@@ -71,6 +74,15 @@ test("reviewed Djezzy conflicts retain the coverage record but withhold false co
     assert.equal(published.geo_method, null);
     assert.equal(published.review_status, "corrected");
   }
+});
+
+test("a Djezzy label that does not decode is corrected by review, its point kept (private tracker #524)", () => {
+  const decision = ledger.decisions.find((item) => item.record_id === LABEL_FIX);
+  assert.deepEqual(Object.keys(decision.patch), ["name"]);
+  const published = djezzyRecords.find((row) => row.id === LABEL_FIX);
+  assert.equal(published.name, "Cité Houaoura");
+  assert.equal(published.lat, 36.62487);
+  assert.equal(published.review_status, "corrected");
 });
 
 test("review stops when a corrected site's upstream coordinate changes", () => {

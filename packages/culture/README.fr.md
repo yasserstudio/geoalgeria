@@ -12,7 +12,7 @@
 
 </div>
 
-**1 083 lieux culturels** dans **66 des 69 wilayas d'Algérie** – biens culturels
+**1 081 lieux culturels** dans **66 des 69 wilayas d'Algérie** – biens culturels
 protégés, musées, théâtres, bibliothèques et établissements culturels (maisons et
 palais de la culture, salles de cinéma, directions de la culture, écoles d'art) de
 l'atlas *Cartes du Patrimoine Culturel Algérien* du **Ministère de la Culture**,
@@ -27,7 +27,7 @@ npm install @geoalgeria/culture
 ```js
 import culture from "@geoalgeria/culture";
 
-const all = culture.culture();          // 1 083 lieux culturels
+const all = culture.culture();          // 1 081 lieux culturels
 
 // Musées d'une wilaya (jointure sur le wilaya_code de GeoAlgeria)
 const museesAlger = all.filter((p) => p.wilaya_code === "16" && p.type === "museum");
@@ -41,7 +41,7 @@ const visites = all.filter((p) => p.has_virtual_tour);
 
 ## Ce que vous pouvez construire
 
-- **Cartes culturelles & recherche de proximité** – chacun des 1 083 lieux a des
+- **Cartes culturelles & recherche de proximité** – chacun des 1 081 lieux a des
   coordonnées, prêtes pour une carte ou une fonction « à proximité ».
 - **Annuaires culturels bilingues** – noms français et arabe, type officiel et
   wilaya pour chaque lieu ; filtrer patrimoine vs établissements en activité.
@@ -52,20 +52,20 @@ const visites = all.filter((p) => p.has_virtual_tour);
 
 | Jeu de données | Nombre | Coordonnées | Notes |
 | --- | --- | --- | --- |
-| Lieux culturels | **1 083** | 1 083 géolocalisés | 66 wilayas, 100 % bilingues, 22 visites 360° |
+| Lieux culturels | **1 081** | 1 081 géolocalisés | 66 wilayas, 100 % bilingues, 22 visites 360° |
 
 **Par catégorie**
 
 | Catégorie | Nombre | Signification |
 | --- | --- | --- |
-| `heritage` | 943 | sites protégés, musées, théâtres, bibliothèques |
+| `heritage` | 941 | sites protégés, musées, théâtres, bibliothèques |
 | `establishment` | 140 | lieux culturels en activité & directions |
 
 **Par type**
 
 | Type | Nombre | Signification |
 | --- | --- | --- |
-| `protected-cultural-property` | 580 | Bien culturel protégé – monument/site protégé |
+| `protected-cultural-property` | 578 | Bien culturel protégé – monument/site protégé |
 | `library` | 257 | Bibliothèque de lecture publique |
 | `museum` | 48 | Musée |
 | `theatre` | 45 | Théâtre |
@@ -104,7 +104,7 @@ chaque [GitHub Release](https://github.com/yasserstudio/geoalgeria/releases) :
 
 ```
 data/
-  culture.json              # 1 083 lieux culturels (tableau)
+  culture.json              # 1 081 lieux culturels (tableau)
   metadata.json             # sources, totaux, couverture, licence, mise à jour
   csv/culture.csv           # dépôt + Release
   geojson/culture.geojson   # entités Point (chaque enregistrement)
@@ -149,7 +149,7 @@ fichier – à traiter comme opaque. `name` est le nom français s'il existe, si
 l'arabe. `type` est la couche du lieu sur le portail ; `category` regroupe les
 11 types en `heritage` vs `establishment`. `has_virtual_tour` vaut `true` pour
 les 22 lieux dotés d'une visite 360°. `geo_precision` vaut `"exact"` pour
-1 067 enregistrements et `"approximate"` pour 16 – chaque lieu a une
+1 065 enregistrements et `"approximate"` pour 16 – chaque lieu a une
 coordonnée, mais 16 n'atteignent pas le seuil de précision de `"exact"`.
 `geo_method` vaut `"source_point"` pour chaque enregistrement : la coordonnée
 est le point publié par le portail lui-même, pas un centroïde dérivé.

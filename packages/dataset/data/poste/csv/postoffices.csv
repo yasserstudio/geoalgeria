@@ -843,7 +843,7 @@ id,name,name_ar,name_ar_source,wilaya_code,source_wilaya_code,commune_code,sourc
 1765,Matemore,مطمور,publisher,29,,2914,,MATEMORE,المطمور,publisher,35.3247707,0.2144222,exact,baridimap,baridimap,R3,29026,,Rue Emir Abdelkader  Matemore ,شارع الأمير عبد القادر المطمور,translation,,,,
 1766,Sidi Boutouchent,سيدي بوتشنت,publisher,38,,3815,,SIDI BOUTOUCHENT,سيدي بوتوشنت,publisher,35.8251892,1.9501935,exact,baridimap,baridimap,R4,38026,,Hai Bensfaya Said,حي بن صفاية سعيد,translation,,,,
 1767,Sidi Mestour,الوادي-سيدي مستور,publisher,39,,3901,,EL OUED,الوادي,publisher,33.3629743,6.8747004,exact,baridimap,baridimap,R3,39026,,Cite Sidi Mestour,حي سيدي مستور,translation,,,,
-1768,Djebabra,جبابرة,publisher,09,,0929,0924,DJEBABRA,عين الرمانة,publisher,36.5842632,3.2686661,exact,baridimap,baridimap,R4,09028,,Centre Djebabra,مركز جبابرة,translation,,,,
+1768,Djebabra,جبابرة,publisher,09,,0929,0924,DJEBABRA,جبابرة,derived,36.5842632,3.2686661,exact,baridimap,baridimap,R4,09028,,Centre Djebabra,مركز جبابرة,translation,corrected,2026-12-11,geoalgeria-maintainers,"[""https://baridimap.poste.dz"",""https://www.wikidata.org/wiki/Q1649286""]"
 1769,Tacheta Zouggara,تاشتة زوغارة,publisher,44,,4432,,TACHETA ZEGAGHA,تاشتة زقاغة,publisher,36.3498467,1.6381277,exact,baridimap,baridimap,R4,44028,,Rue du 20 Aout 1956,شارع 20 أوت 1956,translation,,,,
 177,Arris,أريس,publisher,05,,0516,,ARRIS,أريس,publisher,35.25787,6.3496767,exact,baridimap,baridimap,R1,05007,,Place Ben Boulaid,ساحة بن بولعيد,translation,,,,
 1770,Sidi Adda,سيدي-عدة,publisher,48,,4822,,MAZOUNA,مازونة,publisher,36.125155,0.8967833,exact,baridimap,baridimap,R4,48028,,Rue O/Sayah,شارع ولد صياح,translation,,,,
@@ -1512,7 +1512,7 @@ id,name,name_ar,name_ar_source,wilaya_code,source_wilaya_code,commune_code,sourc
 2383,Salah Bouchaour,صالح بو الشعور,publisher,21,,2125,,SALAH BOUCHAOUR,صالح بو الشعور,publisher,36.7034921,6.8597009,exact,baridimap,baridimap,R2,21022,,Salah-Bouchaour,صالح بو الشعور,derived,,,,
 2384,Sour,الصور,publisher,27,,2708,,SOUR,صور,publisher,36.0004729,0.3395173,exact,baridimap,baridimap,R3,27022,,Rue Chemouma AEK N°2,شارع شمومة عبد القادر رقم 2,translation,,,,
 2385,Kef Hammouda,كاف--حمودة,publisher,47,,4704,,BERRIANE,بريان,publisher,32.8259016,3.7578979,exact,baridimap,baridimap,R4,47022,,Quartier Kef Hammouda Berriane,حي كاف حمودة بريان,translation,,,,
-2386,Ain Roumana,عين الرمانة,publisher,09,,0928,0925,AIN ROMANA,جبابرة,publisher,36.4078314,2.6899589,exact,baridimap,baridimap,R4,09023,,Centre Ain-Romana,مركز عين الرمانة,translation,,,,
+2386,Ain Roumana,عين الرمانة,publisher,09,,0928,0925,AIN ROMANA,عين الرمانة,derived,36.4078314,2.6899589,exact,baridimap,baridimap,R4,09023,,Centre Ain-Romana,مركز عين الرمانة,translation,corrected,2026-12-11,geoalgeria-maintainers,"[""https://baridimap.poste.dz"",""https://www.wikidata.org/wiki/Q1648596""]"
 2387,Constantine Ziadia,قسنطينة الزيادية,publisher,25,,2501,,CONSTANTINE,قسنطينة,publisher,36.3840879,6.6401462,exact,baridimap,baridimap,R2,25023,,Cite Ziadia,حي الزيادية,translation,,,,
 2388,Ouenza Amel,ونزة امال,publisher,12,,1219,,OUENZA,الونزة,publisher,35.9337866,8.1761164,exact,baridimap,baridimap,R3,12026,,Cite  El  Amel Ouenza ,حي الأمل الونزة,translation,,,,
 2389,Seg Azouz,سور-الغزلان-عزوز,publisher,10,,1038,,SOUR EL GHOZLANE,سور الغزلان,publisher,36.1498933,3.7049233,exact,baridimap,baridimap,R2,10028,,Seg Azzouz Route de Bordj Okhriis 10304,ساق عزوز طريق برج أخريص 10304,translation,,,,
