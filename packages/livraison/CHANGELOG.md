@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.0
+
+### Minor Changes
+
+- d05c3c6: Words written in ALL CAPS in stop-desk names and addresses are now in normal case ("RUE BAHLOUL BRAHIM" becomes "Rue Bahloul Brahim"): 44 values change (5 `name`, 39 `address`), in JSON, CSV and GeoJSON. Minor rather than patch because a reader that matches these values exactly, case included, sees new strings. Keep-list acronyms such as APC, CNAS or ONA, numbers and every Arabic field stay as published; ids and carriers.json are unchanged.
+- 51a59c8: Casing rule fixes re-cased from the published source: 1 stop desk value change (1 `address`), in JSON, CSV and GeoJSON ("DIST019IL459 cité hadj Messaoud" becomes "Dist019IL459 cité hadj Messaoud"). A keep-list word after the article El/Al is now a name ("Hai El Badr"), the word after a one-letter elision such as M' or N' is capitalised, a word glued to a number is cased, "CH-" reads "Ch-", and a French ordinal is written joined to its number ("1 ER" becomes "1er"). Minor rather than patch because a reader that matches these values exactly sees new strings. Ids and every Arabic field are unchanged.
+
 ## 2.1.0
 
 ### Minor Changes

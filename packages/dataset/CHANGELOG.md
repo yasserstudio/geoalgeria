@@ -1,5 +1,28 @@
 # Changelog
 
+## 2.9.0
+
+### Minor Changes
+
+- ef0c99b: Every record with a `commune_code` now carries the commune's Arabic name, `commune_ar`, and `commune_ar_source`, which says where that name comes from (ADR 0007, every field in three languages). `"publisher"` is the source's own Arabic, kept as written. `"derived"` is the name from the national commune registry for `commune_code`, used where the source gives none. `"translation"` (ours) and a key of `metadata.sources` are also valid values; no record uses them yet. A derived name follows the registry on the next release, and a publisher name that appears later replaces it. The validator now refuses a record with a `commune_code` and no `commune_ar`, or with a missing or unknown `commune_ar_source`.
+  
+  46,029 records gain a derived name: mosquees 20,759, ecoles 11,849, pharmacies 3,811, cliniques 1,914, culture 1,079, protection-civile 880, ferroviaire 690, sante 589, ooredoo 572, sports 284, jeunesse 143, djezzy 128, industrie-pharmaceutique 126, agriculture 89, gares-routieres 74, emploi 17, banques 6, tourisme 5 (lodging, attractions and thermal springs), mobilis 1, and the 3,013 telecom names that already came from the registry. Poste's 3,907 post offices and 92 ATMs keep Algérie Poste's Arabic, now marked `"publisher"`; the `geoalgeria` poste mirror carries the same field.
+  
+  **Migration.** Additive: no field is removed, renamed or retyped, and no id changes. CSV files gain a `commune_ar_source` column after `commune_ar`, and a `commune_ar` column after `commune` where they had none, so a reader that indexes columns by position must read them by name. The types declare `commune_ar_source` as `"publisher" | "derived" | "translation" | string`, and declare `commune_ar` where it was missing; both are optional wherever `commune_code` can be null. In tourisme, a lodging or attraction can now have an Arabic commune while its French `commune` stays null.
+- 4e0b625: The postal mirror in `data/poste/` is regenerated from `@geoalgeria/poste`: post office and ATM names and addresses are now written in normal case instead of ALL CAPS ("CITE 20 AOUT" becomes "Cite 20 Aout"), 9,751 values in `name` and `address` only. Minor rather than patch because a reader that matches these values exactly, case included, sees new strings. Arabic fields, codes and commune labels are unchanged.
+- d6844fb: The bundled post office data follows `@geoalgeria/poste`: "EP" now stays in capitals in 8 mobile post office names ("Jijel Ep Itinerant 1" becomes "Jijel EP Itinerant 1"). Minor rather than patch because a reader that matches these values exactly sees new strings. Ids and every Arabic field are unchanged.
+- 51a59c8: Casing rule fixes re-cased from the published source: 288 post office and ATM values change (100 `name`, 188 `address`), in JSON, CSV and GeoJSON ("Bouira Cite El BADR" becomes "Bouira Cite El Badr"). A keep-list word after the article El/Al is now a name ("Hai El Badr"), the word after a one-letter elision such as M' or N' is capitalised, a word glued to a number is cased, "CH-" reads "Ch-", and a French ordinal is written joined to its number ("1 ER" becomes "1er"). Minor rather than patch because a reader that matches these values exactly sees new strings. Ids and every Arabic field are unchanged. The Arabic address table now matches a recased value whose ordinal was joined, so translated addresses keep their Arabic.
+- bac0880: Every post office has its name and address in Arabic, says where that Arabic comes from, and garbled text is repaired (ADR 0007, every field in three languages).
+  
+  - **New `name_ar_source` and `address_ar_source`** on every post office. `name_ar` is Algérie Poste's own (`"publisher"`, 3,890 offices), or the Arabic commune when the office name only repeats the commune's (`"derived"`, 4 offices that had none). `address_ar` is `name_ar` or `commune_ar` when the address only repeats one of them (`"derived"`, 740 offices). Every other office now has our reviewed translation (`"translation"`): 13 names and 3,167 street addresses, so no post office has a `null` `name_ar` or `address_ar`, and the validator requires both. Streets named after a person use the published Arabic form for national figures (العربي بن مهيدي, عبان رمضان) and our own spelling otherwise.
+  - **Garbled text repaired.** 133 addresses where BaridiMap's text was encoded twice ("CitÃ©", "NÂ°") now read as meant ("Cité", "N°"); two that lost a byte are corrected by reviewed decisions. The validator refuses garbled text in a post office name or address, an Arabic value without its source, and a derived value that is not the record's own name.
+  
+  **Migration.** Additive: no field is removed or renamed, and no id changes. `name_ar` and `address_ar` (and their sources) are never `null` now; their TypeScript types narrow from `string | null` to `string`. The post office CSV gains `name_ar_source` after `name_ar` and `address_ar_source` after `address_ar`, so a reader that indexes columns by position must read them by name. 135 `address` values change text; no name changes.
+
+### Patch Changes
+
+- 9d663d2: The postal mirror in `data/poste/` is regenerated from `@geoalgeria/poste`: post offices `1768` (Djebabra) and `2386` (Ain Romana) in Blida now carry their own Arabic commune names, جبابرة and عين الرمانة, instead of each other's as Algérie Poste publishes them. `commune_ar_source` is `"derived"` on both, with `review_status: "corrected"`. Nothing else changes.
+
 ## 2.8.0
 
 ### Minor Changes

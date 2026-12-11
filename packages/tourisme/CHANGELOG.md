@@ -1,5 +1,22 @@
 # @geoalgeria/tourisme
 
+## 2.2.0
+
+### Minor Changes
+
+- ef0c99b: Every record with a `commune_code` now carries the commune's Arabic name, `commune_ar`, and `commune_ar_source`, which says where that name comes from (ADR 0007, every field in three languages). `"publisher"` is the source's own Arabic, kept as written. `"derived"` is the name from the national commune registry for `commune_code`, used where the source gives none. `"translation"` (ours) and a key of `metadata.sources` are also valid values; no record uses them yet. A derived name follows the registry on the next release, and a publisher name that appears later replaces it. The validator now refuses a record with a `commune_code` and no `commune_ar`, or with a missing or unknown `commune_ar_source`.
+  
+  46,029 records gain a derived name: mosquees 20,759, ecoles 11,849, pharmacies 3,811, cliniques 1,914, culture 1,079, protection-civile 880, ferroviaire 690, sante 589, ooredoo 572, sports 284, jeunesse 143, djezzy 128, industrie-pharmaceutique 126, agriculture 89, gares-routieres 74, emploi 17, banques 6, tourisme 5 (lodging, attractions and thermal springs), mobilis 1, and the 3,013 telecom names that already came from the registry. Poste's 3,907 post offices and 92 ATMs keep Algérie Poste's Arabic, now marked `"publisher"`; the `geoalgeria` poste mirror carries the same field.
+  
+  **Migration.** Additive: no field is removed, renamed or retyped, and no id changes. CSV files gain a `commune_ar_source` column after `commune_ar`, and a `commune_ar` column after `commune` where they had none, so a reader that indexes columns by position must read them by name. The types declare `commune_ar_source` as `"publisher" | "derived" | "translation" | string`, and declare `commune_ar` where it was missing; both are optional wherever `commune_code` can be null. In tourisme, a lodging or attraction can now have an Arabic commune while its French `commune` stays null.
+- 9f53fbc: Words written in ALL CAPS in place names and addresses are now in normal case ("FORAGE DAR OUAD" becomes "Forage Dar Ouad"): 423 values change across attractions, historic sites, lodging, parks and thermal springs (379 `name`, 40 `name_fr`, 4 `address`), in JSON, CSV and GeoJSON. Minor rather than patch because a reader that matches these values exactly, case included, sees new strings. Keep-list acronyms such as APC, CPIE or SNVI, codes, numbers, commune and daira labels and every Arabic field stay as published; ids are unchanged.
+- 51a59c8: Casing rule fixes re-cased from the published source: 7 place values change (7 `name`), in JSON, CSV and GeoJSON ("Azib N'cheikh" becomes "Azib N'Cheikh"). A keep-list word after the article El/Al is now a name ("Hai El Badr"), the word after a one-letter elision such as M' or N' is capitalised, a word glued to a number is cased, "CH-" reads "Ch-", and a French ordinal is written joined to its number ("1 ER" becomes "1er"). Minor rather than patch because a reader that matches these values exactly sees new strings. Ids and every Arabic field are unchanged.
+- e227c2e: **Migration.** Twenty-two records leave the package and their ids are retired for good, never reused and with no forward, because the places were removed rather than merged: `attraction-39`, `attraction-40`, `attraction-41`, `attraction-42`, `attraction-43`, `attraction-44`, `attraction-45`, `attraction-46`, `attraction-47`, `attraction-49`, `attraction-50`, `attraction-51`, `attraction-52`, `attraction-53`, `attraction-54`, `attraction-55`, `attraction-56`, `attraction-57`, `attraction-58`, `attraction-170`, `attraction-171` and `lodging-465`. They are listed in `data/retired-ids.json`. If you hold one of these ids, it is gone and resolves to nothing by design.
+  
+  **Points with no real name are no longer published.** All 22 are OpenStreetMap points, 20 in Algiers and 2 in Boumerdès, 21 tagged as artworks and one as an apartment, whose only name was an inventory code ("112PA123456,87,IN,INV", "118PA611425") or a bare number ("213406", "3"). No other tag named the place, so there was nothing to name them from. `packages/tourisme/scripts/build.mjs` keeps them out by OpenStreetMap element, and a data test now fails if a register code, or an artwork named only by a number, comes back with a refresh.
+  
+  Counts: 4,299 records, down from 4,321. Attractions 1,224 from 1,245, lodging 1,586 from 1,587. Wilaya coverage is unchanged at 69 and every record is still geocoded.
+
 ## 2.1.0
 
 ### Minor Changes

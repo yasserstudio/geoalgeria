@@ -1,5 +1,23 @@
 # @geoalgeria/schema
 
+## 1.3.0
+
+### Minor Changes
+
+- 6b29dc3: `LATIN_CASE_KEEP` adds ALN, ANP, BBA, CNRA, LPA, VIP and VSA, the acronyms the Mobilis casing review found, so the casing rule keeps them in capitals.
+- 2d42978: `LATIN_CASE_KEEP` adds CMA, DRE, PO, RAP, SAFEX, SNVI and UV, the keep-list acronyms the bank branch casing review found, so the casing rule keeps them in capitals.
+- 9f53fbc: `LATIN_CASE_KEEP` adds 55 acronyms found in school, university, culture, mosque, tourism and agriculture records, so the casing rule keeps them in capitals: AGF, AMC, ANDI, APMA, AVM, AWIT, CAAT, CAREX, CEA, CEG, CEJ, CEP, CES, CET, CIEES, CIR, CMCI, CNCA, CNEPS, CNRPAH, CPIE, CPPEHM, DPA, DPE, EFTPA, EIFCM, EJAS, ENGCB, ENGTP, ENSP, EPSECG, EPSIMA, EPW, EREPEV, ESMRE, ESRS, FOSC, GCA, GVAPRO, IAP, IFB, ISNA, ISTAM, IT, ITMA, LSA, OGEBC, ONAB, ONEFD, SAS, SMA, TIC, UFC, USC and UTMB.
+- 9ee86f9: `LATIN_CASE_KEEP` adds 6 acronyms found in employment-agency addresses, so the casing rule keeps them in capitals: ENPI, ETRAVIA, ORVE, SAP, SATO and URBACO.
+- a09e721: `LATIN_CASE_KEEP` adds 74 keep-list acronyms the vocational-training casing review found, so the casing rule keeps them in capitals: establishment types (EFP, EFPP, EPFEP, EPFP, IEP, IFEP, INSIM, CNFEPD), private school acronyms (ABP, AMTC, APTI, CACEG, CEFAST, CESI, CETI, CFE, ECTI, EFAG, EFED, EFC, EFCO, EGAOGEP, EGIC, EHDEC, EMEB, EPITA, ESG, ESGI, ETFP, ETHT, GFA, GMCE, IBM, IBMI, IBSA, ICG, ICT, IDL, IECI, IEMA, IFDP, IFIG, IFPP, IFPS, IFPSM, IFTGC, IFTGIE, IGS, IHS, IME, INCG, INSC, ISEC, ISGT, ISILIC, ISLM, ISM, ITAD, ITEEM, ITM, LCI, MBA, MEF, MGI, OCT, ONF, SMI, TEMA, UFD, UMDAS, WTCA, YWS), the ADL housing programme and the OGX code.
+- ef51ae6: `LATIN_CASE_KEEP` adds 32 acronyms found in pharmacy, clinic, manufacturer and civil-protection records, so the casing rule keeps them in capitals: AMG, ASL, CAMSP, CBA, CCI, CGSA, CIM, CMPA, CNEMPN, CPPA, DAT, EFR, EHP, ESP, GIAP, IMC, IMGSA, KPMA, LAD, MGAPC, ONAAPH, ORL, OSPA, PMA, PME, PMI, SCAS, SEMEP, SOC, UDS, UMC and UNII.
+- 4e0b625: `LATIN_CASE_KEEP` adds ADDL, AEH, BEO, CADM, CED, CIA, CTA, DUPW, EAK, EHU, EPI, EPLF, EPRS, ITFC, OEA, OEB, OEM, PELM, RADP, RCU, ROSF, SBA and UPW, the acronyms the Algérie Poste casing review found, so the casing rule keeps them in capitals.
+- 31e330e: `LATIN_CASE_KEEP` adds ABK, AJ, ATCO, CNAC, CREPS, CRRPTES, CTRI, DSA, EBRC, ENTP, EPDM, FAJ, IGCO, IND, INFS, INH, ITAS, ODEJ, POS and UNV, the keep-list acronyms the sports and youth establishment casing review found, so the casing rule keeps them in capitals.
+- 5c62f4a: `LATIN_CASE_KEEP` adds 11 acronyms found in telecom site names and Ooredoo store addresses, so the casing rule keeps them in capitals: APN, CIC, CNEG, COJAAL, CRAAG, ENSET, ENTV, OBP, OTA, TCE and TDA.
+- d05c3c6: `LATIN_CASE_KEEP` adds 16 acronyms found in airport, bus, rail, road Station and stop-desk records, so the casing rule keeps them in capitals: AGB, AVA, CDER, ENNA, ETO, ETUL, ETUS, ETUSA, ETUSTO, IGMO, ISFF, ONA, SAA, SEAAL, UDES and UPS. `caseLatin` also keeps a code of one to four capitals joined to a number by a hyphen whole, so a bus line "AD-1" no longer reads "Ad-1"; no value already published in a cased package changes.
+- 9e09f0e: Adds the internal `caseLatin` casing rule (with `LATIN_CASE_KEEP` and `caseLatinChanges`) that package builders apply to Latin names and addresses; no package data changes.
+- d6844fb: `caseLatin` and `caseLatinChanges` take an optional second argument, `keep`: extra acronyms kept in capitals for that call, on top of `LATIN_CASE_KEEP`. It serves words that are an acronym in one dataset and a word in another ("EP" is a primary school in one, "épouse" in another). Calls without it behave as before.
+- 51a59c8: `caseLatin` refines five rules. A `LATIN_CASE_KEEP` word that follows the article El or Al is cased as a name, so "HAI EL BADR" reads "Hai El Badr" while the bank "BADR" stays. After a one-letter elision other than French d'/l', the next word is capitalised ("E'CHAHID" reads "E'Chahid", "M'SILA" reads "M'Sila"). A word glued to a number is cased when its letters run four or more ("119LOGEMENTS" reads "119Logements"; short codes such as "LS1" stay). The chahid abbreviation "CH-" reads "Ch-". A French ordinal is written in lower case joined to its number ("1 ER" and "1ER" read "1er"), the one change the rule makes beyond case.
+
 ## 1.2.0
 
 ### Minor Changes
