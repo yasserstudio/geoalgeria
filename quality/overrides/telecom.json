@@ -880,6 +880,28 @@
           "checked_at": "2026-09-09"
         }
       ]
+    },
+    {
+      "file": "5g-djezzy.json",
+      "record_id": "djezzy-286cf94803",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewed_at": "2026-12-11",
+      "expect": {
+        "name": "cit¯ Houaoura"
+      },
+      "patch": {
+        "name": "Cité Houaoura"
+      },
+      "notes": "The operator label arrives double-encoded as \"citÂ¯ Houaoura\" (private tracker #524). Its bytes C2 AF decode to a macron, not to the é (C3 A9) the other garbled Djezzy labels carry, so a byte was corrupted upstream and repairMojibake gives \"cit¯\". The word is the Cité every sibling label starts with; Houaoura is the place name as published, in Sidi Moussa (Alger), the site address.",
+      "evidence": [
+        {
+          "url": "https://www.djezzy5g.dz/map.html",
+          "checked_at": "2026-12-11",
+          "note": "The operator map publishes this site with the garbled label at the same point."
+        }
+      ],
+      "reviewer": "geoalgeria-maintainers"
     }
   ]
 }

@@ -27,6 +27,7 @@ import { execFileSync } from "node:child_process";
 import { MIGRATIONS, writePackageV2, resolveDates, readRetiredIds } from "../../../scripts/lib/v2-transforms.mjs";
 import { writeCapture, readCapture, stableStringify } from "../../../scripts/lib/source-store.mjs";
 import { reconcileCurrentWilayaByCommune } from "../../../scripts/lib/current-wilaya-by-commune.mjs";
+import { repairMojibake } from "../../../scripts/lib/mojibake.mjs";
 
 // Offline replay: rebuild from the committed captures with no network, a dead
 // or WAF-blocked operator site never blocks re-emission.
@@ -195,8 +196,10 @@ async function fetchDjezzy() {
         id: id("djezzy", lat, lng, m.name || ""),
         technology: TECH,
         operator: "djezzy",
-        name: m.name || null,
-        address: m.address || null,
+        // Some labels arrive double-encoded ("CitÃ©", private tracker #524); the id above keeps
+        // hashing the raw label, so repairing the text never moves a public id.
+        name: repairMojibake(m.name) || null,
+        address: repairMojibake(m.address) || null,
         commune: null,
         commune_ar: null,
         commune_code: null,

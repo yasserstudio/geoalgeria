@@ -2685,7 +2685,7 @@
   },
   {
     "id": "djezzy-286cf94803",
-    "name": "citÂ¯ Houaoura",
+    "name": "Cité Houaoura",
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
@@ -2697,7 +2697,13 @@
     "source": "djezzy",
     "operator": "djezzy",
     "technology": "5G",
-    "address": "Sidi Moussa"
+    "address": "Sidi Moussa",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-11",
+    "reviewed_by": "geoalgeria-maintainers",
+    "review_evidence": [
+      "https://www.djezzy5g.dz/map.html"
+    ]
   },
   {
     "id": "djezzy-2933f8b98a",
@@ -3449,7 +3455,7 @@
   },
   {
     "id": "djezzy-330d059d1c",
-    "name": "El Kalaa SupÃ©rieur ",
+    "name": "El Kalaa Supérieur ",
     "wilaya_code": "13",
     "commune_code": null,
     "commune": null,
@@ -4505,7 +4511,7 @@
   },
   {
     "id": "djezzy-40dc1fafe5",
-    "name": "UniversitÃ© 20 Aout 1955_Skikda",
+    "name": "Université 20 Aout 1955_Skikda",
     "wilaya_code": "21",
     "commune_code": null,
     "commune": null,
@@ -5919,7 +5925,7 @@
   },
   {
     "id": "djezzy-577d505fdd",
-    "name": "CitÃ© Mimouni  Bordj El Kiffan",
+    "name": "Cité Mimouni  Bordj El Kiffan",
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
@@ -6079,7 +6085,7 @@
   },
   {
     "id": "djezzy-5a131f35f7",
-    "name": "Cite Universitaire NÂ°02",
+    "name": "Cite Universitaire N°02",
     "wilaya_code": "31",
     "commune_code": null,
     "commune": null,
@@ -7243,7 +7249,7 @@
   },
   {
     "id": "djezzy-6dde442f3f",
-    "name": "HÃ´tel Holiday Inn",
+    "name": "Hôtel Holiday Inn",
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
@@ -8531,7 +8537,7 @@
   },
   {
     "id": "djezzy-8532f71e59",
-    "name": "CitÃ© EPLF Beb Ezzouar",
+    "name": "Cité EPLF Beb Ezzouar",
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
@@ -10003,7 +10009,7 @@
   },
   {
     "id": "djezzy-9d88d13c44",
-    "name": "Zone de DepÃ´t",
+    "name": "Zone de Depôt",
     "wilaya_code": "15",
     "commune_code": null,
     "commune": null,
@@ -13403,7 +13409,7 @@
   },
   {
     "id": "djezzy-ce1326cc10",
-    "name": "Micro_Hechemi_BvnÂ°3",
+    "name": "Micro_Hechemi_Bvn°3",
     "wilaya_code": "19",
     "commune_code": null,
     "commune": null,

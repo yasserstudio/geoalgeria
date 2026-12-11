@@ -68,6 +68,7 @@ import {
 // not exist. The table and the corpus are read from the package as data.
 import { normalizeRuleErrors } from "./lib/normalize-rules.mjs";
 import { emDashErrors, nameEmDashErrors } from "./lib/no-em-dash.mjs";
+import { garbledErrors } from "./lib/mojibake.mjs";
 import { WILAYA_BOUNDARIES_DETAILED_PATH } from "./lib/build-utils.mjs";
 import { rules as normalizeRules } from "../packages/normalize/index.js";
 import { corpus as normalizeCorpus } from "../packages/normalize/fixtures/corpus.js";
@@ -1035,6 +1036,10 @@ function validateDataset(pkg, spec) {
   // this check never sees. test/no-em-dash.test.mjs walks every published
   // GeoJSON for that reason, and parses neither the CSV nor the SQL.
   for (const problem of nameEmDashErrors([{ label, json: arr }])) fail(problem);
+  // Garbled text (private tracker #524): a string still holding double-encoded UTF-8 ("CitÃ©")
+  // fails in any field; the writer repairs it with repairMojibake, and what does
+  // not decode gets a reviewed correction in quality/overrides/.
+  for (const problem of garbledErrors([{ label, json: arr }])) fail(problem);
   if (spec.rowProblems)
     for (const row of arr) for (const problem of spec.rowProblems(row)) fail(`${label} id=${row.id}: ${problem}`);
 
