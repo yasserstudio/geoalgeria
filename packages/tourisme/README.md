@@ -12,7 +12,7 @@
 
 </div>
 
-4,260 geocoded tourism sites across Algeria's 69 wilayas, **hotels**, attractions, historic
+4,259 geocoded tourism sites across Algeria's 69 wilayas, **hotels**, attractions, historic
 sites, thermal springs and protected areas, each with coordinates, wilaya linkage and source
 attribution. Sourced from **ASAL Geoportail** (thermal springs), **OpenStreetMap** (hotels,
 attractions, historic sites, parks) and **Wikidata** (heritage sites, museums, parks). Shipped
@@ -25,7 +25,7 @@ npm install @geoalgeria/tourisme
 ```js
 import tourisme from "@geoalgeria/tourisme";
 
-const everything = tourisme.all();               // 4,260
+const everything = tourisme.all();               // 4,259
 const hotels = tourisme.lodging();               // 1,571
 const springs = tourisme.thermalSprings();        // 282
 const inTipaza = tourisme.byWilaya(42);           // all tourism sites in wilaya 42
@@ -47,11 +47,11 @@ const ruins = tourisme.byLayer("historic");       // 1,179 historic sites
 | Layer | Function | Count | Notes |
 | --- | --- | --- | --- |
 | Lodging | `lodging()` | **1,571** | hotels, hostels, guest houses, chalets, alpine huts |
-| Attractions | `attractions()` | **1,201** | museums, viewpoints, caves, waterfalls, zoos |
+| Attractions | `attractions()` | **1,200** | museums, viewpoints, caves, waterfalls, zoos |
 | Historic | `historic()` | **1,179** | archaeological sites, ruins, monuments, forts, castles |
 | Thermal springs | `thermalSprings()` | **282** | temperature, flow rate, altitude, minerality |
 | Parks | `parks()` | **27** | national parks, nature reserves, protected areas |
-| **Total** | `all()` | **4,260** | |
+| **Total** | `all()` | **4,259** | |
 
 Spanning **69 wilayas**. `wilaya_code` is linked against the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) wilaya model (69-wilaya scheme).
@@ -62,9 +62,11 @@ the national army club, military housing), four on the historic layer (military 
 naval command, a gendarmerie brigade, a named army base) and three gendarmerie units the
 attractions layer had picked up. Police places followed on 2026-12-12: seven police hotels,
 hostels and rest centres and one police housing block on the lodging layer, and a judicial
-police brigade the attractions layer had picked up. Their ids are reserved for good in
+police brigade the attractions layer had picked up. A 3rd Military Region facility in service,
+tagged as a theme park on the attractions layer, followed the same day. Their ids are reserved for good in
 [`data/retired-ids.json`](data/retired-ids.json). Colonial-era military heritage stays:
-old forts, city walls, barracks and former French army camps are published as heritage.
+old forts, city walls, barracks, former French army camps and the CIEES launch pads used from
+1952 to 1967 are published as heritage.
 
 **Points with no real name are out too.** 22 OpenStreetMap points, 20 in Algiers and 2 in Boumerdès, 21
 artworks and one apartment, were removed on 2026-12-10: their only name was an inventory
@@ -99,7 +101,7 @@ const springs: ThermalSpring[] = tourisme.thermalSprings();
 ```
 data/
   lodging.json            # 1,571 lodging entries
-  attractions.json        # 1,201 attractions
+  attractions.json        # 1,200 attractions
   historic.json           # 1,179 historic sites
   thermal-springs.json    # 282 thermal springs
   parks.json              # 27 parks

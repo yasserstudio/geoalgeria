@@ -308,7 +308,7 @@
     },
     {
       "path": "packages/tourisme/data/attractions.json",
-      "sha256": "3b066acc1d8d6edb7507ed1d1591573f1229bcb15373fa8794604d25509fbe13"
+      "sha256": "b8f9f90936daf914c60e5a039f8875bffa4add78640100385c5e8ddc6775b9f8"
     },
     {
       "path": "packages/tourisme/data/historic.json",
@@ -320,7 +320,7 @@
     },
     {
       "path": "packages/tourisme/data/metadata.json",
-      "sha256": "a00ee29a21c336c13b540047ba9c5e235379f866463d2c3e4bc2645b985219a9"
+      "sha256": "d3c524c15cbb97bbffa6490a6d32cd75f22aceb2b2787d70a0f74c4830b79b16"
     },
     {
       "path": "packages/tourisme/data/parks.json",
@@ -333,7 +333,7 @@
   ],
   "total_datasets": 26,
   "total_entities": 34,
-  "total_records": 71230,
+  "total_records": 71229,
   "candidates": 2526,
   "reasons": {
     "approximate_coordinate": 1893,
@@ -2216,7 +2216,7 @@
     },
     {
       "dataset": "tourisme",
-      "total_records": 4260,
+      "total_records": 4259,
       "candidates": 200,
       "reasons": {
         "approximate_coordinate": 35,
@@ -2232,11 +2232,11 @@
         "title_fr": "Tourisme en Algérie",
         "title_ar": "السياحة في الجزائر",
         "title_en": "Algeria tourism",
-        "record_count": 4260,
-        "geocoded_count": 4260,
+        "record_count": 4259,
+        "geocoded_count": 4259,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 4225,
+          "exact": 4224,
           "approximate": 35
         },
         "estimated_universe": null,
@@ -2252,7 +2252,7 @@
         "entities": [
           {
             "file": "attractions.json",
-            "count": 1201
+            "count": 1200
           },
           {
             "file": "historic.json",
@@ -2302,7 +2302,7 @@
         "by_type": {
           "artwork": 204,
           "museum": 174,
-          "theme_park": 78,
+          "theme_park": 77,
           "tourist_attraction": 3,
           "viewpoint": 113,
           "waterfall": 3,
@@ -2695,7 +2695,7 @@
     {
       "dataset": "tourisme",
       "entity": "attractions.json",
-      "total_records": 1201,
+      "total_records": 1200,
       "candidates": 79,
       "reasons": {
         "approximate_coordinate": 4,

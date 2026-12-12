@@ -46,7 +46,9 @@ const read = (file) => JSON.parse(readFileSync(join(DATA, file), "utf-8"));
  * Kept for that reason: `historic-4` (the former French army camp at Ténès),
  * `historic-707` (Bastion 18), `historic-252` (Caserne Bab Lakouas), `historic-818`
  * (الثكنة القديمة, the old barracks), `historic-1015` and `historic-1016` (two French
- * colonial watchtowers, ruins) and `attraction-906` (the Army Museum, a museum).
+ * colonial watchtowers, ruins), `historic-737` and `historic-738` (the CIEES launch
+ * pads of the French test range used from 1952 to 1967) and `attraction-906` (the
+ * Army Museum, a museum).
  * `lodging-1528` (قاعدة الحياة) stays too: a "base de vie" is a worker camp, not a
  * military base.
  *
@@ -101,6 +103,9 @@ const EXCLUDED_OSM = {
     "4574486989", // attraction-1212  gendarmerie nationale (Touggourt)
     // Police (2026-11-17, #603): a judicial police brigade tagged as an artwork.
     "13943030202", // attraction-124   Bmpj (Skikda)
+    // Military (2026-12-12, #603 audit): a 3rd Military Region facility in service,
+    // tagged as a theme park.
+    "272972080", // attraction-1032  CLF 3°RM (Bechar)
   ]),
 };
 

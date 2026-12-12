@@ -4,11 +4,11 @@
   "title_fr": "Tourisme en Algérie",
   "title_ar": "السياحة في الجزائر",
   "title_en": "Algeria tourism",
-  "record_count": 4260,
-  "geocoded_count": 4260,
+  "record_count": 4259,
+  "geocoded_count": 4259,
   "geocoded_pct": 100,
   "precision": {
-    "exact": 4225,
+    "exact": 4224,
     "approximate": 35
   },
   "estimated_universe": null,
@@ -24,7 +24,7 @@
   "entities": [
     {
       "file": "attractions.json",
-      "count": 1201
+      "count": 1200
     },
     {
       "file": "historic.json",
@@ -74,7 +74,7 @@
   "by_type": {
     "artwork": 204,
     "museum": 174,
-    "theme_park": 78,
+    "theme_park": 77,
     "tourist_attraction": 3,
     "viewpoint": 113,
     "waterfall": 3,
