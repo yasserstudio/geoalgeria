@@ -14,10 +14,15 @@ const shipped = [...new Set(shippedCasingValues().map((v) => v.value))];
 const allCaps = shipped.map((s) => s.toLocaleUpperCase("fr")).filter((s, i) => s.length === shipped[i].length);
 const values = [...new Set([...shipped, ...allCaps])];
 const NON_LATIN = /[^\p{Script=Latin}]/gu;
-// The one change that is not a change of case (#586): "1 ER NOVEMBRE" joins its
-// ordinal to the number, "1er Novembre". The properties below compare against the
-// input with that space taken out.
-const joinOrdinals = (s) => s.replace(/(?<![\p{L}\d'’.°-])(\d+)\s+(ERE|ER|EME|EM|ÈRE|ÈME)(?![\p{L}\d'’.°-])/gu, "$1$2");
+// The one change that is not a change of case (#586): a French ordinal joins its
+// number and takes its abbreviation, "1 ER NOVEMBRE" reads "1er Novembre" and
+// "4EME" reads "4e" (only 1 takes "er" or "re"). The properties below compare against
+// the input with that done.
+const abbreviation = (n, suffix) => n + (Number(n) !== 1 ? "E" : /^[EÈ]RE$/.test(suffix) ? "RE" : "ER");
+const abbreviateOrdinals = (s) =>
+  s
+    .replace(/(?<![\p{L}\d'’.°-])(\d+)\s+(ERE|ER|EME|EM|ÈRE|ÈME)(?![\p{L}\d'’.°-])/gu, "$1$2")
+    .replace(/(?<![\p{Script=Latin}\d'’.°])(\d+)(ERE|ER|EME|EM|ÈRE|ÈME)(?![\p{Script=Latin}\d'’.°])/gu, (_, n, suffix) => abbreviation(n, suffix));
 
 /** Up to 20 counter-examples, for a readable failure. */
 const failing = (predicate) => values.filter((value) => !predicate(value, caseLatin(value))).slice(0, 20);
@@ -29,13 +34,13 @@ test("the corpus is the real shipped data", () => {
 
 test("only case changes: the output lower-cased equals the input lower-cased", () => {
   const lower = (s) => s.toLocaleLowerCase("fr");
-  assert.deepEqual(failing((input, output) => lower(output) === lower(joinOrdinals(input))), []);
+  assert.deepEqual(failing((input, output) => lower(output) === lower(abbreviateOrdinals(input))), []);
 });
 
 test("every non-Latin character is byte-identical, in place", () => {
   const nonLatin = (s) => [...s.matchAll(NON_LATIN)].map((m) => `${m.index}:${m[0]}`).join();
   assert.deepEqual(
-    failing((input, output) => output.length === joinOrdinals(input).length && nonLatin(output) === nonLatin(joinOrdinals(input))),
+    failing((input, output) => output.length === abbreviateOrdinals(input).length && nonLatin(output) === nonLatin(abbreviateOrdinals(input))),
     [],
   );
 });

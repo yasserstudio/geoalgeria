@@ -108,8 +108,9 @@ export function translationTable(pkg) {
 /**
  * Source text as a table lookup compares it, up to casing: casing names at the source
  * (private tracker #536, #537) never re-keys a table, so an entry written in capitals
- * still matches. The text goes through caseLatin first because casing also joins a
- * spaced ordinal ("1 ER" to "1er", #586), the one change it makes beyond case.
+ * still matches. The text goes through caseLatin first because casing also writes an
+ * ordinal as its French abbreviation ("1 ER" to "1er", "1ERE" to "1re", #586), the
+ * one change it makes beyond case.
  */
 export const textMatchKey = (text) => (typeof text === "string" ? caseLatin(text).toLowerCase() : text);
 

@@ -62,13 +62,31 @@ describe("caseLatin", () => {
     assert.equal(caseLatin("RUE DE L'APC"), "Rue de l'APC");
   });
 
-  it("writes French ordinals as 1er, joined to their number", () => {
+  // The French ordinal abbreviations follow the Académie française and the
+  // Imprimerie nationale: 1er, 1re, then 2e, 3e, 4e. "1ère" and "4ème" are common
+  // but not the rule, and the unaccented "1ere" and "4eme" are wrong in any style.
+  // Only 1 takes "er" or "re": "1EME" reads "1er" (the masculine is the default
+  // when the source gives no gender), and every other number takes "e", "2ER" too.
+  it("writes French ordinals as 1er, 1re and 4e, joined to their number", () => {
     assert.equal(caseLatin("RUE 1 ER NOVEMBRE"), "Rue 1er Novembre");
-    assert.equal(caseLatin("Cite 01 ERE Novembre"), "Cite 01ere Novembre");
     assert.equal(caseLatin("AVENUE DU 1ER NOVEMBRE"), "Avenue du 1er Novembre");
-    assert.equal(caseLatin("CITE SAADA 4EME TRANCHE"), "Cite Saada 4eme Tranche");
-    assert.equal(caseLatin("1ERE PLAGE"), "1ere Plage");
-  assert.equal(caseLatin("1 ÈRE PLAGE"), "1ère Plage");
+    assert.equal(caseLatin("Cite 01 ERE Novembre"), "Cite 01re Novembre");
+    assert.equal(caseLatin("1ERE PLAGE"), "1re Plage");
+    assert.equal(caseLatin("1 ÈRE PLAGE"), "1re Plage");
+    assert.equal(caseLatin("CITE SAADA 4EME TRANCHE"), "Cite Saada 4e Tranche");
+    assert.equal(caseLatin("5 EME ARRONDISSEMENT"), "5e Arrondissement");
+    assert.equal(caseLatin("2ÈME ETAGE"), "2e Etage");
+    assert.equal(caseLatin("CITE ELNASSIM 3EM TRANCHE"), "Cite Elnassim 3e Tranche");
+    assert.equal(caseLatin("RUE 1EME NOVEMBRE"), "Rue 1er Novembre");
+    assert.equal(caseLatin("RUE 01 EM NOVEMBRE"), "Rue 01er Novembre");
+    assert.equal(caseLatin("2ER ETAGE"), "2e Etage");
+    assert.equal(caseLatin("21 ERE TRANCHE"), "21e Tranche");
+  });
+
+  it("leaves an ordinal the source already wrote in lower case", () => {
+    assert.equal(caseLatin("Rue 1ere Novembre"), "Rue 1ere Novembre");
+    assert.equal(caseLatin("2ème étage"), "2ème étage");
+    assert.equal(caseLatin("Ligne 4E"), "Ligne 4E");
   });
 
   it("cases a word glued to a number and keeps short codes", () => {
@@ -114,5 +132,6 @@ describe("caseLatinChanges", () => {
       { from: "RUE", to: "Rue" },
       { from: "1 ER", to: "1er" },
     ]);
+    assert.deepEqual(caseLatinChanges("4 EME"), [{ from: "4 EME", to: "4e" }]);
   });
 });

@@ -1,0 +1,5 @@
+---
+"@geoalgeria/poste": minor
+---
+
+Ordinals re-cased from the published source: 2 post office values change (2 `address`), in JSON, CSV and GeoJSON ("1ere Plage de Terga" becomes "1re Plage de Terga"). A French ordinal written in capitals now takes its French abbreviation (Académie française, Imprimerie nationale): "1ER" reads "1er", "1ERE" "1re", "4EME" and "4EM" "4e"; only 1 takes "er" or "re", and "1EME" reads "1er". It read "1ere" and "4eme" before. Minor rather than patch because a reader that matches these values exactly sees new strings. Ids and every Arabic field are unchanged. Both addresses keep their Arabic from the translation table.
