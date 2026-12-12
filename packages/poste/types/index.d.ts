@@ -78,14 +78,15 @@ export interface PostOffice {
   postal_code: string;
   /** Previous postal code, or null when the office was never renumbered. */
   postal_code_old: string | null;
-  /** Street address. */
-  address: string;
+  /** Street address; `null` when the source gives only the office's own commune (#605). */
+  address: string | null;
   /** Arabic for `address`: `name_ar` or `commune_ar` when the address only
    *  repeats the office's name or its commune's (`derived`), else our reviewed
-   *  translation (`translation`). Every office has one (#492). */
-  address_ar: string;
-  /** Where `address_ar` comes from (ADR 0007). */
-  address_ar_source: "derived" | "translation";
+   *  translation (`translation`). `null`, with `address`, when the address
+   *  names only the office's own commune (#605). */
+  address_ar: string | null;
+  /** Where `address_ar` comes from (ADR 0007); `null` when it is. */
+  address_ar_source: "derived" | "translation" | null;
   /** Present when a versioned evidence review corrected this record
    *  (quality/overrides/). */
   review_status?: "corrected";

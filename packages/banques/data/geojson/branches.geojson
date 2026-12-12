@@ -5689,7 +5689,7 @@
         "geo_method": "commune_centroid",
         "source": "bank_locator",
         "bank_id": "badr",
-        "address": "Centre de Ville de Taghit",
+        "address": null,
         "phone": null,
         "review_status": "corrected",
         "reviewed_at": "2026-10-13",
@@ -21365,7 +21365,7 @@
         "geo_method": "bank_locator",
         "source": "bank_locator",
         "bank_id": "bna",
-        "address": "Centre ville In Guezzam",
+        "address": null,
         "phone": "029.35.45.32"
       }
     },
@@ -21515,7 +21515,7 @@
         "geo_method": "bank_locator",
         "source": "bank_locator",
         "bank_id": "bna",
-        "address": "Centre ville In Salah",
+        "address": null,
         "phone": "029.36.66.13 - 029.36.66.10"
       }
     },
@@ -30910,7 +30910,7 @@
         "geo_method": "bank_locator",
         "source": "bank_locator",
         "bank_id": "cpa",
-        "address": "In Guezzam Centre",
+        "address": null,
         "phone": null
       }
     },

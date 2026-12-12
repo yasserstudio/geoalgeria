@@ -32,7 +32,7 @@
     },
     {
       "path": "packages/banques/data/branches.json",
-      "sha256": "8cae5d1efab57b12849b92ddf064cf54bbb0d82767ee80baee6b6b76057b39f1"
+      "sha256": "c445cf8a00e2d886fc79c1670ff4a8bcf5921d2a753c10d2027694fb64cbb0f8"
     },
     {
       "path": "packages/banques/data/institutions.json",
@@ -56,11 +56,11 @@
     },
     {
       "path": "packages/cliniques/data/cliniques.json",
-      "sha256": "fa345882db813153a93205de319f960d92cb6abaf647c57934928e7a6b427b53"
+      "sha256": "fbf1ef3d6616ef744c61100912d5353e7f18b1c3144c2daa2932b7f9be25ae5a"
     },
     {
       "path": "packages/cliniques/data/metadata.json",
-      "sha256": "f26625e84b55b9cd52fc73b1ab814eb050783fd26eac759e79dd21a11585bfa4"
+      "sha256": "a6b66ba04b60f78bee0657e84f8fefecc3ccf8f894ab3905974e8c9fbd79a6c8"
     },
     {
       "path": "packages/cliniques/data/retired-ids.json",
@@ -88,7 +88,7 @@
     },
     {
       "path": "packages/djezzy/data/boutiques.json",
-      "sha256": "7dccc17f0bd69e12c771414f30174ad9d62056665228ca87b646fee72d76bf9b"
+      "sha256": "f6d230c9fb6cee9c952b4f0e7df4d90aae9707d85618883dff335543b9dc197b"
     },
     {
       "path": "packages/djezzy/data/metadata.json",
@@ -96,11 +96,11 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "0dbf73e625ef5623e601b4621fd08a591064c7430489b94ad6a39f74dee8102e"
+      "sha256": "6c6af7dc98936870340c6891f30047251b708d6f92b79384c26f9ea149e048d8"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
-      "sha256": "edca526da16f60171feab3805b744b9cd5ebb445822da0c1502453af6393bde5"
+      "sha256": "405a0473b50b0f2a46485bab6fc7b87105a489c741edb9ccde05791ad54eaec9"
     },
     {
       "path": "packages/ecoles/data/retired-ids.json",
@@ -108,11 +108,11 @@
     },
     {
       "path": "packages/emploi/data/alem.json",
-      "sha256": "e0d69a537a33e4c24ab27d63cc4a1974568ae6c9179586ebba89325d5053678d"
+      "sha256": "e21dd52b4cfc5a03a8e224d1cf313c4ebbb59906aac66917b626075737fc53af"
     },
     {
       "path": "packages/emploi/data/awem.json",
-      "sha256": "52158d9deb75d3b3b6fc13e385e9f18a397a56724e3ac6288775ca1c28e047d7"
+      "sha256": "8347735b1f5c588b241d1cf096f465dd7fb9fc278cf4b01c9d568a70697b44e3"
     },
     {
       "path": "packages/emploi/data/metadata.json",
@@ -164,7 +164,7 @@
     },
     {
       "path": "packages/gares-routieres/data/stations.json",
-      "sha256": "5f927067978f398a8a957e56d4b8b44d21e6cfd494dfc51267f826c0181a140a"
+      "sha256": "5c0429debc5287de744190c5aacda0ba5695720c5a185b5801ed8a1e24b503f3"
     },
     {
       "path": "packages/industrie-pharmaceutique/data/industrie-pharmaceutique.json",
@@ -176,7 +176,7 @@
     },
     {
       "path": "packages/jeunesse/data/institutions.json",
-      "sha256": "8c17d1ea2ea2d5be5cfc284a6b4b5ea5fcf22ab56839e0972e113e62a4919164"
+      "sha256": "b82889d73c1f9e12d17041acc16f5c878b692929b4a08ad693933366dc8c6a72"
     },
     {
       "path": "packages/jeunesse/data/metadata.json",
@@ -200,11 +200,11 @@
     },
     {
       "path": "packages/livraison/data/stopdesks.json",
-      "sha256": "dc0fe8ee2e3d3482cda615caf17b2877709b5ecc1fc98271300f4e2febb0fbd9"
+      "sha256": "88ddae82e108f4236f3421623ec5612a562f5e3428e844ede5f53fbaa8a2738b"
     },
     {
       "path": "packages/mobilis/data/agences.json",
-      "sha256": "95c0a122063e71d4020483902defb0e95f91344b219d3d7f21d2be2bd6dac22f"
+      "sha256": "0f5d54e932cf9f86a9c9b22cfe0d611b5c86f97779ff8061a7ba1eee4322b1d6"
     },
     {
       "path": "packages/mobilis/data/metadata.json",
@@ -212,7 +212,7 @@
     },
     {
       "path": "packages/mobilis/data/pdv.json",
-      "sha256": "125b19597a9b14b19f28e6cb68ca87050171cc1dc8832e1c6c983d6449a1a946"
+      "sha256": "6ef1d2205fc4e61ff377a4ebe23a96c955e2a66a4287a392670230dd107e471b"
     },
     {
       "path": "packages/mosquees/data/metadata.json",
@@ -228,15 +228,15 @@
     },
     {
       "path": "packages/ooredoo/data/stores.json",
-      "sha256": "7b2954478332a22924a87e55f126c49a41e630a1c34947aefb290177e49dd3e6"
+      "sha256": "cb0ae1a65b41ddb258f0a2db0e8a5a94ec18db5d19987e68e9c46b1dd629059e"
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
-      "sha256": "9d579c25b52252b763f4db173e8071c49010e725431f24cef31d000b3c7dc865"
+      "sha256": "dda9ecc9df86e00000296547fc19555157847b536735b5e08ce6cbd6a4107e69"
     },
     {
       "path": "packages/pharmacies/data/pharmacies.json",
-      "sha256": "11b56619b82fe3f953f49d58a514ed56a75942c274916dfccb55bb66697cb9da"
+      "sha256": "cafadd329b4732f68bbf775e61c4f2214ac0e157255013e8c274d4b172e09aee"
     },
     {
       "path": "packages/pharmacies/data/retired-ids.json",
@@ -252,15 +252,15 @@
     },
     {
       "path": "packages/poste/data/postoffices.json",
-      "sha256": "9b0e6881c39fc0bd6ccfb1bcb9bd56e251287e996e858f55d97d3134535b179b"
+      "sha256": "07892699ecc57ef9de6a1200af75688fa69e5ad710fad24631fbb4d4d1c6f27a"
     },
     {
       "path": "packages/protection-civile/data/metadata.json",
-      "sha256": "cfc7ffdadf1e85ea26af64c54a993160300cd1cd5767344d276a742836b0e6c9"
+      "sha256": "f40b99b2d9416ea15816789b6ff2c52293a20b92a4d6354ca74140652ef71764"
     },
     {
       "path": "packages/protection-civile/data/protection-civile.json",
-      "sha256": "7f0aa43856c8a9d7ddc561ff0ade0dbe2173738412272a09b88b215621d83f55"
+      "sha256": "3deeaf5b989e22d3863f9b6b454de2afb7317eaacf18b4435ac622994438699f"
     },
     {
       "path": "packages/protection-civile/data/retired-ids.json",
@@ -280,7 +280,7 @@
     },
     {
       "path": "packages/sports/data/facilities.json",
-      "sha256": "8f2e6bb9669daab6f543d985369067454dc369d5d129acbe023ea98963bb6111"
+      "sha256": "0ac84500798c0e0bf79139bca0b7f288f5415cc6e6fefe899384446b818583c5"
     },
     {
       "path": "packages/sports/data/metadata.json",
@@ -292,7 +292,7 @@
     },
     {
       "path": "packages/telecom/data/5g-djezzy.json",
-      "sha256": "62e299a952f1fd6c68a96bdd46b3db186471941938f5fbf03d4df8afdf738a2a"
+      "sha256": "c56672aeb837c57755a064775a9f70486c3ab62f6a78ed3eac6d5fb1468db846"
     },
     {
       "path": "packages/telecom/data/5g-mobilis.json",
@@ -316,7 +316,7 @@
     },
     {
       "path": "packages/tourisme/data/lodging.json",
-      "sha256": "0f060000e7e4be56472e5e98f983e0d5c7e45cecaddca0ba39f986a7c6ad33d3"
+      "sha256": "5b2fff59e59ac943c132829480b6706e41c379ef9261508fd78eb8f431e9f254"
     },
     {
       "path": "packages/tourisme/data/metadata.json",
@@ -843,7 +843,7 @@
           "private": 66
         },
         "with_phone": 116,
-        "with_address": 651,
+        "with_address": 407,
         "linkage_note": "wilaya_code is derived by point-in-polygon against the 69 wilaya boundaries; commune is the nearest centroid WITHIN that wilaya, so the join never crosses a wilaya boundary. Wilaya is effectively exact, commune is best-effort."
       }
     },
@@ -1025,7 +1025,7 @@
           "private": 44,
           "public": 316
         },
-        "with_address": 2620,
+        "with_address": 1629,
         "cycle_note": "Cycle is inferred from isced:level and the French/Arabic name (CEM→moyen, lycée→secondaire, maternelle/روضة→préscolaire); a bare \"école\"/\"مدرسة\" with no cycle word is classified primaire per Algerian convention, and anything unresolved is \"autre\".",
         "kind_note": "Kind is the establishment type, orthogonal to cycle: most are \"regular\"; \"langues\"/\"coranique\"/\"conduite\"/\"formation\" are special-purpose places OSM files under amenity=school but that sit outside the K-12 ladder (they carry cycle \"autre\"); \"special\" are adapted/special-needs schools (which keep a cycle)."
       }
@@ -1829,7 +1829,7 @@
         "named": 2471,
         "with_phone": 146,
         "with_hours": 258,
-        "with_address": 1162,
+        "with_address": 619,
         "with_dispensing": 536,
         "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
       }
@@ -1958,7 +1958,7 @@
         },
         "with_tel": 817,
         "with_fax": 773,
-        "with_address": 880,
+        "with_address": 854,
         "with_commune": 880,
         "linkage_note": "wilaya_code is derived by point-in-polygon against the 69 post-reform wilaya boundaries and reconciled with the DGPC's own code: reform remaps into the new 59..69 wilayas keep the geometry code, but where geometry and DGPC disagree among pre-reform codes (a border unit misfiled by a simplified outline) the DGPC's official cod_wilaya wins. The DGPC code is kept in refs.dgpc_wilaya; commune is best-effort: an Arabic commune-name match against the geoalgeria commune set, exact or within two edits of exactly one commune of the wilaya, then the commune whose OpenStreetMap outline contains the point, then the nearest commune centre."
       }

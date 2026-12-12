@@ -45,7 +45,7 @@ id,name,wilaya_code,commune_code,commune,commune_ar,commune_ar_source,lat,lng,ge
 33-02,In Amenas,33,3306,In Amenas,إن أمناس,derived,28.037812,9.562312,exact,exact,sogral,"{""sogral"":""213-000033006"",""mahatati_agency"":""50""}",Gare routière Laheza Bobo In Amenas,In Amenas Wilaya d'Illizi,20500,2065
 33-03,Illizi,33,3301,Illizi,إليزي,derived,26.534,8.48,approximate,exact,sogral,"{""sogral"":""213-000033001"",""mahatati_agency"":""84""}",Gare routière d'Illizi,Route de l'aéroport Illizi,30000,6095
 34-01,BBA,34,3401,Bordj Bou Arreridj,برج بوعريريج,derived,36.064063,4.759187,exact,exact,sogral,"{""sogral"":""213-000034001"",""mahatati_agency"":""30""}",La gare routière Chahid Saoudi Abdelhafid,Route des annassers Bordj Bou Arreridj,50000,800
-36-01,Bouhadjar,36,3602,Bouhadjar,بوحجار,derived,36.505188,8.103937,exact,exact,sogral,"{""sogral"":""213-000036002"",""mahatati_agency"":""34""}",Gare routière Bouhadjar,Ville de Bouhadjar,7000,800
+36-01,Bouhadjar,36,3602,Bouhadjar,بوحجار,derived,36.505188,8.103937,exact,exact,sogral,"{""sogral"":""213-000036002"",""mahatati_agency"":""34""}",Gare routière Bouhadjar,,7000,800
 36-02,Drean,36,3613,Drean,الذرعان,derived,36.68981,7.73531,exact,exact,sogral,"{""sogral"":""213-000036013"",""mahatati_agency"":""42""}",Gare routière El Moudjahid Klai Tahar,croisée des chemins deux routes nationales 84/16  Dréan El Taref,24000,172019
 37-01,Tindouf,37,3701,Tindouf,تندوف,derived,27.6664,-8.1254,exact,exact,sogral,"{""sogral"":""213-000037001"",""mahatati_agency"":""23""}",Gare routière Bataille de Merkala 1956,Cité El Nasr 37000 Tindouf,8000,2000
 38-01,Tissemssilt,38,3801,Tissemsilt,تيسمسيلت,derived,35.599738,1.785312,exact,exact,sogral,"{""sogral"":""213-000038001"",""mahatati_agency"":""74""}",Gare routière Dendane Abdelkader,Cité Halile Tissemsilt,38000,16000
@@ -67,7 +67,7 @@ id,name,wilaya_code,commune_code,commune,commune_ar,commune_ar_source,lat,lng,ge
 51-01,Ouled Djellal,51,5101,Ouled Djellal,أولاد جلال,derived,34.424187,5.062562,exact,exact,sogral,"{""sogral"":""213-000007005"",""mahatati_agency"":""62""}",Gare routière Chala El Hafnaoui,Route nationale n°46 Ouled Djellal,19992,713
 53-01,In Saleh,53,5301,Ain Salah,إن صالح,derived,27.199438,2.478187,exact,exact,sogral,"{""sogral"":""213-000011008""}",Gare routière Ain Salah,Zone Industrielle Ain Salah,30000,1420
 55-01,Touggourt,55,5501,Touggourt,تقرت,derived,33.1064,6.0721,exact,exact,sogral,"{""sogral"":""213-000030013"",""mahatati_agency"":""86""}",Gare routière Didouche Mourad TOUGGOURT,Rue les dunes 01 commune Touggourt,60000,2500
-56-01,Djanet,56,5601,Djanet,جانت,derived,24.5532,9.4841,exact,exact,sogral,"{""sogral"":""213-000033002"",""mahatati_agency"":""87""}",Djanet,Djanet,0,0
+56-01,Djanet,56,5601,Djanet,جانت,derived,24.5532,9.4841,exact,exact,sogral,"{""sogral"":""213-000033002"",""mahatati_agency"":""87""}",Djanet,,0,0
 57-01,Djamaa,57,5706,Djamaa,جامعة,derived,33.551063,5.979688,exact,exact,sogral,"{""sogral"":""213-000039028"",""mahatati_agency"":""41""}",Gare routière El Moudjahid Lakhdar Ben Amar Djamaa,cité 19 Mars 1962 Djamaa,19760,736
 59-01,Aflou,59,0319,Aflou,آفلو,derived,34.097,2.083,exact,exact,sogral,"{""sogral"":""213-000003019"",""mahatati_agency"":""24""}",Gare routière Hakimi Mohamed Ben Chikh,Route El Bayadh Aflou,46000,6270
 62-01,Bir El Ater,62,1202,Bir El Ater,بئر العاتر,derived,34.770438,8.059188,exact,exact,sogral,"{""sogral"":""213-000012002"",""mahatati_agency"":""31""}",Gare routière El Moudjahid Berai Salah Ben Ibrahim,Route nationale n°16 Bir El Ater,10000,1106

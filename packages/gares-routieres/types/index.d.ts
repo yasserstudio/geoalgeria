@@ -57,7 +57,7 @@ export interface Station {
   /** Official gare name as published by SOGRAL. */
   official_name: string;
   /** Postal address. */
-  address: string;
+  address: string | null;
   /** Total surface area, in m². */
   surface_total_m2: number;
   /** Built/covered surface area, in m². */

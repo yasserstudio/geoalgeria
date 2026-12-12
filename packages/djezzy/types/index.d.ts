@@ -56,7 +56,7 @@ export interface Boutique {
   /** Store category tier, or null if unspecified. */
   category: StoreCategory | null;
   /** Street address. */
-  address: string;
+  address: string | null;
   /** Opening hours as published (e.g. "08H00 - 18H00"). */
   hours: string;
   /** Djezzy opening code, or null when not published. */

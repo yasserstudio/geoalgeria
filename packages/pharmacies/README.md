@@ -54,7 +54,7 @@ metadata().wilayas_covered; // 67
 | --- | --- | --- | --- |
 | `pharmacies` | 3,808 | all 3,808 | OpenStreetMap, geocoded, wilaya/commune-linked |
 
-- **Named:** 2,471 · **with phone:** 146 · **with opening hours:** 258 · **with address:** 1,162 · **with `dispensing`:** 536
+- **Named:** 2,471 · **with phone:** 146 · **with opening hours:** 258 · **with address:** 619 · **with `dispensing`:** 536
 
 **Casing.** Latin pharmacy names and addresses are written in normal case
 ("pharmacie Kazi"); acronyms such as CNAS stay in capitals.

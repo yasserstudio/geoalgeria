@@ -147,7 +147,7 @@ donnée à leur commune (quality/overrides/tourisme.json), qui portent le `commu
 la correction est tirée.
 
 Les champs de contact et de classification optionnels sont présents lorsque la source les
-publie, et absents sinon, jamais nuls. Sur l'hébergement : `address` (208 enregistrements),
+publie, et absents sinon, jamais nuls. Sur l'hébergement : `address` (206 enregistrements),
 `phone` (204, plusieurs numéros séparés par `;` comme OSM les balise), `website` (84), `stars`
 (60) et `rooms` (24). Sur les attractions : `description` (26). Sur les sites historiques :
 `heritage_status` (17, par exemple `"part of UNESCO World Heritage Site"`) et `heritage`

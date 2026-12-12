@@ -126,9 +126,10 @@ isn't geocoded); `geo_method` names how the point was obtained.
 Poste's own (`"publisher"`, 3,890 offices), or the Arabic commune when the name
 only repeats the commune's (`"derived"`, 4). `address_ar` is `name_ar` or
 `commune_ar` when `address` only repeats the office's name or its commune's
-(`"derived"`, 740 offices). Every other office has our reviewed translation
-(`"translation"`: 13 names, 3,167 addresses), so no office has a `null`
-`name_ar` or `address_ar`. Streets named after a person use the published Arabic
+(`"derived"`, 458 offices). Every other office has our reviewed translation
+(`"translation"`: 13 names, 2,896 addresses), so no office has a `null`
+`name_ar`. An address that only gives the office's own commune is `null`
+(`address` and `address_ar`, 553 offices). Streets named after a person use the published Arabic
 form for national figures and our own spelling otherwise. Garbled text in
 BaridiMap addresses ("CitÃ©") is repaired to what was meant ("Cité").
 

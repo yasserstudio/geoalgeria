@@ -359,6 +359,10 @@ _Avoid_: QID, wikidata id, concept id
 The one rule (`caseLatin` in `@geoalgeria/schema`) the shared writer (`writePackageV2`) applies to a record's Latin `name`, `name_fr`, `address` and `adresse_fr` as it emits data, and the few builders that emit outside it apply themselves: words written entirely in capitals get a leading capital and the rest in lower case, the keep-list acronyms (plus a package's own, for a word that is an acronym in one package and a word in another, such as EP), roman numerals, dotted initials, vowel-less tokens and tokens with a digit stay as written, and non-Latin script is never touched. The casing guard fails the build when a word the rule would still change reaches a shipped name or address. Commune and daira labels, people's names, codes and Arabic fields are outside it.
 _Avoid_: title case, display case, normalization (that is the Search key fold)
 
+**Locality-only address**:
+An `address` or `address_ar` that, once filler such as "Centre ville", "Chef lieu", "Commune de" or "مركز" is folded away, names only the record's own Commune, in any of its three languages (its Daira or Wilaya only when the record has no commune). It says nothing the record's `commune` field does not, so the shared writer (`dropLocalityAddress` in `scripts/lib/locality-address.mjs`) publishes it as null, before the review ledger and again after the language pass (#605). An Arabic address the language pass translated from the Latin one takes the Latin value with it; a `"derived"` Arabic stand-in beside a Latin address that stays is kept. A street, a quarter, a building or another commune's name is kept, the Daira or Wilaya seat included. Tourisme omits the field instead of publishing null.
+_Avoid_: town-only address, empty address
+
 ### Search and normalization
 
 **Search key**:

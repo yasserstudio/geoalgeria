@@ -92,7 +92,7 @@ cycle `autre`, they're *not* primary schools even though their name contains
 
 **Also on each record:** `isced_levels` (the OSM `isced:level` served, normalized
 to a sorted list like `"1;2"`, on 2,048 records), `address` (from OSM `addr:*`
-tags, on 2,620), and `sector` (`public`/`private` where the map signals it).
+tags, on 1,629), and `sector` (`public`/`private` where the map signals it).
 
 ## Formats
 

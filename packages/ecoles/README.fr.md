@@ -95,7 +95,7 @@ le cycle `autre` – ce ne sont pas des écoles primaires même si leur nom cont
 
 **Aussi sur chaque enregistrement :** `isced_levels` (les niveaux `isced:level`
 d'OSM, normalisés en liste triée comme `"1;2"` – sur 2 048 enregistrements),
-`address` (depuis les tags OSM `addr:*`, sur 2 620) et `sector`
+`address` (depuis les tags OSM `addr:*`, sur 1 629) et `sector`
 (`public`/`private` là où la carte le signale).
 
 ## Formats

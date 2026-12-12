@@ -37,6 +37,7 @@ import { foldNameDashes } from "./no-em-dash.mjs";
 import { communeTable, languageFields, translationTable } from "./language-pass.mjs";
 import { postOfficeArabicFields } from "./poste-arabic.mjs";
 import { caseRecord } from "./casing.mjs";
+import { dropLocalityAddress } from "./locality-address.mjs";
 
 /** Write via a temp sibling + rename so a reader never sees a torn file. Not a
  *  whole-directory transaction; a crash between renames can still leave a mix of
@@ -1155,7 +1156,9 @@ export function writePackageV2({
     // Latin names and addresses are cased here, once, for every package (private
     // tracker #536, #546), for the reasons the dash fold below gives. It runs before
     // the review ledger because the ledger's `expect` values are written cased.
-    const reviewed = reviewer.apply(f.file, f.rows.map((row) => caseRecord(row, pkg)));
+    // A locality-only address (CONTEXT.md, #605) is dropped here for the same reason: the ledger
+    // quotes it as null, so a fresh pull and a re-emit both match.
+    const reviewed = reviewer.apply(f.file, f.rows.map((row) => dropLocalityAddress(caseRecord(row, pkg), pkg)));
     for (const key of Object.keys(review)) review[key] += reviewed.stats[key];
     // No published name carries an em dash or an en dash as a separator: each
     // becomes " - ", a range between two digits is left alone, and nothing but a
@@ -1180,9 +1183,13 @@ export function writePackageV2({
     // package's translation table (translations/<pkg>.json, #491) fills its labels.
     const languageTable = (cachedCommuneTable ??= communeTable());
     const translations = translationTable(pkg);
+    // A locality-only address (CONTEXT.md) is published as null
+    // (scripts/lib/locality-address.mjs, private tracker #605). It runs again after
+    // the language pass, so a ledger patch or a derived Arabic address is judged
+    // too, and before the mirrors are built so the CSV and GeoJSON agree.
     const rows = foldNameDashes(
       (afterReview ? reviewed.records.map((row) => afterReview(row)) : reviewed.records).map((row) =>
-        languageFields(row, languageTable, translations, f.file),
+        dropLocalityAddress(languageFields(row, languageTable, translations, f.file), pkg),
       ),
     );
     demoteSharedPoints(rows);

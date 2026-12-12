@@ -43,7 +43,7 @@ metadata().wilayas_covered; // 67
 | --- | --- | --- | --- |
 | `pharmacies` | 3 808 | les 3 808 | OpenStreetMap, géocodé, rattaché wilaya/commune |
 
-- **Nommées :** 2 471 · **avec téléphone :** 146 · **avec horaires :** 258 · **avec adresse :** 1 162 · **avec `dispensing` :** 536
+- **Nommées :** 2 471 · **avec téléphone :** 146 · **avec horaires :** 258 · **avec adresse :** 619 · **avec `dispensing` :** 536
 
 **Casse.** Les noms et adresses de pharmacies en caractères latins sont écrits
 en casse normale (« pharmacie Kazi ») ; les sigles comme CNAS restent en

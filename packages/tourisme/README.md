@@ -141,7 +141,7 @@ correction moved into the wilaya a reform gave their commune (quality/overrides/
 which carry the `commune_code` the correction was derived from.
 
 Optional contact and classification fields are present where the source publishes them, and
-absent otherwise, never null. On lodging: `address` (208 records), `phone` (204, several
+absent otherwise, never null. On lodging: `address` (206 records), `phone` (204, several
 numbers `;`-separated as OSM tags them), `website` (84), `stars` (60) and `rooms` (24). On
 attractions: `description` (26). On historic sites: `heritage_status` (17, e.g.
 `"part of UNESCO World Heritage Site"`) and `heritage` (12, the OSM protection level).

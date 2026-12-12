@@ -71,7 +71,7 @@
       "reviewed_at": "2026-10-13",
       "notes": "30.91667, -2.03333 is 30°55'N 2°02'W, a rounded placeholder. OpenStreetMap maps no bank at all within 25 km of Taghit, so \"centre de ville de Taghit\" can only be the commune centre, 0.4 km away and approximate rather than exact. expect.geo_precision is approximate, not the exact this record shipped: ingest now demotes a rounded placeholder itself, so that is what a fresh locator pull hands the ledger.",
       "expect": { "name": "Taghit", "address": "Centre de Ville de Taghit", "bank_id": "badr", "wilaya_code": "08", "commune_code": null, "commune": null, "lat": 30.91667, "lng": -2.03333, "geo_precision": "approximate", "geo_method": "bank_locator" },
-      "patch": { "commune_code": "0813", "commune": "Taghit", "lat": 30.920106, "lng": -2.032217, "geo_precision": "approximate", "geo_method": "commune_centroid" },
+      "patch": { "commune_code": "0813", "commune": "Taghit", "address": null, "lat": 30.920106, "lng": -2.032217, "geo_precision": "approximate", "geo_method": "commune_centroid" },
       "evidence": [
         { "url": "https://www.openstreetmap.org/relation/6531002", "checked_at": "2026-10-13", "note": "Taghit commune outline, the relation the flagship commune centre 30.920106, -2.032217 is read from." }
       ]

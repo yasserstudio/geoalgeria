@@ -137,7 +137,7 @@ record can carry its only ownership signal in `name:en`. 614 records are public,
 practice, but the map does not say so, so the field does not pretend to know.
 
 **Also on each record:** `speciality` (from OSM `healthcare:speciality`, on 165
-records), `address` (from `addr:*` tags, on 652), `phone` (on 116),
+records), `address` (from `addr:*` tags, on 407), `phone` (on 116),
 `opening_hours` (on 168) and `emergency` (`true` on the 69 records tagged
 `emergency=yes`, never `false`: a silent map is not a claim that there is no
 emergency service).

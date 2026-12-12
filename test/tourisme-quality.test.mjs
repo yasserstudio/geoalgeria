@@ -49,7 +49,8 @@ describe("tourisme data quality floor", () => {
     // moves down with the records that left it named. The police exclusion of 2026-12-12
     // (#603) took `address` to 207 (lodging-1328, a police rest house with a street) and
     // `phone` to 203 (lodging-1197, a police hotel with a phone).
-    const floors = { address: 207, phone: 203, website: 84, stars: 60, rooms: 24 };
+    // #605 then published lodging's one town-only address as null, so 206.
+    const floors = { address: 206, phone: 203, website: 84, stars: 60, rooms: 24 };
     for (const [field, minimum] of Object.entries(floors)) {
       const count = lodging.filter((row) => present(row, field)).length;
       assert.ok(count >= minimum, `${field}: ${count} fell below ${minimum}`);

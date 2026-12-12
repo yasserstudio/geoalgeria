@@ -36,6 +36,7 @@ import { afterReviewFor } from "../scripts/lib/v2-transforms.mjs";
 import { sharedPoints } from "../packages/schema/index.js";
 import { foldNameDashes } from "../scripts/lib/no-em-dash.mjs";
 import { communeTable, languageFields, translationTable } from "../scripts/lib/language-pass.mjs";
+import { dropLocalityAddress } from "../scripts/lib/locality-address.mjs";
 import { caseRecord } from "../scripts/lib/casing.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -534,7 +535,8 @@ for (const [pkg, file, map] of SPECS) {
       // touched 486 names.
       // writePackageV2 cases every Latin name and address it emits (#536, #546);
       // the frozen v1 rows predate that, so replay it here too. test/casing-guard keeps the shipped files cased.
-      const produced = foldNameDashes(caseRecord(map(v1), pkg));
+      // It also publishes a locality-only address as null (#605).
+      const produced = foldNameDashes(dropLocalityAddress(caseRecord(map(v1), pkg), pkg));
       if (produced.geo_precision === "exact" && shared.has(`${produced.lat},${produced.lng}`))
         produced.geo_precision = "approximate";
       // A key may name the file ("atms.json/1513") where ids repeat across files.
@@ -566,9 +568,10 @@ for (const [pkg, file, map] of SPECS) {
       }
       // The writer's language pass (ADR 0007, #489) fills each missing language field
       // last, so replay it last: an enriched commune_code above is what it derives from.
-      // The package's translation table (#491) fills its labels, as in the writer.
+      // The package's translation table (#491) fills its labels, as in the writer,
+      // which then judges the address again with its Arabic in hand (#605).
       assert.deepEqual(
-        languageFields(produced, COMMUNES_AR, translationTable(pkg), file),
+        dropLocalityAddress(languageFields(produced, COMMUNES_AR, translationTable(pkg), file), pkg),
         shipped,
         `${pkg}/${file}: transform output differs from the committed record ${produced.id}`,
       );

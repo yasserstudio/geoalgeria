@@ -126,9 +126,11 @@ arabe (ADR 0007). `name_ar` est
 celui d'Algérie Poste (`"publisher"`, 3 890 bureaux), ou le nom arabe de la
 commune quand le nom du bureau répète seulement celui de la commune (`"derived"`,
 4). `address_ar` vaut `name_ar` ou `commune_ar` quand `address` répète seulement
-le nom du bureau ou celui de sa commune (`"derived"`, 740 bureaux). Notre
+le nom du bureau ou celui de sa commune (`"derived"`, 458 bureaux). Notre
 traduction relue (`"translation"`) complète tous les autres bureaux (13 noms,
-3 167 adresses) : aucun bureau n'a de `name_ar` ni d'`address_ar` à `null`. Les
+2 896 adresses) : aucun bureau n'a de `name_ar` à `null`. Une adresse qui donne
+seulement la commune du bureau vaut `null` (`address` et `address_ar`,
+553 bureaux). Les
 rues qui portent le nom d'une personne suivent la graphie arabe publiée pour les
 figures nationales, et notre propre graphie sinon. Le texte mal encodé des adresses
 BaridiMap (« CitÃ© ») est rétabli (« Cité »).

@@ -139,7 +139,7 @@ enregistrements sont publics, 66 privés, et les 1 222 restants demeurent `null`
 La plupart des cliniques sont privées en pratique, mais la carte ne le dit pas.
 
 **Aussi sur chaque enregistrement :** `speciality` (depuis
-`healthcare:speciality`, sur 165), `address` (depuis les tags `addr:*`, sur 652),
+`healthcare:speciality`, sur 165), `address` (depuis les tags `addr:*`, sur 407),
 `phone` (sur 116), `opening_hours` (sur 168) et `emergency` (`true` sur les 69
 enregistrements tagués `emergency=yes`, jamais `false` : un silence de la carte
 n'est pas une affirmation d'absence d'urgences).

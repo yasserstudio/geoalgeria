@@ -167,7 +167,10 @@ its own right because a mirror can carry a name the records do not: aviation's
 SQL mirrors are not parsed, being a projection of the same columns.
 Anything
 that is not a name stays out of scope: an address or a note is the source's own
-sentence, and rewriting one would be a data decision.
+sentence, and rewriting one would be a data decision. The one such decision the
+writer applies is the locality-only address rule (CONTEXT.md, #605): an address
+that names only the record's own commune, daira or wilaya is published as null,
+never rewritten.
 
 ### Licence field
 Every package states its terms in three places that must agree: the manifest
