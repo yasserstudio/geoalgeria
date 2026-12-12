@@ -1223,14 +1223,20 @@
     "wilaya_code": "22",
     "commune_code": null,
     "commune": null,
-    "lat": 35.2,
-    "lng": -0.641389,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 35.1908098,
+    "lng": -0.6342404,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "agb",
     "address": "N° 8, Angle de Av .Cheikh Larbi Tébessi & Colonel Lotfi -Sidi-Bel-Abbés.",
-    "phone": "048 74 31 49 / 048 74 31 50 / 048 74 31 52"
+    "phone": "048 74 31 49 / 048 74 31 50 / 048 74 31 52",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4362266990"
+    ]
   },
   {
     "id": "agb-sidifredjselfbanking",
@@ -4292,14 +4298,20 @@
     "wilaya_code": "15",
     "commune_code": null,
     "commune": null,
-    "lat": 36.73436,
-    "lng": 3.96,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 36.7351975,
+    "lng": 3.9565849,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "badr",
     "address": "Cite des 62 Logements",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2205594734"
+    ]
   },
   {
     "id": "badr-578",
@@ -4502,14 +4514,20 @@
     "wilaya_code": "35",
     "commune_code": null,
     "commune": null,
-    "lat": 36.75,
-    "lng": 3.66667,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 36.7502595,
+    "lng": 3.4711044,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "badr",
     "address": "Centre Administratif Avicainne Cite 800 Logts Front de Mer",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4331926192"
+    ]
   },
   {
     "id": "badr-624",
@@ -5582,14 +5600,20 @@
     "wilaya_code": "22",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.2325202,
+    "lng": -0.2432737,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "badr",
     "address": "Rueaissat Idir ( Rue du Tribunal) Sfisef",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3200518807"
+    ]
   },
   {
     "id": "badr-772",
@@ -5996,14 +6020,20 @@
     "wilaya_code": "26",
     "commune_code": null,
     "commune": null,
-    "lat": 36.08333,
-    "lng": 3,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 36.2636605,
+    "lng": 2.7524139,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "badr",
     "address": "1, Rue des Freres Benturkia",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2010167897"
+    ]
   },
   {
     "id": "badr-848",
@@ -6311,14 +6341,20 @@
     "wilaya_code": "68",
     "commune_code": null,
     "commune": null,
-    "lat": 35,
-    "lng": 4,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 35.2106676,
+    "lng": 4.1792467,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "badr",
     "address": "Rue de la Palestine Bousaâda",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3821278297"
+    ]
   },
   {
     "id": "badr-906",
@@ -6656,14 +6692,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7476103,
+    "lng": 3.0514272,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "03 Chemin Mohamed Gasem El Mouradia Alger",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4995465121"
+    ]
   },
   {
     "id": "bdl-106",
@@ -6866,14 +6908,20 @@
     "wilaya_code": "42",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.6002966,
+    "lng": 2.6029432,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue 1er Novembre Ain Tagourait",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2968139834"
+    ]
   },
   {
     "id": "bdl-122",
@@ -6941,14 +6989,20 @@
     "wilaya_code": "30",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 31.688604,
+    "lng": 6.0682958,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Cite 134 LGTS BP 606 Hassi Messaoud",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5636102746"
+    ]
   },
   {
     "id": "bdl-127",
@@ -6956,14 +7010,20 @@
     "wilaya_code": "68",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.211135,
+    "lng": 4.1835383,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Avenue de la République Bousaâda",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4364640204"
+    ]
   },
   {
     "id": "bdl-128",
@@ -7046,14 +7106,20 @@
     "wilaya_code": "06",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.6128118,
+    "lng": 4.6909511,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Avenue du 1er Novembre",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2679509257"
+    ]
   },
   {
     "id": "bdl-135",
@@ -7061,14 +7127,20 @@
     "wilaya_code": "42",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.6061386,
+    "lng": 2.1898598,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue Youcef Khoudja Cherchell",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1172235901"
+    ]
   },
   {
     "id": "bdl-138",
@@ -7091,14 +7163,20 @@
     "wilaya_code": "26",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.2643787,
+    "lng": 2.754091,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue Docteur Boudherba Ismail",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1173492306"
+    ]
   },
   {
     "id": "bdl-140",
@@ -7143,14 +7221,20 @@
     "wilaya_code": "35",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.9167794,
+    "lng": 3.9051594,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "N°50 Cite des Jardins Dellys,",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/390882746"
+    ]
   },
   {
     "id": "bdl-144",
@@ -7180,14 +7264,20 @@
     "wilaya_code": "15",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7579734,
+    "lng": 4.3167032,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Cité 18 Logts, Freha",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3770337319"
+    ]
   },
   {
     "id": "bdl-147",
@@ -7240,14 +7330,20 @@
     "wilaya_code": "15",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7429092,
+    "lng": 4.3727298,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue Belkacem Hanafi Azazga",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1200244374"
+    ]
   },
   {
     "id": "bdl-152",
@@ -7270,14 +7366,20 @@
     "wilaya_code": "06",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.4636178,
+    "lng": 4.5322123,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Lotissement Rahba AKBOU.",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/1935756917"
+    ]
   },
   {
     "id": "bdl-154",
@@ -7300,14 +7402,20 @@
     "wilaya_code": "44",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.2592101,
+    "lng": 2.2276533,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue du 20 Aout 1955 Khemis Miliana",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/7243003685"
+    ]
   },
   {
     "id": "bdl-156",
@@ -7315,14 +7423,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7202597,
+    "lng": 3.1413131,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "02, Rue de la Charte El Harrach",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5437110136"
+    ]
   },
   {
     "id": "bdl-157",
@@ -7405,14 +7519,20 @@
     "wilaya_code": "15",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.6159313,
+    "lng": 4.4760374,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Bouzeguene Centre Bouzeguene",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/231438287"
+    ]
   },
   {
     "id": "bdl-163",
@@ -7420,14 +7540,20 @@
     "wilaya_code": "15",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7349162,
+    "lng": 3.9587233,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Cité 22 Logements Dra Ben Khedda",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2205615804"
+    ]
   },
   {
     "id": "bdl-164",
@@ -7465,14 +7591,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7415128,
+    "lng": 3.2767204,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "BD Kouidri Menouer Rouiba Alger",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2523147320"
+    ]
   },
   {
     "id": "bdl-167",
@@ -7480,14 +7612,20 @@
     "wilaya_code": "03",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 33.7980948,
+    "lng": 2.8638998,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Cité Bensahnoun Maamourah,",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1091776967"
+    ]
   },
   {
     "id": "bdl-168",
@@ -7757,14 +7895,20 @@
     "wilaya_code": "47",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 32.8274201,
+    "lng": 3.7630436,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": null,
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/300131317"
+    ]
   },
   {
     "id": "bdl-190",
@@ -7832,14 +7976,20 @@
     "wilaya_code": "09",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.5309288,
+    "lng": 2.9946243,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Cite des 50 Logements,",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3488591620"
+    ]
   },
   {
     "id": "bdl-196",
@@ -7877,14 +8027,20 @@
     "wilaya_code": "33",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 26.5000317,
+    "lng": 8.4732802,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue Mustapha Benboulaid Illizi",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3547625559"
+    ]
   },
   {
     "id": "bdl-199",
@@ -7952,14 +8108,20 @@
     "wilaya_code": "41",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.1277863,
+    "lng": 7.5290801,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Route Morsot Sedrata",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1181380932"
+    ]
   },
   {
     "id": "bdl-209",
@@ -7997,14 +8159,20 @@
     "wilaya_code": "21",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7375935,
+    "lng": 7.1075997,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "05 Rue des Freres Djezzar Azzaba",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4185343395"
+    ]
   },
   {
     "id": "bdl-231",
@@ -8207,14 +8375,20 @@
     "wilaya_code": "43",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.1592642,
+    "lng": 6.167355,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "N° 62 Rue 05 Juillet Chelghoum Laid",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4143356290"
+    ]
   },
   {
     "id": "bdl-323",
@@ -8252,14 +8426,20 @@
     "wilaya_code": "04",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.7919582,
+    "lng": 7.3921179,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Place de la Palestine Ain Beida",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2564791202"
+    ]
   },
   {
     "id": "bdl-327",
@@ -8282,14 +8462,20 @@
     "wilaya_code": "19",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.3319765,
+    "lng": 5.0874102,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue Ders Martyrs-Centre Ville",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3814083973"
+    ]
   },
   {
     "id": "bdl-329",
@@ -8297,14 +8483,20 @@
     "wilaya_code": "34",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.0699446,
+    "lng": 4.7586954,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue Mohamed Cherifi N° 96",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4413621195"
+    ]
   },
   {
     "id": "bdl-330",
@@ -8477,14 +8669,20 @@
     "wilaya_code": "43",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.4070566,
+    "lng": 5.9465652,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "06 Boulvard Mohamed Khemisti Ferdjioua",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4523119709"
+    ]
   },
   {
     "id": "bdl-363",
@@ -8687,14 +8885,20 @@
     "wilaya_code": "13",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 34.852508,
+    "lng": -1.7304689,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue Mohamed Boudiaf Maghnia",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3517618776"
+    ]
   },
   {
     "id": "bdl-419",
@@ -8702,14 +8906,20 @@
     "wilaya_code": "46",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.2924771,
+    "lng": -1.1406171,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue Mohammed Boudiaf Ain Temouchent",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2042178063"
+    ]
   },
   {
     "id": "bdl-420",
@@ -8814,14 +9024,20 @@
     "wilaya_code": "46",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.301692,
+    "lng": -1.3801996,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue Dris Bentalha Beni Saf",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5350198727"
+    ]
   },
   {
     "id": "bdl-427",
@@ -8844,14 +9060,20 @@
     "wilaya_code": "29",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.2521003,
+    "lng": 0.1635249,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Place Elir AEK Ghriss",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4637693789"
+    ]
   },
   {
     "id": "bdl-429",
@@ -8874,14 +9096,20 @@
     "wilaya_code": "13",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.0101624,
+    "lng": -1.7458681,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue 20 Août 1956 Nedroma",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/1002314481"
+    ]
   },
   {
     "id": "bdl-431",
@@ -8926,14 +9154,20 @@
     "wilaya_code": "48",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.1224897,
+    "lng": 0.8751377,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue des Fréres Benhatchi Mazouna",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4315895589"
+    ]
   },
   {
     "id": "bdl-435",
@@ -8956,14 +9190,20 @@
     "wilaya_code": "31",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.8563214,
+    "lng": -0.3114227,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Frantz Fanon Arzew",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/1332321726"
+    ]
   },
   {
     "id": "bdl-445",
@@ -9016,14 +9256,20 @@
     "wilaya_code": "14",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.1882055,
+    "lng": 1.4979546,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Centre Commercial Si Abdelghani Sougueur",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3445705700"
+    ]
   },
   {
     "id": "bdl-460",
@@ -9031,14 +9277,20 @@
     "wilaya_code": "32",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 33.6812242,
+    "lng": 1.0129762,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "N°2 Rue Ghentaf Mohamed-El Bayadh",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3740523044"
+    ]
   },
   {
     "id": "bdl-462",
@@ -9061,14 +9313,20 @@
     "wilaya_code": "37",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 27.6735247,
+    "lng": -8.1349052,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bdl",
     "address": "Rue Ghazi Houcine Hai Ksabi Tindouf",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3277791127"
+    ]
   },
   {
     "id": "bdl-464",
@@ -9616,14 +9874,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": 36.7439214,
-    "lng": 3.0954626999999997,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 36.7345674,
+    "lng": 3.1226505,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bea",
     "address": "33 شارع طرابلسي حسين داي، الجزائر",
-    "phone": "023771666"
+    "phone": "023771666",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5745894464"
+    ]
   },
   {
     "id": "bea-dga_alger_est-0-agences-7",
@@ -9946,14 +10210,20 @@
     "wilaya_code": "35",
     "commune_code": null,
     "commune": null,
-    "lat": 36.750174,
-    "lng": 3.4615926000000004,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 36.762592,
+    "lng": 3.4652467,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bea",
     "address": "المبنى A ، وادي تاتريغ بومرداس",
-    "phone": "024941603"
+    "phone": "024941603",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4739580523"
+    ]
   },
   {
     "id": "bea-dga_alger_peripherie-0-agences-9",
@@ -9961,14 +10231,20 @@
     "wilaya_code": "42",
     "commune_code": null,
     "commune": null,
-    "lat": 36.5888142,
-    "lng": 2.4550369,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 36.5889833,
+    "lng": 2.4560666,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bea",
     "address": "تجزئة عبان رمضان بلدية تيبازة",
-    "phone": "024371885"
+    "phone": "024371885",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/10127856815"
+    ]
   },
   {
     "id": "bea-dga_annaba-0",
@@ -10141,14 +10417,20 @@
     "wilaya_code": "09",
     "commune_code": null,
     "commune": null,
-    "lat": 36.5554974,
-    "lng": 2.9469612,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 36.5736376,
+    "lng": 2.9125696,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bea",
     "address": "3، شارع سويداني بوجمعة بوفاريك",
-    "phone": "025481985"
+    "phone": "025481985",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4441055390"
+    ]
   },
   {
     "id": "bea-dga_blida-0-agences-10",
@@ -10216,14 +10498,20 @@
     "wilaya_code": "17",
     "commune_code": null,
     "commune": null,
-    "lat": 34.6565674,
-    "lng": 3.2407645,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 34.665054,
+    "lng": 3.2483205,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bea",
     "address": "مدينة بن ربيح الجلفة",
-    "phone": "027938745"
+    "phone": "027938745",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2446201074"
+    ]
   },
   {
     "id": "bea-dga_blida-0-agences-7",
@@ -10336,14 +10624,20 @@
     "wilaya_code": "04",
     "commune_code": null,
     "commune": null,
-    "lat": 35.8627074,
-    "lng": 7.130758999999999,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 35.8748375,
+    "lng": 7.1197106,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bea",
     "address": "شارع 1 نوفمبر، 50 مسكن، أم البواقي",
-    "phone": "032541685"
+    "phone": "032541685",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5373539741"
+    ]
   },
   {
     "id": "bea-dga_constantine-0-agences-5",
@@ -10441,14 +10735,20 @@
     "wilaya_code": "29",
     "commune_code": null,
     "commune": null,
-    "lat": 35.395451900000005,
-    "lng": 0.1394272,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 35.3963088,
+    "lng": 0.1402459,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bea",
     "address": "شارع 1 نوفمبر معسكر",
-    "phone": "045752942"
+    "phone": "045752942",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3376264148"
+    ]
   },
   {
     "id": "bea-dga_mostaganem-0-agences-2",
@@ -10591,14 +10891,20 @@
     "wilaya_code": "08",
     "commune_code": null,
     "commune": null,
-    "lat": 31.6190312,
-    "lng": -2.2140398,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 31.6175907,
+    "lng": -2.2135707,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bea",
     "address": "37، شارع العقيد لطفي بشار",
-    "phone": "049220772"
+    "phone": "049220772",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2777390437"
+    ]
   },
   {
     "id": "bea-dga_oran-0-agences-4",
@@ -10711,14 +11017,20 @@
     "wilaya_code": "51",
     "commune_code": null,
     "commune": null,
-    "lat": 34.4303855,
-    "lng": 5.0611761,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 34.4384924,
+    "lng": 5.0680611,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bea",
     "address": "التعاونية العقارية منظر جميل رقم 13 بلدية أولاد جلال",
-    "phone": "033670900"
+    "phone": "033670900",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/11500258886"
+    ]
   },
   {
     "id": "bea-dga_setif-0-agences-2",
@@ -11087,14 +11399,20 @@
     "wilaya_code": "46",
     "commune_code": null,
     "commune": null,
-    "lat": 35.3038931,
-    "lng": -1.1391863,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 35.2944854,
+    "lng": -1.1402712,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bea",
     "address": "61، شارع 1 نوفمبر 54 عين تموشنت",
-    "phone": "043782570"
+    "phone": "043782570",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3391024944"
+    ]
   },
   {
     "id": "bea-dga_tlemcen-0-agences-4",
@@ -11102,14 +11420,20 @@
     "wilaya_code": "46",
     "commune_code": null,
     "commune": null,
-    "lat": 35.3036794,
-    "lng": -1.3831312,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 35.3031711,
+    "lng": -1.3847449,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "bea",
     "address": "10، شارع الجمهورية بني صاف",
-    "phone": "043742291"
+    "phone": "043742291",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5350124325"
+    ]
   },
   {
     "id": "bea-dga_tlemcen-0-agences-6",
@@ -15461,14 +15785,20 @@
     "wilaya_code": "04",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.0274346,
+    "lng": 6.5740253,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "bna",
     "address": "Route Batna - Centre Commercial- Ain Mlila",
-    "phone": "(0 32) 52 40 49"
+    "phone": "(0 32) 52 40 49",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1180839878"
+    ]
   },
   {
     "id": "bna-99",
@@ -20222,14 +20552,20 @@
     "wilaya_code": "15",
     "commune_code": null,
     "commune": null,
-    "lat": 36.7114351,
-    "lng": 4.0500444,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 36.6352082,
+    "lng": 4.2056723,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "cnep",
     "address": "Avenue Abane Ramdane  Larbaa Nath lrathen",
-    "phone": "026 49 26 57"
+    "phone": "026 49 26 57",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4580182697"
+    ]
   },
   {
     "id": "cnep-82",
@@ -22667,14 +23003,20 @@
     "wilaya_code": "18",
     "commune_code": null,
     "commune": null,
-    "lat": 36.75269,
-    "lng": 6.27,
-    "geo_precision": "approximate",
-    "geo_method": "bank_locator",
+    "lat": 36.7527419,
+    "lng": 6.2699791,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "cpa",
     "address": "Rue Boutala Ahcène-",
-    "phone": null
+    "phone": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4396145489"
+    ]
   },
   {
     "id": "cpa-80",
@@ -23117,14 +23459,20 @@
     "wilaya_code": "25",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.3575708,
+    "lng": 6.6357433,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "fransabank",
     "address": "Cité Ali Besbes, Lot G N° 23, Sidi Mabrouk, Constantine.",
-    "phone": "(+213) 031 73 27 14"
+    "phone": "(+213) 031 73 27 14",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4828121570"
+    ]
   },
   {
     "id": "fransabank-delybrahim",
@@ -23312,14 +23660,20 @@
     "wilaya_code": "13",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 34.884488,
+    "lng": -1.3212919,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "fransabank",
     "address": "Section 149, Ilot 138, lieu-dit Bab Wahrane, Tlemcen.",
-    "phone": "(+213) 043 41 33 60"
+    "phone": "(+213) 043 41 33 60",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/10042419050"
+    ]
   },
   {
     "id": "fransabank-zeralda",
@@ -23342,14 +23696,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7601418,
+    "lng": 2.9868471,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "hbtf",
     "address": "16, Rue Ahmed Ouked, Dely Ibrahim - Alger",
-    "phone": "023 31 29 27"
+    "phone": "023 31 29 27",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2844149757"
+    ]
   },
   {
     "id": "hbtf-102",
@@ -24061,14 +24421,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7916427,
+    "lng": 3.0586396,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "01 Rue Meriem Abdelaziz Bab El Oued",
-    "phone": "(+213) 21 62 01 16"
+    "phone": "(+213) 21 62 01 16",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2763791222"
+    ]
   },
   {
     "id": "sga-baba-hassen",
@@ -24076,14 +24442,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.6991656,
+    "lng": 2.973132,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "Lot du 1er Novembre 1954 N°127 Baba Hassen",
-    "phone": "(+213) 21 35 16 31"
+    "phone": "(+213) 21 35 16 31",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4768612930"
+    ]
   },
   {
     "id": "sga-baraki",
@@ -24106,14 +24478,20 @@
     "wilaya_code": "05",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.5544326,
+    "lng": 6.1785436,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "Les Allées Ben Boulaid - 10 rue Ali Nemer",
-    "phone": "(+213) 33 80 47 56"
+    "phone": "(+213) 33 80 47 56",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4369857489"
+    ]
   },
   {
     "id": "sga-bejaia",
@@ -24241,14 +24619,20 @@
     "wilaya_code": "07",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 34.8566409,
+    "lng": 5.724862,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "8, Boulevard 1er Novembre 1954 - Biskra - 07000",
-    "phone": "(+213) 33 55 84 08/17"
+    "phone": "(+213) 33 55 84 08/17",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/336421889"
+    ]
   },
   {
     "id": "sga-blida",
@@ -24316,14 +24700,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7425133,
+    "lng": 3.1868839,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "27 rue Colonel Amirouche - Bordj El Kiffan",
-    "phone": "(+213)21 20 31 15"
+    "phone": "(+213)21 20 31 15",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1171993432"
+    ]
   },
   {
     "id": "sga-bouira",
@@ -24331,14 +24721,20 @@
     "wilaya_code": "10",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.3787713,
+    "lng": 3.8861596,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "Cité 1100 logements LSP - Promotion Banouh - Bouira",
-    "phone": "(+213) 26 73 44 04"
+    "phone": "(+213) 26 73 44 04",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/3129474595"
+    ]
   },
   {
     "id": "sga-boumerdes",
@@ -24361,14 +24757,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7849933,
+    "lng": 3.0133545,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "101 rue Ali Remli - Deux Piliers - Bouzareah",
-    "phone": "(+213) 21 79 39 30"
+    "phone": "(+213) 21 79 39 30",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1171810551"
+    ]
   },
   {
     "id": "sga-cheraga",
@@ -24458,14 +24860,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.761259,
+    "lng": 2.9903827,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "12, Rue Ahmed Ouaked, Dely Brahim",
-    "phone": "(+213) 21 33 65 30"
+    "phone": "(+213) 21 33 65 30",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2844149756"
+    ]
   },
   {
     "id": "sga-didouche-mourad",
@@ -24488,14 +24896,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.712364,
+    "lng": 2.9971617,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "42, Boudjemaa Temim Draria",
-    "phone": "(+213) 21 20 31 91"
+    "phone": "(+213) 21 20 31 91",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/1291600396"
+    ]
   },
   {
     "id": "sga-eulma",
@@ -24503,14 +24917,20 @@
     "wilaya_code": "19",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.1518383,
+    "lng": 5.6900714,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "Avenue 1er Novembre 1954 - El Eulma",
-    "phone": "(+213) 36 47 16 16"
+    "phone": "(+213) 36 47 16 16",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4405803190"
+    ]
   },
   {
     "id": "sga-ghardaia",
@@ -24518,14 +24938,20 @@
     "wilaya_code": "47",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 32.4863384,
+    "lng": 3.6760047,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "02, Boulevard Emir Abdelkader 47000 Ghardaïa",
-    "phone": "(+213) 29 23 13 99"
+    "phone": "(+213) 29 23 13 99",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/668669957"
+    ]
   },
   {
     "id": "sga-harrach-belle-vue",
@@ -24533,14 +24959,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7283739,
+    "lng": 3.1408982,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "15, rue des frères Bouzid El Harrach",
-    "phone": "(+213)21 51 45 50/51"
+    "phone": "(+213)21 51 45 50/51",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5464938726"
+    ]
   },
   {
     "id": "sga-hassi",
@@ -24578,14 +25010,20 @@
     "wilaya_code": "09",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.5716557,
+    "lng": 2.9117916,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "60 rue Ali Mokhtari - Boufarik 09400",
-    "phone": "(+213) 25 48 11 16"
+    "phone": "(+213) 25 48 11 16",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/222155094"
+    ]
   },
   {
     "id": "sga-hussein-dey",
@@ -24608,14 +25046,20 @@
     "wilaya_code": "18",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.8177265,
+    "lng": 5.7563236,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "75 rue des Moudjahidines - Oasis Jijel 18000",
-    "phone": "(+213) 34 47 11 99"
+    "phone": "(+213) 34 47 11 99",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2468674122"
+    ]
   },
   {
     "id": "sga-khenchla",
@@ -24623,14 +25067,20 @@
     "wilaya_code": "40",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.4316192,
+    "lng": 7.1449966,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "18 rue de la Palestine - Khenchela 40000",
-    "phone": "(+213) 32 72 75 81"
+    "phone": "(+213) 32 72 75 81",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4089957249"
+    ]
   },
   {
     "id": "sga-khroub",
@@ -24713,14 +25163,20 @@
     "wilaya_code": "29",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.4017697,
+    "lng": 0.1405542,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "1 boulevard de l'ALN - Cité Bel Air - Mascara",
-    "phone": "(+213) 45 72 28 92"
+    "phone": "(+213) 45 72 28 92",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4654350690"
+    ]
   },
   {
     "id": "sga-medea",
@@ -24728,14 +25184,20 @@
     "wilaya_code": "26",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.265602,
+    "lng": 2.7673839,
+    "geo_precision": "approximate",
+    "geo_method": "osm_way",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "Boulevard 5 Juillet Theniet El Hadjer Médéa 26000",
-    "phone": "(+213) 25 78 19 85 & 25 78 11 26"
+    "phone": "(+213) 25 78 19 85 & 25 78 11 26",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1173494660"
+    ]
   },
   {
     "id": "sga-mila",
@@ -24773,14 +25235,20 @@
     "wilaya_code": "28",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 35.6980287,
+    "lng": 4.5383768,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "Cité Belle Vue- N°206- Route de Boussaâda - M’sila",
-    "phone": "(+213) 35 33 68 29"
+    "phone": "(+213) 35 33 68 29",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5597243076"
+    ]
   },
   {
     "id": "sga-oran-yaghmoracen",
@@ -24983,14 +25451,20 @@
     "wilaya_code": "21",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.8836891,
+    "lng": 6.9004889,
+    "geo_precision": "exact",
+    "geo_method": "osm_node",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "Cité Beni Malak la Rocade - Skikda",
-    "phone": "(+213) 38 75 48 49"
+    "phone": "(+213) 38 75 48 49",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4289858789"
+    ]
   },
   {
     "id": "sga-souk-ahras",

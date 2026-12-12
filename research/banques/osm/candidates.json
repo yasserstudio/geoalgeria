@@ -1,7 +1,7 @@
 {
-  "retrieved_at": "2026-09-09T15:27:20.952Z",
+  "retrieved_at": "2026-12-12T14:41:53.356Z",
   "source": "OpenStreetMap",
-  "source_hash": "21851dde308265b6fefbbe0f6a67b47ad3b68160a7358a1d1a2ffe1f236c3ee3",
+  "source_hash": "c697ce043e5855d794e746260fc5bfd3b0b348ee050641ad89d00dc50f004a90",
   "records": [
     {
       "candidate_id": "osm-node-531639383",
@@ -101,6 +101,32 @@
         "name:en": "Arab Bank",
         "name:fr": "Arab Bank",
         "name:kab": "Tabanka taɛrabt"
+      }
+    },
+    {
+      "candidate_id": "osm-node-692711712",
+      "osm_id": "node/692711712",
+      "lat": 36.8063009,
+      "lng": 3.0396115,
+      "wilaya_code": "16",
+      "precision": "exact",
+      "source_url": "https://www.openstreetmap.org/node/692711712",
+      "tags": {
+        "amenity": "bank",
+        "atm": "yes",
+        "brand": "BNP Paribas",
+        "brand:ar": "بي إن بي باريبا",
+        "brand:wikidata": "Q499707",
+        "brand:wikipedia": "ar:بي إن بي باريبا",
+        "name": "BNP Paribas",
+        "name:ar": "بنك الوطني الفرنسي باريس",
+        "name:de": "BNP Paribas El Djazaïr",
+        "name:en": "BNP Paribas El Djazaïr",
+        "name:fr": "BNP Paribas El Djazaïr",
+        "name:kab": "BNP Paribas Lezzayer",
+        "operator": "بي إن بي باريبا",
+        "operator:ar": "بي إن بي باريبا",
+        "website": "https://www.bnpparibas.dz/"
       }
     },
     {
@@ -691,7 +717,7 @@
         "brand:ar": "بنك التنمية المحلية",
         "brand:website": "https://www.bdl.dz/Algerie/arabe/index.html",
         "email": "clientele@bdl.dz",
-        "name": "بنك التنمية المحلية",
+        "name": "Banque de développement local بنك التنمية المحلية",
         "name:ar": "بنك التنمية المحلية",
         "name:de": "BDL",
         "name:fr": "Banque de développement local",
@@ -2680,7 +2706,7 @@
         "alt_name:fr": "Société générale Algérie",
         "amenity": "bank",
         "atm": "yes",
-        "brand": "Société générale",
+        "brand": "Société Générale",
         "brand:ar": "سوسيتيه جنرال",
         "brand:fr": "Société générale",
         "brand:website": "https://societegenerale.dz/",
@@ -7258,7 +7284,7 @@
         "addr:city:ar": "الجزائر الوسطى",
         "addr:city:fr": "Alger Centre",
         "amenity": "bank",
-        "name": "البنك العربي",
+        "name": "Arab Bank;البنك العربي",
         "name:ar": "عرب بنك",
         "name:en": "Arab Bank",
         "name:fr": "Arab Bank",
@@ -8627,6 +8653,7 @@
         "amenity": "bank",
         "brand": "BNA",
         "brand:ar": "البنك الوطني الجزائري",
+        "brand:en": "National Bank of Algeria",
         "brand:fr": "Banque nationale d'Algérie",
         "brand:short": "BNA",
         "brand:website": "https://www.bna.dz/",
@@ -11949,6 +11976,7 @@
         "amenity": "bank",
         "name": "El Baraka",
         "name:ar": "بنك البركة",
+        "name:fr": "El Baraka",
         "name:kab": "Al Baraka"
       }
     },
@@ -12827,9 +12855,9 @@
         "brand:wikipedia": "fr:Banque de l'agriculture et du développement rural",
         "language:ar": "yes",
         "language:fr": "yes",
-        "name": "بنك الفلاحة والتنمية الريفية",
+        "name": "Banque de l'Agriculture et du Développement Rural;بنك الفلاحة والتنمية الريفية",
         "name:ar": "بنك الفلاحة والتنمية الريفية",
-        "name:fr": "Banque de l'agriculture et du développement rural",
+        "name:fr": "Banque de l'Agriculture et du Développement Rural",
         "name:kab": "Tabanka n tfellaḥt d usnerni n temnaḍin",
         "official_name": "Banque de l'agriculture et du développement rural",
         "official_name:ar": "بنك الفلاحة والتنمية الريفية",
@@ -12839,6 +12867,7 @@
         "operator:fr": "Banque de l'agriculture et du développement rural",
         "operator:wikidata": "Q2883031",
         "operator:wikipedia": "fr:Banque de l'agriculture et du développement rural",
+        "short_name": "BADR",
         "short_name:fr": "BADR"
       }
     },
@@ -17313,19 +17342,25 @@
     {
       "candidate_id": "osm-node-4580674589",
       "osm_id": "node/4580674589",
-      "lat": 36.8800496,
-      "lng": 6.9073885,
+      "lat": 36.8800508,
+      "lng": 6.9073456,
       "wilaya_code": "21",
       "precision": "exact",
       "source_url": "https://www.openstreetmap.org/node/4580674589",
       "tags": {
         "amenity": "bank",
         "atm": "yes",
-        "name": "Agence BDL",
+        "brand": "بنك التنمية المحلية",
+        "brand:ar": "بنك التنمية المحلية",
+        "brand:fr": "Banque de Développement Local",
+        "brand:wikidata": "Q64410371",
+        "name": "BDL",
         "name:ar": "بنك التنمية المحلية",
         "name:de": "BDL",
         "name:fr": "Banque de développement local",
         "name:kab": "Tabanka n Tneflit Tadigant",
+        "official_name": "بنك التنمية المحلية",
+        "official_name:ar": "بنك التنمية المحلية",
         "official_name:fr": "Banque de Développement Local",
         "opening_hours": "Su-Th 09:00-16:30",
         "short_name:fr": "BDL",
@@ -21243,6 +21278,46 @@
       }
     },
     {
+      "candidate_id": "osm-node-5474829021",
+      "osm_id": "node/5474829021",
+      "lat": 36.8044626,
+      "lng": 3.0429517,
+      "wilaya_code": "16",
+      "precision": "exact",
+      "source_url": "https://www.openstreetmap.org/node/5474829021",
+      "tags": {
+        "addr:city": "Bologhine",
+        "addr:city:ar": "بولوغين",
+        "addr:city:fr": "Bologhine",
+        "amenity": "bank",
+        "brand": "BNA",
+        "brand:ar": "البنك الوطني الجزائري",
+        "brand:en": "National Bank of Algeria",
+        "brand:fr": "Banque nationale d'Algérie",
+        "brand:short": "BNA",
+        "brand:website": "https://www.bna.dz/",
+        "brand:wikidata": "Q2883410",
+        "brand:wikipedia": "fr:Banque nationale d'Algérie",
+        "name": "BNA",
+        "name:ar": "البنك الوطني الجزائري",
+        "name:en": "National Bank of Algeria",
+        "name:fr": "Banque nationale d'Algérie",
+        "name:kab": "Tabanka Taɣelnawt n Lezzayer",
+        "official_name": "Banque nationale d'Algérie",
+        "official_name:ar": "البنك الوطني الجزائري",
+        "official_name:fr": "Banque nationale d'Algérie",
+        "operator": "Banque nationale d'Algérie",
+        "operator:ar": "البنك الوطني الجزائري",
+        "operator:fr": "Banque nationale d'Algérie",
+        "operator:short": "BNA",
+        "operator:website": "https://www.bna.dz/",
+        "operator:wikidata": "Q2883410",
+        "operator:wikipedia": "fr:Banque nationale d'Algérie",
+        "short_name": "BNA",
+        "short_name:fr": "BNA"
+      }
+    },
+    {
       "candidate_id": "osm-node-5475847638",
       "osm_id": "node/5475847638",
       "lat": 35.6984575,
@@ -23181,7 +23256,7 @@
       "tags": {
         "addr:street": "Rue Cheick Abdelkader Djilani",
         "amenity": "bank",
-        "name": "بنك الخليج الجزائر وكالة ادرار",
+        "name": "Gulf Bank;بنك الخليج الجزائر وكالة ادرار",
         "name:ar": "بنك الخليج الجزائر وكالة ادرار",
         "name:en": "Gulf Bank",
         "name:fr": "Gulf Bank",
@@ -24757,7 +24832,8 @@
       "source_url": "https://www.openstreetmap.org/node/9906545718",
       "tags": {
         "amenity": "bank",
-        "name": "كمال علاوي"
+        "name": "كمال علاوي",
+        "name:fr": "Kamal Alaoui"
       }
     },
     {
@@ -24994,7 +25070,9 @@
         "amenity": "bank",
         "atm": "yes",
         "name": "BEA البنك الجزائري الخارجي",
-        "name:kab": "BEA"
+        "name:fr": "Banque Extérieure d'Algérie",
+        "name:kab": "BEA",
+        "short_name": "BEA"
       }
     },
     {
@@ -25229,7 +25307,8 @@
       "source_url": "https://www.openstreetmap.org/node/11405024869",
       "tags": {
         "amenity": "bank",
-        "name": "بنك بدر",
+        "name": "Banque de l'agriculture et du développement rural;بنك بدر",
+        "name:ar": "بنك بدر",
         "name:fr": "Banque de l'agriculture et du développement rural",
         "name:kab": "Tabanka n tfellaḥt d usnerni n temnaḍin",
         "short_name:fr": "BADR"
@@ -25302,7 +25381,7 @@
       "osm_id": "node/11438315869",
       "lat": 33.8128998,
       "lng": 4.5482223,
-      "wilaya_code": "66",
+      "wilaya_code": "51",
       "precision": "exact",
       "source_url": "https://www.openstreetmap.org/node/11438315869",
       "tags": {
@@ -25769,7 +25848,9 @@
       "tags": {
         "amenity": "bank",
         "atm": "yes",
-        "name": "بنك الفلاحة والتنمية الريفية"
+        "name": "بنك الفلاحة والتنمية الريفية",
+        "name:fr": "Banque de l'Agriculture et du Développement Rural",
+        "short_name": "BADR"
       }
     },
     {
@@ -25917,7 +25998,8 @@
       "source_url": "https://www.openstreetmap.org/node/13338648310",
       "tags": {
         "amenity": "bank",
-        "name": "صندوق الوطني للتوفير الاحتياط"
+        "name": "صندوق الوطني للتوفير الاحتياط",
+        "name:fr": "Caisse Nationale d'Épargne et de Prévoyance (CNEP)"
       }
     },
     {
@@ -25991,7 +26073,8 @@
         "atm": "yes",
         "name": "Bank ABC ​بنك",
         "name:ar": "بنك ABC لمؤسسة العربية المصرفية",
-        "name:en": "Bank ABC"
+        "name:en": "Bank ABC",
+        "name:fr": "Bank ABC"
       }
     },
     {
@@ -26043,9 +26126,23 @@
       "source_url": "https://www.openstreetmap.org/node/14005931510",
       "tags": {
         "amenity": "bank",
-        "name": "بنك السلام",
+        "name": "Banque Alsalam;بنك السلام",
         "name:en": "Asalam banc",
         "name:fr": "Banque Alsalam"
+      }
+    },
+    {
+      "candidate_id": "osm-node-14297755294",
+      "osm_id": "node/14297755294",
+      "lat": 36.8800738,
+      "lng": 6.9074218,
+      "wilaya_code": "21",
+      "precision": "exact",
+      "source_url": "https://www.openstreetmap.org/node/14297755294",
+      "tags": {
+        "amenity": "bank",
+        "name": "Banque BADR",
+        "name:fr": "Banque Badr"
       }
     },
     {
@@ -26643,7 +26740,7 @@
         "brand:website": "https://societegenerale.dz/",
         "brand:wikidata": "Q270363",
         "brand:wikipedia": "fr:Société générale",
-        "name": "Société Générale",
+        "name": "Société Générale Algérie Société Générale",
         "name:ar": "سوسيتيه جنرال",
         "name:en": "Société Générale Algérie",
         "name:fr": "Société Générale Algérie",
@@ -27676,7 +27773,7 @@
         "addr:postcode": "16000",
         "building": "yes",
         "building:levels": "5",
-        "name": "بورصة الجزائر",
+        "name": "Bourse d'Alger بورصة الجزائر",
         "name:ar": "بورصة الجزائر",
         "name:en": "Algiers stock exchange",
         "name:fr": "Bourse d'Alger",
@@ -27701,7 +27798,8 @@
         "building": "commercial",
         "building:levels": "4",
         "name": "Banque Postale",
-        "name:ar": "بنك البريد"
+        "name:ar": "بنك البريد",
+        "name:fr": "Banque Postale"
       }
     },
     {
@@ -28080,7 +28178,7 @@
       "tags": {
         "addr:city": "تبسة",
         "addr:city:ar": "تبسة",
-        "name": "خزينة الولاية",
+        "name": "Trésor de la Wilaya;خزينة الولاية",
         "name:ar": "خزينة الولاية",
         "name:fr": "Trésor de la Wilaya",
         "office": "financial",
@@ -28093,8 +28191,8 @@
     {
       "candidate_id": "osm-way-288152220",
       "osm_id": "way/288152220",
-      "lat": 35.3991529,
-      "lng": 8.1076669,
+      "lat": 35.3991934,
+      "lng": 8.1074894,
       "wilaya_code": "12",
       "precision": "approximate",
       "source_url": "https://www.openstreetmap.org/way/288152220",
@@ -28105,7 +28203,7 @@
         "brand": "الصندوق الوطني للتقاعد",
         "brand:ar": "الصندوق الوطني للتقاعد",
         "brand:website": "http://cnr.dz/ar/",
-        "name": "وكالة صندوق التقاعد",
+        "name": "Caisse Nationale des Retraités;وكالة صندوق التقاعد",
         "name:ar": "وكالة صندوق التقاعد",
         "name:fr": "Caisse Nationale des Retraités",
         "office": "financial",
@@ -28131,7 +28229,7 @@
         "brand:website": "http://www.cnas.dz/?q=ar/",
         "brand:wikidata": "Q42343122",
         "brand:wikipedia": "ar:الصندوق الوطني للتأمينات الاجتماعية للعمال الأجراء (الجزائر)",
-        "name": "الضمان الاجتماعي",
+        "name": "CASOREC;الضمان الاجتماعي",
         "name:ar": "الضمان الاجتماعي",
         "name:fr": "CASOREC",
         "office": "financial",
@@ -28253,6 +28351,7 @@
         "official_name": "Banque extérieure d'Algérie",
         "official_name:ar": "بنك الجزائر الخارجي",
         "official_name:fr": "Banque extérieure d'Algérie",
+        "opening_hours": "Su-Th 08:45-15:30",
         "operator": "Banque extérieure d'Algérie",
         "operator:ar": "بنك الجزائر الخارجي",
         "operator:fr": "Banque extérieure d'Algérie",
@@ -31355,7 +31454,7 @@
         "amenity": "bank",
         "barrier": "wall",
         "building": "yes",
-        "name": "ينك الجزائر",
+        "name": "Banque de l'Algérie;ينك الجزائر",
         "name:ar": "ينك الجزائر",
         "name:en": "Banc of Algeria",
         "name:fr": "Banque de l'Algérie",
@@ -31537,6 +31636,7 @@
         "atm": "yes",
         "building": "university",
         "name": "University Poste",
+        "name:fr": "University Poste",
         "opening_hours": "Mo-Fr 08:00-15:00",
         "operator": "Barid"
       }
@@ -31707,7 +31807,7 @@
         "brand:ar": "البنك الجزائري الخارجي",
         "brand:wikidata": "Q86660761",
         "building": "yes",
-        "name": "البنك الجزائري الخارجي",
+        "name": "Banque extérieure d'Algérie;البنك الجزائري الخارجي",
         "name:ar": "البنك الجزائري الخارجي",
         "name:en": "BEA",
         "name:fr": "Banque extérieure d'Algérie",
@@ -33040,7 +33140,8 @@
         "atm": "yes",
         "building": "government_office",
         "drive_through": "no",
-        "name": "الصندوق الوطني للسكن (CNL)"
+        "name": "الصندوق الوطني للسكن (CNL)",
+        "name:fr": "Caisse nationale du logement (CNL)"
       }
     },
     {
@@ -33227,7 +33328,7 @@
         "brand:wikidata": "Q270363",
         "brand:wikipedia": "ar:سوسيتيه جنرال",
         "building": "yes",
-        "name": "سوسيتيه جنرال",
+        "name": "Société Générale Algérie;سوسيتيه جنرال",
         "name:ar": "سوسيتيه جنرال",
         "name:azb": "سوسیته ژنرال",
         "name:en": "Société Générale Algérie",
@@ -33494,7 +33595,8 @@
         "atm": "yes",
         "building": "yes",
         "drive_through": "yes",
-        "name": "بنك القرض الشعبي الوطني",
+        "name": "Crédit populaire d'Algérie;بنك القرض الشعبي الوطني",
+        "name:ar": "بنك القرض الشعبي الوطني",
         "name:en": "Crédit populaire d'Algérie",
         "name:fr": "Crédit populaire d'Algérie",
         "name:kab": "Kredit aɣerfan n Lezzayer",
@@ -35440,6 +35542,7 @@
         "addr:city": "Oran",
         "amenity": "bank",
         "building": "yes",
+        "name": "Natixis Lezzayer",
         "name:en": "Natixis Algeria",
         "name:fr": "Natixis Algérie",
         "name:kab": "Natixis Lezzayer",
@@ -35909,6 +36012,7 @@
         "building": "yes",
         "name": "Banque CPA",
         "name:ar": "بنك قرض الشعبي الجزائري",
+        "name:fr": "Banque Cpa",
         "source": "FB: Algerie Mapper Team"
       }
     },
@@ -36240,7 +36344,9 @@
         "building": "office",
         "drive_through": "no",
         "name": "مقر بنك الجزائر الخارجي BEA Hq",
-        "operator": "BEA"
+        "name:fr": "Siège de la Banque Extérieure d'Algérie",
+        "operator": "BEA",
+        "short_name": "BEA"
       }
     },
     {
@@ -36254,7 +36360,9 @@
       "tags": {
         "amenity": "bank",
         "building": "yes",
-        "name": "SGA Hq مقر سوسييتي جنيرال"
+        "name": "SGA Hq مقر سوسييتي جنيرال",
+        "name:fr": "Siège Société Générale Algérie ()",
+        "short_name": "SGA"
       }
     },
     {
@@ -36270,7 +36378,8 @@
         "brand": "BADR Banque",
         "brand:wikidata": "Q2883031",
         "building": "yes",
-        "name": "BADR Hq مقر بدر"
+        "name": "BADR Hq مقر بدر",
+        "name:fr": "Siège BADR"
       }
     },
     {
@@ -36284,7 +36393,8 @@
       "tags": {
         "amenity": "bank",
         "building": "yes",
-        "name": "Al Baraka Hq مقر البركة"
+        "name": "Al Baraka Hq مقر البركة",
+        "name:fr": "Siège Al Baraka"
       }
     },
     {

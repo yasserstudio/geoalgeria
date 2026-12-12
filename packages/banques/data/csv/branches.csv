@@ -79,7 +79,7 @@ agb-relizane,Relizane,48,,,,,,35.740131,0.548957,exact,bank_locator,bank_locator
 agb-rouiba,Rouiba,16,,,,,,36.7386,3.28697,exact,bank_locator,bank_locator,agb,"Rue du 1er Novembre, N°79. Rouiba, Alger",023 86 04 12 / 023 86 04 13,,,,
 agb-saida,Saida,20,,,,,,34.844025,0.14375,exact,bank_locator,bank_locator,agb,"Rue Boukhars N°13, Saida",048 43 34 72 / 048 43 36 01,,,,
 agb-setif,Setif,19,,,,,,36.1969,5.41509,exact,bank_locator,bank_locator,agb,"143, Boulevard Coopérative Boutaleb - Sétif.",036 51 46 57 / 036 51 46 58,,,,
-agb-sidibelabbes,Sidi Bel Abbes,22,,,,,,35.2,-0.641389,approximate,bank_locator,bank_locator,agb,"N° 8, Angle de Av .Cheikh Larbi Tébessi & Colonel Lotfi -Sidi-Bel-Abbés.",048 74 31 49 / 048 74 31 50 / 048 74 31 52,,,,
+agb-sidibelabbes,Sidi Bel Abbes,22,,,,,,35.1908098,-0.6342404,exact,osm_node,bank_locator,agb,"N° 8, Angle de Av .Cheikh Larbi Tébessi & Colonel Lotfi -Sidi-Bel-Abbés.",048 74 31 49 / 048 74 31 50 / 048 74 31 52,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4362266990""]"
 agb-sidifredjselfbanking,Sidi Fredj (Self Banking),16,,,,,,36.763114,2.843978,exact,bank_locator,bank_locator,agb,"Hôtel El Manar, Complexe Touristique Sidi Fredj, Staoueli, Alger",,,,,
 agb-skikda,Skikda,21,,,,,,36.8713289,6.9102513,exact,bank_locator,bank_locator,agb,"Beni Malek, Lot 02 - Skikda.",038 75 33 08 / 038 75 31 05,,,,
 agb-tebessa,Tebessa,12,,1201,Tébessa,تبسة,derived,35.4078992,8.1258582,approximate,osm_way,bank_locator,agb,Cite Houari Boumediene Lot 183 groupe propriété n°181 -  Tébessa.,037 51 51 14 / 037 51 51 12,corrected,2026-10-13,geoalgeria-arcminute-review,"[""https://www.openstreetmap.org/way/288328744""]"
@@ -282,7 +282,7 @@ badr-572,Larbaa Nath Iraten,15,,,,,,36.6374918,4.2028466,exact,bank_locator,bank
 badr-573,Ain -El-Hammam,15,,,,,,36.56471,4.30619,exact,bank_locator,bank_locator,badr,Rue Colonel Amirouche,,,,,
 badr-574,Draa-El-Mizan,15,,,,,,,,,,bank_locator,badr,Cite des Fonctionnaires Route de Boghni BP 168,,,,,
 badr-575,Dellys,35,,,,,,36.91716,3.91311,exact,bank_locator,bank_locator,badr,Intersection Rocade Sud - Dellys -,,,,,
-badr-576,Draa Ben Khedda,15,,,,,,36.73436,3.96,approximate,bank_locator,bank_locator,badr,Cite des 62 Logements,,,,,
+badr-576,Draa Ben Khedda,15,,,,,,36.7351975,3.9565849,exact,osm_node,bank_locator,badr,Cite des 62 Logements,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2205594734""]"
 badr-578,Bordj Menaiel,35,,,,,,36.7455247,3.7179732,exact,bank_locator,bank_locator,badr,Rue Ali Bennour,,,,,
 badr-579,Ouacifs,15,,,,,,36.524949,4.205836,exact,bank_locator,bank_locator,badr,Ouacifs Centre,,,,,
 badr-580,Tizi-Ouzou,15,,,,,,36.714559,4.0482882,exact,bank_locator,bank_locator,badr,BD Moh Said Ouzeffoun,,,,,
@@ -296,7 +296,7 @@ badr-618,Reghaia,16,,,,,,36.73882,3.338435,exact,bank_locator,bank_locator,badr,
 badr-619,Issers,35,,,,,,36.6935557,3.6915459,exact,bank_locator,bank_locator,badr,Rue Bouiri Boualem,,,,,
 badr-621,Eucalyptus,16,,,,,,36.66479,3.144721,exact,bank_locator,bank_locator,badr,416 Logements AADL Tour N°03,,,,,
 badr-622,Rouiba,16,,,,,,36.73685,3.280901,exact,bank_locator,bank_locator,badr,"45,Avenue du 1er Novembre",,,,,
-badr-623,Boumerdes,35,,,,,,36.75,3.66667,approximate,bank_locator,bank_locator,badr,Centre Administratif Avicainne Cite 800 Logts Front de Mer,,,,,
+badr-623,Boumerdes,35,,,,,,36.7502595,3.4711044,exact,osm_node,bank_locator,badr,Centre Administratif Avicainne Cite 800 Logts Front de Mer,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4331926192""]"
 badr-624,Riad El Feth,16,,,,,,36.744764,3.071045,exact,bank_locator,bank_locator,badr,104 Office Riadh El Feth El Rez de Chaussee El Madania,,,,,
 badr-625,Pins Maritimes,16,,,,,,36.732344,3.156856,exact,bank_locator,bank_locator,badr,La SAFEX P.MARITIME,,,,,
 badr-626,Naciria,35,,,,,,36.74625,3.83163,exact,bank_locator,bank_locator,badr,Cite 60 Logements CP 35250,,,,,
@@ -368,7 +368,7 @@ badr-767,Boukhanefis,22,,,,,,,,,,bank_locator,badr,Rue des Martyrs,,,,,
 badr-768,El Malah,46,,,,,,35.3899817,-1.0959775,exact,bank_locator,bank_locator,badr,Rue Mohamed Khemisti,,,,,
 badr-769,Hammam Bou-Hadjar,46,,,,,,35.37889,-0.96778,exact,bank_locator,bank_locator,badr,Rue Larbi Benm'hidi,,,,,
 badr-770,El Amria,46,,,,,,35.52439,-1.01577,exact,bank_locator,bank_locator,badr,Maison de l'Agriculture,,,,,
-badr-771,Sfisef,22,,,,,,,,,,bank_locator,badr,Rueaissat Idir ( Rue du Tribunal) Sfisef,,,,,
+badr-771,Sfisef,22,,,,,,35.2325202,-0.2432737,exact,osm_node,bank_locator,badr,Rueaissat Idir ( Rue du Tribunal) Sfisef,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3200518807""]"
 badr-772,Ain Temouchent,46,,4601,Ain Temouchent,عين تموشنت,derived,35.3063378,-1.1424099,exact,osm_node,bank_locator,badr,Complexe BD Route d'Oran,,corrected,2026-10-13,geoalgeria-arcminute-review,"[""https://www.openstreetmap.org/node/6298375922"",""https://www.openstreetmap.org/way/36843537""]"
 badr-773,Emir Abdelkader,22,,,,,,35.2103473,-0.6295963,exact,bank_locator,bank_locator,badr,Cite 274 Logements Zone Nord Sidi Djillali,,,,,
 badr-774,Soria Bendimered,22,,,,,,35.19118226,-0.6333212,exact,bank_locator,bank_locator,badr,Rue Lalout Belabbes,,,,,
@@ -395,7 +395,7 @@ badr-841,Teleghma,43,,,,,,36.1180204,6.3581086,exact,bank_locator,bank_locator,b
 badr-842,Oued Endja,43,,,,,,36.53903,6.2643,exact,bank_locator,bank_locator,badr,"21,Rue Lamgoual Youcef",,,,,
 badr-843,Tadjenanet,43,,,,,,36.122237,5.984526,exact,bank_locator,bank_locator,badr,Rue Khettat Ahmed,,,,,
 badr-844,Palma,25,,,,,,36.33081,6.59053,exact,bank_locator,bank_locator,badr,Zone Industrielle Palma,,,,,
-badr-846,Medea,26,,,,,,36.08333,3,approximate,bank_locator,bank_locator,badr,"1, Rue des Freres Benturkia",,,,,
+badr-846,Medea,26,,,,,,36.2636605,2.7524139,exact,osm_node,bank_locator,badr,"1, Rue des Freres Benturkia",,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2010167897""]"
 badr-848,Tablat,26,,,,,,36.41282,3.31007,exact,bank_locator,bank_locator,badr,Rue Salhi Brahim Tablat,,,,,
 badr-850,Beni-Slimane,26,,,,,,36.34889,2.75472,exact,bank_locator,bank_locator,badr,Cite Nouvelle Ville,,,,,
 badr-852,Ksar El Boukhari,67,,,,,,35.8896333,2.7490425,exact,bank_locator,bank_locator,badr,"60, Bd Mohamed Khemisti",,,,,
@@ -416,7 +416,7 @@ badr-877,Yellel,48,,,,,,35.718772,0.358072,exact,bank_locator,bank_locator,badr,
 badr-878,Mesra,27,,,,,,35.9250844,0.0850417,exact,bank_locator,bank_locator,badr,Avenue Mohamed Khemisti,,,,,
 badr-903,Sidi Aissa,17,,,,,,35,3,approximate,bank_locator,bank_locator,badr,Rue 05 Juillet Local N°01,,,,,
 badr-904,M'Sila,68,,,,,,35,4,approximate,bank_locator,bank_locator,badr,Nouvelle Cite Administrative,,,,,
-badr-905,Bou Saada,68,,,,,,35,4,approximate,bank_locator,bank_locator,badr,Rue de la Palestine Bousaâda,,,,,
+badr-905,Bou Saada,68,,,,,,35.2106676,4.1792467,exact,osm_node,bank_locator,badr,Rue de la Palestine Bousaâda,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3821278297""]"
 badr-906,Ain El Melh,66,,,,,,34,4,approximate,bank_locator,bank_locator,badr,Centre Commercial,,,,,
 badr-907,Hammam Dalaa,68,,,,,,35,4,approximate,bank_locator,bank_locator,badr,"Centre ville,place des Martyrs,ville de Hammam el dalaa",,,,,
 badr-908,Magra,68,,,,,,35,5,approximate,bank_locator,bank_locator,badr,Centre Ville de Magra,,,,,
@@ -439,7 +439,7 @@ badr-963,Zabana,48,,,,,,35.697644,0.645691,exact,bank_locator,bank_locator,badr,
 bdl-102,Alger,16,,,,,,,,,,bank_locator,bdl,Areoport Houari Boumediene Dar El Baida Alger,,,,,
 bdl-103,Boudouaou,35,,,,,,,,,,bank_locator,bdl,Rue 1er Novembre Boudouaou Boumerdes,,,,,
 bdl-104,Hussein Day,16,,,,,,,,,,bank_locator,bdl,"03, Rue Layachi Yahia Hussein Dey",,,,,
-bdl-105,El Mouradia,16,,,,,,,,,,bank_locator,bdl,03 Chemin Mohamed Gasem El Mouradia Alger,,,,,
+bdl-105,El Mouradia,16,,,,,,36.7476103,3.0514272,exact,osm_node,bank_locator,bdl,03 Chemin Mohamed Gasem El Mouradia Alger,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4995465121""]"
 bdl-106,El-Biar,16,,,,,,,,,,bank_locator,bdl,"04,Rue Kaci Ait Hamouda El Biar",,,,,
 bdl-107,Port Saïd,16,,,,,,36.7800979,3.0596274,exact,bank_locator,bank_locator,bdl,"01 Bis, Rue Ali Boumendjel Port Said Alger",,,,,
 bdl-108,Beraki,16,,,,,,,,,,bank_locator,bdl,N° 175 Commune de Beraki Alger,,,,,
@@ -453,47 +453,47 @@ bdl-117,Staoueli 2,16,,,,,,,,,,bank_locator,bdl,"Villa Chezza, Route Nationale N
 bdl-118,Hadj-Mohamed Bouamra,09,,,,,,,,,,bank_locator,bdl,Avenue du 1er Novembre,,,,,
 bdl-119,Kolea,42,,,,,,36.6400268,2.7711168,exact,bank_locator,bank_locator,bdl,Rue des Freres El Hachmi Kolea,,,,,
 bdl-120,Tipaza,42,,,,,,,,,,bank_locator,bdl,Rue de la Pietonniére N° 01,,,,,
-bdl-121,Ain Tagourait,42,,,,,,,,,,bank_locator,bdl,Rue 1er Novembre Ain Tagourait,,,,,
+bdl-121,Ain Tagourait,42,,,,,,36.6002966,2.6029432,exact,osm_node,bank_locator,bdl,Rue 1er Novembre Ain Tagourait,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2968139834""]"
 bdl-122,Boussmail,42,,,,,,,,,,bank_locator,bdl,"Boulevard 1 novembre, Bousmail Tipaza",,,,,
 bdl-123,Ain Benian,16,,,,,,,,,,bank_locator,bdl,Lotissement Limouni N°103 Ain Benian - Alger,,,,,
 bdl-124,Dar El beida,16,,,,,,,,,,bank_locator,bdl,Cite Abdouni Boualem Ilot N°24 Dar El Baida Alger,,,,,
 bdl-125,Guerrara,47,,,,,,,,,,bank_locator,bdl,Rue Emir Abdelkader Guerrara,,,,,
-bdl-126,Hassi Messaoud,30,,,,,,,,,,bank_locator,bdl,Cite 134 LGTS BP 606 Hassi Messaoud,,,,,
-bdl-127,Bousaada,68,,,,,,,,,,bank_locator,bdl,Avenue de la République Bousaâda,,,,,
+bdl-126,Hassi Messaoud,30,,,,,,31.688604,6.0682958,exact,osm_node,bank_locator,bdl,Cite 134 LGTS BP 606 Hassi Messaoud,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/5636102746""]"
+bdl-127,Bousaada,68,,,,,,35.211135,4.1835383,exact,osm_node,bank_locator,bdl,Avenue de la République Bousaâda,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4364640204""]"
 bdl-128,Ain Bessam,10,,,,,,,,,,bank_locator,bdl,"Rue Boualem Al-Aloui, Ain Bassam Wilaya de Bouira",,,,,
 bdl-129,Tamanrasset,11,,,,,,22.7888555,5.5258268,exact,bank_locator,bank_locator,bdl,Centre de Ville BP 104 Tamanrasset,,,,,
 bdl-130,Ouacif,15,,,,,,,,,,bank_locator,bdl,"6 Locaux 1, 2, 3, 4, 5, 6 Cite des 50 Locaux Professionnels Ouacif Tizi-Ouzou",,,,,
 bdl-131,Amizour,06,,,,,,,,,,bank_locator,bdl,Rue Arezki Laures Amizour Wilaya de Bejaia,,,,,
 bdl-133,Bejaia Liberté,06,,,,,,,,,,bank_locator,bdl,"33, Rue de la Liberté Bejaia",,,,,
-bdl-134,Sidi Aïch,06,,,,,,,,,,bank_locator,bdl,Avenue du 1er Novembre,,,,,
-bdl-135,Cherchell,42,,,,,,,,,,bank_locator,bdl,Rue Youcef Khoudja Cherchell,,,,,
+bdl-134,Sidi Aïch,06,,,,,,36.6128118,4.6909511,exact,osm_node,bank_locator,bdl,Avenue du 1er Novembre,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2679509257""]"
+bdl-135,Cherchell,42,,,,,,36.6061386,2.1898598,approximate,osm_way,bank_locator,bdl,Rue Youcef Khoudja Cherchell,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/1172235901""]"
 bdl-138,Boghni,15,,,,,,,,,,bank_locator,bdl,"Cité 18 Logements, Boghni",,,,,
-bdl-139,Médéa,26,,,,,,,,,,bank_locator,bdl,Rue Docteur Boudherba Ismail,,,,,
+bdl-139,Médéa,26,,,,,,36.2643787,2.754091,approximate,osm_way,bank_locator,bdl,Rue Docteur Boudherba Ismail,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/1173492306""]"
 bdl-140,Ain Taya,16,,,,,,,,,,bank_locator,bdl,Avenue Ali Khoudja Ain Taya,,,,,
 bdl-142,El Kseur,06,,,,,,36.6797911,4.8562265,approximate,osm_way,bank_locator,bdl,Rue Attir Salah,,corrected,2026-09-09,geoalgeria-evidence-review,"[""https://www.google.com/maps/d/viewer?mid=1wA-ijVkToyjzgG-d_EzHoC-GLU8"",""https://www.openstreetmap.org/way/1172539020""]"
-bdl-143,Dellys,35,,,,,,,,,,bank_locator,bdl,"N°50 Cite des Jardins Dellys,",,,,,
+bdl-143,Dellys,35,,,,,,36.9167794,3.9051594,approximate,osm_way,bank_locator,bdl,"N°50 Cite des Jardins Dellys,",,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/390882746""]"
 bdl-144,Tigzirt,15,,,,,,36.8914736,4.1251352,exact,osm_node,bank_locator,bdl,"Cité 150 Logts, Tigzirt",,corrected,2026-09-09,geoalgeria-evidence-review,"[""https://www.google.com/maps/d/viewer?mid=1wA-ijVkToyjzgG-d_EzHoC-GLU8"",""https://www.openstreetmap.org/node/4334599299""]"
-bdl-145,Freha,15,,,,,,,,,,bank_locator,bdl,"Cité 18 Logts, Freha",,,,,
+bdl-145,Freha,15,,,,,,36.7579734,4.3167032,exact,osm_node,bank_locator,bdl,"Cité 18 Logts, Freha",,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3770337319""]"
 bdl-147,Djurdjura,15,,,,,,,,,,bank_locator,bdl,Boulevard Stitti Ali Tizi Ouzou,,,,,
 bdl-148,Reghaia,35,,,,,,,,,,bank_locator,bdl,COOP.IMMOB Houari Boumedienne-Alger,,,,,
 bdl-150,Didouche Mourad,16,,,,,,,,,,bank_locator,bdl,24 Rue des Frères Meslem Alger,,,,,
-bdl-151,Azzazga,15,,,,,,,,,,bank_locator,bdl,Rue Belkacem Hanafi Azazga,,,,,
+bdl-151,Azzazga,15,,,,,,36.7429092,4.3727298,approximate,osm_way,bank_locator,bdl,Rue Belkacem Hanafi Azazga,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/1200244374""]"
 bdl-152,Bejaia Plaine,06,,,,,,,,,,bank_locator,bdl,Cite Tobbal Bejaia,,,,,
-bdl-153,Akbou,06,,,,,,,,,,bank_locator,bdl,Lotissement Rahba AKBOU.,,,,,
+bdl-153,Akbou,06,,,,,,36.4636178,4.5322123,exact,osm_node,bank_locator,bdl,Lotissement Rahba AKBOU.,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/1935756917""]"
 bdl-154,Ain Defla,44,,,,,,,,,,bank_locator,bdl,"Rue Emir Abdelkader , Ain Defla",,,,,
-bdl-155,Khemmis Meliana,44,,,,,,,,,,bank_locator,bdl,Rue du 20 Aout 1955 Khemis Miliana,,,,,
-bdl-156,El Harrach,16,,,,,,,,,,bank_locator,bdl,"02, Rue de la Charte El Harrach",,,,,
+bdl-155,Khemmis Meliana,44,,,,,,36.2592101,2.2276533,exact,osm_node,bank_locator,bdl,Rue du 20 Aout 1955 Khemis Miliana,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/7243003685""]"
+bdl-156,El Harrach,16,,,,,,36.7202597,3.1413131,exact,osm_node,bank_locator,bdl,"02, Rue de la Charte El Harrach",,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/5437110136""]"
 bdl-157,Zeralda,16,,,,,,,,,,bank_locator,bdl,"Rue Benfaddah Aissa, Zéralda",,,,,
 bdl-158,Staoueli 1,16,,,,,,,,,,bank_locator,bdl,"05, Rue Gaci Amar, Staouéli",,,,,
 bdl-159,Berrouaghia,26,,,,,,,,,,bank_locator,bdl,Cité des 483 Logements Berrouaghia,,,,,
 bdl-160,Nouvelle Ville,15,,,,,,36.7093938,4.0357937,exact,bank_locator,bank_locator,bdl,Cité 145 Logements Tizi Ouzou,,,,,
 bdl-161,Ain El Hammam,15,,,,,,,,,,bank_locator,bdl,Abi Youcef Ain El Hammam,,,,,
-bdl-162,Bouzguene,15,,,,,,,,,,bank_locator,bdl,Bouzeguene Centre Bouzeguene,,,,,
-bdl-163,Draâ Ben Khedda,15,,,,,,,,,,bank_locator,bdl,Cité 22 Logements Dra Ben Khedda,,,,,
+bdl-162,Bouzguene,15,,,,,,36.6159313,4.4760374,approximate,osm_way,bank_locator,bdl,Bouzeguene Centre Bouzeguene,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/231438287""]"
+bdl-163,Draâ Ben Khedda,15,,,,,,36.7349162,3.9587233,exact,osm_node,bank_locator,bdl,Cité 22 Logements Dra Ben Khedda,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2205615804""]"
 bdl-164,Ouled Fares,02,,,,,,,,,,bank_locator,bdl,"Rue Principale, Ouled Fares Chlef",,,,,
 bdl-165,Boumerdes,35,,,,,,,,,,bank_locator,bdl,RN24-Complexe la Soummam,,,,,
-bdl-166,Rouiba,16,,,,,,,,,,bank_locator,bdl,BD Kouidri Menouer Rouiba Alger,,,,,
-bdl-167,Laghouat,03,,,,,,,,,,bank_locator,bdl,"Cité Bensahnoun Maamourah,",,,,,
+bdl-166,Rouiba,16,,,,,,36.7415128,3.2767204,exact,osm_node,bank_locator,bdl,BD Kouidri Menouer Rouiba Alger,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2523147320""]"
+bdl-167,Laghouat,03,,,,,,33.7980948,2.8638998,approximate,osm_way,bank_locator,bdl,"Cité Bensahnoun Maamourah,",,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/1091776967""]"
 bdl-168,Chlef,02,,,,,,36.1476059,1.3083792,exact,bank_locator,bank_locator,bdl,35 Rue des Martyrs Chlef,,,,,
 bdl-170,Emir Abdelkader,16,,,,,,36.7764054,3.0580662,exact,bank_locator,bank_locator,bdl,"03, Place Emir Abdelkader Alger",,,,,
 bdl-171,Si Abdellah,15,,,,,,,,,,bank_locator,bdl,66 Rue Capitaine Si Abdellah Tizi Ouzou,,,,,
@@ -511,23 +511,23 @@ bdl-184,Bouira,10,,,,,,,,,,bank_locator,bdl,Rue du 20 Aout 1955 Bouira,,,,,
 bdl-185,Ghardaïa,47,,,,,,,,,,bank_locator,bdl,Avenue Talbi Ahmed BP 385 Cne,,,,,
 bdl-187,Djelfa,17,,,,,,,,,,bank_locator,bdl,Cité Nouvelle Mosquée Djelfa,,,,,
 bdl-188,Ouargla,30,,,,,,,,,,bank_locator,bdl,Rue Emir Abdelkader Place de la Poste Ouargla,,,,,
-bdl-189,Berriane,47,,,,,,,,,,bank_locator,bdl,,,,,,
+bdl-189,Berriane,47,,,,,,32.8274201,3.7630436,approximate,osm_way,bank_locator,bdl,,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/300131317""]"
 bdl-190,Ain Oussera,17,,,,,,,,,,bank_locator,bdl,,,,,,
 bdl-191,Hassi Bahbah,17,,,,,,,,,,bank_locator,bdl,"Cite Khelifa Si Echerif, Batisse 192 N° 140, Hassi Bahbah Djelfa",,,,,
 bdl-192,Ain Romana,09,,,,,,,,,,bank_locator,bdl,"N°22 Commune Romana, Daira de Mouzaia",,,,,
 bdl-194,Blida 2,09,,,,,,,,,,bank_locator,bdl,Boulevard Takarli Abderezak,,,,,
-bdl-195,Bouinan,09,,,,,,,,,,bank_locator,bdl,"Cite des 50 Logements,",,,,,
+bdl-195,Bouinan,09,,,,,,36.5309288,2.9946243,exact,osm_node,bank_locator,bdl,"Cite des 50 Logements,",,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3488591620""]"
 bdl-196,Boufarik,09,,,,,,,,,,bank_locator,bdl,Boulevard Mokhtari Ali Boufarik,,,,,
 bdl-197,El Menea,47,,,,,,,,,,bank_locator,bdl,"Rue Mustapha Harkati , El Menea,",,,,,
-bdl-198,Illizi,33,,,,,,,,,,bank_locator,bdl,Rue Mustapha Benboulaid Illizi,,,,,
+bdl-198,Illizi,33,,,,,,26.5000317,8.4732802,exact,osm_node,bank_locator,bdl,Rue Mustapha Benboulaid Illizi,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3547625559""]"
 bdl-199,Aflou,03,,,,,,,,,,bank_locator,bdl,"Rue Colonel Lotfi, Aflou,",,,,,
 bdl-204,Annaba,23,,,,,,,,,,bank_locator,bdl,6.RUE du C.N.R.A Annaba,,,,,
 bdl-205,Annaba,23,,,,,,,,,,bank_locator,bdl,Cité des 100 Logements Annaba,,,,,
 bdl-206,Drean,36,,,,,,,,,,bank_locator,bdl,cité 856 Bt N°16 Drean El-Tarf,,,,,
-bdl-207,Sedrata,41,,,,,,,,,,bank_locator,bdl,Route Morsot Sedrata,,,,,
+bdl-207,Sedrata,41,,,,,,36.1277863,7.5290801,approximate,osm_way,bank_locator,bdl,Route Morsot Sedrata,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/1181380932""]"
 bdl-209,Cheria,12,,,,,,35.2721494,7.7496965,exact,bank_locator,bank_locator,bdl,Cite 100 Logts Cheria Tebessa,,,,,
 bdl-210,Tebessa,12,,,,,,,,,,bank_locator,bdl,"Route Morsot, Quartier de la Remonte Tebessa",,,,,
-bdl-230,Azzaba,21,,,,,,,,,,bank_locator,bdl,05 Rue des Freres Djezzar Azzaba,,,,,
+bdl-230,Azzaba,21,,,,,,36.7375935,7.1075997,exact,osm_node,bank_locator,bdl,05 Rue des Freres Djezzar Azzaba,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4185343395""]"
 bdl-231,El Tarf,36,,,,,,,,,,bank_locator,bdl,Cité des 200 Logements El Tarf,,,,,
 bdl-232,Guelma,24,,,,,,,,,,bank_locator,bdl,Rue Debbache Abderrazak Guelma,,,,,
 bdl-233,Zighout Youcef,21,,,,,,,,,,bank_locator,bdl,05 Rue de Revolution Skikda,,,,,
@@ -541,13 +541,13 @@ bdl-308,Ouled Djellal,07,,,,,,,,,,bank_locator,bdl,Cité des 200 Logements Ouled
 bdl-318,Si Haoues,25,,,,,,,,,,bank_locator,bdl,15 Rue Ali Besbes Constantine,,,,,
 bdl-319,Rhumel,25,,,,,,,,,,bank_locator,bdl,01 Rue CDT Si El Haoues Constantine,,,,,
 bdl-320,El khroub,25,,,,,,,,,,bank_locator,bdl,Cite 2013 LGTS BT 56 N° 1 et 2 El Khroub Constantine,,,,,
-bdl-321,Chelghoum Laid,43,,,,,,,,,,bank_locator,bdl,N° 62 Rue 05 Juillet Chelghoum Laid,,,,,
+bdl-321,Chelghoum Laid,43,,,,,,36.1592642,6.167355,exact,osm_node,bank_locator,bdl,N° 62 Rue 05 Juillet Chelghoum Laid,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4143356290""]"
 bdl-323,Barika,05,,,,,,,,,,bank_locator,bdl,Rue Debbache Abderrazak,,,,,
 bdl-324,Sidi Aissa,28,,,,,,,,,,bank_locator,bdl,"Cité 05 Juillet 1962, Sidi Aissa",,,,,
-bdl-326,Ain Beida,04,,,,,,,,,,bank_locator,bdl,Place de la Palestine Ain Beida,,,,,
+bdl-326,Ain Beida,04,,,,,,35.7919582,7.3921179,exact,osm_node,bank_locator,bdl,Place de la Palestine Ain Beida,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2564791202""]"
 bdl-327,Taher El-Baraka,18,,,,,,36.7703163,5.8968086,exact,bank_locator,bank_locator,bdl,Centre Commercial Place de la Republique Jijel,,,,,
-bdl-328,Bougaa,19,,,,,,,,,,bank_locator,bdl,Rue Ders Martyrs-Centre Ville,,,,,
-bdl-329,Bordj Bou Arreridj,34,,,,,,,,,,bank_locator,bdl,Rue Mohamed Cherifi N° 96,,,,,
+bdl-328,Bougaa,19,,,,,,36.3319765,5.0874102,exact,osm_node,bank_locator,bdl,Rue Ders Martyrs-Centre Ville,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3814083973""]"
+bdl-329,Bordj Bou Arreridj,34,,,,,,36.0699446,4.7586954,exact,osm_node,bank_locator,bdl,Rue Mohamed Cherifi N° 96,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4413621195""]"
 bdl-330,Sétif El Fouara,19,,,,,,,,,,bank_locator,bdl,"1, Avenue de la République Setif",,,,,
 bdl-331,Arris,05,,,,,,35.2583295,6.3489648,exact,bank_locator,bank_locator,bdl,Rue Ben Boulaid Arris,,,,,
 bdl-332,Batna Ben Boulaid,05,,,,,,,,,,bank_locator,bdl,Avenue de la Republique Batna,,,,,
@@ -559,7 +559,7 @@ bdl-337,Khenchela,40,,,,,,,,,,bank_locator,bdl,Allée 1er Novembre 54 Khenchela,
 bdl-338,Saldae,06,,,,,,,,,,bank_locator,bdl,06 Rue de la Liberte Bejaia,,,,,
 bdl-360,Oum El Bouaghi,04,,,,,,,,,,bank_locator,bdl,Rue 1er Novembre Oum El Bouaghi,,,,,
 bdl-361,Ali Mendjli,25,,,,,,,,,,bank_locator,bdl,Nouvelle Ville Ali Mendjeli-El Khroub-Constantine,,,,,
-bdl-362,Ferdjioua,43,,,,,,,,,,bank_locator,bdl,06 Boulvard Mohamed Khemisti Ferdjioua,,,,,
+bdl-362,Ferdjioua,43,,,,,,36.4070566,5.9465652,exact,osm_node,bank_locator,bdl,06 Boulvard Mohamed Khemisti Ferdjioua,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4523119709""]"
 bdl-363,Jijel,18,,,,,,,,,,bank_locator,bdl,Place du 1er Novembre Jijel,,,,,
 bdl-365,El milia,18,,,,,,,,,,bank_locator,bdl,"Cite 100 Logements, El Melia Jijel",,,,,
 bdl-367,El Oued,39,,,,,,33.3691535,6.8502803,exact,bank_locator,bank_locator,bdl,Cité 400 Logements El Oued,,,,,
@@ -573,31 +573,31 @@ bdl-408,Sig,29,,,,,,35.5312767,-0.1955388,exact,bank_locator,bank_locator,bdl,"2
 bdl-414,Oran El Wiam,31,,,,,,,,,,bank_locator,bdl,"N°17,Rue de la Paix Oran",,,,,
 bdl-416,Bir El Djir,31,,,,,,,,,,bank_locator,bdl,Cite Khemisti N°227 Bir El Djir Oran,,,,,
 bdl-417,Oran,31,,,,,,,,,,bank_locator,bdl,99 Rue Labi Ben Mhidi Oran,,,,,
-bdl-418,Maghnia,13,,,,,,,,,,bank_locator,bdl,Rue Mohamed Boudiaf Maghnia,,,,,
-bdl-419,Ain Temouchent,46,,,,,,,,,,bank_locator,bdl,Rue Mohammed Boudiaf Ain Temouchent,,,,,
+bdl-418,Maghnia,13,,,,,,34.852508,-1.7304689,exact,osm_node,bank_locator,bdl,Rue Mohamed Boudiaf Maghnia,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3517618776""]"
+bdl-419,Ain Temouchent,46,,,,,,35.2924771,-1.1406171,exact,osm_node,bank_locator,bdl,Rue Mohammed Boudiaf Ain Temouchent,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2042178063""]"
 bdl-420,Ahmed Zabana,31,,,,,,35.6975385,-0.6443182,exact,bank_locator,bank_locator,bdl,04 Rue Bouguettaya Abdellah Oran,,,,,
 bdl-421,Saida,20,,,,,,,,,,bank_locator,bdl,N°14 Avenue Ahmed Medeghri-Saida,,,,,
 bdl-422,Ain Tedles,27,,,,,,,,,,bank_locator,bdl,12 Place Belatreche Adjel Ain Tedles,,,,,
 bdl-423,Mostaganem Benslimane,27,,,,,,,,,,bank_locator,bdl,Rue Famille Benzohra Benslimane Mostaganem,,,,,
 bdl-424,Sidi Ali,27,,,,,,36.0974362,0.4145834,exact,osm_node,bank_locator,bdl,"01, BVD du 1er Novembre Sidi Ali",,corrected,2026-09-09,geoalgeria-evidence-review,"[""https://www.google.com/maps/d/viewer?mid=1wA-ijVkToyjzgG-d_EzHoC-GLU8"",""https://www.openstreetmap.org/node/3692424906""]"
 bdl-425,Mostaganem Dahra,27,,,,,,,,,,bank_locator,bdl,,,,,,
-bdl-426,Beni Saf,46,,,,,,,,,,bank_locator,bdl,Rue Dris Bentalha Beni Saf,,,,,
+bdl-426,Beni Saf,46,,,,,,35.301692,-1.3801996,exact,osm_node,bank_locator,bdl,Rue Dris Bentalha Beni Saf,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/5350198727""]"
 bdl-427,Tighenif,29,,,,,,,,,,bank_locator,bdl,Rue de la Palestine Tighennif,,,,,
-bdl-428,Ghriss,29,,,,,,,,,,bank_locator,bdl,Place Elir AEK Ghriss,,,,,
+bdl-428,Ghriss,29,,,,,,35.2521003,0.1635249,exact,osm_node,bank_locator,bdl,Place Elir AEK Ghriss,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4637693789""]"
 bdl-429,Adrar,01,,,,,,,,,,bank_locator,bdl,Rue Kaddour Beletime Adrar,,,,,
-bdl-430,Nedroma,13,,,,,,,,,,bank_locator,bdl,Rue 20 Août 1956 Nedroma,,,,,
+bdl-430,Nedroma,13,,,,,,35.0101624,-1.7458681,exact,osm_node,bank_locator,bdl,Rue 20 Août 1956 Nedroma,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/1002314481""]"
 bdl-431,Remchi,13,,,,,,,,,,bank_locator,bdl,Rue Ahmed Medeghri Remchi,,,,,
 bdl-433,Oued Rhiou,48,,,,,,35.9605357,0.9163278,exact,osm_node,bank_locator,bdl,Rue Tazghait Djilali Oued Rhiou,,corrected,2026-09-09,geoalgeria-evidence-review,"[""https://www.google.com/maps/d/viewer?mid=1wA-ijVkToyjzgG-d_EzHoC-GLU8"",""https://www.openstreetmap.org/node/3139374641""]"
-bdl-434,Mazouna,48,,,,,,,,,,bank_locator,bdl,Rue des Fréres Benhatchi Mazouna,,,,,
+bdl-434,Mazouna,48,,,,,,36.1224897,0.8751377,exact,osm_node,bank_locator,bdl,Rue des Fréres Benhatchi Mazouna,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4315895589""]"
 bdl-435,Ahmad Barkani Tlemcen,13,,,,,,,,,,bank_locator,bdl,N°09 Rue Commandant Djaber - Tlemcen,,,,,
-bdl-444,Arzew,31,,,,,,,,,,bank_locator,bdl,Frantz Fanon Arzew,,,,,
+bdl-444,Arzew,31,,,,,,35.8563214,-0.3114227,exact,osm_node,bank_locator,bdl,Frantz Fanon Arzew,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/1332321726""]"
 bdl-445,Ain sefra,45,,,,,,,,,,bank_locator,bdl,Sis N° 180 Boulvard 1er novembre Ain Sefra Naama,,,,,
 bdl-450,Timimoun,01,,,,,,,,,,bank_locator,bdl,Avenue 1er Novembre 54 Timimoun,,,,,
 bdl-455,Bordj Bou Naama,38,,,,,,,,,,bank_locator,bdl,"Cité des 300 Logements, Bordj Bou Naama",,,,,
-bdl-459,Sougueur,14,,,,,,,,,,bank_locator,bdl,Centre Commercial Si Abdelghani Sougueur,,,,,
-bdl-460,El bayadh,32,,,,,,,,,,bank_locator,bdl,N°2 Rue Ghentaf Mohamed-El Bayadh,,,,,
+bdl-459,Sougueur,14,,,,,,35.1882055,1.4979546,exact,osm_node,bank_locator,bdl,Centre Commercial Si Abdelghani Sougueur,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3445705700""]"
+bdl-460,El bayadh,32,,,,,,33.6812242,1.0129762,exact,osm_node,bank_locator,bdl,N°2 Rue Ghentaf Mohamed-El Bayadh,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3740523044""]"
 bdl-462,Naâma,45,,,,,,,,,,bank_locator,bdl,Rue du Martyre Aidaoui Maamar- Naama,,,,,
-bdl-463,Tindouf,37,,,,,,,,,,bank_locator,bdl,Rue Ghazi Houcine Hai Ksabi Tindouf,,,,,
+bdl-463,Tindouf,37,,,,,,27.6735247,-8.1349052,exact,osm_node,bank_locator,bdl,Rue Ghazi Houcine Hai Ksabi Tindouf,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3277791127""]"
 bdl-464,Tlemcen,13,,,,,,,,,,bank_locator,bdl,Rue de la Paix Tlemcen,,,,,
 bdl-465,Bechar,08,,,,,,,,,,bank_locator,bdl,"Rue Chergui Kada, Bechar",,,,,
 bdl-466,Tiaret,14,,,,,,,,,,bank_locator,bdl,"03, Rue Labadi Mohamed BP 463 Tiaret",,,,,
@@ -634,7 +634,7 @@ bea-dga_alger_est-0-agences-2,غيفارا,16,,,,,,36.7822617,3.0620461999999997
 bea-dga_alger_est-0-agences-3,قصر المعارض,16,,,,,,36.7313038,3.1624651999999998,approximate,bank_locator,bank_locator,bea,بنز البحرية ص.ب 49، الجزائر,023795478,,,,
 bea-dga_alger_est-0-agences-4,حماني,16,,,,,,36.7706746,3.0570478,approximate,bank_locator,bank_locator,bea,01 شارع عرزقي حماني، الجزائر,023492252,,,,
 bea-dga_alger_est-0-agences-5,بلكور,16,,,,,,36.7520093,3.0623348999999997,approximate,bank_locator,bank_locator,bea,118 شارع محمد بلعيد بلكور، الجزائر,023513830,,,,
-bea-dga_alger_est-0-agences-6,حسين داي,16,,,,,,36.7439214,3.0954626999999997,approximate,bank_locator,bank_locator,bea,33 شارع طرابلسي حسين داي، الجزائر,023771666,,,,
+bea-dga_alger_est-0-agences-6,حسين داي,16,,,,,,36.7345674,3.1226505,exact,osm_node,bank_locator,bea,33 شارع طرابلسي حسين داي، الجزائر,023771666,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/5745894464""]"
 bea-dga_alger_est-0-agences-7,الحراش,16,,,,,,36.7209669,3.1376625,approximate,bank_locator,bank_locator,bea,14 شارع عون أحمد الحراش,023621128,,,,
 bea-dga_alger_est-0-agences-8,حسيبة بن بوعلي,16,,,,,,36.7603915,3.0596617,approximate,bank_locator,bank_locator,bea,88 شارع حسيبة بن بوعلي، الجزائر,021662090,,,,
 bea-dga_alger_ouest-0,المديرية الجهوية الجزائر غرب,16,,,,,,,,,,bank_locator,bea,05، شارع محمد بلعربي براقي,023914919,,,,
@@ -656,8 +656,8 @@ bea-dga_alger_peripherie-0-agences-4,الرويبة الكنز,16,,,,,,36.728565
 bea-dga_alger_peripherie-0-agences-5,وادي عيسي موقع إنييم,15,,,,,,36.6995508,4.1425564999999995,approximate,bank_locator,bank_locator,bea,موقع إنييم مركز تاجا - وادي عيسي تيزي وزو,026413299,,,,
 bea-dga_alger_peripherie-0-agences-6,سطاوالي سابقا زرالدة,16,,,,,,36.7563439,2.8891301,approximate,bank_locator,bank_locator,bea,64، شارع خياطي أحمد سطاوالي الجزائر,020325058,,,,
 bea-dga_alger_peripherie-0-agences-7,درارية,16,,,,,,36.7146379,3.0007528,approximate,bank_locator,bank_locator,bea,القطعة F رقم 48 درارية الجزائر,023349371,,,,
-bea-dga_alger_peripherie-0-agences-8,بومرداس,35,,,,,,36.750174,3.4615926000000004,approximate,bank_locator,bank_locator,bea,المبنى A ، وادي تاتريغ بومرداس,024941603,,,,
-bea-dga_alger_peripherie-0-agences-9,تيبازة,42,,,,,,36.5888142,2.4550369,approximate,bank_locator,bank_locator,bea,تجزئة عبان رمضان بلدية تيبازة,024371885,,,,
+bea-dga_alger_peripherie-0-agences-8,بومرداس,35,,,,,,36.762592,3.4652467,exact,osm_node,bank_locator,bea,المبنى A ، وادي تاتريغ بومرداس,024941603,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4739580523""]"
+bea-dga_alger_peripherie-0-agences-9,تيبازة,42,,,,,,36.5889833,2.4560666,exact,osm_node,bank_locator,bea,تجزئة عبان رمضان بلدية تيبازة,024371885,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/10127856815""]"
 bea-dga_annaba-0,المديرية الجهوية عنابة,23,,,,,,,,,,bank_locator,bea,17 شارع 1 نوفمبر 1954 ماجيستيك عنابة,038450626,,,,
 bea-dga_annaba-0-agences-1,عنابة طارق بن زياد,23,,,,,,36.909489199999996,7.7620021999999995,approximate,bank_locator,bank_locator,bea,19، شارع 1 نوفمبر 1954 عنابة,038450632,,,,
 bea-dga_annaba-0-agences-2,تبسة,12,,,,,,35.4075406,8.1128854,approximate,bank_locator,bank_locator,bea,طريق الأمير عبد القادر تبسة,037582279,,,,
@@ -669,12 +669,12 @@ bea-dga_annaba-0-agences-7,عنابة (البوني),23,,,,,,36.8708676,7.764760
 bea-dga_annaba-0-agences-8,سكيكدة موقع سوناطراك,21,,,,,,36.8706039,6.9745699,approximate,bank_locator,bank_locator,bea,موقع سوناطراك سكيكدة,038948314,,,,
 bea-dga_annaba-0-agences-9,عنابة إليزا,23,,,,,,36.914208099999996,7.742667300000001,approximate,bank_locator,bank_locator,bea,122، شارع معطار الأخضر عنابة,038453770,,,,
 bea-dga_blida-0,المديرية الجهويةالبليدة,09,,,,,,,,,,bank_locator,bea,21، شارع الشهداء أولاد يعيش البليدة,025262289,,,,
-bea-dga_blida-0-agences-1,بوفاريك,09,,,,,,36.5554974,2.9469612,approximate,bank_locator,bank_locator,bea,3، شارع سويداني بوجمعة بوفاريك,025481985,,,,
+bea-dga_blida-0-agences-1,بوفاريك,09,,,,,,36.5736376,2.9125696,exact,osm_node,bank_locator,bea,3، شارع سويداني بوجمعة بوفاريك,025481985,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4441055390""]"
 bea-dga_blida-0-agences-10,عين الدفلى,44,,,,,,36.2566993,1.9532323000000003,approximate,bank_locator,bank_locator,bea,شارع الأمير عبد القادر، قطعة رقم 72 طريق 104 عين الدفلى,027501765,,,,
 bea-dga_blida-0-agences-2,البليدة 1,09,,,,,,36.4765273,2.8094498999999997,approximate,bank_locator,bank_locator,bea,10 شارع لياشي عبد الله البليدة,025214419,,,,
 bea-dga_blida-0-agences-3,بني مراد,09,,,,,,36.5231308,2.8631960999999997,approximate,bank_locator,bank_locator,bea,ص.ب رقم 04 بني مراد البليدة,025276827,,,,
 bea-dga_blida-0-agences-4,المدية,26,,,,,,36.2636153,2.7586773,approximate,bank_locator,bank_locator,bea,شارع أحمد فرح المدية,025804101,,,,
-bea-dga_blida-0-agences-6,الجلفة,17,,,,,,34.6565674,3.2407645,approximate,bank_locator,bank_locator,bea,مدينة بن ربيح الجلفة,027938745,,,,
+bea-dga_blida-0-agences-6,الجلفة,17,,,,,,34.665054,3.2483205,exact,osm_node,bank_locator,bea,مدينة بن ربيح الجلفة,027938745,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2446201074""]"
 bea-dga_blida-0-agences-7,الشلف,02,,,,,,36.165375,1.3356211,approximate,bank_locator,bank_locator,bea,17، شارع العقيد بونعامة الشلف,044359149,,,,
 bea-dga_blida-0-agences-8,أولاد يعيش,09,,,,,,36.497469099999996,2.8579687,approximate,bank_locator,bank_locator,bea,21 شارع الشهداء أولاد يعيش البليدة,025262295,,,,
 bea-dga_blida-0-agences-9,البليدة 2,09,,,,,,36.4828787,2.8243687,approximate,bank_locator,bank_locator,bea,المركز متعدد الخدمات، المبنى رقم 01، شارع محمد بوضياف بليدة,025226937,,,,
@@ -682,14 +682,14 @@ bea-dga_constantine-0,المديرية الجهوية قسنطينة,25,,,,,,,,,
 bea-dga_constantine-0-agences-1,جيجل أمير عبد القادر,18,,,,,,36.8246147,5.7658793,approximate,bank_locator,bank_locator,bea,47 شارع أمير عبد القادر، جيجل,044499657,,,,
 bea-dga_constantine-0-agences-2,جيجل (المركز),18,,,,,,36.812745299999996,5.771703400000001,approximate,bank_locator,bank_locator,bea,طريق قسنطينة، جيجل,034471340,,,,
 bea-dga_constantine-0-agences-3,قسنطينة خميستي,25,,,,,,36.2636548,6.693032199999999,approximate,bank_locator,bank_locator,bea,شارع خميستي وبستانجي محمد رقم 01، قسنطينة,031871306,,,,
-bea-dga_constantine-0-agences-4,أم البواقي,04,,,,,,35.8627074,7.130758999999999,approximate,bank_locator,bank_locator,bea,شارع 1 نوفمبر، 50 مسكن، أم البواقي,032541685,,,,
+bea-dga_constantine-0-agences-4,أم البواقي,04,,,,,,35.8748375,7.1197106,exact,osm_node,bank_locator,bea,شارع 1 نوفمبر، 50 مسكن، أم البواقي,032541685,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/5373539741""]"
 bea-dga_constantine-0-agences-5,باتنة لا فيردور,05,,,,,,35.5423652,6.156470199999999,approximate,bank_locator,bank_locator,bea,شارع عبد الصمد عبد السلام، لا فيردور، باتنة,033807323,,,,
 bea-dga_constantine-0-agences-6,باتنة بوعكال,05,,,,,,35.5355017,6.174758,approximate,bank_locator,bank_locator,bea,حي 742 مسكن، بوعكال، باتنة,033853848,,,,
 bea-dga_constantine-0-agences-7,الميلية,18,,,,,,36.754501999999995,6.276430500000001,approximate,bank_locator,bank_locator,bea,ساحة الشهداء، الميلية,034429480,,,,
 bea-dga_constantine-0-agences-8,قسنطينة سي الحواس,25,,,,,,36.3569496,6.638871,approximate,bank_locator,bank_locator,bea,ساحة العقيد سي الحواس,031874614,,,,
 bea-dga_constantine-0-agences-9,قسنطينة الباي,25,,,,,,36.256694599999996,6.578917199999999,approximate,bank_locator,bank_locator,bea,نويفيل علي مندجلي، وحدة الجوار UV 7، قسنطينة,031776910,,,,
 bea-dga_mostaganem-0,المديرية الجهوية مستغانم,27,,,,,,,,,,bank_locator,bea,قطعة 13، شارع الثقافة مستغانم 27000,045409067,,,,
-bea-dga_mostaganem-0-agences-1,معسكر,29,,,,,,35.395451900000005,0.1394272,approximate,bank_locator,bank_locator,bea,شارع 1 نوفمبر معسكر,045752942,,,,
+bea-dga_mostaganem-0-agences-1,معسكر,29,,,,,,35.3963088,0.1402459,exact,osm_node,bank_locator,bea,شارع 1 نوفمبر معسكر,045752942,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3376264148""]"
 bea-dga_mostaganem-0-agences-2,تيارت,14,,,,,,35.370921599999996,1.3217428999999998,approximate,bank_locator,bank_locator,bea,02، شارع ابن باديس تيارت,046205635,,,,
 bea-dga_mostaganem-0-agences-3,أرزيو المرسى,31,,,,,,35.8486317,-0.3143392,approximate,bank_locator,bank_locator,bea,11، شارع محمد فرطاس أرزيو وهران,041791176,,,,
 bea-dga_mostaganem-0-agences-5,غليزان,48,,,,,,35.7421185,0.5536844,approximate,bank_locator,bank_locator,bea,زاوية السد غليزان,046715356,,,,
@@ -699,7 +699,7 @@ bea-dga_mostaganem-0-agences-9,تيارت تور,14,,,,,,35.372446499999995,1.31
 bea-dga_oran-0,المديرية الجهوية وهران,31,,,,,,,,,,bank_locator,bea,شارع الشيخ ميديوي وهران,041236062,,,,
 bea-dga_oran-0-agences-1,الملحق توسيالي بتيوة,31,,,,,,,,,,bank_locator,bea,القطب الاقتصادي هضاب غوريرات، بلدية بتيوة، ولاية وهران,041793131,,,,
 bea-dga_oran-0-agences-2,وهران خميستي,31,,,,,,35.704387,-0.6387292,approximate,bank_locator,bank_locator,bea,05، ساحة كايلا وهران,041336026,,,,
-bea-dga_oran-0-agences-3,بشار,08,,,,,,31.6190312,-2.2140398,approximate,bank_locator,bank_locator,bea,37، شارع العقيد لطفي بشار,049220772,,,,
+bea-dga_oran-0-agences-3,بشار,08,,,,,,31.6175907,-2.2135707,exact,osm_node,bank_locator,bea,37، شارع العقيد لطفي بشار,049220772,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2777390437""]"
 bea-dga_oran-0-agences-4,وهران يوغوسلافيا,31,,,,,,35.686879499999996,-0.6432853,approximate,bank_locator,bank_locator,bea,شارع الشيخ ميديوي وهران,041232491,,,,
 bea-dga_oran-0-agences-5,وهران موقع SNS,31,,,,,,35.6933003,-0.6312091000000001,approximate,bank_locator,bank_locator,bea,02، شارع الشهداء وهران,041246642,,,,
 bea-dga_oran-0-agences-6,وهران الجمال,31,,,,,,35.6952138,-0.6011149,approximate,bank_locator,bank_locator,bea,حي جمال الدين الأفغاني وهران,041858186,,,,
@@ -707,7 +707,7 @@ bea-dga_oran-0-agences-7,وهران زبانا,31,,,,,,35.7070626,-0.62510219999
 bea-dga_setif-0,المديرية الجهوية سطيف,19,,,,,,,,,,bank_locator,bea,شارع جيش التحرير الوطني بل إير طريق بجاية، ص.ب 816 سطيف,036613387,,,,
 bea-dga_setif-0-agences-1,البويرة,10,,,,,,36.370923999999995,3.9012594,approximate,bank_locator,bank_locator,bea,11، شارع أبان رمضان البويرة,026748346,,,,
 bea-dga_setif-0-agences-10,برج بوعريرج 2,34,,,,,,,,,,bank_locator,bea,25، شارع الجمهورية - ب.ب.أ,035739431,,,,
-bea-dga_setif-0-agences-11,أولاد جلال,51,,,,,,34.4303855,5.0611761,approximate,bank_locator,bank_locator,bea,التعاونية العقارية منظر جميل رقم 13 بلدية أولاد جلال,033670900,,,,
+bea-dga_setif-0-agences-11,أولاد جلال,51,,,,,,34.4384924,5.0680611,exact,osm_node,bank_locator,bea,التعاونية العقارية منظر جميل رقم 13 بلدية أولاد جلال,033670900,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/11500258886""]"
 bea-dga_setif-0-agences-2,بجاية سي الحواس,06,,,,,,36.750710999999995,5.0563082999999995,approximate,bank_locator,bank_locator,bea,11، شارع سي الحواس - بجاية,034174355,,,,
 bea-dga_setif-0-agences-3,بجاية إحّدادين,06,,,,,,36.7364713,5.0475124,approximate,bank_locator,bank_locator,bea,شارع كريم بلقاسم بجاية,034120127,,,,
 bea-dga_setif-0-agences-4,المسيلة,28,,,,,,35.7150585,4.528293000000001,approximate,bank_locator,bank_locator,bea,حي 206 سكنات - المسيلة,035370719,,,,
@@ -732,8 +732,8 @@ bea-dga_sud-0-agences-9,مكتب صرافة مطار جانت,56,,,,,,,,,,bank_l
 bea-dga_tlemcen-0,المديرية الجهوية تلمسان,13,,,,,,,,,,bank_locator,bea,3، ضاحية عين سباع الكيفان تلمسان,043267626,,,,
 bea-dga_tlemcen-0-agences-1,تلمسان,13,,,,,,34.8804819,-1.3094034,approximate,bank_locator,bank_locator,bea,02، شارع الاستقلال المشوير تلمسان,043262644,,,,
 bea-dga_tlemcen-0-agences-2,سيدي بلعباس 1,22,,,,,,35.190589599999996,-0.6363719,approximate,bank_locator,bank_locator,bea,25، شارع الشيخ العربي تبسي سيدي بلعباس,048743177,,,,
-bea-dga_tlemcen-0-agences-3,عين تموشنت,46,,,,,,35.3038931,-1.1391863,approximate,bank_locator,bank_locator,bea,61، شارع 1 نوفمبر 54 عين تموشنت,043782570,,,,
-bea-dga_tlemcen-0-agences-4,بني صاف,46,,,,,,35.3036794,-1.3831312,approximate,bank_locator,bank_locator,bea,10، شارع الجمهورية بني صاف,043742291,,,,
+bea-dga_tlemcen-0-agences-3,عين تموشنت,46,,,,,,35.2944854,-1.1402712,exact,osm_node,bank_locator,bea,61، شارع 1 نوفمبر 54 عين تموشنت,043782570,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3391024944""]"
+bea-dga_tlemcen-0-agences-4,بني صاف,46,,,,,,35.3031711,-1.3847449,exact,osm_node,bank_locator,bea,10، شارع الجمهورية بني صاف,043742291,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/5350124325""]"
 bea-dga_tlemcen-0-agences-6,تلمسان الكيفان,13,,,,,,34.8828864,-1.3166815,approximate,bank_locator,bank_locator,bea,03، ضاحية عين سباع الكيفان تلمسان,043267717,,,,
 bea-dga_tlemcen-0-agences-7,مغنية,13,,,,,,34.8495734,-1.7295212,approximate,bank_locator,bank_locator,bea,شارع محمد خميستي، مغنية، ولاية تلمسان,043502963,,,,
 bea-dga_tlemcen-0-agences-8,سيدي بلعباس 2,22,,,,,,35.1981073,-0.6340922999999999,approximate,bank_locator,bank_locator,bea,المنطقة الشمالية Uba شارع رباح بطات سيدي بلعباس,048766731,,,,
@@ -1023,7 +1023,7 @@ bna-94,AP Laghouat,03,,,,,,33.798380572582474,2.8640472840496836,exact,bank_loca
 bna-95,Agence Aflou,59,03,,,,,34.116671082378154,2.096377304525409,exact,bank_locator,bank_locator,bna,Bd Emir AbdelKader  03400 Aflou,(029) 16 60 44,,,,
 bna-96,Agence Ain-Beida,04,,,,,,35.795930513519686,7.393497538078594,exact,bank_locator,bank_locator,bna,Route 1er Novembre,(032) 69 10 63,,,,
 bna-97,Agence Oum El Bouaghi,04,,,,,,35.881255201436595,7.082221182165039,exact,bank_locator,bank_locator,bna,Nouvelle ville Macomade Oum El Bouaghi, (032) 54 21 64,,,,
-bna-98,Agence Ain M'Lila,04,,,,,,,,,,bank_locator,bna,Route Batna - Centre Commercial- Ain Mlila,(0 32) 52 40 49,,,,
+bna-98,Agence Ain M'Lila,04,,,,,,36.0274346,6.5740253,approximate,osm_way,bank_locator,bna,Route Batna - Centre Commercial- Ain Mlila,(0 32) 52 40 49,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/1180839878""]"
 bna-99,Agence Oum El Bouaghi,04,,,,,,35.87504739002892,7.119964132571175,exact,bank_locator,bank_locator,bna,Cité Errasd,(032) 56 08 09,,,,
 bnh-agenceadrar,Agence Adrar,01,,,,,,,,,,bank_locator,bnh,"N°31 Cité 50 villas, Adrar",049-35-15-50,,,,
 bnh-agenceaindefla,Agence Ain Defla,44,,,,,,,,,,bank_locator,bnh,"Cité 65 Logements EPLF, BP 62, Ain Defla",027-50-30-75,,,,
@@ -1340,7 +1340,7 @@ cnep-77,Ain Oussara,65,,,,,,35.4518527,2.8990679,exact,bank_locator,bank_locator
 cnep-78,Direction du Réseau Tizi Ouzou,15,,,,,,36.7114351,4.0500444,approximate,bank_locator,bank_locator,cnep,Rue Abane Ramdane Tizi ouzou,"026 12 14 24, 026 12 78 62 , 026 12 83 08",,,,
 cnep-79,Abane Ramdane,15,,,,,,36.7114351,4.0500444,approximate,bank_locator,bank_locator,cnep,Rue Abane Ramdane Tizi-Ouzou,026 12 23 50,,,,
 cnep-80,Ben M’Hidi,15,,,,,,36.7133262,4.0422132,exact,bank_locator,bank_locator,cnep,Cité 20 Aout Bt N°01 Tizi-Ouzou,026.19.62.36,,,,
-cnep-81,Larbaa Nath Irathen,15,,,,,,36.7114351,4.0500444,approximate,bank_locator,bank_locator,cnep,Avenue Abane Ramdane  Larbaa Nath lrathen,026 49 26 57,,,,
+cnep-81,Larbaa Nath Irathen,15,,,,,,36.6352082,4.2056723,exact,osm_node,bank_locator,cnep,Avenue Abane Ramdane  Larbaa Nath lrathen,026 49 26 57,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4580182697""]"
 cnep-82,Ain El Hammam,15,,,,,,36.7114346,4.0422928,exact,bank_locator,bank_locator,cnep,Rue 1er Novembre Ain  El Hammam,026 48 87 76,,,,
 cnep-83,Draa El Mizan,15,,,,,,36.5380032,3.8287072,exact,bank_locator,bank_locator,cnep,Rue Colonel Ouamaane Draa El Mizan,026 13 20 57,,,,
 cnep-84,Azazga,15,,,,,,36.7440258,4.3510474,exact,bank_locator,bank_locator,cnep,Route du Parc APC,026 14 18 96,,,,
@@ -1503,7 +1503,7 @@ cpa-76,Agence Larbaa Nath Irathen,15,,,,,,36.63555,4.20567,exact,bank_locator,ba
 cpa-77,Agence Bordj Menail,35,,,,,,36.7448999,3.720191,exact,bank_locator,bank_locator,cpa,"5, Rue Ziane Lounes Bordj Menail, Boumerdes",,,,,
 cpa-78,Agence Dellys,35,,,,,,36.9172922,3.8917726,exact,bank_locator,bank_locator,cpa,"Cité 92 logts Bt A N°02, Dellys",,,,,
 cpa-79,Agence Draa El Mizan,15,,,,,,36.5394863,3.83999,exact,bank_locator,bank_locator,cpa,"Cité des 80 logements, Draâ El Mizan, Tizi Ouzou",,,,,
-cpa-8,Agence El Milia,18,,,,,,36.75269,6.27,approximate,bank_locator,bank_locator,cpa,Rue Boutala Ahcène-,,,,,
+cpa-8,Agence El Milia,18,,,,,,36.7527419,6.2699791,exact,osm_node,bank_locator,cpa,Rue Boutala Ahcène-,,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4396145489""]"
 cpa-80,Agence Sour El Ghozlane,10,,,,,,36.144,3.68729,exact,bank_locator,bank_locator,cpa,"Cité des 40 Logts BTB, Sour El Ghozlane",,,,,
 cpa-81,Agence Lakhdaria,10,,,,,,36.5639879,3.5967646,exact,bank_locator,bank_locator,cpa,"Cité 39 Logts Rue National N° 05, Lakhdaria",,,,,
 cpa-82,Agence Bouira,10,,,,,,36.3789297,3.89899,exact,bank_locator,bank_locator,cpa,"Immeuble CPA Gare Routière, Bouira",,,,,
@@ -1533,7 +1533,7 @@ fransabank-batna,Batna,05,,,,,,,,,,bank_locator,fransabank,"Rue des Frères Guel
 fransabank-bejaia,Béjaia,06,,,,,,,,,,bank_locator,fransabank,"Route des Aures, Ilo n° 43 / Section n° 74, Béjaia",(+213) 034 18 72 66,,,,
 fransabank-biskra,Biskra,07,,,,,,,,,,bank_locator,fransabank,"Cité 1000 Logements, Bâtiment N°34, Biskra.",(+213) 039 19 05 28,,,,
 fransabank-blida,Blida,09,,,,,,,,,,bank_locator,fransabank,"Boulevard Kritli Mokhtar, lotissement Ennakhile N°01, Blida.",(+213) 025 22 47 61,,,,
-fransabank-constantine,Constantine,25,,,,,,,,,,bank_locator,fransabank,"Cité Ali Besbes, Lot G N° 23, Sidi Mabrouk, Constantine.",(+213) 031 73 27 14,,,,
+fransabank-constantine,Constantine,25,,,,,,36.3575708,6.6357433,exact,osm_node,bank_locator,fransabank,"Cité Ali Besbes, Lot G N° 23, Sidi Mabrouk, Constantine.",(+213) 031 73 27 14,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4828121570""]"
 fransabank-delybrahim,Dely Brahim,16,,,,,,,,,,bank_locator,fransabank,"Bois des Cars 2, Groupe de propriété 11, Section 12, N°216, Dely Brahim, Alger",(+213) 023 11 77 11,,,,
 fransabank-eleulma,El Eulma,23,,,,,,,,,,bank_locator,fransabank,"Promotion Immobilière Rekkab, Bt G , Bloc 1, El Eulma.",(+213) 036 47 71 03,,,,
 fransabank-gardencity,Garden City,16,,,,,,,,,,bank_locator,fransabank,"Centre Commercial Garden City Local 303 B, 3ème étage, Commune de Dely Ibrahim, Alger.",(+213) 023 28 03 03,,,,
@@ -1546,9 +1546,9 @@ fransabank-setif,Sétif,19,,,,,,,,,,bank_locator,fransabank,"Boulevard des Entre
 fransabank-sidibelabbes,Sidi Bel Abbès,22,,,,,,,,,,bank_locator,fransabank,"Section 256, Ilot 125,Cité El Madina El Mounawara, Rue Mokdad Ben Amar. Sidi Bel Abbès.",(+213) 048 75 57 84,,,,
 fransabank-sidiyahia,Sidi Yahia,16,,,,,,,,,,bank_locator,fransabank,"45B, Lot Petite Provence Sidi Yahia Hydra, Alger.",(+213) 023 54 44 45,,,,
 fransabank-tiziouzou,Tizi Ouzou,15,,,,,,,,,,bank_locator,fransabank,"12 Boulevard Stiti Ali, N°15, Groupement de propriété 53, Section 66. Commune de Tizi Ouzou",(+213) 026 45 87 00,,,,
-fransabank-tlemcen,Tlemcen,13,,,,,,,,,,bank_locator,fransabank,"Section 149, Ilot 138, lieu-dit Bab Wahrane, Tlemcen.",(+213) 043 41 33 60,,,,
+fransabank-tlemcen,Tlemcen,13,,,,,,34.884488,-1.3212919,exact,osm_node,bank_locator,fransabank,"Section 149, Ilot 138, lieu-dit Bab Wahrane, Tlemcen.",(+213) 043 41 33 60,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/10042419050""]"
 fransabank-zeralda,Zeralda,16,,,,,,,,,,bank_locator,fransabank,"Zighoud Youcef, section 09 ilot 181, Commune de Zéralda, Alger",(+213) 023 32 54 57,,,,
-hbtf-101,Agence Dely Ibrahim,16,,,,,,,,,,bank_locator,hbtf,"16, Rue Ahmed Ouked, Dely Ibrahim - Alger",023 31 29 27,,,,
+hbtf-101,Agence Dely Ibrahim,16,,,,,,36.7601418,2.9868471,exact,osm_node,bank_locator,hbtf,"16, Rue Ahmed Ouked, Dely Ibrahim - Alger",023 31 29 27,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2844149757""]"
 hbtf-102,Agence de Blida,09,,,,,,,,,,bank_locator,hbtf,"N°61, Rue Larbi Tebessi APC Blida - Blida",025 21 30 70,,,,
 hbtf-103,Agence d'Oran,31,,,,,,,,,,bank_locator,hbtf,"Coopérative El Bahia, Haï Essalem N°10 (Saint Hubert) - Oran",041 23 02 67,,,,
 hbtf-104,Agence de Sétif,19,,,,,,,,,,bank_locator,hbtf,60 Rue Bellil Abdellah (Cité Cheminots) Sétif,036 53 85 85,,,,
@@ -1595,10 +1595,10 @@ sga-annaba-front-mer,Front de Mer,23,,,,,,,,,,bank_locator,sga,Boulevard Ben Bou
 sga-annaba-les-peupliers,Les Peupliers,23,,,,,,,,,,bank_locator,sga,Cité des Peupliers - 240 Logts - N° 01,(+213) 38 41 83 86,,,,
 sga-azzazga,Azzazga,15,,,,,,,,,,bank_locator,sga,Boulevard Ahmed Zaidat RN 12 Azzazga - Tizi Ouzou,(+213) 26 45 67 07,,,,
 sga-bab-ezzouar,Bab - Ezzouar,16,,,,,,36.7148763,3.1891634,exact,osm_node,bank_locator,sga,1 Boulevard Rezig kadda - Bab Ezzouar,(+213) 23 83 95 28/24,corrected,2026-09-09,geoalgeria-evidence-review,"[""https://particuliers.societegenerale.dz/fr/locations-details/agences/"",""https://www.openstreetmap.org/node/3287544248""]"
-sga-bab-oued,Bab El Oued,16,,,,,,,,,,bank_locator,sga,01 Rue Meriem Abdelaziz Bab El Oued,(+213) 21 62 01 16,,,,
-sga-baba-hassen,Baba Hassen,16,,,,,,,,,,bank_locator,sga,Lot du 1er Novembre 1954 N°127 Baba Hassen,(+213) 21 35 16 31,,,,
+sga-bab-oued,Bab El Oued,16,,,,,,36.7916427,3.0586396,exact,osm_node,bank_locator,sga,01 Rue Meriem Abdelaziz Bab El Oued,(+213) 21 62 01 16,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2763791222""]"
+sga-baba-hassen,Baba Hassen,16,,,,,,36.6991656,2.973132,exact,osm_node,bank_locator,sga,Lot du 1er Novembre 1954 N°127 Baba Hassen,(+213) 21 35 16 31,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4768612930""]"
 sga-baraki,Baraki,16,,,,,,,,,,bank_locator,sga,299 (hôtel El Forssane) Baraki Alger,023 91 70 90,,,,
-sga-batna,Batna,05,,,,,,,,,,bank_locator,sga,Les Allées Ben Boulaid - 10 rue Ali Nemer,(+213) 33 80 47 56,,,,
+sga-batna,Batna,05,,,,,,35.5544326,6.1785436,exact,osm_node,bank_locator,sga,Les Allées Ben Boulaid - 10 rue Ali Nemer,(+213) 33 80 47 56,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4369857489""]"
 sga-bejaia,El Kseur,06,,,,,,,,,,bank_locator,sga,Lotissement Akkal Aberkane -Session 84- Groupe de propriété N° 45- El Kseur - Bejaia,(+213)34 13 55 16,,,,
 sga-bejaia-2,Bejaia,06,,,,,,,,,,bank_locator,sga,"Tour la grande baie, Cité Tobal Bejaia",034 12 95 68 / 034 10 94 37,,,,
 sga-bejaia-seghir,Quartier Seghir,06,,,,,,,,,,bank_locator,sga,Quartier Seghir Bt D. Bejaia 06000,(+213) 34 12 66 10 / 034 12 66 11,,,,
@@ -1607,42 +1607,42 @@ sga-beni-messous,Beni Messous,16,,,,,,,,,,bank_locator,sga,17 rue de l’hôpita
 sga-biar-ali-khodja,El Biar,16,,,,,,,,,,bank_locator,sga,"149, Avenue Ali khodja El Biar",(+213) 21 92 21 56/64/40,,,,
 sga-bir-mourad-rais,Bir Mourad Rais,16,,,,,,,,,,bank_locator,sga,5 rue des Frères Bouaddou Bir Mourad Rais,(+213) 21 56 57 61,,,,
 sga-birkhadem,Birkhadem,16,,,,,,,,,,bank_locator,sga,108 rue des Trois Frères Djillali - Bir Khadem,(+213)21 40 57 72,,,,
-sga-biskra,Biskra,07,,,,,,,,,,bank_locator,sga,"8, Boulevard 1er Novembre 1954 - Biskra - 07000",(+213) 33 55 84 08/17,,,,
+sga-biskra,Biskra,07,,,,,,34.8566409,5.724862,approximate,osm_way,bank_locator,sga,"8, Boulevard 1er Novembre 1954 - Biskra - 07000",(+213) 33 55 84 08/17,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/336421889""]"
 sga-blida,Blida,09,,,,,,,,,,bank_locator,sga,"38 A, Zone Industrielle Blida",(+213) 25 23 44 10,,,,
 sga-blida-ben-boulaid,Ben Boulaid,09,,,,,,,,,,bank_locator,sga,"59, Boulevard Mustapha Ben Boulaid",(+213) 25 20 80 88,,,,
 sga-bordj-bou-arreridj,Bordj Bou Arreridj,34,,,,,,,,,,bank_locator,sga,Ferme Khelfellaoui - bd.Houari Boumedienne- Bordj Bou Arreridj,(+213) 35 74 55 99,,,,
 sga-bordj-bou-arreridj-mokrani,El Mokrani,34,,,,,,,,,,bank_locator,sga,"18, Boulevard Houari Boumedienne - Bordj Bou Arreridj",(+213) 35 69 05 05,,,,
-sga-bordj-kiffane,Bordj El Kiffan,16,,,,,,,,,,bank_locator,sga,27 rue Colonel Amirouche - Bordj El Kiffan,(+213)21 20 31 15,,,,
-sga-bouira,Bouira,10,,,,,,,,,,bank_locator,sga,Cité 1100 logements LSP - Promotion Banouh - Bouira,(+213) 26 73 44 04,,,,
+sga-bordj-kiffane,Bordj El Kiffan,16,,,,,,36.7425133,3.1868839,approximate,osm_way,bank_locator,sga,27 rue Colonel Amirouche - Bordj El Kiffan,(+213)21 20 31 15,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/1171993432""]"
+sga-bouira,Bouira,10,,,,,,36.3787713,3.8861596,exact,osm_node,bank_locator,sga,Cité 1100 logements LSP - Promotion Banouh - Bouira,(+213) 26 73 44 04,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3129474595""]"
 sga-boumerdes,Boumerdes,35,,,,,,,,,,bank_locator,sga,Résidence Badi - Bâtiment 02- Local N°1 et 3- RN 24 - Boumerdes,(+213) 24 79 42 44,,,,
-sga-bouzareah,Bouzareah,16,,,,,,,,,,bank_locator,sga,101 rue Ali Remli - Deux Piliers - Bouzareah,(+213) 21 79 39 30,,,,
+sga-bouzareah,Bouzareah,16,,,,,,36.7849933,3.0133545,approximate,osm_way,bank_locator,sga,101 rue Ali Remli - Deux Piliers - Bouzareah,(+213) 21 79 39 30,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/1171810551""]"
 sga-cheraga,Cheraga,16,,,,,,,,,,bank_locator,sga,Lotissement Kaouche - Chéraga 16 800,(+213) 23 45 09 94,,,,
 sga-chlef,Chlef,02,,,,,,36.1676259,1.3359694,approximate,osm_way,bank_locator,sga,"20, Rue des Martyrs - Chlef",(+213) 27 77 83 12,corrected,2026-09-09,geoalgeria-evidence-review,"[""https://particuliers.societegenerale.dz/fr/locations-details/agences/"",""https://www.openstreetmap.org/way/310443120""]"
 sga-constantine-ali-mendjli,Ali Mendjli,25,,,,,,,,,,bank_locator,sga,l’Unité Voisinage N°07 Nouvelle Ville - Constantine,(+213) 31 77 79 02,,,,
 sga-constantine-belle-vue,Belle Vue,25,,,,,,,,,,bank_locator,sga,"02, Bis rue Docteur Calmet - Belle Vue - Constantine",(+213) 31 93 70 00,,,,
 sga-constantine-sidi-mabrouk,Sidi Mabrouk,25,,,,,,,,,,bank_locator,sga,Cité Ali Besbés - rue G N°02 - Sidi Mabrouk,(+213) 31 73 62 30,,,,
-sga-dely-ibrahim,Dely Ibrahim,16,,,,,,,,,,bank_locator,sga,"12, Rue Ahmed Ouaked, Dely Brahim",(+213) 21 33 65 30,,,,
+sga-dely-ibrahim,Dely Ibrahim,16,,,,,,36.761259,2.9903827,exact,osm_node,bank_locator,sga,"12, Rue Ahmed Ouaked, Dely Brahim",(+213) 21 33 65 30,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2844149756""]"
 sga-didouche-mourad,Didouche Mourad,16,,,,,,,,,,bank_locator,sga,"1, Bis rue Didouche Mourad",(+213) 23 92 24 29,,,,
-sga-draria,Draria,16,,,,,,,,,,bank_locator,sga,"42, Boudjemaa Temim Draria",(+213) 21 20 31 91,,,,
-sga-eulma,El Eulma,19,,,,,,,,,,bank_locator,sga,Avenue 1er Novembre 1954 - El Eulma,(+213) 36 47 16 16,,,,
-sga-ghardaia,Ghardaia,47,,,,,,,,,,bank_locator,sga,"02, Boulevard Emir Abdelkader 47000 Ghardaïa",(+213) 29 23 13 99,,,,
-sga-harrach-belle-vue,El Harrach,16,,,,,,,,,,bank_locator,sga,"15, rue des frères Bouzid El Harrach",(+213)21 51 45 50/51,,,,
+sga-draria,Draria,16,,,,,,36.712364,2.9971617,exact,osm_node,bank_locator,sga,"42, Boudjemaa Temim Draria",(+213) 21 20 31 91,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/1291600396""]"
+sga-eulma,El Eulma,19,,,,,,36.1518383,5.6900714,exact,osm_node,bank_locator,sga,Avenue 1er Novembre 1954 - El Eulma,(+213) 36 47 16 16,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4405803190""]"
+sga-ghardaia,Ghardaia,47,,,,,,32.4863384,3.6760047,approximate,osm_way,bank_locator,sga,"02, Boulevard Emir Abdelkader 47000 Ghardaïa",(+213) 29 23 13 99,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/668669957""]"
+sga-harrach-belle-vue,El Harrach,16,,,,,,36.7283739,3.1408982,exact,osm_node,bank_locator,sga,"15, rue des frères Bouzid El Harrach",(+213)21 51 45 50/51,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/5464938726""]"
 sga-hassi,Hassi Messaoud,30,,,,,,,,,,bank_locator,sga,"Cité résidentielle, Place Emir Abdelkader, Hassi Messaoud – Ouargla",,,,,
 sga-hassi-messaoud,Hassi Messaoud,30,,,,,,,,,,bank_locator,sga,"Coopérative El Wifak, cité 442 logements Hassi Messaoud,Ouargla",(+213) 29 74 45 71/61,,,,
-sga-httpsgooglmapshiz3qn1ugzntjqnp8,Boufarik,09,,,,,,,,,,bank_locator,sga,60 rue Ali Mokhtari - Boufarik 09400,(+213) 25 48 11 16,,,,
+sga-httpsgooglmapshiz3qn1ugzntjqnp8,Boufarik,09,,,,,,36.5716557,2.9117916,approximate,osm_way,bank_locator,sga,60 rue Ali Mokhtari - Boufarik 09400,(+213) 25 48 11 16,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/222155094""]"
 sga-hussein-dey,Hussein Dey,16,,,,,,,,,,bank_locator,sga,6 rue Amar Bensmara Hussein-Dey,(+213) 21 77 47 62,,,,
-sga-jijel,Jijel,18,,,,,,,,,,bank_locator,sga,75 rue des Moudjahidines - Oasis Jijel 18000,(+213) 34 47 11 99,,,,
-sga-khenchla,Khenchla,40,,,,,,,,,,bank_locator,sga,18 rue de la Palestine - Khenchela 40000,(+213) 32 72 75 81,,,,
+sga-jijel,Jijel,18,,,,,,36.8177265,5.7563236,exact,osm_node,bank_locator,sga,75 rue des Moudjahidines - Oasis Jijel 18000,(+213) 34 47 11 99,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/2468674122""]"
+sga-khenchla,Khenchla,40,,,,,,35.4316192,7.1449966,exact,osm_node,bank_locator,sga,18 rue de la Palestine - Khenchela 40000,(+213) 32 72 75 81,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4089957249""]"
 sga-khroub,El Khroub,25,,,,,,,,,,bank_locator,sga,8 Lot Cité Ouchtati M’rah - El Khroub - Constantine,(+213) 31 83 02 21,,,,
 sga-kouba-les-lauriers,Kouba les Lauriers,16,,,,,,,,,,bank_locator,sga,"09, rue Mohamed Garidi, Kouba",(+213) 21 28 36 90/63,,,,
 sga-kouba-rabia,Kouba Rabia,16,,,,,,,,,,bank_locator,sga,28-Rue Mohamed Rabia Kouba-Alger,(+213) 21 47 06 68,,,,
 sga-les-palmiers,Les Palmiers,09,,,,,,,,,,bank_locator,sga,"124, Avenue Kritli Mokhtar- Blida",(+213) 25 22 49 63,,,,
 sga-les-sources,Les Sources,16,,,,,,,,,,bank_locator,sga,6 Extension les Sources- Bir Mourad Rais,(+213) 21 44 86 99,,,,
-sga-mascara,Mascara,29,,,,,,,,,,bank_locator,sga,1 boulevard de l'ALN - Cité Bel Air - Mascara,(+213) 45 72 28 92,,,,
-sga-medea,Médéa,26,,,,,,,,,,bank_locator,sga,Boulevard 5 Juillet Theniet El Hadjer Médéa 26000,(+213) 25 78 19 85 & 25 78 11 26,,,,
+sga-mascara,Mascara,29,,,,,,35.4017697,0.1405542,exact,osm_node,bank_locator,sga,1 boulevard de l'ALN - Cité Bel Air - Mascara,(+213) 45 72 28 92,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4654350690""]"
+sga-medea,Médéa,26,,,,,,36.265602,2.7673839,approximate,osm_way,bank_locator,sga,Boulevard 5 Juillet Theniet El Hadjer Médéa 26000,(+213) 25 78 19 85 & 25 78 11 26,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/1173494660""]"
 sga-mila,Mila,43,,,,,,,,,,bank_locator,sga,"Boulevard Ben Guerba division 55 N°34 , Mila",031 48 06 07 / 031 48 05 30,,,,
 sga-mostaganem,Mostaganem,27,,,,,,,,,,bank_locator,sga,33 boulevard Mohamed Khemisti Mostaganem,(+213) 45 41 39 58,,,,
-sga-msila,M sila,28,,,,,,,,,,bank_locator,sga,Cité Belle Vue- N°206- Route de Boussaâda - M’sila,(+213) 35 33 68 29,,,,
+sga-msila,M sila,28,,,,,,35.6980287,4.5383768,exact,osm_node,bank_locator,sga,Cité Belle Vue- N°206- Route de Boussaâda - M’sila,(+213) 35 33 68 29,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/5597243076""]"
 sga-oran-yaghmoracen,Oran Yaghmoracen,16,,,,,,,,,,bank_locator,sga,Cité Othmania NA4 – Oran,041 24 41 30 / 041 24 57 63,,,,
 sga-ouargla,Ouargla,30,,,,,,,,,,bank_locator,sga,Immeuble Moulay- avenue Rouabah Abderrahmane - Ouargla,(+213) 29 70 87 53,,,,
 sga-ouled-fayet,Ouled Fayet,16,,,,,,,,,,bank_locator,sga,"La zone d’équipement A, lot N°5 Ouled Fayet – Alger",(+213) 0770 53 50 89,,,,
@@ -1656,7 +1656,7 @@ sga-setif-hidhab,El Hidhab,19,,,,,,,,,,bank_locator,sga,Cooperative 1 Novembre 1
 sga-sidi-bel-abess,Sidi Bel Abess,22,,,,,,,,,,bank_locator,sga,27 Rue Larbi Tebessi -Sidi Bel Abbes,(+213) 48 54 34 28,,,,
 sga-sidi-bel-abess-2,Sidi Bel Abess 2,22,,,,,,,,,,bank_locator,sga,"UB4 Cité 200 Logements LSP, Route d’Oran - BT D N°21, Sidi Bel Abbes",048 77 46 35 /048 77 45 74,,,,
 sga-sidi-yahia-1,Sidi Yahia,16,,,,,,,,,,bank_locator,sga,"1, Rue Hamdani Lahcen Sidi Yahia, Hydra",(+213) 21 60 06 82/87/88/89,,,,
-sga-skikda,Skikda,21,,,,,,,,,,bank_locator,sga,Cité Beni Malak la Rocade - Skikda,(+213) 38 75 48 49,,,,
+sga-skikda,Skikda,21,,,,,,36.8836891,6.9004889,exact,osm_node,bank_locator,sga,Cité Beni Malak la Rocade - Skikda,(+213) 38 75 48 49,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/4289858789""]"
 sga-souk-ahras,Souk Ahras,41,,,,,,,,,,bank_locator,sga,Avenue du 1er Novembre 1954- Villa N° 01- Souk Ahras,(+213) 37 82 58 05,,,,
 sga-telemly,Telemly,16,,,,,,,,,,bank_locator,sga,"129, Boulvard Krim Belkacem, Alger",(+213) 21 74 77 90,,,,
 sga-tiaret,Tiaret,14,,,,,,,,,,bank_locator,sga,Rue 1er Novembre - Tiaret,(+213) 46 20 51 32,,,,

@@ -211,6 +211,1112 @@
       "evidence": [
         { "url": "https://particuliers.societegenerale.dz/fr/locations-details/tizi-ouzou/", "checked_at": "2026-09-09", "note": "SGA's current branch page publishes Lot 254 N°34 on Boulevard Stiti Ali; its directions point conflicts with the locality, so no coordinate is published." }
       ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "agb-sidibelabbes",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Sidi Bel-Abbes; the OpenStreetMap node is the only AGB object in that commune, and no other AGB branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 1,211 m from the locator's approximate point.",
+      "expect": { "name": "Sidi Bel Abbes", "address": "N° 8, Angle de Av .Cheikh Larbi Tébessi & Colonel Lotfi -Sidi-Bel-Abbés.", "bank_id": "agb", "wilaya_code": "22", "lat": 35.2, "lng": -0.641389, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 35.1908098, "lng": -0.6342404, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4362266990", "checked_at": "2026-12-12", "note": "AGB point in Sidi Bel-Abbes: name 'بنك الخليج الجزائر AGB'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "badr-576",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Draa-Ben-Khedda; the OpenStreetMap node is the only BADR object in that commune, and no other BADR branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 318 m from the locator's approximate point.",
+      "expect": { "name": "Draa Ben Khedda", "address": "Cite des 62 Logements", "bank_id": "badr", "wilaya_code": "15", "lat": 36.73436, "lng": 3.96, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 36.7351975, "lng": 3.9565849, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2205594734", "checked_at": "2026-12-12", "note": "BADR point in Draa-Ben-Khedda: name 'BADR'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "badr-623",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Boumerdes; the OpenStreetMap node is the only BADR object in that commune, and no other BADR branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 17,424 m from the locator's approximate point.",
+      "expect": { "name": "Boumerdes", "address": "Centre Administratif Avicainne Cite 800 Logts Front de Mer", "bank_id": "badr", "wilaya_code": "35", "lat": 36.75, "lng": 3.66667, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 36.7502595, "lng": 3.4711044, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4331926192", "checked_at": "2026-12-12", "note": "BADR point in Boumerdes: name 'BADR (Banque Algerienne du Developpement Rurale)'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "badr-771",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Sfisef; the OpenStreetMap node is the only BADR object in that commune, and no other BADR branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Sfisef", "address": "Rueaissat Idir ( Rue du Tribunal) Sfisef", "bank_id": "badr", "wilaya_code": "22", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.2325202, "lng": -0.2432737, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3200518807", "checked_at": "2026-12-12", "note": "BADR point in Sfisef: name 'BADR Banque بنك الفلاحة والتنمية الريفية'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "badr-846",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Médéa; the OpenStreetMap node is the only BADR object in that commune, and no other BADR branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 29,932 m from the locator's approximate point.",
+      "expect": { "name": "Medea", "address": "1, Rue des Freres Benturkia", "bank_id": "badr", "wilaya_code": "26", "lat": 36.08333, "lng": 3, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 36.2636605, "lng": 2.7524139, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2010167897", "checked_at": "2026-12-12", "note": "BADR point in Médéa: name 'BADR'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-105",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names El Mouradia; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "El Mouradia", "address": "03 Chemin Mohamed Gasem El Mouradia Alger", "bank_id": "bdl", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7476103, "lng": 3.0514272, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4995465121", "checked_at": "2026-12-12", "note": "BDL point in El Mouradia: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-121",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Ain Tagourait; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Ain Tagourait", "address": "Rue 1er Novembre Ain Tagourait", "bank_id": "bdl", "wilaya_code": "42", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.6002966, "lng": 2.6029432, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2968139834", "checked_at": "2026-12-12", "note": "BDL point in Ain Tagourait: name 'Agence BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-126",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Hassi Messaoud; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Hassi Messaoud", "address": "Cite 134 LGTS BP 606 Hassi Messaoud", "bank_id": "bdl", "wilaya_code": "30", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 31.688604, "lng": 6.0682958, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/5636102746", "checked_at": "2026-12-12", "note": "BDL point in Hassi Messaoud: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-134",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Sidi-Aich; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Sidi Aïch", "address": "Avenue du 1er Novembre", "bank_id": "bdl", "wilaya_code": "06", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.6128118, "lng": 4.6909511, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2679509257", "checked_at": "2026-12-12", "note": "BDL point in Sidi-Aich: name 'B.D.L. Sidi Aïch'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-135",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Cherchell; the OpenStreetMap way is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Cherchell", "address": "Rue Youcef Khoudja Cherchell", "bank_id": "bdl", "wilaya_code": "42", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.6061386, "lng": 2.1898598, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/1172235901", "checked_at": "2026-12-12", "note": "BDL point in Cherchell: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-139",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Médéa; the OpenStreetMap way is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Médéa", "address": "Rue Docteur Boudherba Ismail", "bank_id": "bdl", "wilaya_code": "26", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.2643787, "lng": 2.754091, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/1173492306", "checked_at": "2026-12-12", "note": "BDL point in Médéa: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-143",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Dellys; the OpenStreetMap way is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Dellys", "address": "N°50 Cite des Jardins Dellys,", "bank_id": "bdl", "wilaya_code": "35", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.9167794, "lng": 3.9051594, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/390882746", "checked_at": "2026-12-12", "note": "BDL point in Dellys: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-145",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Freha; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Freha", "address": "Cité 18 Logts, Freha", "bank_id": "bdl", "wilaya_code": "15", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7579734, "lng": 4.3167032, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3770337319", "checked_at": "2026-12-12", "note": "BDL point in Freha: name 'BDL Agence 145'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-151",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Azazga; the OpenStreetMap way is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Azzazga", "address": "Rue Belkacem Hanafi Azazga", "bank_id": "bdl", "wilaya_code": "15", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7429092, "lng": 4.3727298, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/1200244374", "checked_at": "2026-12-12", "note": "BDL point in Azazga: name 'Tasnurayt BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-153",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Akbou; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Akbou", "address": "Lotissement Rahba AKBOU.", "bank_id": "bdl", "wilaya_code": "06", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.4636178, "lng": 4.5322123, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/1935756917", "checked_at": "2026-12-12", "note": "BDL point in Akbou: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-155",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Khemis-Miliana; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Khemmis Meliana", "address": "Rue du 20 Aout 1955 Khemis Miliana", "bank_id": "bdl", "wilaya_code": "44", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.2592101, "lng": 2.2276533, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/7243003685", "checked_at": "2026-12-12", "note": "BDL point in Khemis-Miliana: name 'بنك التنمية المحلية'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-156",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names El Harrach; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "El Harrach", "address": "02, Rue de la Charte El Harrach", "bank_id": "bdl", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7202597, "lng": 3.1413131, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/5437110136", "checked_at": "2026-12-12", "note": "BDL point in El Harrach: name 'BdL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-162",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Bouzeguene; the OpenStreetMap way is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Bouzguene", "address": "Bouzeguene Centre Bouzeguene", "bank_id": "bdl", "wilaya_code": "15", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.6159313, "lng": 4.4760374, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/231438287", "checked_at": "2026-12-12", "note": "BDL point in Bouzeguene: name 'B.D.L Agence'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-163",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Draa-Ben-Khedda; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Draâ Ben Khedda", "address": "Cité 22 Logements Dra Ben Khedda", "bank_id": "bdl", "wilaya_code": "15", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7349162, "lng": 3.9587233, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2205615804", "checked_at": "2026-12-12", "note": "BDL point in Draa-Ben-Khedda: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-166",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Rouiba; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Rouiba", "address": "BD Kouidri Menouer Rouiba Alger", "bank_id": "bdl", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7415128, "lng": 3.2767204, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2523147320", "checked_at": "2026-12-12", "note": "BDL point in Rouiba: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-167",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Laghouat; the OpenStreetMap way is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Laghouat", "address": "Cité Bensahnoun Maamourah,", "bank_id": "bdl", "wilaya_code": "03", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 33.7980948, "lng": 2.8638998, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/1091776967", "checked_at": "2026-12-12", "note": "BDL point in Laghouat: name 'Banque de Développement Local BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-189",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Berriane; the OpenStreetMap way is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Berriane", "address": null, "bank_id": "bdl", "wilaya_code": "47", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 32.8274201, "lng": 3.7630436, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/300131317", "checked_at": "2026-12-12", "note": "BDL point in Berriane: name 'Banque de Développement Local'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-195",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Bouinan; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Bouinan", "address": "Cite des 50 Logements,", "bank_id": "bdl", "wilaya_code": "09", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.5309288, "lng": 2.9946243, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3488591620", "checked_at": "2026-12-12", "note": "BDL point in Bouinan: name 'Banque de développement local BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-198",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Illizi; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Illizi", "address": "Rue Mustapha Benboulaid Illizi", "bank_id": "bdl", "wilaya_code": "33", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 26.5000317, "lng": 8.4732802, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3547625559", "checked_at": "2026-12-12", "note": "BDL point in Illizi: name 'Banque du Développement Local;بنك التنمية المحلية'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-207",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Sedrata; the OpenStreetMap way is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Sedrata", "address": "Route Morsot Sedrata", "bank_id": "bdl", "wilaya_code": "41", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.1277863, "lng": 7.5290801, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/1181380932", "checked_at": "2026-12-12", "note": "BDL point in Sedrata: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-230",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Azzaba; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Azzaba", "address": "05 Rue des Freres Djezzar Azzaba", "bank_id": "bdl", "wilaya_code": "21", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7375935, "lng": 7.1075997, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4185343395", "checked_at": "2026-12-12", "note": "BDL point in Azzaba: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-321",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Chelghoum Laid; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Chelghoum Laid", "address": "N° 62 Rue 05 Juillet Chelghoum Laid", "bank_id": "bdl", "wilaya_code": "43", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.1592642, "lng": 6.167355, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4143356290", "checked_at": "2026-12-12", "note": "BDL point in Chelghoum Laid: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-326",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Ain Beida; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Ain Beida", "address": "Place de la Palestine Ain Beida", "bank_id": "bdl", "wilaya_code": "04", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.7919582, "lng": 7.3921179, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2564791202", "checked_at": "2026-12-12", "note": "BDL point in Ain Beida: name 'BDL بنك التنمية المحلية'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-328",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Bougaa; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Bougaa", "address": "Rue Ders Martyrs-Centre Ville", "bank_id": "bdl", "wilaya_code": "19", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.3319765, "lng": 5.0874102, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3814083973", "checked_at": "2026-12-12", "note": "BDL point in Bougaa: name 'Banque B.D.L'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-329",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Bordj Bou Arreridj; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Bordj Bou Arreridj", "address": "Rue Mohamed Cherifi N° 96", "bank_id": "bdl", "wilaya_code": "34", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.0699446, "lng": 4.7586954, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4413621195", "checked_at": "2026-12-12", "note": "BDL point in Bordj Bou Arreridj: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-362",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Ferdjioua; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Ferdjioua", "address": "06 Boulvard Mohamed Khemisti Ferdjioua", "bank_id": "bdl", "wilaya_code": "43", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.4070566, "lng": 5.9465652, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4523119709", "checked_at": "2026-12-12", "note": "BDL point in Ferdjioua: name 'بنك التنمية المحلية'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-418",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Maghnia; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Maghnia", "address": "Rue Mohamed Boudiaf Maghnia", "bank_id": "bdl", "wilaya_code": "13", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 34.852508, "lng": -1.7304689, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3517618776", "checked_at": "2026-12-12", "note": "BDL point in Maghnia: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-419",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Ain Temouchent; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Ain Temouchent", "address": "Rue Mohammed Boudiaf Ain Temouchent", "bank_id": "bdl", "wilaya_code": "46", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.2924771, "lng": -1.1406171, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2042178063", "checked_at": "2026-12-12", "note": "BDL point in Ain Temouchent: name 'Banque de Développement Local (BDL)'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-426",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Beni Saf; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Beni Saf", "address": "Rue Dris Bentalha Beni Saf", "bank_id": "bdl", "wilaya_code": "46", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.301692, "lng": -1.3801996, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/5350198727", "checked_at": "2026-12-12", "note": "BDL point in Beni Saf: name 'BDL Banque'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-428",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Ghriss; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Ghriss", "address": "Place Elir AEK Ghriss", "bank_id": "bdl", "wilaya_code": "29", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.2521003, "lng": 0.1635249, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4637693789", "checked_at": "2026-12-12", "note": "BDL point in Ghriss: name 'بنك التنمية المحلية'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-430",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Nédroma; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Nedroma", "address": "Rue 20 Août 1956 Nedroma", "bank_id": "bdl", "wilaya_code": "13", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.0101624, "lng": -1.7458681, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/1002314481", "checked_at": "2026-12-12", "note": "BDL point in Nédroma: name 'Agence BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-434",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Mazouna; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Mazouna", "address": "Rue des Fréres Benhatchi Mazouna", "bank_id": "bdl", "wilaya_code": "48", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.1224897, "lng": 0.8751377, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4315895589", "checked_at": "2026-12-12", "note": "BDL point in Mazouna: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-444",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Arzew; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Arzew", "address": "Frantz Fanon Arzew", "bank_id": "bdl", "wilaya_code": "31", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.8563214, "lng": -0.3114227, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/1332321726", "checked_at": "2026-12-12", "note": "BDL point in Arzew: name 'Banque de développement local بنك التنمية المحلية'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-459",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Sougueur; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Sougueur", "address": "Centre Commercial Si Abdelghani Sougueur", "bank_id": "bdl", "wilaya_code": "14", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.1882055, "lng": 1.4979546, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3445705700", "checked_at": "2026-12-12", "note": "BDL point in Sougueur: name 'بنك التنمية المحلية'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-460",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names El Bayadh; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "El bayadh", "address": "N°2 Rue Ghentaf Mohamed-El Bayadh", "bank_id": "bdl", "wilaya_code": "32", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 33.6812242, "lng": 1.0129762, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3740523044", "checked_at": "2026-12-12", "note": "BDL point in El Bayadh: name 'وكالة بنك التنمية المحلية'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-463",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Tindouf; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Tindouf", "address": "Rue Ghazi Houcine Hai Ksabi Tindouf", "bank_id": "bdl", "wilaya_code": "37", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 27.6735247, "lng": -8.1349052, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3277791127", "checked_at": "2026-12-12", "note": "BDL point in Tindouf: name 'BDL'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bea-dga_alger_est-0-agences-6",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Hussein Dey; the OpenStreetMap node is the only BEA object in that commune, and no other BEA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 2,636 m from the locator's approximate point.",
+      "expect": { "name": "حسين داي", "address": "33 شارع طرابلسي حسين داي، الجزائر", "bank_id": "bea", "wilaya_code": "16", "lat": 36.7439214, "lng": 3.0954626999999997, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 36.7345674, "lng": 3.1226505, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/5745894464", "checked_at": "2026-12-12", "note": "BEA point in Hussein Dey: name \"Banque extérieure d'Algérie\"." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bea-dga_alger_peripherie-0-agences-8",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Boumerdes; the OpenStreetMap node is the only BEA object in that commune, and no other BEA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 1,419 m from the locator's approximate point.",
+      "expect": { "name": "بومرداس", "address": "المبنى A ، وادي تاتريغ بومرداس", "bank_id": "bea", "wilaya_code": "35", "lat": 36.750174, "lng": 3.4615926000000004, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 36.762592, "lng": 3.4652467, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4739580523", "checked_at": "2026-12-12", "note": "BEA point in Boumerdes: name \"Banque extérieure d'Algérie\"." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bea-dga_alger_peripherie-0-agences-9",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Tipaza; the OpenStreetMap node is the only BEA object in that commune, and no other BEA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 94 m from the locator's approximate point.",
+      "expect": { "name": "تيبازة", "address": "تجزئة عبان رمضان بلدية تيبازة", "bank_id": "bea", "wilaya_code": "42", "lat": 36.5888142, "lng": 2.4550369, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 36.5889833, "lng": 2.4560666, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/10127856815", "checked_at": "2026-12-12", "note": "BEA point in Tipaza: name 'BEA'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bea-dga_blida-0-agences-1",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Boufarik; the OpenStreetMap node is the only BEA object in that commune, and no other BEA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 3,675 m from the locator's approximate point.",
+      "expect": { "name": "بوفاريك", "address": "3، شارع سويداني بوجمعة بوفاريك", "bank_id": "bea", "wilaya_code": "09", "lat": 36.5554974, "lng": 2.9469612, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 36.5736376, "lng": 2.9125696, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4441055390", "checked_at": "2026-12-12", "note": "BEA point in Boufarik: name \"Banque extérieure d'Algérie\"." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bea-dga_blida-0-agences-6",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Djelfa; the OpenStreetMap node is the only BEA object in that commune, and no other BEA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 1,170 m from the locator's approximate point.",
+      "expect": { "name": "الجلفة", "address": "مدينة بن ربيح الجلفة", "bank_id": "bea", "wilaya_code": "17", "lat": 34.6565674, "lng": 3.2407645, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 34.665054, "lng": 3.2483205, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2446201074", "checked_at": "2026-12-12", "note": "BEA point in Djelfa: name \"Banque extérieure d'Algérie\"." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bea-dga_constantine-0-agences-4",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Oum El Bouaghi; the OpenStreetMap node is the only BEA object in that commune, and no other BEA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 1,676 m from the locator's approximate point.",
+      "expect": { "name": "أم البواقي", "address": "شارع 1 نوفمبر، 50 مسكن، أم البواقي", "bank_id": "bea", "wilaya_code": "04", "lat": 35.8627074, "lng": 7.130758999999999, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 35.8748375, "lng": 7.1197106, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/5373539741", "checked_at": "2026-12-12", "note": "BEA point in Oum El Bouaghi: name \"Banque extérieure d'Algérie\"." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bea-dga_mostaganem-0-agences-1",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Mascara; the OpenStreetMap node is the only BEA object in that commune, and no other BEA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 121 m from the locator's approximate point.",
+      "expect": { "name": "معسكر", "address": "شارع 1 نوفمبر معسكر", "bank_id": "bea", "wilaya_code": "29", "lat": 35.395451900000005, "lng": 0.1394272, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 35.3963088, "lng": 0.1402459, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3376264148", "checked_at": "2026-12-12", "note": "BEA point in Mascara: name \"Banque extérieure d'Algérie\"." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bea-dga_oran-0-agences-3",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Bechar; the OpenStreetMap node is the only BEA object in that commune, and no other BEA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 166 m from the locator's approximate point.",
+      "expect": { "name": "بشار", "address": "37، شارع العقيد لطفي بشار", "bank_id": "bea", "wilaya_code": "08", "lat": 31.6190312, "lng": -2.2140398, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 31.6175907, "lng": -2.2135707, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2777390437", "checked_at": "2026-12-12", "note": "BEA point in Bechar: name \"Banque extérieure d'Algérie\"." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bea-dga_setif-0-agences-11",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Ouled Djellal; the OpenStreetMap node is the only BEA object in that commune, and no other BEA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 1,101 m from the locator's approximate point.",
+      "expect": { "name": "أولاد جلال", "address": "التعاونية العقارية منظر جميل رقم 13 بلدية أولاد جلال", "bank_id": "bea", "wilaya_code": "51", "lat": 34.4303855, "lng": 5.0611761, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 34.4384924, "lng": 5.0680611, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/11500258886", "checked_at": "2026-12-12", "note": "BEA point in Ouled Djellal: name 'البنك الخارجي الجزائري'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bea-dga_tlemcen-0-agences-3",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Ain Temouchent; the OpenStreetMap node is the only BEA object in that commune, and no other BEA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 1,051 m from the locator's approximate point.",
+      "expect": { "name": "عين تموشنت", "address": "61، شارع 1 نوفمبر 54 عين تموشنت", "bank_id": "bea", "wilaya_code": "46", "lat": 35.3038931, "lng": -1.1391863, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 35.2944854, "lng": -1.1402712, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3391024944", "checked_at": "2026-12-12", "note": "BEA point in Ain Temouchent: name 'BEA البنك الجزائري الخارجي'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bea-dga_tlemcen-0-agences-4",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Beni Saf; the OpenStreetMap node is the only BEA object in that commune, and no other BEA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 157 m from the locator's approximate point.",
+      "expect": { "name": "بني صاف", "address": "10، شارع الجمهورية بني صاف", "bank_id": "bea", "wilaya_code": "46", "lat": 35.3036794, "lng": -1.3831312, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 35.3031711, "lng": -1.3847449, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/5350124325", "checked_at": "2026-12-12", "note": "BEA point in Beni Saf: name \"Banque extérieure d'Algérie\"." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bna-98",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Ain M'lila; the OpenStreetMap way is the only BNA object in that commune, and no other BNA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Agence Ain M'Lila", "address": "Route Batna - Centre Commercial- Ain Mlila", "bank_id": "bna", "wilaya_code": "04", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.0274346, "lng": 6.5740253, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/1180839878", "checked_at": "2026-12-12", "note": "BNA point in Ain M'lila: name \"Banque nationale d'Algérie\"." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "cnep-81",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Larbaa Nath Irathen; the OpenStreetMap node is the only CNEP object in that commune, and no other CNEP branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 16,263 m from the locator's approximate point.",
+      "expect": { "name": "Larbaa Nath Irathen", "address": "Avenue Abane Ramdane  Larbaa Nath lrathen", "bank_id": "cnep", "wilaya_code": "15", "lat": 36.7114351, "lng": 4.0500444, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 36.6352082, "lng": 4.2056723, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4580182697", "checked_at": "2026-12-12", "note": "CNEP point in Larbaa Nath Irathen: name 'CNEP-Banque'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "cpa-8",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names El Milia; the OpenStreetMap node is the only CPA object in that commune, and no other CPA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). It moves 6 m from the locator's approximate point.",
+      "expect": { "name": "Agence El Milia", "address": "Rue Boutala Ahcène-", "bank_id": "cpa", "wilaya_code": "18", "lat": 36.75269, "lng": 6.27, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 36.7527419, "lng": 6.2699791, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4396145489", "checked_at": "2026-12-12", "note": "CPA point in El Milia: name \"Crédit populaire d'Algérie\"." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "fransabank-constantine",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Constantine; the OpenStreetMap node is the only FRANSABANK object in that commune, and no other FRANSABANK branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Constantine", "address": "Cité Ali Besbes, Lot G N° 23, Sidi Mabrouk, Constantine.", "bank_id": "fransabank", "wilaya_code": "25", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.3575708, "lng": 6.6357433, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4828121570", "checked_at": "2026-12-12", "note": "FRANSABANK point in Constantine: name 'Fransabank Al-Djazaïr'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "fransabank-tlemcen",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Tlemcen; the OpenStreetMap node is the only FRANSABANK object in that commune, and no other FRANSABANK branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Tlemcen", "address": "Section 149, Ilot 138, lieu-dit Bab Wahrane, Tlemcen.", "bank_id": "fransabank", "wilaya_code": "13", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 34.884488, "lng": -1.3212919, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/10042419050", "checked_at": "2026-12-12", "note": "FRANSABANK point in Tlemcen: name 'Fransabank El Djazaïr SPA'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "hbtf-101",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Dely Ibrahim; the OpenStreetMap node is the only HBTF object in that commune, and no other HBTF branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Agence Dely Ibrahim", "address": "16, Rue Ahmed Ouked, Dely Ibrahim - Alger", "bank_id": "hbtf", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7601418, "lng": 2.9868471, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2844149757", "checked_at": "2026-12-12", "note": "HBTF point in Dely Ibrahim: name 'Housing Bank'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-bab-oued",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Bab El Oued; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Bab El Oued", "address": "01 Rue Meriem Abdelaziz Bab El Oued", "bank_id": "sga", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7916427, "lng": 3.0586396, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2763791222", "checked_at": "2026-12-12", "note": "SGA point in Bab El Oued: name 'Société Générale'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-baba-hassen",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Baba Hassen; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Baba Hassen", "address": "Lot du 1er Novembre 1954 N°127 Baba Hassen", "bank_id": "sga", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.6991656, "lng": 2.973132, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4768612930", "checked_at": "2026-12-12", "note": "SGA point in Baba Hassen: name 'سوسيتيه جنرال'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-batna",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Batna; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Batna", "address": "Les Allées Ben Boulaid - 10 rue Ali Nemer", "bank_id": "sga", "wilaya_code": "05", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.5544326, "lng": 6.1785436, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4369857489", "checked_at": "2026-12-12", "note": "SGA point in Batna: name 'Société Générale Western Union'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-biskra",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Biskra; the OpenStreetMap way is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Biskra", "address": "8, Boulevard 1er Novembre 1954 - Biskra - 07000", "bank_id": "sga", "wilaya_code": "07", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 34.8566409, "lng": 5.724862, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/336421889", "checked_at": "2026-12-12", "note": "SGA point in Biskra: name 'Société Générale'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-bordj-kiffane",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Bordj El Kiffan; the OpenStreetMap way is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Bordj El Kiffan", "address": "27 rue Colonel Amirouche - Bordj El Kiffan", "bank_id": "sga", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7425133, "lng": 3.1868839, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/1171993432", "checked_at": "2026-12-12", "note": "SGA point in Bordj El Kiffan: name 'Société Générale'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-bouira",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Bouira; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Bouira", "address": "Cité 1100 logements LSP - Promotion Banouh - Bouira", "bank_id": "sga", "wilaya_code": "10", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.3787713, "lng": 3.8861596, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3129474595", "checked_at": "2026-12-12", "note": "SGA point in Bouira: name 'Société Générale Bouira Lbanka Société Générale'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-bouzareah",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Bouzareah; the OpenStreetMap way is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Bouzareah", "address": "101 rue Ali Remli - Deux Piliers - Bouzareah", "bank_id": "sga", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7849933, "lng": 3.0133545, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/1171810551", "checked_at": "2026-12-12", "note": "SGA point in Bouzareah: name 'Société Générale'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-dely-ibrahim",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Dely Ibrahim; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Dely Ibrahim", "address": "12, Rue Ahmed Ouaked, Dely Brahim", "bank_id": "sga", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.761259, "lng": 2.9903827, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2844149756", "checked_at": "2026-12-12", "note": "SGA point in Dely Ibrahim: name 'Société Générale Algerie'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-draria",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Draria; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Draria", "address": "42, Boudjemaa Temim Draria", "bank_id": "sga", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.712364, "lng": 2.9971617, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/1291600396", "checked_at": "2026-12-12", "note": "SGA point in Draria: name 'Société Générale'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-eulma",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names El Eulma; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "El Eulma", "address": "Avenue 1er Novembre 1954 - El Eulma", "bank_id": "sga", "wilaya_code": "19", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.1518383, "lng": 5.6900714, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4405803190", "checked_at": "2026-12-12", "note": "SGA point in El Eulma: name 'سوسيتيه جنرال'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-ghardaia",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Ghardaia; the OpenStreetMap way is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Ghardaia", "address": "02, Boulevard Emir Abdelkader 47000 Ghardaïa", "bank_id": "sga", "wilaya_code": "47", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 32.4863384, "lng": 3.6760047, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/668669957", "checked_at": "2026-12-12", "note": "SGA point in Ghardaia: name 'Société Générale Algérie;سوسيتيه جنرال'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-harrach-belle-vue",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names El Harrach; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "El Harrach", "address": "15, rue des frères Bouzid El Harrach", "bank_id": "sga", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7283739, "lng": 3.1408982, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/5464938726", "checked_at": "2026-12-12", "note": "SGA point in El Harrach: name 'سوسيتيه جنرال'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-httpsgooglmapshiz3qn1ugzntjqnp8",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Boufarik; the OpenStreetMap way is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Boufarik", "address": "60 rue Ali Mokhtari - Boufarik 09400", "bank_id": "sga", "wilaya_code": "09", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.5716557, "lng": 2.9117916, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/222155094", "checked_at": "2026-12-12", "note": "SGA point in Boufarik: name 'سوسيتيه جنرال'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-jijel",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Jijel; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Jijel", "address": "75 rue des Moudjahidines - Oasis Jijel 18000", "bank_id": "sga", "wilaya_code": "18", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.8177265, "lng": 5.7563236, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/2468674122", "checked_at": "2026-12-12", "note": "SGA point in Jijel: name 'سوسيتيه جنرال'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-khenchla",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Khenchela; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Khenchla", "address": "18 rue de la Palestine - Khenchela 40000", "bank_id": "sga", "wilaya_code": "40", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.4316192, "lng": 7.1449966, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4089957249", "checked_at": "2026-12-12", "note": "SGA point in Khenchela: name 'Société Générale'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-mascara",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Mascara; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Mascara", "address": "1 boulevard de l'ALN - Cité Bel Air - Mascara", "bank_id": "sga", "wilaya_code": "29", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.4017697, "lng": 0.1405542, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4654350690", "checked_at": "2026-12-12", "note": "SGA point in Mascara: name 'Société Générale Algérie Mascara'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-medea",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Médéa; the OpenStreetMap way is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Médéa", "address": "Boulevard 5 Juillet Theniet El Hadjer Médéa 26000", "bank_id": "sga", "wilaya_code": "26", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.265602, "lng": 2.7673839, "geo_precision": "approximate", "geo_method": "osm_way" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/way/1173494660", "checked_at": "2026-12-12", "note": "SGA point in Médéa: name 'Société Générale'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-msila",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names M'Sila; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "M sila", "address": "Cité Belle Vue- N°206- Route de Boussaâda - M’sila", "bank_id": "sga", "wilaya_code": "28", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.6980287, "lng": 4.5383768, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/5597243076", "checked_at": "2026-12-12", "note": "SGA point in M'Sila: name 'Société Générale'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-skikda",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Skikda; the OpenStreetMap node is the only SGA object in that commune, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs).",
+      "expect": { "name": "Skikda", "address": "Cité Beni Malak la Rocade - Skikda", "bank_id": "sga", "wilaya_code": "21", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.8836891, "lng": 6.9004889, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4289858789", "checked_at": "2026-12-12", "note": "SGA point in Skikda: name 'Société générale Skikda'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "badr-905",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Bou Saada; the OpenStreetMap node is the only BADR object in that commune, and no other BADR branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). Bou Saada is in wilaya 68 since Décret 26-206. It moves 28,541 m from the locator's rounded placeholder (35, 4).",
+      "expect": { "name": "Bou Saada", "address": "Rue de la Palestine Bousaâda", "bank_id": "badr", "wilaya_code": "68", "lat": 35, "lng": 4, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "lat": 35.2106676, "lng": 4.1792467, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/3821278297", "checked_at": "2026-12-12", "note": "BADR point in Bou Saada: name 'BADR'." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bdl-127",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Bou Saada; the OpenStreetMap node is the only BDL object in that commune, and no other BDL branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs). Bou Saada is in wilaya 68 since Décret 26-206.",
+      "expect": { "name": "Bousaada", "address": "Avenue de la République Bousaâda", "bank_id": "bdl", "wilaya_code": "68", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 35.211135, "lng": 4.1835383, "geo_precision": "exact", "geo_method": "osm_node" },
+      "evidence": [
+        { "url": "https://www.openstreetmap.org/node/4364640204", "checked_at": "2026-12-12", "note": "BDL point in Bou Saada: name 'بنك التنمية المحلية'." }
+      ]
     }
   ]
 }
