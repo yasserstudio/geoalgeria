@@ -32,7 +32,7 @@ import {
   metadata,
 } from "@geoalgeria/pharmacies";
 
-pharmacies().length; // 3810
+pharmacies().length; // 3808
 
 // Everything in Alger (code 16)
 pharmaciesByWilaya(16).length;

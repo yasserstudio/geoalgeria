@@ -31,7 +31,7 @@ import {
   metadata,
 } from "@geoalgeria/pharmacies";
 
-pharmacies().length; // 3810
+pharmacies().length; // 3808
 pharmaciesByWilaya(16).length; // الجزائر العاصمة
 pharmacyById("16-00001")?.commune;
 metadata().wilayas_covered; // 67
