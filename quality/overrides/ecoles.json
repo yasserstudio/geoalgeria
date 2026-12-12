@@ -471,6 +471,510 @@
           "note": "Live OSM tags read 12 Dec: name=ثانوية المجاهد بوجلين محمد بلقاسم; name:fr=Lycée Boudjelline Mohamed Belkacem."
         }
       ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "03-00027",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 9 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"متوسطة شراك عبد القادر\". The name states the cycle (moyen), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "متوسطة شراك عبد القادر", "name_ar": "متوسطة شراك عبد القادر", "cycle": "moyen", "cycle_label_fr": "Collège d'enseignement moyen (CEM)", "cycle_label_ar": "متوسطة", "cycle_label_en": "Middle school (CEM)" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/33.791064/2.874226",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id edd3662d-b681-4a92-9362-2d7e43d75df6, category middle_school, confidence 0.44, upstream source Meta, raw names.primary=نشاطات متوسطة شراك عبد القادر."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "05-00246",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 43 m away, no other record of the package is nearer to it, and its name states the kind of place. The name states the cycle (moyen), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "متوسطة وادي الماء الجديدة", "name_ar": "متوسطة وادي الماء الجديدة", "cycle": "moyen", "cycle_label_fr": "Collège d'enseignement moyen (CEM)", "cycle_label_ar": "متوسطة", "cycle_label_en": "Middle school (CEM)" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.642881/5.987260",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id f04836c6-42c6-4c8e-b4b7-ace23196e1c1, category school, confidence 0.54, upstream source Meta, raw names.primary=متوسطة وادي الماء الجديدة."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "09-00220",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 7 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مدرسة منصور الطاهر", "name_ar": "مدرسة منصور الطاهر" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.572097/3.141116",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id be3a7520-99c0-4138-999e-8e0ee881fafb, category elementary_school, confidence 0.49, upstream source Meta, raw names.primary=مدرسة منصور الطاهر."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "10-00234",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 13 m away, no other record of the package is nearer to it, and its name states the kind of place. The name states the cycle (secondaire), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "ثانوية بالو محمد سرير", "name_ar": "ثانوية بالو محمد سرير", "cycle": "secondaire", "cycle_label_fr": "Lycée", "cycle_label_ar": "ثانوية", "cycle_label_en": "Secondary school" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.287449/3.915754",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id e16e206b-27d9-40fc-85ec-f47d8b03a75e, category high_school, confidence 0.56, upstream source Meta, raw names.primary=ثانوية بالو محمد سرير."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "16-00775",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 24 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مدرسة حديقة الحرية", "name_ar": "مدرسة حديقة الحرية" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.761312/3.046517",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 6d2be90b-f47d-4af0-b444-c348d50f62f1, category school, confidence 0.53, upstream source Meta, raw names.primary=مدرسة حديقة الحرية."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "16-01291",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 25 m away, no other record of the package is nearer to it, and its name states the kind of place. The name states the cycle (moyen), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "متوسطة محمد عبزيو", "name_ar": "متوسطة محمد عبزيو", "cycle": "moyen", "cycle_label_fr": "Collège d'enseignement moyen (CEM)", "cycle_label_ar": "متوسطة", "cycle_label_en": "Middle school (CEM)" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.683568/2.954224",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 179e4e49-6780-4448-9170-15a04c7d1c9e, category education, confidence 0.70, upstream source Meta, raw names.primary=متوسطة محمد عبزيو."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "16-01361",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 38 m away, no other record of the package is nearer to it, and its name states the kind of place. The name states the cycle (primaire), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "مدرسة الإرشاد الابتدائية", "name_ar": "مدرسة الإرشاد الابتدائية", "cycle": "primaire", "cycle_label_fr": "École primaire", "cycle_label_ar": "مدرسة ابتدائية", "cycle_label_en": "Primary school" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.788133/3.057585",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id e723322c-594d-47d7-84cc-f4df8cfd1e50, category elementary_school, confidence 0.51, upstream source Meta, raw names.primary=مدرسة الإرشاد الابتدائية."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "18-00020",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 17 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مدرسة بوبكر محمد", "name_ar": "مدرسة بوبكر محمد" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.637883/6.289090",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id c27e3d63-f967-480e-9e4a-70b12e48af39, category middle_school, confidence 0.62, upstream source Meta, raw names.primary=مدرسة بوبكر محمد."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "19-00190",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 34 m away, no other record of the package is nearer to it, and its name states the kind of place. The name states the cycle (primaire), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "ابتدائية دحمان بوجلال", "name_ar": "ابتدائية دحمان بوجلال", "cycle": "primaire", "cycle_label_fr": "École primaire", "cycle_label_ar": "مدرسة ابتدائية", "cycle_label_en": "Primary school" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.195456/5.266657",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id dbe5fcd7-dfc0-49ca-ac12-5e0d003e1a98, category elementary_school, confidence 0.74, upstream source Meta, raw names.primary=ابتدائية دحمان بوجلال."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "19-00214",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 48 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"روضة نور الحبيب\".",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "روضة نور الحبيب", "name_ar": "روضة نور الحبيب" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.192596/5.328423",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id d07cd36e-34cd-45e7-8108-be2aecddf435, category preschool, confidence 0.55, upstream source Meta, raw names.primary=روضة نور الحبيب عين أرنات."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "19-00531",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 14 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"ثانوية الشيخ بوعمامة\". The name states the cycle (secondaire), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "ثانوية الشيخ بوعمامة", "name_ar": "ثانوية الشيخ بوعمامة", "cycle": "secondaire", "cycle_label_fr": "Lycée", "cycle_label_ar": "ثانوية", "cycle_label_en": "Secondary school" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.170897/5.231123",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 8b57b1a1-5be6-4329-94d7-cc8ecbd6123a, category high_school, confidence 0.72, upstream source Meta, raw names.primary=ثانوية الشيخ بوعمامة المهدية -lycee el mahdia."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "19-00539",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 9 m away, no other record of the package is nearer to it, and its name states the kind of place. The name states the cycle (moyen), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "متوسطة عمر أوصيف", "name_ar": "متوسطة عمر أوصيف", "cycle": "moyen", "cycle_label_fr": "Collège d'enseignement moyen (CEM)", "cycle_label_ar": "متوسطة", "cycle_label_en": "Middle school (CEM)" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.659318/5.321532",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id f04fb76b-7885-4c66-a57c-8b48246110f2, category middle_school, confidence 0.50, upstream source Meta, raw names.primary=متوسطة عمر أوصيف."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "19-00557",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 15 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"ابتدائية عرعار العياشي\". The name states the cycle (primaire), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "ابتدائية عرعار العياشي", "name_ar": "ابتدائية عرعار العياشي", "cycle": "primaire", "cycle_label_fr": "École primaire", "cycle_label_ar": "مدرسة ابتدائية", "cycle_label_en": "Primary school" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.115270/5.672102",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 128fea7c-9857-4a85-bc0a-95f788035245, category elementary_school, confidence 0.54, upstream source Meta, raw names.primary=ابتدائية عرعار العياشي حي الدواخة."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "19-00613",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 9 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"ابتدائية الشهيد بوشلاغم الطاهر\". The name states the cycle (primaire), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "ابتدائية الشهيد بوشلاغم الطاهر", "name_ar": "ابتدائية الشهيد بوشلاغم الطاهر", "cycle": "primaire", "cycle_label_fr": "École primaire", "cycle_label_ar": "مدرسة ابتدائية", "cycle_label_en": "Primary school" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.189139/5.443145",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 824e3dfd-a075-4c7a-bd54-1702df9f7fe2, category elementary_school, confidence 0.57, upstream source Meta, raw names.primary=ابتدائيّة الشّهيد بوشلاغم الطّاهر  //سطيف//."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "21-00144",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 47 m away, no other record of the package is nearer to it, and its name states the kind of place. The name states the cycle (secondaire), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_fr": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "Lycée Loucif Rachid", "name_fr": "Lycée Loucif Rachid", "cycle": "secondaire", "cycle_label_fr": "Lycée", "cycle_label_ar": "ثانوية", "cycle_label_en": "Secondary school" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.863475/6.904920",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 55cd4c92-cffc-4c18-85f3-37393d01144c, category high_school, confidence 0.47, upstream source Meta, raw names.primary=Lycée Loucif Rachid."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "23-00015",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 35 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مدرسة رفاس زهوان", "name_ar": "مدرسة رفاس زهوان" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.941090/7.765080",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 3cdd0f80-1877-43b2-b05b-a3cbbbf52334, category elementary_school, confidence 0.56, upstream source Meta, raw names.primary=مدرسة رفاس زهوان."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "24-00059",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 3 m away, no other record of the package is nearer to it, and its name states the kind of place. The name states the cycle (moyen), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_fr": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "CEM Kahl-Rass Abd Almajid", "name_fr": "CEM Kahl-Rass Abd Almajid", "cycle": "moyen", "cycle_label_fr": "Collège d'enseignement moyen (CEM)", "cycle_label_ar": "متوسطة", "cycle_label_en": "Middle school (CEM)" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.375426/7.222709",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 0a82f880-0715-4943-a233-745ee3445b81, category school, confidence 0.53, upstream source Meta, raw names.primary=CEM Kahl-Rass Abd Almajid."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "25-00084",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 7 m away, no other record of the package is nearer to it, and its name states the kind of place. The name states the cycle (moyen), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "متوسطة مسيلي عبد السلام", "name_ar": "متوسطة مسيلي عبد السلام", "cycle": "moyen", "cycle_label_fr": "Collège d'enseignement moyen (CEM)", "cycle_label_ar": "متوسطة", "cycle_label_en": "Middle school (CEM)" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.376898/6.380966",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 4c1b3ab1-2789-47b5-acab-656457122c30, category education, confidence 0.51, upstream source Meta, raw names.primary=متوسطة مسيلي عبد السلام."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "25-00152",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 18 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مدرسة خنطول شعبان", "name_ar": "مدرسة خنطول شعبان" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.444500/6.647469",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 0a194b82-b01b-4631-8362-1ae67ca6774b, category school, confidence 0.45, upstream source Meta, raw names.primary=مدرسة خنطول شعبان."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "28-00108",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 40 m away, no other record of the package is nearer to it, and its name states the kind of place. The name states the cycle (moyen), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "متوسطة فلاك علاوة", "name_ar": "متوسطة فلاك علاوة", "cycle": "moyen", "cycle_label_fr": "Collège d'enseignement moyen (CEM)", "cycle_label_ar": "متوسطة", "cycle_label_en": "Middle school (CEM)" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.655101/5.028869",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 9532b849-96e3-4c1a-ae61-714ea57fc8cb, category middle_school, confidence 0.44, upstream source Meta, raw names.primary=متوسطة فلاك علاوة."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "28-00115",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 24 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مدرسة دشوشة القديمة", "name_ar": "مدرسة دشوشة القديمة" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.709735/4.538716",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id ff6f6e86-52ef-4f5c-97ad-a51465674e4e, category school, confidence 0.67, upstream source Meta, raw names.primary=مدرسة دشوشة القديمة."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "29-00120",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 29 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"ثانوية زقاي إبراهيم\". The name states the cycle (secondaire), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "ثانوية زقاي إبراهيم", "name_ar": "ثانوية زقاي إبراهيم", "cycle": "secondaire", "cycle_label_fr": "Lycée", "cycle_label_ar": "ثانوية", "cycle_label_en": "Secondary school" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.591162/0.076351",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id c9e8b13e-2fd7-4e0e-8d3c-f1f0754d93f9, category high_school, confidence 0.53, upstream source Meta, raw names.primary=ثانوية زقاي ابراهيم -المحمدية-."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "31-00369",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 36 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مدرسة غزالي", "name_ar": "مدرسة غزالي" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.701783/-0.659706",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id d1357b9f-6126-4b43-99f0-cbee88a48e64, category elementary_school, confidence 0.58, upstream source Meta, raw names.primary=مدرسة غزالي."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "35-00141",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 19 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"مدرسة الإخوة مسعودي\".",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مدرسة الإخوة مسعودي", "name_ar": "مدرسة الإخوة مسعودي" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.760332/3.370714",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 7d2fa538-3cbd-4e53-aa56-d9224f9c0f23, category school, confidence 0.72, upstream source Meta, raw names.primary=مدرسة الاخوة مسعودي."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "35-00206",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 20 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"مدرسة 11 ديسمبر 1960\".",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مدرسة 11 ديسمبر 1960", "name_ar": "مدرسة 11 ديسمبر 1960" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.753099/3.442716",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id b23ba87d-10a4-40dd-9f8f-c302dc4c6e37, category school, confidence 0.52, upstream source Meta, raw names.primary=مدرسة 11 ديسمبر 1960 قورصو."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "40-00028",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 36 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Lycée Athmani Ibrahim\". The name states the cycle (secondaire), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_fr": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "Lycée Athmani Ibrahim", "name_fr": "Lycée Athmani Ibrahim", "cycle": "secondaire", "cycle_label_fr": "Lycée", "cycle_label_ar": "ثانوية", "cycle_label_en": "Secondary school" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.493100/6.930560",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id aba235b2-0b08-420a-b068-1369c5b73f19, category high_school, confidence 0.45, upstream source Meta, raw names.primary=Lycé AthMàNi IbRàHiM."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "45-00034",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 41 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"مدرسة تاج عبد السلام\".",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مدرسة تاج عبد السلام", "name_ar": "مدرسة تاج عبد السلام" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/33.287635/-0.761197",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id b7f9f403-42e1-4e80-8c56-ac7e231b606b, category public_school, confidence 0.57, upstream source Meta, raw names.primary=مدرسة تاج عبد السلام - Tadj Abdeslam Primary."
+        }
+      ]
+    },
+    {
+      "file": "ecoles.json",
+      "record_id": "60-00032",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 50 m away, no other record of the package is nearer to it, and its name states the kind of place. The name states the cycle (moyen), so the cycle fields move from autre with it.",
+      "expect": { "name": null, "name_ar": null, "cycle": "autre", "cycle_label_fr": "École (cycle non précisé)", "cycle_label_ar": "مدرسة (المستوى غير محدد)", "cycle_label_en": "School (level not specified)" },
+      "patch": { "name": "متوسطة أولاد عمار", "name_ar": "متوسطة أولاد عمار", "cycle": "moyen", "cycle_label_fr": "Collège d'enseignement moyen (CEM)", "cycle_label_ar": "متوسطة", "cycle_label_en": "Middle school (CEM)" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.462468/5.152283",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 2050515d-3d23-40a1-b73a-c01da3a2d507, category middle_school, confidence 0.41, upstream source Meta, raw names.primary=متوسطة أولاد عمار."
+        }
+      ]
     }
   ]
 }

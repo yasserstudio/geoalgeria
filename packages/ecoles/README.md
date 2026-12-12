@@ -48,17 +48,17 @@ const named = all.filter((e) => e.name_fr);
 
 | Dataset | Count | Coordinates | Notes |
 | --- | --- | --- | --- |
-| Schools | **11,847** | ✅ all | 8,228 named, 69 wilayas |
+| Schools | **11,847** | ✅ all | 8,256 named, 69 wilayas |
 
 **By cycle**
 
 | Cycle | Count | Meaning |
 | --- | --- | --- |
-| `primaire` | 3,778 | école primaire (ISCED 1) |
-| `moyen` | 2,362 | collège d'enseignement moyen / CEM (ISCED 2) |
-| `secondaire` | 1,497 | lycée (ISCED 3) |
+| `primaire` | 3,782 | école primaire (ISCED 1) |
+| `moyen` | 2,370 | collège d'enseignement moyen / CEM (ISCED 2) |
+| `secondaire` | 1,502 | lycée (ISCED 3) |
 | `prescolaire` | 266 | préscolaire / maternelle / روضة (ISCED 0) |
-| `autre` | 3,944 | school of undetermined cycle (unnamed, or a name with no cycle word) |
+| `autre` | 3,927 | school of undetermined cycle (unnamed, or a name with no cycle word) |
 
 > **This is an OpenStreetMap extract, not an official registry.** Coverage is
 > partial and uneven by wilaya, 11,847 schools mapped against the 29,702
@@ -186,7 +186,7 @@ Hakkoumi Kaddour"); acronyms such as CEM, CFPA or INSFP stay in capitals.
 
 **Road addresses.** A record with no address whose exact point lies within 25 m of a named OpenStreetMap street (residential to primary, never a trunk road or motorway) carries that street and its commune as `address`, such as "Rue Didouche Mourad, Alger Centre", marked `address_source: "derived_osm_road"`. It is our inference from the map, not an address the operator or a mapper gave, and 556 records carry one. Any other `address` has no `address_source`. The table behind it is `quality/road-addresses/` in the repository.
 
-**Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/ecoles.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull. A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
+**Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/ecoles.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull, or, where OpenStreetMap has none, the name of the matching place in Overture Maps (release 2026-11-18.0, CDLA-Permissive-2.0; 28 records in December 2026). A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
 
 ## Need the administrative divisions too?
 

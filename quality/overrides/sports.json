@@ -427,6 +427,60 @@
           "checked_at": "2026-10-01"
         }
       ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "03533",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 3 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Stade du 20-Août-1955\".",
+      "expect": { "name": null },
+      "patch": { "name": "Stade du 20-Août-1955" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.069423/4.786090",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id a7789fc3-5732-4611-9184-2c1c1be90e86, category stadium_arena, confidence 0.71, upstream source Meta, raw names.primary=Stade du 20-Août-1955 (Bordj Bou Arreridj)."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "03573",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 3 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Salle Omnisports Mohamed Benlaredj\".",
+      "expect": { "name": null },
+      "patch": { "name": "Salle Omnisports Mohamed Benlaredj" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.761489/3.470831",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 6fb170e0-d215-4f18-8f8a-0076587f3807, category gym, confidence 0.46, upstream source Meta, raw names.primary=Salle Omnisport Mohamed Benlaredj."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "04243",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 28 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Stade Olympique de Koléa\".",
+      "expect": { "name": null },
+      "patch": { "name": "Stade Olympique de Koléa" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.643380/2.755818",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 685099d2-ebef-48df-aa1f-5d76e4623348, category stadium_arena, confidence 0.46, upstream source Meta, raw names.primary=Stade olympique de Koléa."
+        }
+      ]
     }
   ]
 }

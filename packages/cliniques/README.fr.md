@@ -52,7 +52,7 @@ const urgences = all.filter((c) => c.emergency);
 
 | Jeu de données | Nombre | Coordonnées | Notes |
 | --- | --- | --- | --- |
-| Structures de soins | **1 902** | ✅ toutes | 1 598 nommées, 66 wilayas |
+| Structures de soins | **1 902** | ✅ toutes | 1 601 nommées, 66 wilayas |
 
 **Par type**
 
@@ -233,7 +233,7 @@ l'établissement lui-même (ADR 0008), 1 912 en tout ; les 2 autres valent
 > une limite de wilaya. La wilaya est de fait exacte ; la commune reste
 > approchée (proximité de centroïde, pas inclusion dans un polygone).
 
-**Corrections revues.** Un enregistrement peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/cliniques.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction. Un enregistrement corrigé porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
+**Corrections revues.** Un enregistrement peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/cliniques.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction ou, faute de nom dans OpenStreetMap, le nom du lieu correspondant dans Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0 ; 3 enregistrements en décembre 2026). Un enregistrement corrigé porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
 
 ## Besoin aussi des divisions administratives ?
 

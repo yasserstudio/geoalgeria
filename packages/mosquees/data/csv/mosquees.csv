@@ -1504,7 +1504,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,commune_ar,commune_ar_s
 05-0010,,,,05,0527,Lemsane,لمسان,derived,35.653942,5.77983,exact,osm_node,osm,"{""osm"":""node/4579425112""}",,,,,
 05-0011,Mosquée Ennour,Mosquée Ennour,مسجد النور,05,0501,Batna,باتنة,derived,35.552075,6.167794,exact,osm_node,osm,"{""osm"":""node/4585438113""}",sunni,,,,
 05-0012,مسجد سيدي علي,Mosquée,مسجد سيدي علي,05,0517,Kimmel,كيمل,derived,35.21632,6.54485,exact,osm_node,osm,"{""osm"":""node/4965021525""}",,,,,
-05-0013,,,,05,0501,Batna,باتنة,derived,35.551558,6.15695,exact,osm_node,osm,"{""osm"":""node/5042296800""}",sunni,,,,
+05-0013,مسجد الغفران,,مسجد الغفران,05,0501,Batna,باتنة,derived,35.551558,6.15695,exact,osm_node,osm,"{""osm"":""node/5042296800""}",sunni,corrected,2026-12-12,geoalgeria-overture-name-review,"[""https://explore.overturemaps.org/#19/35.551488/6.157116""]"
 05-0014,,,,05,0539,Gosbat,القصبات,derived,35.708194,5.454992,exact,osm_node,osm,"{""osm"":""node/5937122858""}",,,,,
 05-0015,,,,05,0510,Guigba,القيقبة,derived,35.729352,5.515823,exact,osm_node,osm,"{""osm"":""node/9743917696""}",,,,,
 05-0016,mosquée d'errahman de Batna,mosquée d'errahman de Batna,مسجــد الرحمان باتنة,05,0501,Batna,باتنة,derived,35.554997,6.174206,exact,osm_way,wikidata+osm,"{""wikidata"":""Q108320874"",""osm"":""way/194009128""}",sunni,,,,
@@ -3517,7 +3517,7 @@ id,name,name_fr,name_ar,wilaya_code,commune_code,commune,commune_ar,commune_ar_s
 09-0431,Masjid Omar Ibn Khattab,Masjid Omar Ibn Khattab,مسجد عمر بن الخطاب,09,0922,Oued Djer,وادي جر,derived,36.42145,2.567176,exact,osm_way,osm,"{""osm"":""way/1202094977""}",sunni,,,,
 09-0432,Mosquée Othman Ibn Affan,Mosquée Othman Ibn Affan,,09,0920,Boufarik,بوفاريك,derived,36.569184,2.912028,exact,osm_way,osm,"{""osm"":""way/222155075""}",sunni,,,,
 09-0433,Bousadra(Kdar),Bousadra(Kdar),,09,0926,Bougara,بوقرة,derived,36.524691,3.091884,exact,osm_way,osm,"{""osm"":""way/265950750""}",,,,,
-09-0434,,,,09,0926,Bougara,بوقرة,derived,36.54819,3.082895,exact,osm_way,osm,"{""osm"":""way/266929933""}",,,,,
+09-0434,مسجد التقوى,,مسجد التقوى,09,0926,Bougara,بوقرة,derived,36.54819,3.082895,exact,osm_way,osm,"{""osm"":""way/266929933""}",,corrected,2026-12-12,geoalgeria-overture-name-review,"[""https://explore.overturemaps.org/#19/36.548363/3.083296""]"
 09-0435,Mosquée Bashir Ibrahimi مسجد البشير الابراهيمي,Mosquée Bashir Ibrahimi,مسجد البشير الابراهيمي,09,0918,Meftah,مفتاح,derived,36.618328,3.224554,exact,osm_way,osm,"{""osm"":""way/330397136""}",sunni,,,,
 09-0436,,,,09,0918,Meftah,مفتاح,derived,36.610374,3.218982,exact,osm_way,osm,"{""osm"":""way/408313876""}",,,,,
 09-0437,مسجد الخلفاء الراشدين,Masdjid,مسجد الخلفاء الراشدين,09,0911,Chiffa,الشفة,derived,36.488132,2.731789,exact,osm_way,osm,"{""osm"":""way/730896793""}",,,,,
@@ -20232,7 +20232,7 @@ La mosquée d'Abu Dharr Al-Ghifari",مسجد أبا ذر الغفاري بريك
 65-0161,مسجد يروكة 35/3,,مسجد يروكة 35/3,68,2823,Tamsa,تامسة,derived,35.179732,3.764302,exact,wikidata,wikidata,"{""wikidata"":""Q137881992""}",,,,,
 65-0162,Ibn Rochd,Ibn Rochd,,65,1731,Aïn Ouessara,عين وسارة,derived,35.44902,2.897667,exact,osm_way,osm,"{""osm"":""way/257414022""}",,,,,
 65-0163,Moussala,Moussala,,65,1708,Birine,البيرين,derived,35.70349,3.214455,exact,osm_way,osm,"{""osm"":""way/386317510""}",sunni,,,,
-65-0164,,,,68,2823,Tamsa,تامسة,derived,35.176959,3.720773,exact,osm_way,osm,"{""osm"":""way/503595845""}",sunni,,,,
+65-0164,مسجد بلال بن رباح,,مسجد بلال بن رباح,68,2823,Tamsa,تامسة,derived,35.176959,3.720773,exact,osm_way,osm,"{""osm"":""way/503595845""}",sunni,corrected,2026-12-12,geoalgeria-overture-name-review,"[""https://explore.overturemaps.org/#19/35.176874/3.720743""]"
 66-0001,مسجد القدس,Masdjid,مسجد القدس,66,1717,Messaad,مسعد,derived,34.17398,3.501739,exact,osm_node,osm,"{""osm"":""node/2177702812""}",,,,,
 66-0002,,,,66,1734,Amourah,عمورة,derived,34.355598,3.872538,exact,osm_node,osm,"{""osm"":""node/3846342444""}",sunni,,,,
 66-0003,mosque zaouia مسجد الزاوية,Masdjid,mosque zaouia مسجد الزاوية,66,1717,Messaad,مسعد,derived,34.156247,3.554361,exact,osm_node,osm,"{""osm"":""node/3886216419""}",,,,,

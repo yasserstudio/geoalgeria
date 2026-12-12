@@ -101,6 +101,8 @@ const المسابح = sports.facilitiesByType("P25");      // كل مسابح 2
 (<https://sig.mjs.gov.dz/dashboard/viewer>). نفّذ `npm run fetch` لإعادة توليد البيانات
 من النظام المباشر.
 
+تترك طبقة الوزارة كثيرًا من المنشآت بلا اسم. ثلاث منها تحمل اسمًا مُراجَعًا هو اسم المكان المطابق في Overture Maps (الإصدار 2026-11-18.0، رخصة CDLA-Permissive-2.0)، عبر سجل التصحيحات `quality/overrides/sports.json` في المستودع، وتحمل هذه السجلات `review_status` و`reviewed_at` و`reviewed_by` و`review_evidence`.
+
 ## الترخيص والإسناد
 
 الكود مرخص [MIT](LICENSE). البيانات حقوق النشر © **وزارة الشباب والرياضة**، معاد توزيعها

@@ -21228,8 +21228,8 @@
       },
       "properties": {
         "id": "15-00064",
-        "name": null,
-        "name_fr": null,
+        "name": "Clinique Nord Africa",
+        "name_fr": "Clinique Nord Africa",
         "name_ar": null,
         "wilaya_code": "15",
         "commune_code": "1540",
@@ -21255,7 +21255,13 @@
         "address": null,
         "phone": null,
         "opening_hours": null,
-        "emergency": null
+        "emergency": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.541252/3.958500"
+        ]
       }
     },
     {
@@ -32519,8 +32525,8 @@
       },
       "properties": {
         "id": "16-00276",
-        "name": null,
-        "name_fr": null,
+        "name": "Clinique ORL Hussein Dey",
+        "name_fr": "Clinique ORL Hussein Dey",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1617",
@@ -32546,7 +32552,13 @@
         "address": null,
         "phone": null,
         "opening_hours": null,
-        "emergency": null
+        "emergency": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.736671/3.095581"
+        ]
       }
     },
     {
@@ -57049,8 +57061,8 @@
       },
       "properties": {
         "id": "34-00012",
-        "name": null,
-        "name_fr": null,
+        "name": "Clinique Ophtalmologique Mohabeddine Slimane",
+        "name_fr": "Clinique Ophtalmologique Mohabeddine Slimane",
         "name_ar": null,
         "wilaya_code": "34",
         "commune_code": "3401",
@@ -57077,6 +57089,12 @@
         "phone": null,
         "opening_hours": null,
         "emergency": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.076627/4.768026"
+        ],
         "address_source": "derived_osm_road"
       }
     },

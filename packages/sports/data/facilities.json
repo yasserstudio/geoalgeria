@@ -106878,7 +106878,7 @@
   },
   {
     "id": "03533",
-    "name": null,
+    "name": "Stade du 20-Août-1955",
     "wilaya_code": "34",
     "commune_code": "3401",
     "commune": "BORDJ BOU ARRERIDJ",
@@ -106905,7 +106905,13 @@
     "operational": true,
     "pmr": null,
     "surface_built_m2": 5480,
-    "surface_land_m2": 263585
+    "surface_land_m2": 263585,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-overture-name-review",
+    "review_evidence": [
+      "https://explore.overturemaps.org/#19/36.069423/4.786090"
+    ]
   },
   {
     "id": "03534",
@@ -108110,7 +108116,7 @@
   },
   {
     "id": "03573",
-    "name": null,
+    "name": "Salle Omnisports Mohamed Benlaredj",
     "wilaya_code": "35",
     "commune_code": "3501",
     "commune": "BOUMERDES",
@@ -108137,7 +108143,13 @@
     "operational": true,
     "pmr": null,
     "surface_built_m2": 2263,
-    "surface_land_m2": 2263
+    "surface_land_m2": 2263,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-overture-name-review",
+    "review_evidence": [
+      "https://explore.overturemaps.org/#19/36.761489/3.470831"
+    ]
   },
   {
     "id": "03574",
@@ -126962,7 +126974,7 @@
   },
   {
     "id": "04243",
-    "name": null,
+    "name": "Stade Olympique de Koléa",
     "wilaya_code": "42",
     "commune_code": "4235",
     "commune": "KOLEA",
@@ -126989,7 +127001,13 @@
     "operational": false,
     "pmr": null,
     "surface_built_m2": 3500,
-    "surface_land_m2": 6700
+    "surface_land_m2": 6700,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-overture-name-review",
+    "review_evidence": [
+      "https://explore.overturemaps.org/#19/36.643380/2.755818"
+    ]
   },
   {
     "id": "04244",

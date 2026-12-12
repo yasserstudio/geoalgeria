@@ -306,6 +306,10 @@ const CORRECTIONS = {
   // wilaya whose shipped polygon holds the point, and only falls back to distance
   // (scripts/lib/build-utils.mjs resolveCommune). Several of the rows below now agree
   // with the source's own address where the nearest centre never did.
+  //
+  // A fourth class: a review-ledger correction (quality/overrides) on a record in the
+  // frozen sample. The row carries the ledger's whole patch and review fields, so
+  // the replay matches what the ledger writer committed.
   mosquees: {
     "16-0914": { commune: "Alger Centre" }, // re-join: Alger Centre's centre left the sea
     // Was a label-only fix until 2026-09-29; Sedraïa's own centre moved 33 km, and
@@ -328,6 +332,7 @@ const CORRECTIONS = {
     "28-00005": { commune: "M'Sila" }, // label
     "40-00009": { commune: "Taouzianat" }, // re-join: Kais' centre moved
     "31-00107": { commune: "Oran" }, // re-join by containment, out of Es Senia
+    "15-00064": { name: "Clinique Nord Africa", name_fr: "Clinique Nord Africa", review_status: "corrected", reviewed_at: "2026-12-12", reviewed_by: "geoalgeria-overture-name-review", review_evidence: ["https://explore.overturemaps.org/#19/36.541252/3.958500"] }, // Overture name, #604 step 2
   },
   ecoles: {
     "16-00039": { commune: "Bir Touta" }, // re-join: Maalma's centre moved

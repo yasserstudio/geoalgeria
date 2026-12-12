@@ -10691,9 +10691,9 @@
       },
       "properties": {
         "id": "04-00040",
-        "name": null,
+        "name": "صيدلية فراح أمال",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "صيدلية فراح أمال",
         "wilaya_code": "04",
         "commune_code": "0401",
         "commune": "Oum El Bouaghi",
@@ -10711,7 +10711,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": true,
-        "address": "cite houria, Oum El Bouaghi 04000"
+        "address": "cite houria, Oum El Bouaghi 04000",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.872949/7.109934"
+        ]
       }
     },
     {
@@ -15906,8 +15912,8 @@
       },
       "properties": {
         "id": "06-00071",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Ait Idir",
+        "name_fr": "Pharmacie Ait Idir",
         "name_ar": null,
         "wilaya_code": "06",
         "commune_code": "0625",
@@ -15927,6 +15933,12 @@
         "opening_hours": "Mo-Su 06:00-00:00",
         "dispensing": null,
         "address": "Rue Si Larbi Touati, Akbou",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.463247/4.534090"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -19850,8 +19862,8 @@
       },
       "properties": {
         "id": "09-00005",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Ennour Khelili",
+        "name_fr": "Pharmacie Ennour Khelili",
         "name_ar": null,
         "wilaya_code": "09",
         "commune_code": "0901",
@@ -19870,7 +19882,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": "البليدة 09000"
+        "address": "البليدة 09000",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.473773/2.822672"
+        ]
       }
     },
     {
@@ -22052,8 +22070,8 @@
       },
       "properties": {
         "id": "09-00069",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Djaouti Miloud",
+        "name_fr": "Pharmacie Djaouti Miloud",
         "name_ar": null,
         "wilaya_code": "09",
         "commune_code": "0911",
@@ -22073,6 +22091,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Khmisti Mohamed, Chiffa",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.460782/2.741542"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -23561,8 +23585,8 @@
       },
       "properties": {
         "id": "10-00015",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Aouchar",
+        "name_fr": "Pharmacie Aouchar",
         "name_ar": null,
         "wilaya_code": "10",
         "commune_code": "1022",
@@ -23581,7 +23605,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": true,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.253228/4.041035"
+        ]
       }
     },
     {
@@ -26952,8 +26982,8 @@
       },
       "properties": {
         "id": "13-00004",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Benhabib Malik",
+        "name_fr": "Pharmacie Benhabib Malik",
         "name_ar": null,
         "wilaya_code": "13",
         "commune_code": "1301",
@@ -26973,6 +27003,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Khedmi Ali, Tlemcen",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/34.882520/-1.303617"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -27949,8 +27985,8 @@
       },
       "properties": {
         "id": "13-00035",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Merabet",
+        "name_fr": "Pharmacie Merabet",
         "name_ar": null,
         "wilaya_code": "13",
         "commune_code": "1301",
@@ -27969,7 +28005,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/34.872033/-1.319388"
+        ]
       }
     },
     {
@@ -29256,8 +29298,8 @@
       },
       "properties": {
         "id": "13-00073",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Ennasr Sekkal Samira",
+        "name_fr": "Pharmacie Ennasr Sekkal Samira",
         "name_ar": null,
         "wilaya_code": "13",
         "commune_code": "1301",
@@ -29276,7 +29318,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/34.885636/-1.305680"
+        ]
       }
     },
     {
@@ -30796,8 +30844,8 @@
       },
       "properties": {
         "id": "14-00028",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Bouziane",
+        "name_fr": "Pharmacie Bouziane",
         "name_ar": null,
         "wilaya_code": "14",
         "commune_code": "1427",
@@ -30816,7 +30864,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.065796/1.062160"
+        ]
       }
     },
     {
@@ -31034,8 +31088,8 @@
       },
       "properties": {
         "id": "14-00036",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Essaada",
+        "name_fr": "Pharmacie Essaada",
         "name_ar": null,
         "wilaya_code": "14",
         "commune_code": "1401",
@@ -31054,7 +31108,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.383945/1.316033"
+        ]
       }
     },
     {
@@ -31068,8 +31128,8 @@
       },
       "properties": {
         "id": "14-00037",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie El Rayane",
+        "name_fr": "Pharmacie El Rayane",
         "name_ar": null,
         "wilaya_code": "14",
         "commune_code": "1401",
@@ -31089,6 +31149,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Malim El Ouardi, Tiaret",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.356980/1.320762"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -33294,8 +33360,8 @@
       },
       "properties": {
         "id": "14-00102",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Z. Hasni",
+        "name_fr": "Pharmacie Z. Hasni",
         "name_ar": null,
         "wilaya_code": "14",
         "commune_code": "1408",
@@ -33315,6 +33381,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Quesmi Abdelkader, Médrissa",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/34.891022/1.245116"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -35766,8 +35838,8 @@
       },
       "properties": {
         "id": "15-00071",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Dr Khitous Bilal",
+        "name_fr": "Pharmacie Dr Khitous Bilal",
         "name_ar": null,
         "wilaya_code": "15",
         "commune_code": "1527",
@@ -35787,6 +35859,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Route Ait Yahia, Ait-Yahia",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.575512/4.326139"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -36593,8 +36671,8 @@
       },
       "properties": {
         "id": "15-00095",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Ait Kaci",
+        "name_fr": "Pharmacie Ait Kaci",
         "name_ar": null,
         "wilaya_code": "15",
         "commune_code": "1501",
@@ -36614,6 +36692,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue des Frères Bouzidi, Tizi-Ouzou",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.709423/4.040776"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -37282,8 +37366,8 @@
       },
       "properties": {
         "id": "16-00009",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Louam",
+        "name_fr": "Pharmacie Louam",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1623",
@@ -37302,7 +37386,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.753648/2.954351"
+        ]
       }
     },
     {
@@ -37557,8 +37647,8 @@
       },
       "properties": {
         "id": "16-00017",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Azerkak Djamila Belarbi",
+        "name_fr": "Pharmacie Azerkak Djamila Belarbi",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1642",
@@ -37577,7 +37667,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.738991/3.284230"
+        ]
       }
     },
     {
@@ -37763,8 +37859,8 @@
       },
       "properties": {
         "id": "16-00023",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Amara Imene Dehimi",
+        "name_fr": "Pharmacie Amara Imene Dehimi",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1653",
@@ -37783,7 +37879,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.713800/3.010486"
+        ]
       }
     },
     {
@@ -38731,8 +38833,8 @@
       },
       "properties": {
         "id": "16-00051",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Yahia Boucenna",
+        "name_fr": "Pharmacie Yahia Boucenna",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1605",
@@ -38752,6 +38854,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Ichelalane Mohamed Ouaïl, Bab El Oued",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.791549/3.049774"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -38800,8 +38908,8 @@
       },
       "properties": {
         "id": "16-00053",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Baghdali Manel",
+        "name_fr": "Pharmacie Baghdali Manel",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1630",
@@ -38821,6 +38929,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Hassan Terro, Bordj El Kiffan",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.767294/3.229104"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -39009,8 +39123,8 @@
       },
       "properties": {
         "id": "16-00059",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Bentabet",
+        "name_fr": "Pharmacie Bentabet",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1644",
@@ -39029,7 +39143,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.799965/2.915509"
+        ]
       }
     },
     {
@@ -39145,8 +39265,8 @@
       },
       "properties": {
         "id": "16-00063",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie A. Derradji",
+        "name_fr": "Pharmacie A. Derradji",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1647",
@@ -39165,7 +39285,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.684777/2.852959"
+        ]
       }
     },
     {
@@ -40936,8 +41062,8 @@
       },
       "properties": {
         "id": "16-00115",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Farsi",
+        "name_fr": "Pharmacie Farsi",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1646",
@@ -40957,6 +41083,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Boulevard Mahieddine Mohamed, Zeralda",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.712115/2.841361"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -41249,8 +41381,8 @@
       },
       "properties": {
         "id": "16-00124",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Moulay",
+        "name_fr": "Pharmacie Moulay",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1623",
@@ -41269,7 +41401,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.767800/3.008796"
+        ]
       }
     },
     {
@@ -43328,8 +43466,8 @@
       },
       "properties": {
         "id": "16-00184",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Mati",
+        "name_fr": "Pharmacie Mati",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1646",
@@ -43349,6 +43487,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Aissa Benfedda, Zeralda",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.715479/2.842333"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -43363,8 +43507,8 @@
       },
       "properties": {
         "id": "16-00185",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Aberkane",
+        "name_fr": "Pharmacie Aberkane",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1646",
@@ -43384,6 +43528,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Ali El Haoues, Zeralda",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.710920/2.845100"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -43503,8 +43653,8 @@
       },
       "properties": {
         "id": "16-00189",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Baali Cherif M",
+        "name_fr": "Pharmacie Baali Cherif M",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1607",
@@ -43524,6 +43674,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Bouras Mohamed, Casbah",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.787414/3.062904"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -43747,8 +43903,8 @@
       },
       "properties": {
         "id": "16-00196",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Ait Kaki D",
+        "name_fr": "Pharmacie Ait Kaki D",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1605",
@@ -43768,6 +43924,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Avenue Ibnou Merzouk El Khatib, Bab El Oued",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.792896/3.050426"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -43892,8 +44054,8 @@
       },
       "properties": {
         "id": "16-00200",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Tella",
+        "name_fr": "Pharmacie Tella",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1602",
@@ -43913,6 +44075,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Capitaine Mennani Noureddine, Sidi M'hamed",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.765220/3.049972"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -43962,9 +44130,9 @@
       },
       "properties": {
         "id": "16-00202",
-        "name": null,
+        "name": "صيدلية آغا",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "صيدلية آغا",
         "wilaya_code": "16",
         "commune_code": "1601",
         "commune": "Alger Centre",
@@ -43983,6 +44151,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Hassiba Benbouali, Alger Centre",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.769274/3.056457"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -45796,8 +45970,8 @@
       },
       "properties": {
         "id": "16-00255",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Brise Marine",
+        "name_fr": "Pharmacie Brise Marine",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1639",
@@ -45816,7 +45990,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.785215/3.249505"
+        ]
       }
     },
     {
@@ -48070,8 +48250,8 @@
       },
       "properties": {
         "id": "16-00324",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Atek",
+        "name_fr": "Pharmacie Atek",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1601",
@@ -48091,6 +48271,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue du 24 février 1956, Alger Centre",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.773119/3.055474"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -48250,8 +48436,8 @@
       },
       "properties": {
         "id": "16-00329",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Morsli Karim",
+        "name_fr": "Pharmacie Morsli Karim",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1610",
@@ -48270,7 +48456,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": "نهج 11 ديسمبر 1960, الأبيار"
+        "address": "نهج 11 ديسمبر 1960, الأبيار",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.760247/3.025921"
+        ]
       }
     },
     {
@@ -48940,8 +49132,8 @@
       },
       "properties": {
         "id": "16-00349",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Khodja H.",
+        "name_fr": "Pharmacie Khodja H.",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1655",
@@ -48961,6 +49153,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Mohamed Aichaoui, Baba Hassen",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.697539/2.972892"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -51012,8 +51210,8 @@
       },
       "properties": {
         "id": "16-00409",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Lahoubi",
+        "name_fr": "Pharmacie Lahoubi",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1605",
@@ -51033,6 +51231,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Boulevard Lounas Omar, Bab El Oued",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.795740/3.051059"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -54267,8 +54471,8 @@
       },
       "properties": {
         "id": "16-00504",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Bouchama",
+        "name_fr": "Pharmacie Bouchama",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1614",
@@ -54287,7 +54491,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.666413/3.118465"
+        ]
       }
     },
     {
@@ -54335,8 +54545,8 @@
       },
       "properties": {
         "id": "16-00506",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Maache A.",
+        "name_fr": "Pharmacie Maache A.",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1630",
@@ -54356,6 +54566,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Mohamed Kaidi, Bordj El Kiffan",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.739875/3.205856"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -58780,8 +58996,8 @@
       },
       "properties": {
         "id": "16-00635",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Ouerdane",
+        "name_fr": "Pharmacie Ouerdane",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1619",
@@ -58800,7 +59016,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.720401/3.111934"
+        ]
       }
     },
     {
@@ -59504,8 +59726,8 @@
       },
       "properties": {
         "id": "16-00656",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Dey",
+        "name_fr": "Pharmacie Dey",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1644",
@@ -59525,6 +59747,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Route Ain benian Bouzreah via Bainem, Ain Benian",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.791848/2.939589"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -61303,8 +61531,8 @@
       },
       "properties": {
         "id": "16-00708",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Clair Matin Dr Chabla Younes",
+        "name_fr": "Pharmacie Clair Matin Dr Chabla Younes",
         "name_ar": null,
         "wilaya_code": "16",
         "commune_code": "1630",
@@ -61323,7 +61551,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.742665/3.186758"
+        ]
       }
     },
     {
@@ -67520,8 +67754,8 @@
       },
       "properties": {
         "id": "19-00016",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Lameche",
+        "name_fr": "Pharmacie Lameche",
         "name_ar": null,
         "wilaya_code": "19",
         "commune_code": "1901",
@@ -67541,6 +67775,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Boulevard n° 2, Setif",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.202277/5.423153"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -70369,8 +70609,8 @@
       },
       "properties": {
         "id": "19-00100",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Abidi Houda",
+        "name_fr": "Pharmacie Abidi Houda",
         "name_ar": null,
         "wilaya_code": "19",
         "commune_code": "1901",
@@ -70390,6 +70630,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue des frères Tegay, Setif",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.185336/5.405002"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -76153,8 +76399,8 @@
       },
       "properties": {
         "id": "22-00077",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Labsari",
+        "name_fr": "Pharmacie Labsari",
         "name_ar": null,
         "wilaya_code": "22",
         "commune_code": "2222",
@@ -76173,7 +76419,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/34.781081/-0.449868"
+        ]
       }
     },
     {
@@ -77554,8 +77806,8 @@
       },
       "properties": {
         "id": "23-00039",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Numidia",
+        "name_fr": "Pharmacie Numidia",
         "name_ar": null,
         "wilaya_code": "23",
         "commune_code": "2301",
@@ -77575,6 +77827,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Boulevard de L'afrique, Annaba",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.897200/7.750517"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -80354,8 +80612,8 @@
       },
       "properties": {
         "id": "25-00006",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Zekkour",
+        "name_fr": "Pharmacie Zekkour",
         "name_ar": null,
         "wilaya_code": "25",
         "commune_code": "2501",
@@ -80374,7 +80632,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.306048/6.619419"
+        ]
       }
     },
     {
@@ -81488,8 +81752,8 @@
       },
       "properties": {
         "id": "25-00039",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Aib Raouf",
+        "name_fr": "Pharmacie Aib Raouf",
         "name_ar": null,
         "wilaya_code": "25",
         "commune_code": "2501",
@@ -81509,6 +81773,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Route Djebel El Ouahch, Constantine",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.385065/6.636319"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -82140,8 +82410,8 @@
       },
       "properties": {
         "id": "26-00001",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Benbah",
+        "name_fr": "Pharmacie Benbah",
         "name_ar": null,
         "wilaya_code": "26",
         "commune_code": "2629",
@@ -82160,7 +82430,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.224758/2.632446"
+        ]
       }
     },
     {
@@ -83374,8 +83650,8 @@
       },
       "properties": {
         "id": "26-00037",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Nahnouh",
+        "name_fr": "Pharmacie Nahnouh",
         "name_ar": null,
         "wilaya_code": "26",
         "commune_code": "2647",
@@ -83394,7 +83670,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.133209/2.926818"
+        ]
       }
     },
     {
@@ -87819,8 +88101,8 @@
       },
       "properties": {
         "id": "30-00002",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Metmer",
+        "name_fr": "Pharmacie Metmer",
         "name_ar": null,
         "wilaya_code": "30",
         "commune_code": "3004",
@@ -87839,7 +88121,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/31.703277/6.067418"
+        ]
       }
     },
     {
@@ -88129,8 +88417,8 @@
       },
       "properties": {
         "id": "30-00011",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Bensaci",
+        "name_fr": "Pharmacie Bensaci",
         "name_ar": null,
         "wilaya_code": "30",
         "commune_code": "3001",
@@ -88150,6 +88438,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Si Haoues, Ouargla",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/31.955811/5.338109"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -88336,8 +88630,8 @@
       },
       "properties": {
         "id": "30-00018",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Amamra",
+        "name_fr": "Pharmacie Amamra",
         "name_ar": null,
         "wilaya_code": "30",
         "commune_code": "3004",
@@ -88356,7 +88650,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/31.700579/6.060946"
+        ]
       }
     },
     {
@@ -88712,8 +89012,8 @@
       },
       "properties": {
         "id": "30-00029",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Harieche",
+        "name_fr": "Pharmacie Harieche",
         "name_ar": null,
         "wilaya_code": "30",
         "commune_code": "3004",
@@ -88732,7 +89032,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/31.687904/6.066528"
+        ]
       }
     },
     {
@@ -89678,8 +89984,8 @@
       },
       "properties": {
         "id": "31-00010",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Tripoli Bendjaber",
+        "name_fr": "Pharmacie Tripoli Bendjaber",
         "name_ar": null,
         "wilaya_code": "31",
         "commune_code": "3101",
@@ -89699,6 +90005,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Boulevard de Tripoli, Oran",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.704152/-0.636172"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -90333,8 +90645,8 @@
       },
       "properties": {
         "id": "31-00029",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie El-Akid",
+        "name_fr": "Pharmacie El-Akid",
         "name_ar": null,
         "wilaya_code": "31",
         "commune_code": "3101",
@@ -90353,7 +90665,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.720348/-0.595117"
+        ]
       }
     },
     {
@@ -90436,8 +90754,8 @@
       },
       "properties": {
         "id": "31-00032",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Moro Foufa A.",
+        "name_fr": "Pharmacie Moro Foufa A.",
         "name_ar": null,
         "wilaya_code": "31",
         "commune_code": "3101",
@@ -90457,6 +90775,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Sahraoui Meknous, Oran",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.704454/-0.640304"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -90505,8 +90829,8 @@
       },
       "properties": {
         "id": "31-00034",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Larribère",
+        "name_fr": "Pharmacie Larribère",
         "name_ar": null,
         "wilaya_code": "31",
         "commune_code": "3101",
@@ -90526,6 +90850,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Docteur Jean-Marie Laribière, Oran",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.703505/-0.638082"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -90747,8 +91077,8 @@
       },
       "properties": {
         "id": "31-00041",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Bouziane",
+        "name_fr": "Pharmacie Bouziane",
         "name_ar": null,
         "wilaya_code": "31",
         "commune_code": "3101",
@@ -90768,6 +91098,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Avenue Cheikh Abdelkader, Oran",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.690404/-0.640938"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -91262,8 +91598,8 @@
       },
       "properties": {
         "id": "31-00056",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Bouanani A.",
+        "name_fr": "Pharmacie Bouanani A.",
         "name_ar": null,
         "wilaya_code": "31",
         "commune_code": "3107",
@@ -91282,7 +91618,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": "عين البية"
+        "address": "عين البية",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.810274/-0.277104"
+        ]
       }
     },
     {
@@ -91538,8 +91880,8 @@
       },
       "properties": {
         "id": "31-00064",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Bouatar",
+        "name_fr": "Pharmacie Bouatar",
         "name_ar": null,
         "wilaya_code": "31",
         "commune_code": "3105",
@@ -91559,6 +91901,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Gherras Bouaza 1919-1958, Es Senia",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.650408/-0.618389"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -93162,8 +93510,8 @@
       },
       "properties": {
         "id": "31-00111",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Gaouar",
+        "name_fr": "Pharmacie Gaouar",
         "name_ar": null,
         "wilaya_code": "31",
         "commune_code": "3101",
@@ -93182,7 +93530,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": true,
-        "address": "Cité grande terre"
+        "address": "Cité grande terre",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.693200/-0.610460"
+        ]
       }
     },
     {
@@ -95843,8 +96197,8 @@
       },
       "properties": {
         "id": "34-00040",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Lammari Omar",
+        "name_fr": "Pharmacie Lammari Omar",
         "name_ar": null,
         "wilaya_code": "34",
         "commune_code": "3401",
@@ -95864,6 +96218,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Beldjoudi Mokhtar, Bordj Bou Arreridj",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.066058/4.772432"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -95947,8 +96307,8 @@
       },
       "properties": {
         "id": "34-00043",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Hima",
+        "name_fr": "Pharmacie Hima",
         "name_ar": null,
         "wilaya_code": "34",
         "commune_code": "3401",
@@ -95968,6 +96328,12 @@
         "opening_hours": null,
         "dispensing": null,
         "address": "Rue Khier Abdelkader, Bordj Bou Arreridj",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.066147/4.757421"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -106005,8 +106371,8 @@
       },
       "properties": {
         "id": "42-00012",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Gaher Djamel Eddine",
+        "name_fr": "Pharmacie Gaher Djamel Eddine",
         "name_ar": null,
         "wilaya_code": "42",
         "commune_code": "4226",
@@ -106025,7 +106391,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": "بو إسماعيل"
+        "address": "بو إسماعيل",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.642395/2.692008"
+        ]
       }
     },
     {
@@ -108154,8 +108526,8 @@
       },
       "properties": {
         "id": "42-00075",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Azli",
+        "name_fr": "Pharmacie Azli",
         "name_ar": null,
         "wilaya_code": "42",
         "commune_code": "4225",
@@ -108174,7 +108546,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.665048/2.745885"
+        ]
       }
     },
     {
@@ -109222,8 +109600,8 @@
       },
       "properties": {
         "id": "42-00106",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Bedr Fatima",
+        "name_fr": "Pharmacie Bedr Fatima",
         "name_ar": null,
         "wilaya_code": "42",
         "commune_code": "4223",
@@ -109242,7 +109620,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.549606/1.705138"
+        ]
       }
     },
     {
@@ -114425,8 +114809,8 @@
       },
       "properties": {
         "id": "44-00012",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Kada Bensoltane",
+        "name_fr": "Pharmacie Kada Bensoltane",
         "name_ar": null,
         "wilaya_code": "44",
         "commune_code": "4404",
@@ -114445,7 +114829,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.254467/2.220414"
+        ]
       }
     },
     {
@@ -127811,8 +128201,8 @@
       },
       "properties": {
         "id": "60-00016",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Zaitouna",
+        "name_fr": "Pharmacie Zaitouna",
         "name_ar": null,
         "wilaya_code": "60",
         "commune_code": "0542",
@@ -127831,7 +128221,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.388316/5.373808"
+        ]
       }
     },
     {
@@ -128842,9 +129238,9 @@
       },
       "properties": {
         "id": "65-00018",
-        "name": null,
+        "name": "صيدلية سلام",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "صيدلية سلام",
         "wilaya_code": "65",
         "commune_code": "1731",
         "commune": "Aïn Ouessara",
@@ -128862,7 +129258,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.448416/2.904754"
+        ]
       }
     },
     {
@@ -130287,8 +130689,8 @@
       },
       "properties": {
         "id": "68-00016",
-        "name": null,
-        "name_fr": null,
+        "name": "Pharmacie Chatter Nabila",
+        "name_fr": "Pharmacie Chatter Nabila",
         "name_ar": null,
         "wilaya_code": "68",
         "commune_code": "2807",
@@ -130307,7 +130709,13 @@
         "phone": null,
         "opening_hours": null,
         "dispensing": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.323396/4.413424"
+        ]
       }
     },
     {

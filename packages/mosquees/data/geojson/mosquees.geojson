@@ -45456,9 +45456,9 @@
       },
       "properties": {
         "id": "05-0013",
-        "name": null,
+        "name": "مسجد الغفران",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مسجد الغفران",
         "wilaya_code": "05",
         "commune_code": "0501",
         "commune": "Batna",
@@ -45472,7 +45472,13 @@
         "refs": {
           "osm": "node/5042296800"
         },
-        "denomination": "sunni"
+        "denomination": "sunni",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.551488/6.157116"
+        ]
       }
     },
     {
@@ -106494,9 +106500,9 @@
       },
       "properties": {
         "id": "09-0434",
-        "name": null,
+        "name": "مسجد التقوى",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مسجد التقوى",
         "wilaya_code": "09",
         "commune_code": "0926",
         "commune": "Bougara",
@@ -106510,7 +106516,13 @@
         "refs": {
           "osm": "way/266929933"
         },
-        "denomination": null
+        "denomination": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.548363/3.083296"
+        ]
       }
     },
     {
@@ -612705,9 +612717,9 @@
       },
       "properties": {
         "id": "65-0164",
-        "name": null,
+        "name": "مسجد بلال بن رباح",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مسجد بلال بن رباح",
         "wilaya_code": "68",
         "commune_code": "2823",
         "commune": "Tamsa",
@@ -612721,7 +612733,13 @@
         "refs": {
           "osm": "way/503595845"
         },
-        "denomination": "sunni"
+        "denomination": "sunni",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.176874/3.720743"
+        ]
       }
     },
     {

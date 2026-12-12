@@ -16051,9 +16051,9 @@
       },
       "properties": {
         "id": "03-00027",
-        "name": null,
+        "name": "متوسطة شراك عبد القادر",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "متوسطة شراك عبد القادر",
         "wilaya_code": "03",
         "commune_code": "0301",
         "commune": "Laghouat",
@@ -16067,11 +16067,11 @@
         "refs": {
           "osm": "node/4755305521"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "moyen",
+        "cycle_label_fr": "Collège d'enseignement moyen (CEM)",
+        "cycle_label_ar": "متوسطة",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Middle school (CEM)",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -16081,7 +16081,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/33.791064/2.874226"
+        ]
       }
     },
     {
@@ -42998,9 +43004,9 @@
       },
       "properties": {
         "id": "05-00246",
-        "name": null,
+        "name": "متوسطة وادي الماء الجديدة",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "متوسطة وادي الماء الجديدة",
         "wilaya_code": "05",
         "commune_code": "0533",
         "commune": "Oued El Ma",
@@ -43014,11 +43020,11 @@
         "refs": {
           "osm": "way/462622300"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "moyen",
+        "cycle_label_fr": "Collège d'enseignement moyen (CEM)",
+        "cycle_label_ar": "متوسطة",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Middle school (CEM)",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -43028,7 +43034,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.642881/5.987260"
+        ]
       }
     },
     {
@@ -79760,9 +79772,9 @@
       },
       "properties": {
         "id": "09-00220",
-        "name": null,
+        "name": "مدرسة منصور الطاهر",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مدرسة منصور الطاهر",
         "wilaya_code": "09",
         "commune_code": "0921",
         "commune": "Larbaa",
@@ -79790,7 +79802,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.572097/3.141116"
+        ]
       }
     },
     {
@@ -94196,9 +94214,9 @@
       },
       "properties": {
         "id": "10-00234",
-        "name": null,
+        "name": "ثانوية بالو محمد سرير",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "ثانوية بالو محمد سرير",
         "wilaya_code": "10",
         "commune_code": "1045",
         "commune": "Oued El Berdi",
@@ -94212,11 +94230,11 @@
         "refs": {
           "osm": "way/709814687"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "secondaire",
+        "cycle_label_fr": "Lycée",
+        "cycle_label_ar": "ثانوية",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Secondary school",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -94226,7 +94244,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.287449/3.915754"
+        ]
       }
     },
     {
@@ -174397,9 +174421,9 @@
       },
       "properties": {
         "id": "16-00775",
-        "name": null,
+        "name": "مدرسة حديقة الحرية",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مدرسة حديقة الحرية",
         "wilaya_code": "16",
         "commune_code": "1601",
         "commune": "Alger Centre",
@@ -174428,6 +174452,12 @@
         "isced_levels": null,
         "sector": null,
         "address": "Rue Didouche Mourad, Alger Centre",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.761312/3.046517"
+        ],
         "address_source": "derived_osm_road"
       }
     },
@@ -197133,9 +197163,9 @@
       },
       "properties": {
         "id": "16-01291",
-        "name": null,
+        "name": "متوسطة محمد عبزيو",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "متوسطة محمد عبزيو",
         "wilaya_code": "16",
         "commune_code": "1654",
         "commune": "Douira",
@@ -197149,11 +197179,11 @@
         "refs": {
           "osm": "way/784062757"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "moyen",
+        "cycle_label_fr": "Collège d'enseignement moyen (CEM)",
+        "cycle_label_ar": "متوسطة",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Middle school (CEM)",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -197163,7 +197193,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.683568/2.954224"
+        ]
       }
     },
     {
@@ -200219,9 +200255,9 @@
       },
       "properties": {
         "id": "16-01361",
-        "name": null,
+        "name": "مدرسة الإرشاد الابتدائية",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مدرسة الإرشاد الابتدائية",
         "wilaya_code": "16",
         "commune_code": "1605",
         "commune": "Bab El Oued",
@@ -200235,11 +200271,11 @@
         "refs": {
           "osm": "way/994866783"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "primaire",
+        "cycle_label_fr": "École primaire",
+        "cycle_label_ar": "مدرسة ابتدائية",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Primary school",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -200249,7 +200285,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.788133/3.057585"
+        ]
       }
     },
     {
@@ -210263,9 +210305,9 @@
       },
       "properties": {
         "id": "18-00020",
-        "name": null,
+        "name": "مدرسة بوبكر محمد",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مدرسة بوبكر محمد",
         "wilaya_code": "18",
         "commune_code": "1810",
         "commune": "Sidi Marouf",
@@ -210293,7 +210335,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.637883/6.289090"
+        ]
       }
     },
     {
@@ -232460,9 +232508,9 @@
       },
       "properties": {
         "id": "19-00190",
-        "name": null,
+        "name": "ابتدائية دحمان بوجلال",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "ابتدائية دحمان بوجلال",
         "wilaya_code": "19",
         "commune_code": "1926",
         "commune": "Ain Arnat",
@@ -232476,11 +232524,11 @@
         "refs": {
           "osm": "way/1337703116"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "primaire",
+        "cycle_label_fr": "École primaire",
+        "cycle_label_ar": "مدرسة ابتدائية",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Primary school",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -232490,7 +232538,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.195456/5.266657"
+        ]
       }
     },
     {
@@ -233516,9 +233570,9 @@
       },
       "properties": {
         "id": "19-00214",
-        "name": null,
+        "name": "روضة نور الحبيب",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "روضة نور الحبيب",
         "wilaya_code": "19",
         "commune_code": "1926",
         "commune": "Ain Arnat",
@@ -233546,7 +233600,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": "0",
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.192596/5.328423"
+        ]
       }
     },
     {
@@ -247433,9 +247493,9 @@
       },
       "properties": {
         "id": "19-00531",
-        "name": null,
+        "name": "ثانوية الشيخ بوعمامة",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "ثانوية الشيخ بوعمامة",
         "wilaya_code": "19",
         "commune_code": "1926",
         "commune": "Ain Arnat",
@@ -247449,11 +247509,11 @@
         "refs": {
           "osm": "way/446279336"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "secondaire",
+        "cycle_label_fr": "Lycée",
+        "cycle_label_ar": "ثانوية",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Secondary school",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -247463,7 +247523,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.170897/5.231123"
+        ]
       }
     },
     {
@@ -247785,9 +247851,9 @@
       },
       "properties": {
         "id": "19-00539",
-        "name": null,
+        "name": "متوسطة عمر أوصيف",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "متوسطة عمر أوصيف",
         "wilaya_code": "19",
         "commune_code": "1905",
         "commune": "Boutaleb",
@@ -247801,11 +247867,11 @@
         "refs": {
           "osm": "way/465421108"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "moyen",
+        "cycle_label_fr": "Collège d'enseignement moyen (CEM)",
+        "cycle_label_ar": "متوسطة",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Middle school (CEM)",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -247815,7 +247881,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.659318/5.321532"
+        ]
       }
     },
     {
@@ -248577,9 +248649,9 @@
       },
       "properties": {
         "id": "19-00557",
-        "name": null,
+        "name": "ابتدائية عرعار العياشي",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "ابتدائية عرعار العياشي",
         "wilaya_code": "19",
         "commune_code": "1931",
         "commune": "Bazer-Sakra",
@@ -248593,11 +248665,11 @@
         "refs": {
           "osm": "way/517196003"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "primaire",
+        "cycle_label_fr": "École primaire",
+        "cycle_label_ar": "مدرسة ابتدائية",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Primary school",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -248607,7 +248679,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.115270/5.672102"
+        ]
       }
     },
     {
@@ -251042,9 +251120,9 @@
       },
       "properties": {
         "id": "19-00613",
-        "name": null,
+        "name": "ابتدائية الشهيد بوشلاغم الطاهر",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "ابتدائية الشهيد بوشلاغم الطاهر",
         "wilaya_code": "19",
         "commune_code": "1901",
         "commune": "Setif",
@@ -251058,11 +251136,11 @@
         "refs": {
           "osm": "way/587282403"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "primaire",
+        "cycle_label_fr": "École primaire",
+        "cycle_label_ar": "مدرسة ابتدائية",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Primary school",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -251072,7 +251150,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.189139/5.443145"
+        ]
       }
     },
     {
@@ -263335,8 +263419,8 @@
       },
       "properties": {
         "id": "21-00144",
-        "name": null,
-        "name_fr": null,
+        "name": "Lycée Loucif Rachid",
+        "name_fr": "Lycée Loucif Rachid",
         "name_ar": null,
         "wilaya_code": "21",
         "commune_code": "2101",
@@ -263351,11 +263435,11 @@
         "refs": {
           "osm": "way/283534381"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "secondaire",
+        "cycle_label_fr": "Lycée",
+        "cycle_label_ar": "ثانوية",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Secondary school",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -263365,7 +263449,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.863475/6.904920"
+        ]
       }
     },
     {
@@ -277179,9 +277269,9 @@
       },
       "properties": {
         "id": "23-00015",
-        "name": null,
+        "name": "مدرسة رفاس زهوان",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مدرسة رفاس زهوان",
         "wilaya_code": "23",
         "commune_code": "2301",
         "commune": "Annaba",
@@ -277209,7 +277299,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.941090/7.765080"
+        ]
       }
     },
     {
@@ -285898,8 +285994,8 @@
       },
       "properties": {
         "id": "24-00059",
-        "name": null,
-        "name_fr": null,
+        "name": "CEM Kahl-Rass Abd Almajid",
+        "name_fr": "CEM Kahl-Rass Abd Almajid",
         "name_ar": null,
         "wilaya_code": "24",
         "commune_code": "2408",
@@ -285914,11 +286010,11 @@
         "refs": {
           "osm": "way/1180889751"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "moyen",
+        "cycle_label_fr": "Collège d'enseignement moyen (CEM)",
+        "cycle_label_ar": "متوسطة",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Middle school (CEM)",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -285928,7 +286024,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.375426/7.222709"
+        ]
       }
     },
     {
@@ -293697,9 +293799,9 @@
       },
       "properties": {
         "id": "25-00084",
-        "name": null,
+        "name": "متوسطة مسيلي عبد السلام",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "متوسطة مسيلي عبد السلام",
         "wilaya_code": "25",
         "commune_code": "2512",
         "commune": "Ibn Ziad",
@@ -293713,11 +293815,11 @@
         "refs": {
           "osm": "way/1116757970"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "moyen",
+        "cycle_label_fr": "Collège d'enseignement moyen (CEM)",
+        "cycle_label_ar": "متوسطة",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Middle school (CEM)",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -293727,7 +293829,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.376898/6.380966"
+        ]
       }
     },
     {
@@ -296695,9 +296803,9 @@
       },
       "properties": {
         "id": "25-00152",
-        "name": null,
+        "name": "مدرسة خنطول شعبان",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مدرسة خنطول شعبان",
         "wilaya_code": "25",
         "commune_code": "2505",
         "commune": "Didouche Mourad",
@@ -296725,7 +296833,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.444500/6.647469"
+        ]
       }
     },
     {
@@ -320161,9 +320275,9 @@
       },
       "properties": {
         "id": "28-00108",
-        "name": null,
+        "name": "متوسطة فلاك علاوة",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "متوسطة فلاك علاوة",
         "wilaya_code": "28",
         "commune_code": "2812",
         "commune": "Berhoum",
@@ -320177,11 +320291,11 @@
         "refs": {
           "osm": "way/440560510"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "moyen",
+        "cycle_label_fr": "Collège d'enseignement moyen (CEM)",
+        "cycle_label_ar": "متوسطة",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Middle school (CEM)",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -320191,7 +320305,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.655101/5.028869"
+        ]
       }
     },
     {
@@ -320470,9 +320590,9 @@
       },
       "properties": {
         "id": "28-00115",
-        "name": null,
+        "name": "مدرسة دشوشة القديمة",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مدرسة دشوشة القديمة",
         "wilaya_code": "28",
         "commune_code": "2801",
         "commune": "M'Sila",
@@ -320500,7 +320620,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.709735/4.538716"
+        ]
       }
     },
     {
@@ -327655,9 +327781,9 @@
       },
       "properties": {
         "id": "29-00120",
-        "name": null,
+        "name": "ثانوية زقاي إبراهيم",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "ثانوية زقاي إبراهيم",
         "wilaya_code": "29",
         "commune_code": "2931",
         "commune": "Mohammadia",
@@ -327671,11 +327797,11 @@
         "refs": {
           "osm": "way/390788406"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "secondaire",
+        "cycle_label_fr": "Lycée",
+        "cycle_label_ar": "ثانوية",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Secondary school",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -327685,7 +327811,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.591162/0.076351"
+        ]
       }
     },
     {
@@ -352994,9 +353126,9 @@
       },
       "properties": {
         "id": "31-00369",
-        "name": null,
+        "name": "مدرسة غزالي",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مدرسة غزالي",
         "wilaya_code": "31",
         "commune_code": "3101",
         "commune": "Oran",
@@ -353024,7 +353156,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.701783/-0.659706"
+        ]
       }
     },
     {
@@ -378455,9 +378593,9 @@
       },
       "properties": {
         "id": "35-00141",
-        "name": null,
+        "name": "مدرسة الإخوة مسعودي",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مدرسة الإخوة مسعودي",
         "wilaya_code": "16",
         "commune_code": "1643",
         "commune": "Reghaia",
@@ -378485,7 +378623,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.760332/3.370714"
+        ]
       }
     },
     {
@@ -381318,9 +381462,9 @@
       },
       "properties": {
         "id": "35-00206",
-        "name": null,
+        "name": "مدرسة 11 ديسمبر 1960",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مدرسة 11 ديسمبر 1960",
         "wilaya_code": "35",
         "commune_code": "3519",
         "commune": "Corso",
@@ -381348,7 +381492,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/36.753099/3.442716"
+        ]
       }
     },
     {
@@ -406983,8 +407133,8 @@
       },
       "properties": {
         "id": "40-00028",
-        "name": null,
-        "name_fr": null,
+        "name": "Lycée Athmani Ibrahim",
+        "name_fr": "Lycée Athmani Ibrahim",
         "name_ar": null,
         "wilaya_code": "40",
         "commune_code": "4003",
@@ -406999,11 +407149,11 @@
         "refs": {
           "osm": "node/4509151286"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "secondaire",
+        "cycle_label_fr": "Lycée",
+        "cycle_label_ar": "ثانوية",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Secondary school",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -407013,7 +407163,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.493100/6.930560"
+        ]
       }
     },
     {
@@ -456771,9 +456927,9 @@
       },
       "properties": {
         "id": "45-00034",
-        "name": null,
+        "name": "مدرسة تاج عبد السلام",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "مدرسة تاج عبد السلام",
         "wilaya_code": "45",
         "commune_code": "4509",
         "commune": "Ain Ben Khelil",
@@ -456801,7 +456957,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/33.287635/-0.761197"
+        ]
       }
     },
     {
@@ -499802,9 +499964,9 @@
       },
       "properties": {
         "id": "60-00032",
-        "name": null,
+        "name": "متوسطة أولاد عمار",
         "name_fr": null,
-        "name_ar": null,
+        "name_ar": "متوسطة أولاد عمار",
         "wilaya_code": "60",
         "commune_code": "0556",
         "commune": "Ouled Ammar",
@@ -499818,11 +499980,11 @@
         "refs": {
           "osm": "way/461386786"
         },
-        "cycle": "autre",
-        "cycle_label_fr": "École (cycle non précisé)",
-        "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+        "cycle": "moyen",
+        "cycle_label_fr": "Collège d'enseignement moyen (CEM)",
+        "cycle_label_ar": "متوسطة",
         "cycle_label_ar_source": "translation",
-        "cycle_label_en": "School (level not specified)",
+        "cycle_label_en": "Middle school (CEM)",
         "cycle_label_en_source": "translation",
         "kind": "regular",
         "kind_label_fr": "École ordinaire",
@@ -499832,7 +499994,13 @@
         "kind_label_en_source": "translation",
         "isced_levels": null,
         "sector": null,
-        "address": null
+        "address": null,
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-overture-name-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#19/35.462468/5.152283"
+        ]
       }
     },
     {

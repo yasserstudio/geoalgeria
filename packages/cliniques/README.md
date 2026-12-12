@@ -52,7 +52,7 @@ const urgences = all.filter((c) => c.emergency);
 
 | Dataset | Count | Coordinates | Notes |
 | --- | --- | --- | --- |
-| Care facilities | **1,902** | ✅ all | 1,598 named, 66 wilayas |
+| Care facilities | **1,902** | ✅ all | 1,601 named, 66 wilayas |
 
 **By type**
 
@@ -229,7 +229,7 @@ which. `wilaya_code` joins to GeoAlgeria's `wilaya_code`.
 > cross a wilaya boundary. Wilaya is effectively exact; commune is best-effort
 > (centroid proximity, not polygon containment).
 
-**Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/cliniques.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull. A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
+**Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/cliniques.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull, or, where OpenStreetMap has none, the name of the matching place in Overture Maps (release 2026-11-18.0, CDLA-Permissive-2.0; 3 records in December 2026). A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
 
 ## Need the administrative divisions too?
 

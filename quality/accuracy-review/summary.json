@@ -56,11 +56,11 @@
     },
     {
       "path": "packages/cliniques/data/cliniques.json",
-      "sha256": "38c43663ace92fbf444a988fc8981255e3f88cde4fe365c346b52aec79b94663"
+      "sha256": "b76953f64f2a0ffd1eef5a655ddca0320480a8a8a58b26151083134c63b833a5"
     },
     {
       "path": "packages/cliniques/data/metadata.json",
-      "sha256": "5d085b6e14509b8b9d9999125a667b6f12e3af22597aa36bd5ba71f43c0545d5"
+      "sha256": "92be386141b4a4ce8b9d34c515200505bb60c0e58efb6a70f9be28bfd6a96d86"
     },
     {
       "path": "packages/cliniques/data/retired-ids.json",
@@ -96,11 +96,11 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "ef4f8ce23295bbefec7aa663583874459c4219a3fb2cf0a5b4cb6bfa71736ecf"
+      "sha256": "5fe0e04d3fbae1417cfbd5ec4be8dce6993cce9c66f60f7e2d9a1030421a07b9"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
-      "sha256": "2ce5efd156996b8f1ced5e6d244606188805e294529fcab87cab45f254dac16c"
+      "sha256": "b973656c00847851597fb85e52c423431ce90e7ad95913566088b89e3608618e"
     },
     {
       "path": "packages/ecoles/data/retired-ids.json",
@@ -216,11 +216,11 @@
     },
     {
       "path": "packages/mosquees/data/metadata.json",
-      "sha256": "8bd26b08aeffe2ec7c94b5699d96ce9bce09460dbe67ff26936f5ed671a1defd"
+      "sha256": "f4252a64d735ee6aa7653f236d7a1cdb8f39ee73bc52658a2f5461d0cc21a834"
     },
     {
       "path": "packages/mosquees/data/mosquees.json",
-      "sha256": "32f5485322ae35cfe6630a0a33c22d718350287abd5224a8cf8ce9f93c261934"
+      "sha256": "120c43d0e8a62bd26eed618edb32bdf5bf10d162a51d0eb2e38bd51ddbc8bf54"
     },
     {
       "path": "packages/ooredoo/data/metadata.json",
@@ -232,11 +232,11 @@
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
-      "sha256": "0ff69c7a8cd4acceb6fe196d50089298c135ee4594ea7b96af7ecabbcf2260ac"
+      "sha256": "cb9af8fcf9f94cf760e0c48b032c47ec067c4ad5c703d9a6bd48bb42e8f54f7e"
     },
     {
       "path": "packages/pharmacies/data/pharmacies.json",
-      "sha256": "069acd635a8c9fe447e6e34b361750ab1392735bed8c6af2857ec3c89cce322d"
+      "sha256": "23a75d4a5cfa2beeaccacfc778b614bbb013691c9e92197710f035f0df8dd4ed"
     },
     {
       "path": "packages/pharmacies/data/retired-ids.json",
@@ -280,11 +280,11 @@
     },
     {
       "path": "packages/sports/data/facilities.json",
-      "sha256": "0ac84500798c0e0bf79139bca0b7f288f5415cc6e6fefe899384446b818583c5"
+      "sha256": "99577dc67249a85e7051ccefc07dbbe500d620044de3136f3094a0f79360cd06"
     },
     {
       "path": "packages/sports/data/metadata.json",
-      "sha256": "ddc685270b87b4cd4d6502ac0dd7420cb3805a93108bdb06597191da5cefd632"
+      "sha256": "056ecaf18ddce6435de4fcdd4529dbed59e2e551eb9a8c5775a0a90738c00f9b"
     },
     {
       "path": "packages/sports/data/retired-ids.json",
@@ -830,7 +830,7 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-08-31",
-        "named": 1598,
+        "named": 1601,
         "by_type": {
           "polyclinique": 405,
           "clinique": 1135,
@@ -1005,12 +1005,12 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-08-31",
-        "named": 8228,
+        "named": 8256,
         "by_cycle": {
-          "primaire": 3778,
-          "moyen": 2362,
-          "secondaire": 1497,
-          "autre": 3944,
+          "primaire": 3782,
+          "moyen": 2370,
+          "secondaire": 1502,
+          "autre": 3927,
           "prescolaire": 266
         },
         "by_kind": {
@@ -1725,7 +1725,7 @@
         ],
         "license": "MIT AND ODbL-1.0",
         "updated": "2026-06-25",
-        "named": 19784,
+        "named": 19787,
         "by_source": {
           "osm": 1662,
           "wikidata": 13200,
@@ -1826,7 +1826,7 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-10-22",
-        "named": 2472,
+        "named": 2540,
         "with_phone": 146,
         "with_hours": 258,
         "with_address": 1779,
@@ -2121,7 +2121,7 @@
           "AJL": 34,
           "PCA": 1
         },
-        "named": 3572
+        "named": 3575
       }
     },
     {
