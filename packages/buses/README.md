@@ -94,7 +94,7 @@ codes such as "AD-1" stay in capitals.
 
 **Reviewed corrections.** A Station can take a reviewed correction from the project's correction ledger (`quality/overrides/buses.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull. A corrected Station also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
 
-Arabic names. Where a Line, Terminus or Station has a Latin name and no published Arabic, `name_ar`, `terminus1_ar` and `terminus2_ar` carry our reviewed translation, marked `"translation"` in the matching `_source` field (ADR 0007). An Arabic name from the source is `"publisher"` or unmarked.
+Arabic names. Where a Line, shape, Terminus or Station has a Latin name and no published Arabic, `name_ar`, `terminus1_ar` and `terminus2_ar` carry our reviewed translation, marked `"translation"` in the matching `_source` field (ADR 0007). An Arabic name from the source is `"publisher"` or unmarked.
 
 ## Sources and licences
 

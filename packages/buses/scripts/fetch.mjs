@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { MIGRATIONS, writePackageV2 } from "../../../scripts/lib/v2-transforms.mjs";
 import { readCapture } from "../../../scripts/lib/source-store.mjs";
 import { caseRecord } from "../../../scripts/lib/casing.mjs";
+import { languageFields, translationTable } from "../../../scripts/lib/language-pass.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..", "..", "..");
@@ -509,11 +510,15 @@ if (fullPositionMissed.length) throw new Error(`buses: NODE_FULL_POSITION ${full
 // are written outside it, so each is cased here as it copies its Line's name; ids
 // are built from refs and OSM ids, never a name. Acronyms in LATIN_CASE_KEEP (ETUSA,
 // ETUS, ETO ...), line codes ("AD-1") and every Arabic value stay as published.
+// LANGUAGES. For the same reason the buses translation table is applied here: a
+// Latin name or terminus gets its checked Arabic entry, a published Arabic value is
+// marked publisher (#609). Shapes carry no commune, so no commune table is needed.
 
+const busTranslations = translationTable("buses");
 const shapes = osm.line_shapes.map((shape) => {
   const labels = operatorLabels[shape.operator_id];
   const line = lines.find((item) => item.id === lineId(shape.operator_id, shape.ref));
-  return caseRecord({
+  const cased = caseRecord({
     id: shapeId(shape.operator_id, shape.ref), line_id: line.id,
     operator_id: shape.operator_id, operator: labels.operator, network: labels.network,
     line: shape.ref, name: line.name ?? shape.name ?? null, wilaya_code: shape.wilaya_code,
@@ -522,6 +527,7 @@ const shapes = osm.line_shapes.map((shape) => {
     last_confirmed: line.last_confirmed, source: "osm",
     osm_relation_ids: shape.relation_ids, geometry: shape.geometry,
   }, "buses");
+  return languageFields(cased, null, busTranslations, "shapes.json");
 });
 
 const counts = { lines: lines.length, shapes: shapes.length, directions: directions.length, stations: stations.length, memberships: memberships.length };

@@ -142,13 +142,20 @@ export interface BusShape {
   network: string;
   line: string;
   name: string | null;
+  name_ar?: string;
+  /** Where `name_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #609). */
+  name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   wilaya_code: string;
   terminus1: string | null;
   terminus1_fr?: string;
   terminus1_ar?: string;
+  /** Where `terminus1_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #609). */
+  terminus1_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   terminus2: string | null;
   terminus2_fr?: string;
   terminus2_ar?: string;
+  /** Where `terminus2_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #609). */
+  terminus2_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** The Line's `last_confirmed`, copied so a map feature carries it. */
   last_confirmed: string | null;
   source: "osm";

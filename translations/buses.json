@@ -1,6 +1,6 @@
 {
   "package": "buses",
-  "note": "Latin Line, Terminus and Station names with no published Arabic (#497): our Arabic, marked translation. Applied to lines.json and stations.json, the files writePackageV2 emits; shapes.json and operators.json are written outside it.",
+  "note": "Latin Line, Terminus and Station names with no published Arabic (#497): our Arabic, marked translation. Applied to lines.json and stations.json by writePackageV2, and to shapes.json by packages/buses/scripts/fetch.mjs (#609); operators.json does not use it.",
   "fields": [
     {
       "field": "name",
