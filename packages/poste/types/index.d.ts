@@ -90,6 +90,11 @@ export interface Atm {
   id: string;
   /** ATM name/label. */
   name: string;
+  /** Arabic name, only where the name is a Commune of this wilaya (with at most a
+   *  trailing number): that Commune's Arabic name, marked derived (#493). Absent otherwise. */
+  name_ar?: string;
+  /** Where `name_ar` comes from: "derived" (our Communes). */
+  name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
   wilaya_code: string;
   /** Provider wilaya code when it differs from the reconciled current code. */

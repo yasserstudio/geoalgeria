@@ -25,6 +25,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { canonicalCommunes, padCommuneCode } from "./commune-index.mjs";
 import { caseLatin } from "../../packages/schema/index.js";
+import { PLACE_NAME_FILES, placeNameArabic } from "./place-name-ar.mjs";
 
 const TRANSLATIONS = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "translations");
 
@@ -40,12 +41,23 @@ const FIELDS = [
     applies: (record) => record.commune_code != null && record.commune_code !== "",
     derive: (record, table) => table.get(padCommuneCode(record.commune_code)) ?? null,
   },
+  {
+    // A name that is only a Commune of the wilaya (#493), in the files where names
+    // often are: 5G coverage points and ATMs.
+    field: "name_ar",
+    after: ["name"],
+    applies: (record, file) => PLACE_NAME_FILES.has(file) && !missing(record.name),
+    derive: (record) => placeNameArabic(record),
+  },
 ];
 
 /** Our Communes as a table: commune code ("0101") to its Arabic name. */
 export function communeTable() {
   return new Map(canonicalCommunes.map((c) => [padCommuneCode(c.code_commune), c.name_ar]));
 }
+
+let cachedCommuneTable = null;
+const derivedTable = () => (cachedCommuneTable ??= communeTable());
 
 const missing = (value) => value == null || value === "";
 
@@ -57,7 +69,9 @@ function resolve(spec, record, table) {
   if (!missing(value) && !ours) return { value, source: source ?? "publisher" };
   const derived = spec.derive(record, table);
   if (derived) return { value: derived, source: "derived" };
-  // A translation stays until a higher rung has the value.
+  // A derived value whose rule no longer holds is removed; a translation stays until
+  // a higher rung has the value.
+  if (source === "derived") return { remove: true };
   if (!missing(value)) return { value, source };
   return null;
 }
@@ -194,9 +208,10 @@ function translatedFields(record, table, file) {
 export function languageFields(record, communes, translations = null, file = null) {
   let out = record;
   for (const spec of FIELDS) {
-    if (!spec.applies(record)) continue;
+    if (!spec.applies(record, file)) continue;
     const resolved = resolve(spec, out, communes);
-    if (resolved) out = place(out, spec.field, resolved.value, resolved.source, spec.after);
+    if (resolved?.remove) out = without(out, spec.field);
+    else if (resolved) out = place(out, spec.field, resolved.value, resolved.source, spec.after);
   }
   return translatedFields(out, translations, file);
 }
@@ -217,7 +232,14 @@ export function languageProblems(record, { enabled, sources = [], translations =
     else if (!LANGUAGE_SOURCES.includes(source) && !sources.includes(source))
       problems.push(`${sourceKey} ${JSON.stringify(source)} is not publisher, derived, translation or a declared source`);
   };
-  for (const spec of FIELDS) if (enabled.includes(spec.field) && spec.applies(record)) check(spec.field);
+  for (const spec of FIELDS) {
+    if (!spec.applies(record, file)) continue;
+    // A field a ticket has not enabled yet may be absent, but a value it has must say
+    // where it came from, and a derived one must be what the rule derives now.
+    if (enabled.includes(spec.field) || !missing(record[spec.field])) check(spec.field);
+    if (!missing(record[spec.field]) && record[`${spec.field}_source`] === "derived" && record[spec.field] !== spec.derive(record, derivedTable()))
+      problems.push(`${spec.field} ${JSON.stringify(record[spec.field])} is marked derived but our data no longer derives it`);
+  }
   // Every field the package's translation table declares, wherever its source is set.
   // A value marked translation must be the table's checked entry, so published data a
   // table change has not been re-emitted into fails.

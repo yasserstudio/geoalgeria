@@ -578,6 +578,11 @@ declare namespace algeriaGeodata {
     /** Stable id, unique within this file. Opaque: do not parse. */
     id: string;
     name: string;
+    /** Arabic name, only where the name is a Commune of this wilaya (with at most a
+     *  trailing number): that Commune's Arabic name, marked derived (#493). Absent otherwise. */
+    name_ar?: string;
+    /** Where `name_ar` comes from: "derived" (our Communes). */
+    name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
     /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
     wilaya_code: string;
     /** BaridiMap's own wilaya code, when the ATM's commune has since moved to

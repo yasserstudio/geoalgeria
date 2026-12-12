@@ -40,6 +40,8 @@
       "properties": {
         "id": "1017",
         "name": "Dar El Beida",
+        "name_ar": "الدار البيضاء",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "DAR EL BEIDA",
@@ -67,6 +69,8 @@
       "properties": {
         "id": "1018",
         "name": "Dar El Beida 2",
+        "name_ar": "الدار البيضاء 2",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "DAR EL BEIDA",
@@ -175,6 +179,8 @@
       "properties": {
         "id": "1029",
         "name": "Bab El Oued1",
+        "name_ar": "باب الوادي 1",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BAB EL OUED",
@@ -256,6 +262,8 @@
       "properties": {
         "id": "1034",
         "name": "Khemis El Khechna",
+        "name_ar": "خميس الخشنة",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "KHEMIS EL KHECHNA",
@@ -337,6 +345,8 @@
       "properties": {
         "id": "1041",
         "name": "Dellys",
+        "name_ar": "دلس",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "DELLYS",
@@ -692,6 +702,8 @@
       "properties": {
         "id": "10563",
         "name": "Tazmalt",
+        "name_ar": "تازمالت",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "TAZMALT",
@@ -746,6 +758,8 @@
       "properties": {
         "id": "10565",
         "name": "Negrine",
+        "name_ar": "نقرين",
+        "name_ar_source": "derived",
         "wilaya_code": "62",
         "source_wilaya_code": "12",
         "commune_code": "1209",
@@ -862,6 +876,8 @@
       "properties": {
         "id": "10569",
         "name": "Ain Sidi Ali",
+        "name_ar": "عين سيدي علي",
+        "name_ar_source": "derived",
         "wilaya_code": "59",
         "source_wilaya_code": "03",
         "commune_code": "0311",
@@ -891,6 +907,8 @@
       "properties": {
         "id": "10570",
         "name": "Brida",
+        "name_ar": "بريدة",
+        "name_ar_source": "derived",
         "wilaya_code": "59",
         "source_wilaya_code": "03",
         "commune_code": "0313",
@@ -949,6 +967,8 @@
       "properties": {
         "id": "10572",
         "name": "Bechloul",
+        "name_ar": "بشلول",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "BECHLOUL",
@@ -1030,6 +1050,8 @@
       "properties": {
         "id": "10575",
         "name": "Benacer Benchohra",
+        "name_ar": "بن ناصر بن شهرة",
+        "name_ar_source": "derived",
         "wilaya_code": "03",
         "commune_code": null,
         "commune": "BENACER BEN CHOHRA",
@@ -1300,6 +1322,8 @@
       "properties": {
         "id": "10590",
         "name": "Sali",
+        "name_ar": "سالي",
+        "name_ar_source": "derived",
         "wilaya_code": "01",
         "commune_code": null,
         "commune": "SALI",
@@ -1759,6 +1783,8 @@
       "properties": {
         "id": "10612",
         "name": "Sidi Bouzid",
+        "name_ar": "سيدي بوزيد",
+        "name_ar_source": "derived",
         "wilaya_code": "59",
         "source_wilaya_code": "03",
         "commune_code": "0324",
@@ -2058,6 +2084,8 @@
       "properties": {
         "id": "10624",
         "name": "Mdoukal",
+        "name_ar": "امدوكال",
+        "name_ar_source": "derived",
         "wilaya_code": "60",
         "source_wilaya_code": "05",
         "commune_code": "0555",
@@ -2114,6 +2142,8 @@
       "properties": {
         "id": "10626",
         "name": "Sefiane",
+        "name_ar": "سفيان",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "SEFIANE",
@@ -2168,6 +2198,8 @@
       "properties": {
         "id": "10628",
         "name": "Tala Hamza",
+        "name_ar": "تالة حمزة",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "TALA HAMZA",
@@ -2276,6 +2308,8 @@
       "properties": {
         "id": "10632",
         "name": "Ain Naga",
+        "name_ar": "عين الناقة",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "AIN NAGA",
@@ -2303,6 +2337,8 @@
       "properties": {
         "id": "10633",
         "name": "Lioua",
+        "name_ar": "ليوة",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "LIOUA",
@@ -2438,6 +2474,8 @@
       "properties": {
         "id": "10644",
         "name": "Lahmar",
+        "name_ar": "لحمر",
+        "name_ar_source": "derived",
         "wilaya_code": "08",
         "commune_code": null,
         "commune": "LAHMAR",
@@ -2465,6 +2503,8 @@
       "properties": {
         "id": "10645",
         "name": "Abadla",
+        "name_ar": "العبادلة",
+        "name_ar_source": "derived",
         "wilaya_code": "08",
         "commune_code": null,
         "commune": "ABADLA",
@@ -2492,6 +2532,8 @@
       "properties": {
         "id": "10646",
         "name": "Tabelbala",
+        "name_ar": "تبلبالة",
+        "name_ar_source": "derived",
         "wilaya_code": "52",
         "commune_code": null,
         "commune": "TABELBALA",
@@ -2519,6 +2561,8 @@
       "properties": {
         "id": "10648",
         "name": "Beni Tamou",
+        "name_ar": "بني تامو",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "BENI TAMOU",
@@ -2546,6 +2590,8 @@
       "properties": {
         "id": "10649",
         "name": "Oued Djer",
+        "name_ar": "وادي جر",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "OUED DJER",
@@ -2573,6 +2619,8 @@
       "properties": {
         "id": "1065",
         "name": "Bir Mourad Rais",
+        "name_ar": "بئر مراد رايس",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BIR MOURAD RAIS",
@@ -3005,6 +3053,8 @@
       "properties": {
         "id": "1072",
         "name": "Inghar",
+        "name_ar": "إينغر",
+        "name_ar_source": "derived",
         "wilaya_code": "53",
         "commune_code": null,
         "commune": "IN GHAR",
@@ -3059,6 +3109,8 @@
       "properties": {
         "id": "1074",
         "name": "Tazrouk",
+        "name_ar": "تاظروك",
+        "name_ar_source": "derived",
         "wilaya_code": "11",
         "commune_code": null,
         "commune": "TAZROUK",
@@ -3140,6 +3192,8 @@
       "properties": {
         "id": "1081",
         "name": "Bab El Oued2",
+        "name_ar": "باب الوادي 2",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BAB EL OUED",
@@ -3194,6 +3248,8 @@
       "properties": {
         "id": "10836",
         "name": "Idles",
+        "name_ar": "أدلس",
+        "name_ar_source": "derived",
         "wilaya_code": "11",
         "commune_code": null,
         "commune": "IDLES",
@@ -3275,6 +3331,8 @@
       "properties": {
         "id": "10840",
         "name": "Bekkaria",
+        "name_ar": "بكارية",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "BEKKARIA",
@@ -3358,6 +3416,8 @@
       "properties": {
         "id": "10846",
         "name": "Mellakou",
+        "name_ar": "ملاكو",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "MELLAKOU",
@@ -3529,6 +3589,8 @@
       "properties": {
         "id": "10853",
         "name": "Ait Toudert",
+        "name_ar": "أيت تودرت",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "AIT TOUDERT",
@@ -3774,6 +3836,8 @@
       "properties": {
         "id": "10867",
         "name": "Chaiba",
+        "name_ar": "الشعيبة",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "CHAIBA",
@@ -3882,6 +3946,8 @@
       "properties": {
         "id": "10870",
         "name": "Larhat",
+        "name_ar": "الأرهاط",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "LARHAT",
@@ -4044,6 +4110,8 @@
       "properties": {
         "id": "10883",
         "name": "Bir El Djir",
+        "name_ar": "بئر الجير",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "BIR EL DJIR",
@@ -4071,6 +4139,8 @@
       "properties": {
         "id": "10884",
         "name": "Boutlelis",
+        "name_ar": "بوتليليس",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "BOU TLELIS",
@@ -4125,6 +4195,8 @@
       "properties": {
         "id": "10887",
         "name": "Chihani",
+        "name_ar": "شحاني",
+        "name_ar_source": "derived",
         "wilaya_code": "36",
         "commune_code": null,
         "commune": "CHIHANI",
@@ -4179,6 +4251,8 @@
       "properties": {
         "id": "1092",
         "name": "Beni Ouarsous",
+        "name_ar": "بني ورسوس",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "BENI OUARSOUS",
@@ -4343,6 +4417,8 @@
       "properties": {
         "id": "1099",
         "name": "Bouskene",
+        "name_ar": "بوسكن",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "BOUSKENE",
@@ -4370,6 +4446,8 @@
       "properties": {
         "id": "1100",
         "name": "Charouine",
+        "name_ar": "شروين",
+        "name_ar_source": "derived",
         "wilaya_code": "49",
         "commune_code": null,
         "commune": "CHAROUINE",
@@ -4397,6 +4475,8 @@
       "properties": {
         "id": "1101",
         "name": "Beni Maouche",
+        "name_ar": "بني معوش",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "BENI MAOUCHE",
@@ -4451,6 +4531,8 @@
       "properties": {
         "id": "1103",
         "name": "Aoubellil",
+        "name_ar": "عقب الليل",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "AOUBELIL",
@@ -4505,6 +4587,8 @@
       "properties": {
         "id": "11057",
         "name": "Ain Lechiakh",
+        "name_ar": "عين الاشياخ",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "AIN LECHIAKH",
@@ -4694,6 +4778,8 @@
       "properties": {
         "id": "11063",
         "name": "Bordj Omar Driss",
+        "name_ar": "برج عمر إدريس",
+        "name_ar_source": "derived",
         "wilaya_code": "33",
         "commune_code": null,
         "commune": "BORDJ OMAR DRISS",
@@ -4829,6 +4915,8 @@
       "properties": {
         "id": "11077",
         "name": "Bourached",
+        "name_ar": "بوراشد",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "BOURACHED",
@@ -4939,6 +5027,8 @@
       "properties": {
         "id": "11082",
         "name": "Guidjel",
+        "name_ar": "قجال",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "GUIDJEL",
@@ -5155,6 +5245,8 @@
       "properties": {
         "id": "1113",
         "name": "Sidi Amar",
+        "name_ar": "سيدي عامر",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "SIDI AMAR",
@@ -5209,6 +5301,8 @@
       "properties": {
         "id": "1115",
         "name": "Settara",
+        "name_ar": "السطارة",
+        "name_ar_source": "derived",
         "wilaya_code": "18",
         "commune_code": null,
         "commune": "SETTARA",
@@ -5236,6 +5330,8 @@
       "properties": {
         "id": "1116",
         "name": "Boughzoul",
+        "name_ar": "بوغزول",
+        "name_ar_source": "derived",
         "wilaya_code": "67",
         "source_wilaya_code": "26",
         "commune_code": "2651",
@@ -5265,6 +5361,8 @@
       "properties": {
         "id": "1117",
         "name": "Mouzaia",
+        "name_ar": "موزاية",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "MOUZAIA",
@@ -5292,6 +5390,8 @@
       "properties": {
         "id": "1118",
         "name": "Ain Soltane",
+        "name_ar": "عين السلطان",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "AIN SOLTANE",
@@ -5319,6 +5419,8 @@
       "properties": {
         "id": "1119",
         "name": "Hammam Righa",
+        "name_ar": "حمام ريغة",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "HAMMAM RIGHA",
@@ -5373,6 +5475,8 @@
       "properties": {
         "id": "1121",
         "name": "Zeddine",
+        "name_ar": "زدين",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "ZEDDINE",
@@ -5400,6 +5504,8 @@
       "properties": {
         "id": "1122",
         "name": "El Abadia",
+        "name_ar": "العبادية",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "EL ABADIA",
@@ -5427,6 +5533,8 @@
       "properties": {
         "id": "1123",
         "name": "Djendel",
+        "name_ar": "جندل",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "DJENDEL",
@@ -5508,6 +5616,8 @@
       "properties": {
         "id": "1126",
         "name": "Rouina",
+        "name_ar": "الروينة",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "ROUINA",
@@ -5535,6 +5645,8 @@
       "properties": {
         "id": "1127",
         "name": "El Amra",
+        "name_ar": "العامرة",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "EL AMRA",
@@ -5562,6 +5674,8 @@
       "properties": {
         "id": "1128",
         "name": "Bordj Emir Khaled",
+        "name_ar": "برج الأمير خالد",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "BORDJ EMIR KHALED",
@@ -5589,6 +5703,8 @@
       "properties": {
         "id": "1129",
         "name": "Djelida",
+        "name_ar": "جليدة",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "DJELIDA",
@@ -5616,6 +5732,8 @@
       "properties": {
         "id": "1131",
         "name": "Arib",
+        "name_ar": "عريب",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "ARIB",
@@ -5697,6 +5815,8 @@
       "properties": {
         "id": "1135",
         "name": "Ain Kihal",
+        "name_ar": "عين الكيحل",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "AIN KIHAL",
@@ -5724,6 +5844,8 @@
       "properties": {
         "id": "1136",
         "name": "Tamzoura",
+        "name_ar": "تامزورة",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "TAMZOURA",
@@ -5751,6 +5873,8 @@
       "properties": {
         "id": "1137",
         "name": "Ain El Arbaa",
+        "name_ar": "عين الأربعاء",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "AIN EL ARBAA",
@@ -5778,6 +5902,8 @@
       "properties": {
         "id": "1138",
         "name": "Benisaf",
+        "name_ar": "بني صاف",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "BENI SAF",
@@ -5805,6 +5931,8 @@
       "properties": {
         "id": "1139",
         "name": "Hassi El Ghella",
+        "name_ar": "حاسي الغلة",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "HASSI EL GHELLA",
@@ -5832,6 +5960,8 @@
       "properties": {
         "id": "1140",
         "name": "Ain Tolba",
+        "name_ar": "عين الطلبة",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "AIN TOLBA",
@@ -5859,6 +5989,8 @@
       "properties": {
         "id": "1141",
         "name": "Hammam Bouhadjar",
+        "name_ar": "حمام بوحجر",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "HAMMAM BOUHADJAR",
@@ -6129,6 +6261,8 @@
       "properties": {
         "id": "1151",
         "name": "Oum El Assel",
+        "name_ar": "أم العسل",
+        "name_ar_source": "derived",
         "wilaya_code": "37",
         "commune_code": null,
         "commune": "OUM EL ASSEL",
@@ -6264,6 +6398,8 @@
       "properties": {
         "id": "11568",
         "name": "Collo 2",
+        "name_ar": "القل 2",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "COLLO",
@@ -6507,6 +6643,8 @@
       "properties": {
         "id": "11583",
         "name": "Sidi Khouiled",
+        "name_ar": "سيدي خويلد",
+        "name_ar_source": "derived",
         "wilaya_code": "30",
         "commune_code": null,
         "commune": "SIDI KHOUILED",
@@ -6914,6 +7052,8 @@
       "properties": {
         "id": "11602",
         "name": "Bounoura",
+        "name_ar": "بونورة",
+        "name_ar_source": "derived",
         "wilaya_code": "47",
         "commune_code": null,
         "commune": "BOUNOURA",
@@ -7107,6 +7247,8 @@
       "properties": {
         "id": "11610",
         "name": "Menaa",
+        "name_ar": "مناعة",
+        "name_ar_source": "derived",
         "wilaya_code": "68",
         "commune_code": "2839",
         "commune": "MENAA (OULED ATIA)",
@@ -7359,6 +7501,8 @@
       "properties": {
         "id": "1162",
         "name": "El Attaf",
+        "name_ar": "العطاف",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "EL ATTAF",
@@ -7467,6 +7611,8 @@
       "properties": {
         "id": "1165",
         "name": "Aoulef",
+        "name_ar": "أولف",
+        "name_ar_source": "derived",
         "wilaya_code": "01",
         "commune_code": null,
         "commune": "AOULEF",
@@ -7494,6 +7640,8 @@
       "properties": {
         "id": "1166",
         "name": "Reggane",
+        "name_ar": "رقان",
+        "name_ar_source": "derived",
         "wilaya_code": "01",
         "commune_code": null,
         "commune": "REGGANE",
@@ -7521,6 +7669,8 @@
       "properties": {
         "id": "1167",
         "name": "Zaouiet Kounta",
+        "name_ar": "زاوية كنتة",
+        "name_ar_source": "derived",
         "wilaya_code": "01",
         "commune_code": null,
         "commune": "ZAOUIET KOUNTA",
@@ -7575,6 +7725,8 @@
       "properties": {
         "id": "1172",
         "name": "Bordj Badji Mokhtar",
+        "name_ar": "برج باجي مختار",
+        "name_ar_source": "derived",
         "wilaya_code": "50",
         "commune_code": null,
         "commune": "BORDJ BADJI MOKHTAR",
@@ -7656,6 +7808,8 @@
       "properties": {
         "id": "1176",
         "name": "Bou Medfaa",
+        "name_ar": "بومدفع",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "BOU MEDFAA",
@@ -7845,6 +7999,8 @@
       "properties": {
         "id": "1179",
         "name": "Ain Touta",
+        "name_ar": "عين التوتة",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "AIN TOUTA",
@@ -7953,6 +8109,8 @@
       "properties": {
         "id": "1183",
         "name": "Boghar",
+        "name_ar": "بوغار",
+        "name_ar_source": "derived",
         "wilaya_code": "67",
         "source_wilaya_code": "26",
         "commune_code": "2625",
@@ -7982,6 +8140,8 @@
       "properties": {
         "id": "1184",
         "name": "Bouchrahil",
+        "name_ar": "بوشراحيل",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "BOUCHRAHIL",
@@ -8009,6 +8169,8 @@
       "properties": {
         "id": "1185",
         "name": "Djouab",
+        "name_ar": "جواب",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "DJOUAB",
@@ -8036,6 +8198,8 @@
       "properties": {
         "id": "1186",
         "name": "Si Mahdjoub",
+        "name_ar": "سي المحجوب",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "SI MAHDJOUB",
@@ -8144,6 +8308,8 @@
       "properties": {
         "id": "1190",
         "name": "Ouled Driss",
+        "name_ar": "أولاد إدريس",
+        "name_ar_source": "derived",
         "wilaya_code": "41",
         "commune_code": null,
         "commune": "OULED DRISS",
@@ -8225,6 +8391,8 @@
       "properties": {
         "id": "1194",
         "name": "Bordj Bou Naama",
+        "name_ar": "برج بونعامة",
+        "name_ar_source": "derived",
         "wilaya_code": "38",
         "commune_code": null,
         "commune": "BORDJ BOU NAAMA",
@@ -8252,6 +8420,8 @@
       "properties": {
         "id": "1196",
         "name": "Foughala",
+        "name_ar": "فوغالة",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "FOUGHALA",
@@ -8279,6 +8449,8 @@
       "properties": {
         "id": "1197",
         "name": "Oumache",
+        "name_ar": "أوماش",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "OUMACHE",
@@ -8306,6 +8478,8 @@
       "properties": {
         "id": "1198",
         "name": "Chetma",
+        "name_ar": "شتمة",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "CHETMA",
@@ -8333,6 +8507,8 @@
       "properties": {
         "id": "1199",
         "name": "Lichana",
+        "name_ar": "ليشانة",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "LICHANA",
@@ -8360,6 +8536,8 @@
       "properties": {
         "id": "1200",
         "name": "Reguiba",
+        "name_ar": "الرقيبة",
+        "name_ar_source": "derived",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": "REGUIBA",
@@ -8387,6 +8565,8 @@
       "properties": {
         "id": "1201",
         "name": "Hassi Khalifa",
+        "name_ar": "حاسي خليفة",
+        "name_ar_source": "derived",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": "HASSI KHELIFA",
@@ -8441,6 +8621,8 @@
       "properties": {
         "id": "1203",
         "name": "Sidi Amrane",
+        "name_ar": "سيدي عمران",
+        "name_ar_source": "derived",
         "wilaya_code": "57",
         "commune_code": null,
         "commune": "SIDI AMRANE",
@@ -8468,6 +8650,8 @@
       "properties": {
         "id": "1204",
         "name": "Robbah",
+        "name_ar": "الرباح",
+        "name_ar_source": "derived",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": "ROBBAH",
@@ -8522,6 +8706,8 @@
       "properties": {
         "id": "1206",
         "name": "El Biodh",
+        "name_ar": "البيوض",
+        "name_ar_source": "derived",
         "wilaya_code": "45",
         "commune_code": null,
         "commune": "EL BIODH",
@@ -8630,6 +8816,8 @@
       "properties": {
         "id": "12087",
         "name": "Ain El Berd",
+        "name_ar": "عين البرد",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "AIN EL BERD",
@@ -8684,6 +8872,8 @@
       "properties": {
         "id": "1209",
         "name": "Sfissifa",
+        "name_ar": "سفيسيفة",
+        "name_ar_source": "derived",
         "wilaya_code": "45",
         "commune_code": null,
         "commune": "SFISSIFA",
@@ -8738,6 +8928,8 @@
       "properties": {
         "id": "1210",
         "name": "Asla",
+        "name_ar": "عسلة",
+        "name_ar_source": "derived",
         "wilaya_code": "45",
         "commune_code": null,
         "commune": "ASLA",
@@ -8846,6 +9038,8 @@
       "properties": {
         "id": "1212",
         "name": "Tin Zouatine",
+        "name_ar": "تين زواتين",
+        "name_ar_source": "derived",
         "wilaya_code": "54",
         "commune_code": null,
         "commune": "TIN ZOUATINE",
@@ -9035,6 +9229,8 @@
       "properties": {
         "id": "12128",
         "name": "Taibet",
+        "name_ar": "الطيبات",
+        "name_ar_source": "derived",
         "wilaya_code": "55",
         "commune_code": null,
         "commune": "TAIBET",
@@ -9089,6 +9285,8 @@
       "properties": {
         "id": "12131",
         "name": "Ngoussa",
+        "name_ar": "انقوسة",
+        "name_ar_source": "derived",
         "wilaya_code": "30",
         "commune_code": null,
         "commune": "N'GOUSSA",
@@ -9116,6 +9314,8 @@
       "properties": {
         "id": "1214",
         "name": "Takhemaret",
+        "name_ar": "تخمارت",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "TAKHEMARET",
@@ -9170,6 +9370,8 @@
       "properties": {
         "id": "1217",
         "name": "Tibane",
+        "name_ar": "طيبان",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "TIBANE",
@@ -9197,6 +9399,8 @@
       "properties": {
         "id": "1218",
         "name": "Treat",
+        "name_ar": "التريعات",
+        "name_ar_source": "derived",
         "wilaya_code": "23",
         "commune_code": null,
         "commune": "TREAT",
@@ -9278,6 +9482,8 @@
       "properties": {
         "id": "1221",
         "name": "El-Main",
+        "name_ar": "الماين",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "EL MAIN",
@@ -9305,6 +9511,8 @@
       "properties": {
         "id": "1222",
         "name": "Teniet en Nasr",
+        "name_ar": "ثنية النصر",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "TENIET EN NASR",
@@ -9332,6 +9540,8 @@
       "properties": {
         "id": "1223",
         "name": "Ouled-Dahmane",
+        "name_ar": "أولاد دحمان",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "OULED DAHMANE",
@@ -9386,6 +9596,8 @@
       "properties": {
         "id": "1225",
         "name": "Tixter",
+        "name_ar": "تيكستار",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "TIXTER",
@@ -9440,6 +9652,8 @@
       "properties": {
         "id": "1227",
         "name": "Beni Rached",
+        "name_ar": "بني راشد",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "BENI RACHED",
@@ -9496,6 +9710,8 @@
       "properties": {
         "id": "1231",
         "name": "Zaafrane",
+        "name_ar": "زعفران",
+        "name_ar_source": "derived",
         "wilaya_code": "17",
         "commune_code": null,
         "commune": "ZAAFRANE",
@@ -9577,6 +9793,8 @@
       "properties": {
         "id": "1237",
         "name": "Lahlef",
+        "name_ar": "لحلاف",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "LAHLEF",
@@ -9604,6 +9822,8 @@
       "properties": {
         "id": "1238",
         "name": "Sidi-Khettab",
+        "name_ar": "سيدي خطاب",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "SIDI KHETTAB",
@@ -9631,6 +9851,8 @@
       "properties": {
         "id": "1239",
         "name": "Ramka",
+        "name_ar": "الرمكة",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "RAMKA",
@@ -9658,6 +9880,8 @@
       "properties": {
         "id": "1240",
         "name": "Ain Bouchekif",
+        "name_ar": "عين بوشقيف",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "AIN BOUCHEKIF",
@@ -9739,6 +9963,8 @@
       "properties": {
         "id": "1244",
         "name": "Taghzout",
+        "name_ar": "تاغزوت",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "TAGHZOUT",
@@ -9766,6 +9992,8 @@
       "properties": {
         "id": "1245",
         "name": "Ait Yahia Moussa",
+        "name_ar": "أيت يحي موسى",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "AIT YAHIA MOUSSA",
@@ -9793,6 +10021,8 @@
       "properties": {
         "id": "1246",
         "name": "Illoula Oumalou",
+        "name_ar": "إيلولة أومالو",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "ILOULA OUMALOU",
@@ -9820,6 +10050,8 @@
       "properties": {
         "id": "1248",
         "name": "Iflissen",
+        "name_ar": "إفليسن",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "IFLISSEN",
@@ -9847,6 +10079,8 @@
       "properties": {
         "id": "1251",
         "name": "Msara",
+        "name_ar": "مصارة",
+        "name_ar_source": "derived",
         "wilaya_code": "40",
         "commune_code": null,
         "commune": "M'SARA",
@@ -10036,6 +10270,8 @@
       "properties": {
         "id": "1260",
         "name": "Ngaous",
+        "name_ar": "نقاوس",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "N'GAOUS",
@@ -10063,6 +10299,8 @@
       "properties": {
         "id": "1261",
         "name": "Dahra",
+        "name_ar": "الظهرة",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "DAHRA",
@@ -10119,6 +10357,8 @@
       "properties": {
         "id": "1264",
         "name": "Yabous",
+        "name_ar": "يابوس",
+        "name_ar_source": "derived",
         "wilaya_code": "40",
         "commune_code": null,
         "commune": "YABOUS",
@@ -10146,6 +10386,8 @@
       "properties": {
         "id": "1266",
         "name": "Hacine",
+        "name_ar": "حسين",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "HACINE",
@@ -10173,6 +10415,8 @@
       "properties": {
         "id": "1269",
         "name": "Ouled Hamla",
+        "name_ar": "أولاد حملة",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "OULED HAMLA",
@@ -10254,6 +10498,8 @@
       "properties": {
         "id": "1272",
         "name": "Ain Charchar",
+        "name_ar": "عين شرشار",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "AIN CHARCHAR",
@@ -10281,6 +10527,8 @@
       "properties": {
         "id": "1274",
         "name": "Sidi Hosni",
+        "name_ar": "سيدي حسني",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "SIDI HOSNI",
@@ -10308,6 +10556,8 @@
       "properties": {
         "id": "1275",
         "name": "Sidi Abderrahmane",
+        "name_ar": "سيدي عبد الرحمان",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "SIDI ABDERRAHMANE",
@@ -10335,6 +10585,8 @@
       "properties": {
         "id": "1276",
         "name": "Oued Lili",
+        "name_ar": "وادي ليلي",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "OUED LILLI",
@@ -10362,6 +10614,8 @@
       "properties": {
         "id": "1277",
         "name": "Frenda",
+        "name_ar": "فرندة",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "FRENDA",
@@ -10443,6 +10697,8 @@
       "properties": {
         "id": "1280",
         "name": "Ammari",
+        "name_ar": "عماري",
+        "name_ar_source": "derived",
         "wilaya_code": "38",
         "commune_code": null,
         "commune": "AMMARI",
@@ -10497,6 +10753,8 @@
       "properties": {
         "id": "1283",
         "name": "Guerrouma",
+        "name_ar": "قرومة",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "GUERROUMA",
@@ -10524,6 +10782,8 @@
       "properties": {
         "id": "1285",
         "name": "Froha",
+        "name_ar": "فروحة",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "FROHA",
@@ -10578,6 +10838,8 @@
       "properties": {
         "id": "1288",
         "name": "Sidi Boubekeur",
+        "name_ar": "سيدي بوبكر",
+        "name_ar_source": "derived",
         "wilaya_code": "20",
         "commune_code": null,
         "commune": "SIDI BOUBEKEUR",
@@ -10605,6 +10867,8 @@
       "properties": {
         "id": "1293",
         "name": "Ain-Taghrout",
+        "name_ar": "عين تاغروت",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "AIN TAGHROUT",
@@ -10632,6 +10896,8 @@
       "properties": {
         "id": "1294",
         "name": "Bel-Imour",
+        "name_ar": "بليمور",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "BELIMOUR",
@@ -10659,6 +10925,8 @@
       "properties": {
         "id": "1295",
         "name": "Bir-Kasd Ali",
+        "name_ar": "بئر قاصد علي",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "BIR KASDALI",
@@ -10875,6 +11143,8 @@
       "properties": {
         "id": "1304",
         "name": "Ain Larbi",
+        "name_ar": "عين العربي",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "AIN LARBI",
@@ -11145,6 +11415,8 @@
       "properties": {
         "id": "1305",
         "name": "Deb-Deb",
+        "name_ar": "دبداب",
+        "name_ar_source": "derived",
         "wilaya_code": "33",
         "commune_code": null,
         "commune": "DEBDEB",
@@ -11523,6 +11795,8 @@
       "properties": {
         "id": "1307",
         "name": "Oued Morra",
+        "name_ar": "وادي مرة",
+        "name_ar_source": "derived",
         "wilaya_code": "59",
         "source_wilaya_code": "03",
         "commune_code": "0321",
@@ -11660,6 +11934,8 @@
       "properties": {
         "id": "13076",
         "name": "Kef El Ahmar",
+        "name_ar": "الكاف الأحمر",
+        "name_ar_source": "derived",
         "wilaya_code": "32",
         "commune_code": null,
         "commune": "KEF EL AHMAR",
@@ -11714,6 +11990,8 @@
       "properties": {
         "id": "13079",
         "name": "Tiout",
+        "name_ar": "تيوت",
+        "name_ar_source": "derived",
         "wilaya_code": "45",
         "commune_code": null,
         "commune": "TIOUT",
@@ -11741,6 +12019,8 @@
       "properties": {
         "id": "1308",
         "name": "Ghriss",
+        "name_ar": "غريس",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "GHRISS",
@@ -11768,6 +12048,8 @@
       "properties": {
         "id": "13080",
         "name": "Ain Ben Khelil",
+        "name_ar": "عين بن خليل",
+        "name_ar_source": "derived",
         "wilaya_code": "45",
         "commune_code": null,
         "commune": "AIN BEN KHELIL",
@@ -12173,6 +12455,8 @@
       "properties": {
         "id": "13102",
         "name": "Sidi Ben Adda",
+        "name_ar": "سيدي بن عدة",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "SIDI BEN ADDA",
@@ -12416,6 +12700,8 @@
       "properties": {
         "id": "13112",
         "name": "Nakhla",
+        "name_ar": "النخلة",
+        "name_ar_source": "derived",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": "NAKHLA",
@@ -12524,6 +12810,8 @@
       "properties": {
         "id": "1312",
         "name": "Oggaz",
+        "name_ar": "عقاز",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "OGGAZ",
@@ -12632,6 +12920,8 @@
       "properties": {
         "id": "13127",
         "name": "Still",
+        "name_ar": "سطيل",
+        "name_ar_source": "derived",
         "wilaya_code": "57",
         "commune_code": null,
         "commune": "STILL",
@@ -12983,6 +13273,8 @@
       "properties": {
         "id": "13155",
         "name": "M'Toussa",
+        "name_ar": "متوسة",
+        "name_ar_source": "derived",
         "wilaya_code": "40",
         "commune_code": null,
         "commune": "M'TOUSSA",
@@ -13199,6 +13491,8 @@
       "properties": {
         "id": "1317",
         "name": "Tadjenanet",
+        "name_ar": "تاجنانت",
+        "name_ar_source": "derived",
         "wilaya_code": "43",
         "commune_code": null,
         "commune": "TADJENANET",
@@ -13226,6 +13520,8 @@
       "properties": {
         "id": "13170",
         "name": "Ouled Aissa",
+        "name_ar": "أولاد عيسى",
+        "name_ar_source": "derived",
         "wilaya_code": "49",
         "commune_code": null,
         "commune": "OULED AISSA",
@@ -13388,6 +13684,8 @@
       "properties": {
         "id": "13177",
         "name": "Trifaoui",
+        "name_ar": "الطريفاوي",
+        "name_ar_source": "derived",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": "TRIFAOUI",
@@ -13469,6 +13767,8 @@
       "properties": {
         "id": "1319",
         "name": "Oued Tlelat",
+        "name_ar": "وادي تليلات",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "OUED TLELAT",
@@ -13685,6 +13985,8 @@
       "properties": {
         "id": "1320",
         "name": "Mediouna",
+        "name_ar": "مديونة",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "MEDIOUNA",
@@ -14144,6 +14446,8 @@
       "properties": {
         "id": "1322",
         "name": "Oued-El-Djemaa",
+        "name_ar": "وادي الجمعة",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "OUED EL DJEMAA",
@@ -14225,6 +14529,8 @@
       "properties": {
         "id": "1323",
         "name": "Ain El Hadjar",
+        "name_ar": "عين الحجر",
+        "name_ar_source": "derived",
         "wilaya_code": "20",
         "commune_code": null,
         "commune": "AIN EL HADJAR",
@@ -14306,6 +14612,8 @@
       "properties": {
         "id": "1324",
         "name": "Youb",
+        "name_ar": "يوب",
+        "name_ar_source": "derived",
         "wilaya_code": "20",
         "commune_code": null,
         "commune": "YOUB",
@@ -14576,6 +14884,8 @@
       "properties": {
         "id": "1325",
         "name": "Ain Azel",
+        "name_ar": "عين أزال",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "AIN AZAL",
@@ -15143,6 +15453,8 @@
       "properties": {
         "id": "13287",
         "name": "Souaflia",
+        "name_ar": "السوافلية",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "SOUAFLIA",
@@ -16574,6 +16886,8 @@
       "properties": {
         "id": "13361",
         "name": "Ouled Bessam",
+        "name_ar": "أولاد بسام",
+        "name_ar_source": "derived",
         "wilaya_code": "38",
         "commune_code": null,
         "commune": "OULED BESSEM",
@@ -16682,6 +16996,8 @@
       "properties": {
         "id": "1337",
         "name": "Maghnia",
+        "name_ar": "مغنية",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "MAGHNIA",
@@ -16736,6 +17052,8 @@
       "properties": {
         "id": "1338",
         "name": "Marsa Ben Mhidi",
+        "name_ar": "مرسى بن مهيدي",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "MARSA BEN M'HIDI",
@@ -16844,6 +17162,8 @@
       "properties": {
         "id": "1339",
         "name": "Souani",
+        "name_ar": "السواني",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "SOUANI",
@@ -16925,6 +17245,8 @@
       "properties": {
         "id": "1341",
         "name": "Ain Dzarit",
+        "name_ar": "عين دزاريت",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "AIN ZARIT",
@@ -16952,6 +17274,8 @@
       "properties": {
         "id": "1342",
         "name": "Bouharoun",
+        "name_ar": "بوهارون",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "BOUHAROUN",
@@ -16979,6 +17303,8 @@
       "properties": {
         "id": "1343",
         "name": "Lardjem",
+        "name_ar": "لرجام",
+        "name_ar_source": "derived",
         "wilaya_code": "38",
         "commune_code": null,
         "commune": "LARDJEM",
@@ -17357,6 +17683,8 @@
       "properties": {
         "id": "1352",
         "name": "Sidi Mhamed Benali",
+        "name_ar": "سيدي أمحمد بن علي",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "SIDI M'HAMED BEN ALI",
@@ -17384,6 +17712,8 @@
       "properties": {
         "id": "13520",
         "name": "Chebli 2",
+        "name_ar": "الشبلي 2",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "CHEBLI",
@@ -17816,6 +18146,8 @@
       "properties": {
         "id": "1361",
         "name": "El Mouradia",
+        "name_ar": "المرادية",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "EL MOURADIA",
@@ -17924,6 +18256,8 @@
       "properties": {
         "id": "1366",
         "name": "Rais Hamidou",
+        "name_ar": "الرايس حميدو",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "RAIS HAMIDOU",
@@ -17951,6 +18285,8 @@
       "properties": {
         "id": "1367",
         "name": "Sidi Mhamed",
+        "name_ar": "سيدي امحمد",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "SIDI M'HAMED",
@@ -18005,6 +18341,8 @@
       "properties": {
         "id": "13685",
         "name": "Ouled Fayet 2",
+        "name_ar": "اولاد فايت 2",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "OULED FAYET",
@@ -18140,6 +18478,8 @@
       "properties": {
         "id": "1373",
         "name": "El Marsa",
+        "name_ar": "المرسى",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "EL MARSA",
@@ -18302,6 +18642,8 @@
       "properties": {
         "id": "1380",
         "name": "Sidi Moussa",
+        "name_ar": "سيدي موسى",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "SIDI MOUSSA",
@@ -18329,6 +18671,8 @@
       "properties": {
         "id": "1381",
         "name": "Birtouta",
+        "name_ar": "بئر توتة",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BIRTOUTA",
@@ -18383,6 +18727,8 @@
       "properties": {
         "id": "1383",
         "name": "Souidania",
+        "name_ar": "سويدانية",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "SOUIDANIA",
@@ -18410,6 +18756,8 @@
       "properties": {
         "id": "1384",
         "name": "El Achour",
+        "name_ar": "العاشور",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "EL ACHOUR",
@@ -18518,6 +18866,8 @@
       "properties": {
         "id": "1389",
         "name": "Ouled Chebel",
+        "name_ar": "اولاد شبل",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "OULED CHEBEL",
@@ -18815,6 +19165,8 @@
       "properties": {
         "id": "1403",
         "name": "Seggana",
+        "name_ar": "سقانة",
+        "name_ar_source": "derived",
         "wilaya_code": "60",
         "source_wilaya_code": "05",
         "commune_code": "0529",
@@ -18844,6 +19196,8 @@
       "properties": {
         "id": "1404",
         "name": "T Kout",
+        "name_ar": "تكوت",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "T'KOUT",
@@ -18898,6 +19252,8 @@
       "properties": {
         "id": "1406",
         "name": "Menaa",
+        "name_ar": "منعة",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "MENAA",
@@ -18952,6 +19308,8 @@
       "properties": {
         "id": "1407",
         "name": "Bouzina",
+        "name_ar": "بوزينة",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "BOUZINA",
@@ -18979,6 +19337,8 @@
       "properties": {
         "id": "1408",
         "name": "Chemini",
+        "name_ar": "شميني",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "CHEMINI",
@@ -19006,6 +19366,8 @@
       "properties": {
         "id": "1409",
         "name": "Barbacha",
+        "name_ar": "برباشة",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "BARBACHA",
@@ -19060,6 +19422,8 @@
       "properties": {
         "id": "1411",
         "name": "Darguina",
+        "name_ar": "درقينة",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "DARGUINA",
@@ -19114,6 +19478,8 @@
       "properties": {
         "id": "1413",
         "name": "Akbou",
+        "name_ar": "أقبو",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "AKBOU",
@@ -19141,6 +19507,8 @@
       "properties": {
         "id": "1414",
         "name": "Aokas",
+        "name_ar": "أوقاس",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "AOKAS",
@@ -19249,6 +19617,8 @@
       "properties": {
         "id": "1415",
         "name": "Seddouk",
+        "name_ar": "صدوق",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "SEDDOUK",
@@ -19303,6 +19673,8 @@
       "properties": {
         "id": "1416",
         "name": "Sidi Aich",
+        "name_ar": "سيدي عيش",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "SIDI AICH",
@@ -19411,6 +19783,8 @@
       "properties": {
         "id": "1421",
         "name": "Bouarfa",
+        "name_ar": "بوعرفة",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "BOUARFA",
@@ -19519,6 +19893,8 @@
       "properties": {
         "id": "1427",
         "name": "Bir Ghbalou",
+        "name_ar": "بئر غبالو",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "BIR GHBALOU",
@@ -19600,6 +19976,8 @@
       "properties": {
         "id": "1430",
         "name": "El Hachimia",
+        "name_ar": "الهاشمية",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "EL HACHIMIA",
@@ -19627,6 +20005,8 @@
       "properties": {
         "id": "1431",
         "name": "Dirah",
+        "name_ar": "ديرة",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "DIRAH",
@@ -19654,6 +20034,8 @@
       "properties": {
         "id": "1432",
         "name": "Bordj Okhriss",
+        "name_ar": "برج أوخريص",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "BORDJ OKHRISS",
@@ -19681,6 +20063,8 @@
       "properties": {
         "id": "1433",
         "name": "Aomar",
+        "name_ar": "أعمر",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "AOMAR",
@@ -19762,6 +20146,8 @@
       "properties": {
         "id": "1438",
         "name": "Tidjelabine",
+        "name_ar": "تيجلابين",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "TIDJELABINE",
@@ -19789,6 +20175,8 @@
       "properties": {
         "id": "1439",
         "name": "Messaoud  Boudjeriou",
+        "name_ar": "بوجريو مسعود",
+        "name_ar_source": "derived",
         "wilaya_code": "25",
         "commune_code": null,
         "commune": "MESSAOUD BOUDJERIOU",
@@ -19978,6 +20366,8 @@
       "properties": {
         "id": "1446",
         "name": "Brezina",
+        "name_ar": "بريزينة",
+        "name_ar_source": "derived",
         "wilaya_code": "32",
         "commune_code": null,
         "commune": "BREZINA",
@@ -20275,6 +20665,8 @@
       "properties": {
         "id": "14608",
         "name": "Ain Torki",
+        "name_ar": "عين التركي",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "AIN TORKI",
@@ -20302,6 +20694,8 @@
       "properties": {
         "id": "14609",
         "name": "Nador",
+        "name_ar": "الناظور",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "NADOR",
@@ -20329,6 +20723,8 @@
       "properties": {
         "id": "14610",
         "name": "Sidi Benyebka",
+        "name_ar": "سيدي بن يبقى",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "SIDI BEN YEBKA",
@@ -20383,6 +20779,8 @@
       "properties": {
         "id": "14613",
         "name": "Oued Chorfa",
+        "name_ar": "وادي الشرفاء",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "OUED CHEURFA",
@@ -20410,6 +20808,8 @@
       "properties": {
         "id": "14615",
         "name": "Melaab",
+        "name_ar": "الملعب",
+        "name_ar_source": "derived",
         "wilaya_code": "38",
         "commune_code": null,
         "commune": "MELAAB",
@@ -20464,6 +20864,8 @@
       "properties": {
         "id": "14617",
         "name": "Djillali Ben Amar",
+        "name_ar": "جيلالي بن عمار",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "DJILLALI BEN AMAR",
@@ -20491,6 +20893,8 @@
       "properties": {
         "id": "14619",
         "name": "Bouhenni",
+        "name_ar": "بوهني",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "BOU HENNI",
@@ -20545,6 +20949,8 @@
       "properties": {
         "id": "14621",
         "name": "Sidi Safi",
+        "name_ar": "سيدي صافي",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "SIDI SAFI",
@@ -20572,6 +20978,8 @@
       "properties": {
         "id": "14623",
         "name": "Rechaiga",
+        "name_ar": "الرشايقة",
+        "name_ar_source": "derived",
         "wilaya_code": "64",
         "source_wilaya_code": "14",
         "commune_code": "1430",
@@ -20601,6 +21009,8 @@
       "properties": {
         "id": "14624",
         "name": "Oued Sebbah",
+        "name_ar": "وادي الصباح",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "OUED SABAH",
@@ -20628,6 +21038,8 @@
       "properties": {
         "id": "14625",
         "name": "Mocta Douz",
+        "name_ar": "مقطع الدوز",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "MOCTA DOUZ",
@@ -20655,6 +21067,8 @@
       "properties": {
         "id": "14626",
         "name": "El Adjiba",
+        "name_ar": "العجيبة",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "EL ADJIBA",
@@ -20682,6 +21096,8 @@
       "properties": {
         "id": "14627",
         "name": "El Mechira",
+        "name_ar": "مشيرة",
+        "name_ar_source": "derived",
         "wilaya_code": "43",
         "commune_code": null,
         "commune": "EL MECHIRA",
@@ -20817,6 +21233,8 @@
       "properties": {
         "id": "14632",
         "name": "Bordj Benazzouz",
+        "name_ar": "برج بن عزوز",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "BORDJ BEN AZZOUZ",
@@ -20844,6 +21262,8 @@
       "properties": {
         "id": "14633",
         "name": "Seghouane",
+        "name_ar": "سغوان",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "BOUAICHOUNE",
@@ -20898,6 +21318,8 @@
       "properties": {
         "id": "14635",
         "name": "Foum Toub",
+        "name_ar": "فم الطوب",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "FOUM TOUB",
@@ -20952,6 +21374,8 @@
       "properties": {
         "id": "14637",
         "name": "Ath Mansour",
+        "name_ar": "آث منصور",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "ATH MANSOUR",
@@ -21060,6 +21484,8 @@
       "properties": {
         "id": "14640",
         "name": "Messelmoun",
+        "name_ar": "مسلمون",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "MESSELMOUN",
@@ -21087,6 +21513,8 @@
       "properties": {
         "id": "14641",
         "name": "Djellal",
+        "name_ar": "جلال",
+        "name_ar_source": "derived",
         "wilaya_code": "40",
         "commune_code": null,
         "commune": "DJELLAL",
@@ -21168,6 +21596,8 @@
       "properties": {
         "id": "14647",
         "name": "M'Lili",
+        "name_ar": "أمليلي",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "M'LILI",
@@ -21222,6 +21652,8 @@
       "properties": {
         "id": "14649",
         "name": "El Ghrous",
+        "name_ar": "الغروس",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "EL GHROUS",
@@ -21330,6 +21762,8 @@
       "properties": {
         "id": "14652",
         "name": "Taghzout",
+        "name_ar": "تغزوت",
+        "name_ar_source": "derived",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": "TAGHZOUT",
@@ -21357,6 +21791,8 @@
       "properties": {
         "id": "14656",
         "name": "Derrahi Bousselah",
+        "name_ar": "دراحي بوصلاح",
+        "name_ar_source": "derived",
         "wilaya_code": "43",
         "commune_code": null,
         "commune": "DERRADJI BOUSSELAH",
@@ -21438,6 +21874,8 @@
       "properties": {
         "id": "14659",
         "name": "Ain Sidi Cherif",
+        "name_ar": "عين سيدي الشريف",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "AIN SIDI CHERIF",
@@ -21492,6 +21930,8 @@
       "properties": {
         "id": "14663",
         "name": "Drea",
+        "name_ar": "الدريعة",
+        "name_ar_source": "derived",
         "wilaya_code": "41",
         "commune_code": null,
         "commune": "DREA",
@@ -21519,6 +21959,8 @@
       "properties": {
         "id": "14664",
         "name": "Ragouba",
+        "name_ar": "الراقوبة",
+        "name_ar_source": "derived",
         "wilaya_code": "41",
         "commune_code": null,
         "commune": "RAGOUBA",
@@ -21546,6 +21988,8 @@
       "properties": {
         "id": "14665",
         "name": "Kanoua",
+        "name_ar": "قنواع",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "KANOUA",
@@ -21573,6 +22017,8 @@
       "properties": {
         "id": "14666",
         "name": "El Feidh",
+        "name_ar": "الفيض",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "EL FEIDH",
@@ -21600,6 +22046,8 @@
       "properties": {
         "id": "14667",
         "name": "El Haouch",
+        "name_ar": "الحوش",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "EL HAOUCH",
@@ -21627,6 +22075,8 @@
       "properties": {
         "id": "14669",
         "name": "Moussadek",
+        "name_ar": "مصدق",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "MOUSSADEK",
@@ -21708,6 +22158,8 @@
       "properties": {
         "id": "14671",
         "name": "Harchoun",
+        "name_ar": "حرشون",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "HARCHOUN",
@@ -21735,6 +22187,8 @@
       "properties": {
         "id": "14672",
         "name": "Hassi Mefsoukh",
+        "name_ar": "حاسي مفسوخ",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "HASSI MEFSOUKH",
@@ -21845,6 +22299,8 @@
       "properties": {
         "id": "14676",
         "name": "Beni Hamidane",
+        "name_ar": "بني حميدان",
+        "name_ar_source": "derived",
         "wilaya_code": "25",
         "commune_code": null,
         "commune": "BENI HAMIDEN",
@@ -21899,6 +22355,8 @@
       "properties": {
         "id": "14678",
         "name": "Bouguirat",
+        "name_ar": "بوقيراط",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "BOUGUIRAT",
@@ -21926,6 +22384,8 @@
       "properties": {
         "id": "14679",
         "name": "Aghlal",
+        "name_ar": "أغلال",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "AGHLAL",
@@ -21953,6 +22413,8 @@
       "properties": {
         "id": "14680",
         "name": "Berrihane",
+        "name_ar": "بريحان",
+        "name_ar_source": "derived",
         "wilaya_code": "36",
         "commune_code": null,
         "commune": "BERRIHANE",
@@ -22036,6 +22498,8 @@
       "properties": {
         "id": "14688",
         "name": "Emir Abdelkader",
+        "name_ar": "الأمير عبد القادر",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "EL EMIR ABDELKADER",
@@ -22198,6 +22662,8 @@
       "properties": {
         "id": "14696",
         "name": "Ouled Si Ahmed",
+        "name_ar": "أولاد سي أحمد",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "OULED SI AHMED",
@@ -22306,6 +22772,8 @@
       "properties": {
         "id": "1470",
         "name": "Mezloug",
+        "name_ar": "مزلوق",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "MEZLOUG",
@@ -22362,6 +22830,8 @@
       "properties": {
         "id": "14702",
         "name": "Sidi Ouriache",
+        "name_ar": "سيدي ورياش",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "SIDI OURIACHE(TADMAYA)",
@@ -22389,6 +22859,8 @@
       "properties": {
         "id": "14703",
         "name": "Tiberkanine",
+        "name_ar": "تبركانين",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "TIBERKANINE",
@@ -22416,6 +22888,8 @@
       "properties": {
         "id": "14704",
         "name": "Hannacha",
+        "name_ar": "حناشة",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "HANNACHA",
@@ -22497,6 +22971,8 @@
       "properties": {
         "id": "14710",
         "name": "Sidi Boumediene",
+        "name_ar": "سيدي بومدين",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "SIDI BOUMEDIENE",
@@ -22524,6 +23000,8 @@
       "properties": {
         "id": "14711",
         "name": "Bougous",
+        "name_ar": "بوقوس",
+        "name_ar_source": "derived",
         "wilaya_code": "36",
         "commune_code": null,
         "commune": "BOUGOUS",
@@ -22686,6 +23164,8 @@
       "properties": {
         "id": "14717",
         "name": "Meghila",
+        "name_ar": "مغيلة",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "MEGHILA",
@@ -22740,6 +23220,8 @@
       "properties": {
         "id": "14719",
         "name": "Boufatis",
+        "name_ar": "بوفاتيس",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "BOUFATIS",
@@ -22848,6 +23330,8 @@
       "properties": {
         "id": "14722",
         "name": "Souama",
+        "name_ar": "صوامع",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "SOUAMAA",
@@ -22875,6 +23359,8 @@
       "properties": {
         "id": "14724",
         "name": "Tamtert",
+        "name_ar": "تامترت",
+        "name_ar_source": "derived",
         "wilaya_code": "52",
         "commune_code": null,
         "commune": "TAMTERT",
@@ -22956,6 +23442,8 @@
       "properties": {
         "id": "1473",
         "name": "Merine",
+        "name_ar": "مرين",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "MERINE",
@@ -23037,6 +23525,8 @@
       "properties": {
         "id": "14734",
         "name": "Oudjana",
+        "name_ar": "وجانة",
+        "name_ar_source": "derived",
         "wilaya_code": "18",
         "commune_code": null,
         "commune": "OUADJANA",
@@ -23064,6 +23554,8 @@
       "properties": {
         "id": "14735",
         "name": "Oultem",
+        "name_ar": "ولتام",
+        "name_ar_source": "derived",
         "wilaya_code": "68",
         "source_wilaya_code": "28",
         "commune_code": "2846",
@@ -23284,6 +23776,8 @@
       "properties": {
         "id": "14745",
         "name": "El Hadjadj",
+        "name_ar": "الحجاج",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "EL HADJADJ",
@@ -23365,6 +23859,8 @@
       "properties": {
         "id": "14749",
         "name": "Bedjene",
+        "name_ar": "بجن",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "BEDJENE",
@@ -23392,6 +23888,8 @@
       "properties": {
         "id": "1475",
         "name": "El Marsa",
+        "name_ar": "المرسى",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "EL MARSA",
@@ -23446,6 +23944,8 @@
       "properties": {
         "id": "14751",
         "name": "Nadorah",
+        "name_ar": "الناظورة",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "NADORAH",
@@ -23473,6 +23973,8 @@
       "properties": {
         "id": "14752",
         "name": "Faidja",
+        "name_ar": "الفايجة",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "FAIDJA",
@@ -23500,6 +24002,8 @@
       "properties": {
         "id": "14753",
         "name": "Sidi Bakhti",
+        "name_ar": "سيدي بختي",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "SIDI BAKHTI",
@@ -23527,6 +24031,8 @@
       "properties": {
         "id": "14754",
         "name": "Beni Chaib",
+        "name_ar": "بني شعيب",
+        "name_ar_source": "derived",
         "wilaya_code": "38",
         "commune_code": null,
         "commune": "BENI CHAIB",
@@ -23612,6 +24118,8 @@
       "properties": {
         "id": "14758",
         "name": "Safel El Ouiden",
+        "name_ar": "سافل الويدان",
+        "name_ar_source": "derived",
         "wilaya_code": "41",
         "commune_code": null,
         "commune": "SAFEL EL OUIDEN",
@@ -23639,6 +24147,8 @@
       "properties": {
         "id": "14759",
         "name": "Serguine",
+        "name_ar": "سرقين",
+        "name_ar_source": "derived",
         "wilaya_code": "64",
         "source_wilaya_code": "14",
         "commune_code": "1439",
@@ -23695,6 +24205,8 @@
       "properties": {
         "id": "14761",
         "name": "Hounet",
+        "name_ar": "هونت",
+        "name_ar_source": "derived",
         "wilaya_code": "20",
         "commune_code": null,
         "commune": "HOUNET",
@@ -23830,6 +24342,8 @@
       "properties": {
         "id": "14767",
         "name": "El Ayadi Barbes",
+        "name_ar": "العياضي برباس",
+        "name_ar_source": "derived",
         "wilaya_code": "43",
         "commune_code": null,
         "commune": "EL AYADI BARBES",
@@ -23938,6 +24452,8 @@
       "properties": {
         "id": "14770",
         "name": "Ksabi",
+        "name_ar": "القصابي",
+        "name_ar_source": "derived",
         "wilaya_code": "52",
         "commune_code": null,
         "commune": "KSABI",
@@ -24019,6 +24535,8 @@
       "properties": {
         "id": "14774",
         "name": "Saf Saf",
+        "name_ar": "صفصاف",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "SAF SAF",
@@ -24073,6 +24591,8 @@
       "properties": {
         "id": "14778",
         "name": "Ras El Ain Amirouche",
+        "name_ar": "رأس عين عميروش",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "RAS AIN AMIROUCHE",
@@ -24100,6 +24620,8 @@
       "properties": {
         "id": "14779",
         "name": "Sedjerara",
+        "name_ar": "سجرارة",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "SEDJERARA",
@@ -24127,6 +24649,8 @@
       "properties": {
         "id": "1478",
         "name": "Attatba",
+        "name_ar": "الحطاطبة",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "ATTATBA",
@@ -24154,6 +24678,8 @@
       "properties": {
         "id": "14780",
         "name": "Alaimia",
+        "name_ar": "العلايمية",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "ALAIMIA",
@@ -24370,6 +24896,8 @@
       "properties": {
         "id": "1479",
         "name": "Ain Tagourait",
+        "name_ar": "عين تاقورايت",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "AIN TAGOURAIT",
@@ -24559,6 +25087,8 @@
       "properties": {
         "id": "1480",
         "name": "Bourkika",
+        "name_ar": "بورقيقة",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "BOURKIKA",
@@ -25018,6 +25548,8 @@
       "properties": {
         "id": "1482",
         "name": "Damous",
+        "name_ar": "الداموس",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "DAMOUS",
@@ -25072,6 +25604,8 @@
       "properties": {
         "id": "14821",
         "name": "Ouled Fayet 3",
+        "name_ar": "اولاد فايت 3",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "OULED FAYET",
@@ -25180,6 +25714,8 @@
       "properties": {
         "id": "1484",
         "name": "Sidi Ghiles",
+        "name_ar": "سيدي غيلاس",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "SIDI GHILES",
@@ -25207,6 +25743,8 @@
       "properties": {
         "id": "1485",
         "name": "Menaceur",
+        "name_ar": "مناصر",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "MENACEUR",
@@ -25342,6 +25880,8 @@
       "properties": {
         "id": "1486",
         "name": "Sidi Rached",
+        "name_ar": "سيدي راشد",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "SIDI RACHED",
@@ -25504,6 +26044,8 @@
       "properties": {
         "id": "14866",
         "name": "Tizi N'Berber",
+        "name_ar": "تيزي نبربر",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "TIZI NBERBER",
@@ -25531,6 +26073,8 @@
       "properties": {
         "id": "14867",
         "name": "Ighram",
+        "name_ar": "اغرم",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "IGHRAM",
@@ -25855,6 +26399,8 @@
       "properties": {
         "id": "14882",
         "name": "Amourah",
+        "name_ar": "عمورة",
+        "name_ar_source": "derived",
         "wilaya_code": "66",
         "source_wilaya_code": "17",
         "commune_code": "1734",
@@ -25884,6 +26430,8 @@
       "properties": {
         "id": "14885",
         "name": "Moudjebara",
+        "name_ar": "المجبارة",
+        "name_ar_source": "derived",
         "wilaya_code": "17",
         "commune_code": null,
         "commune": "MOUDJEBARA",
@@ -25911,6 +26459,8 @@
       "properties": {
         "id": "14886",
         "name": "Selmana",
+        "name_ar": "سلمانة",
+        "name_ar_source": "derived",
         "wilaya_code": "66",
         "source_wilaya_code": "17",
         "commune_code": "1722",
@@ -26021,6 +26571,8 @@
       "properties": {
         "id": "14890",
         "name": "Hassani Abdelkrim",
+        "name_ar": "حساني عبد الكريم",
+        "name_ar_source": "derived",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": "HASSANI ABDELKRIM",
@@ -26237,6 +26789,8 @@
       "properties": {
         "id": "14905",
         "name": "Sidi Abdelmoumene",
+        "name_ar": "سيدي عبد المومن",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "SIDI ABDELMOUMENE",
@@ -26264,6 +26818,8 @@
       "properties": {
         "id": "14906",
         "name": "Bouaichoune",
+        "name_ar": "بوعيشون",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "BOUAICHOUNE",
@@ -26356,6 +26912,8 @@
       "properties": {
         "id": "14909",
         "name": "Cheniguel",
+        "name_ar": "شنيقل",
+        "name_ar_source": "derived",
         "wilaya_code": "67",
         "source_wilaya_code": "26",
         "commune_code": "2640",
@@ -26385,6 +26943,8 @@
       "properties": {
         "id": "14910",
         "name": "Mihoub",
+        "name_ar": "ميهوب",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "MIHOUB",
@@ -26549,6 +27109,8 @@
       "properties": {
         "id": "14919",
         "name": "Sidi Khaled",
+        "name_ar": "سيدي خالد",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "SIDI KHALED",
@@ -26630,6 +27192,8 @@
       "properties": {
         "id": "14922",
         "name": "Sidi Brahim",
+        "name_ar": "سيدي ابراهيم",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "SIDI BRAHIM",
@@ -26657,6 +27221,8 @@
       "properties": {
         "id": "14923",
         "name": "Belarbi",
+        "name_ar": "بلعربي",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "BELARBI",
@@ -26738,6 +27304,8 @@
       "properties": {
         "id": "14926",
         "name": "Lamtar",
+        "name_ar": "لمطار",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "LEMTAR",
@@ -26765,6 +27333,8 @@
       "properties": {
         "id": "14927",
         "name": "Tabia",
+        "name_ar": "طابية",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "TABIA",
@@ -26792,6 +27362,8 @@
       "properties": {
         "id": "14928",
         "name": "Mezaourou",
+        "name_ar": "مزاورو",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "MEZAOUROU",
@@ -26819,6 +27391,8 @@
       "properties": {
         "id": "14929",
         "name": "Teghalimet",
+        "name_ar": "تغاليمت",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "TEGHALIMET",
@@ -27118,6 +27692,8 @@
       "properties": {
         "id": "14942",
         "name": "Medroussa",
+        "name_ar": "مدروسة",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "MEDROUSSA",
@@ -27307,6 +27883,8 @@
       "properties": {
         "id": "1495",
         "name": "Miliana",
+        "name_ar": "مليانة",
+        "name_ar_source": "derived",
         "wilaya_code": "44",
         "commune_code": null,
         "commune": "MILIANA",
@@ -27334,6 +27912,8 @@
       "properties": {
         "id": "14950",
         "name": "Souk El Tenine",
+        "name_ar": "سوق الاثنين",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "SOUK EL THENINE",
@@ -27361,6 +27941,8 @@
       "properties": {
         "id": "14951",
         "name": "El Fehoul",
+        "name_ar": "الفحول",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "EL FEHOUL",
@@ -27496,6 +28078,8 @@
       "properties": {
         "id": "14986",
         "name": "El Euch",
+        "name_ar": "العش",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "EL ACH",
@@ -27550,6 +28134,8 @@
       "properties": {
         "id": "14989",
         "name": "Akabli",
+        "name_ar": "اقبلي",
+        "name_ar_source": "derived",
         "wilaya_code": "01",
         "commune_code": null,
         "commune": "AKABLI",
@@ -27766,6 +28352,8 @@
       "properties": {
         "id": "14997",
         "name": "Chaiba",
+        "name_ar": "الشعيبة",
+        "name_ar_source": "derived",
         "wilaya_code": "51",
         "commune_code": null,
         "commune": "ECH CHAIBA",
@@ -27793,6 +28381,8 @@
       "properties": {
         "id": "14999",
         "name": "El Gor",
+        "name_ar": "القور",
+        "name_ar_source": "derived",
         "wilaya_code": "63",
         "source_wilaya_code": "13",
         "commune_code": "1310",
@@ -27986,6 +28576,8 @@
       "properties": {
         "id": "15008",
         "name": "Tit",
+        "name_ar": "تيت",
+        "name_ar_source": "derived",
         "wilaya_code": "01",
         "commune_code": null,
         "commune": "TIT",
@@ -28013,6 +28605,8 @@
       "properties": {
         "id": "15009",
         "name": "Khirane",
+        "name_ar": "خيران",
+        "name_ar_source": "derived",
         "wilaya_code": "40",
         "commune_code": null,
         "commune": "KHIRANE",
@@ -28067,6 +28661,8 @@
       "properties": {
         "id": "15010",
         "name": "Taourga",
+        "name_ar": "تاورقة",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "TAOURGA",
@@ -28148,6 +28744,8 @@
       "properties": {
         "id": "15014",
         "name": "Sebgag",
+        "name_ar": "سبقاق",
+        "name_ar_source": "derived",
         "wilaya_code": "59",
         "source_wilaya_code": "03",
         "commune_code": "0316",
@@ -28204,6 +28802,8 @@
       "properties": {
         "id": "15016",
         "name": "Remila",
+        "name_ar": "الرميلة",
+        "name_ar_source": "derived",
         "wilaya_code": "40",
         "commune_code": null,
         "commune": "REMILA",
@@ -28231,6 +28831,8 @@
       "properties": {
         "id": "15017",
         "name": "Stidia",
+        "name_ar": "ستيدية",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "STIDIA",
@@ -28339,6 +28941,8 @@
       "properties": {
         "id": "15023",
         "name": "Taya",
+        "name_ar": "الطاية",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "TAYA",
@@ -28420,6 +29024,8 @@
       "properties": {
         "id": "15027",
         "name": "Beni Mester",
+        "name_ar": "بني مستر",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "BENI MESTER",
@@ -28474,6 +29080,8 @@
       "properties": {
         "id": "15029",
         "name": "Taouiala",
+        "name_ar": "تاويالة",
+        "name_ar_source": "derived",
         "wilaya_code": "59",
         "source_wilaya_code": "03",
         "commune_code": "0317",
@@ -28503,6 +29111,8 @@
       "properties": {
         "id": "1503",
         "name": "Birkhadem 2",
+        "name_ar": "بئر خادم 2",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BIRKHADEM",
@@ -28557,6 +29167,8 @@
       "properties": {
         "id": "15031",
         "name": "Ouled Aissa",
+        "name_ar": "أولاد عيسى",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "OULED AISSA",
@@ -28665,6 +29277,8 @@
       "properties": {
         "id": "15035",
         "name": "Sed Rahal",
+        "name_ar": "سد رحال",
+        "name_ar_source": "derived",
         "wilaya_code": "66",
         "source_wilaya_code": "17",
         "commune_code": "1706",
@@ -28721,6 +29335,8 @@
       "properties": {
         "id": "1504",
         "name": "Birkhadem 1",
+        "name_ar": "بئر خادم 1",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BIRKHADEM",
@@ -28804,6 +29420,8 @@
       "properties": {
         "id": "15042",
         "name": "El Assafia",
+        "name_ar": "العسافية",
+        "name_ar_source": "derived",
         "wilaya_code": "03",
         "commune_code": null,
         "commune": "EL ASSAFIA",
@@ -28858,6 +29476,8 @@
       "properties": {
         "id": "15045",
         "name": "Djebala",
+        "name_ar": "جبالة",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "DJEBALA",
@@ -29375,6 +29995,8 @@
       "properties": {
         "id": "15111",
         "name": "El Madher 2",
+        "name_ar": "المعذر 2",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "EL MADHER",
@@ -29429,6 +30051,8 @@
       "properties": {
         "id": "15113",
         "name": "Bitam",
+        "name_ar": "بيطام",
+        "name_ar_source": "derived",
         "wilaya_code": "60",
         "source_wilaya_code": "05",
         "commune_code": "0514",
@@ -29458,6 +30082,8 @@
       "properties": {
         "id": "15114",
         "name": "Guigba",
+        "name_ar": "القيقبة",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "GUIGBA",
@@ -29485,6 +30111,8 @@
       "properties": {
         "id": "15116",
         "name": "Rahbat",
+        "name_ar": "الرحبات",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "RAHBAT",
@@ -29568,6 +30196,8 @@
       "properties": {
         "id": "15119",
         "name": "Birtouta 2",
+        "name_ar": "بئر توتة 2",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BIRTOUTA",
@@ -29595,6 +30225,8 @@
       "properties": {
         "id": "1512",
         "name": "Baraki",
+        "name_ar": "براقي",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BARAKI",
@@ -29622,6 +30254,8 @@
       "properties": {
         "id": "15120",
         "name": "Hassi Benabdellah",
+        "name_ar": "حاسي بن عبد الله",
+        "name_ar_source": "derived",
         "wilaya_code": "30",
         "commune_code": null,
         "commune": "HASSI BEN ABDELLAH",
@@ -29703,6 +30337,8 @@
       "properties": {
         "id": "15123",
         "name": "Ouled Boudjemaa",
+        "name_ar": "أولاد بوجمعة",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "OULED BOUDJEMAA",
@@ -29730,6 +30366,8 @@
       "properties": {
         "id": "15124",
         "name": "El Messaid",
+        "name_ar": "المساعيد",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "EL MESSAID",
@@ -29757,6 +30395,8 @@
       "properties": {
         "id": "15125",
         "name": "Hassasna",
+        "name_ar": "الحساسنة",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "HASSASNA",
@@ -29784,6 +30424,8 @@
       "properties": {
         "id": "15126",
         "name": "Oued Berkeche",
+        "name_ar": "وادي برقش",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "OUED BERKECHE",
@@ -29811,6 +30453,8 @@
       "properties": {
         "id": "15127",
         "name": "Chentouf",
+        "name_ar": "شنتوف",
+        "name_ar_source": "derived",
         "wilaya_code": "46",
         "commune_code": null,
         "commune": "CHENTOUF",
@@ -29892,6 +30536,8 @@
       "properties": {
         "id": "1513",
         "name": "Baraki 2",
+        "name_ar": "براقي 2",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BARAKI",
@@ -29946,6 +30592,8 @@
       "properties": {
         "id": "15131",
         "name": "Colla",
+        "name_ar": "القلة",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "COLLA",
@@ -29973,6 +30621,8 @@
       "properties": {
         "id": "15132",
         "name": "Sidi Embarek",
+        "name_ar": "سيدي أمبارك",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "SIDI EMBAREK",
@@ -30054,6 +30704,8 @@
       "properties": {
         "id": "15136",
         "name": "El Hassi",
+        "name_ar": "الحاسي",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "EL HASSI",
@@ -30081,6 +30733,8 @@
       "properties": {
         "id": "15137",
         "name": "Boukais",
+        "name_ar": "بوكايس",
+        "name_ar_source": "derived",
         "wilaya_code": "08",
         "commune_code": null,
         "commune": "BOUKAIS",
@@ -30135,6 +30789,8 @@
       "properties": {
         "id": "1514",
         "name": "Bordj El Bahri",
+        "name_ar": "برج البحري",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BORDJ EL BAHRI",
@@ -30216,6 +30872,8 @@
       "properties": {
         "id": "15143",
         "name": "Breira",
+        "name_ar": "بريرة",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "BREIRA",
@@ -30297,6 +30955,8 @@
       "properties": {
         "id": "15148",
         "name": "Arbaouat",
+        "name_ar": "أربوات",
+        "name_ar_source": "derived",
         "wilaya_code": "69",
         "source_wilaya_code": "32",
         "commune_code": "3209",
@@ -30326,6 +30986,8 @@
       "properties": {
         "id": "15149",
         "name": "Ain El Orak",
+        "name_ar": "عين العراك",
+        "name_ar_source": "derived",
         "wilaya_code": "69",
         "source_wilaya_code": "32",
         "commune_code": "3208",
@@ -30355,6 +31017,8 @@
       "properties": {
         "id": "15151",
         "name": "Ain Ben Beida",
+        "name_ar": "عين بن بيضاء",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "AIN BEN BEIDA",
@@ -30409,6 +31073,8 @@
       "properties": {
         "id": "15153",
         "name": "Bordj Sabath",
+        "name_ar": "برج صباط",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "BORDJ SABAT",
@@ -30463,6 +31129,8 @@
       "properties": {
         "id": "15155",
         "name": "El Fedjoudj",
+        "name_ar": "الفجوج",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "EL FEDJOUDJ",
@@ -30598,6 +31266,8 @@
       "properties": {
         "id": "15160",
         "name": "Roknia",
+        "name_ar": "الركنية",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "ROKNIA",
@@ -30895,6 +31565,8 @@
       "properties": {
         "id": "15172",
         "name": "Hamala",
+        "name_ar": "حمالة",
+        "name_ar_source": "derived",
         "wilaya_code": "43",
         "commune_code": null,
         "commune": "HAMALA",
@@ -30976,6 +31648,8 @@
       "properties": {
         "id": "15175",
         "name": "El Borma",
+        "name_ar": "البرمة",
+        "name_ar_source": "derived",
         "wilaya_code": "30",
         "commune_code": null,
         "commune": "EL BORMA",
@@ -31192,6 +31866,8 @@
       "properties": {
         "id": "15186",
         "name": "Ain Zitoun",
+        "name_ar": "عين الزيتون",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "AIN ZITOUN",
@@ -31219,6 +31895,8 @@
       "properties": {
         "id": "15187",
         "name": "El Djazia",
+        "name_ar": "الجازية",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "EL DJAZIA",
@@ -31300,6 +31978,8 @@
       "properties": {
         "id": "15190",
         "name": "Ouled Gacem",
+        "name_ar": "أولاد قاسم",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "OULED GACEM",
@@ -31354,6 +32034,8 @@
       "properties": {
         "id": "15193",
         "name": "Rahia",
+        "name_ar": "الرحية",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "RAHIA",
@@ -31408,6 +32090,8 @@
       "properties": {
         "id": "15195",
         "name": "El Guettar",
+        "name_ar": "القطار",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "EL GUETTAR",
@@ -31597,6 +32281,8 @@
       "properties": {
         "id": "15202",
         "name": "Sidi Mhamed Ben Aouda",
+        "name_ar": "سيدي امحمد بن عودة",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "SIDI M'HAMED BEN AOUDA",
@@ -31624,6 +32310,8 @@
       "properties": {
         "id": "15203",
         "name": "Bendaoud",
+        "name_ar": "بن داود",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "BEN DAOUD",
@@ -31651,6 +32339,8 @@
       "properties": {
         "id": "15204",
         "name": "Sidi Saada",
+        "name_ar": "سيدي سعادة",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "SIDI SAADA",
@@ -31759,6 +32449,8 @@
       "properties": {
         "id": "15208",
         "name": "Ferkane",
+        "name_ar": "فركان",
+        "name_ar_source": "derived",
         "wilaya_code": "62",
         "source_wilaya_code": "12",
         "commune_code": "1228",
@@ -31925,6 +32617,8 @@
       "properties": {
         "id": "15214",
         "name": "Talmine",
+        "name_ar": "طالمين",
+        "name_ar_source": "derived",
         "wilaya_code": "49",
         "commune_code": null,
         "commune": "TALMINE",
@@ -32060,6 +32754,8 @@
       "properties": {
         "id": "15222",
         "name": "Illilten",
+        "name_ar": "إيليلتن",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "ILLILTEN",
@@ -32114,6 +32810,8 @@
       "properties": {
         "id": "15225",
         "name": "Benaceur",
+        "name_ar": "بن ناصر",
+        "name_ar_source": "derived",
         "wilaya_code": "55",
         "commune_code": null,
         "commune": "BENACEUR",
@@ -32384,6 +33082,8 @@
       "properties": {
         "id": "15239",
         "name": "Stitten",
+        "name_ar": "استيتن",
+        "name_ar_source": "derived",
         "wilaya_code": "32",
         "commune_code": null,
         "commune": "STITTEN",
@@ -32438,6 +33138,8 @@
       "properties": {
         "id": "15240",
         "name": "Sidi Tifour",
+        "name_ar": "سيدي طيفور",
+        "name_ar_source": "derived",
         "wilaya_code": "32",
         "commune_code": null,
         "commune": "SIDI TIFOUR",
@@ -32465,6 +33167,8 @@
       "properties": {
         "id": "15242",
         "name": "Tousmouline",
+        "name_ar": "توسمولين",
+        "name_ar_source": "derived",
         "wilaya_code": "32",
         "commune_code": null,
         "commune": "TOUSMOULINE",
@@ -32492,6 +33196,8 @@
       "properties": {
         "id": "15243",
         "name": "El Bnoud",
+        "name_ar": "البنود",
+        "name_ar_source": "derived",
         "wilaya_code": "69",
         "source_wilaya_code": "32",
         "commune_code": "3216",
@@ -32575,6 +33281,8 @@
       "properties": {
         "id": "15247",
         "name": "Bir Ben Abed",
+        "name_ar": "بئر بن عابد",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "BIR BEN LAABED",
@@ -32683,6 +33391,8 @@
       "properties": {
         "id": "15255",
         "name": "Oued Sefioun",
+        "name_ar": "وادي سفيون",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "OUED SEFIOUN",
@@ -32980,6 +33690,8 @@
       "properties": {
         "id": "1527",
         "name": "Ain Benian",
+        "name_ar": "عين بنيان",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "AIN BENIAN",
@@ -33007,6 +33719,8 @@
       "properties": {
         "id": "1528",
         "name": "Ain Benian 2",
+        "name_ar": "عين بنيان 2",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "AIN BENIAN",
@@ -33169,6 +33883,8 @@
       "properties": {
         "id": "15298",
         "name": "Sidi Slimane",
+        "name_ar": "سيدي سليمان",
+        "name_ar_source": "derived",
         "wilaya_code": "55",
         "commune_code": null,
         "commune": "SIDI SLIMANE",
@@ -33358,6 +34074,8 @@
       "properties": {
         "id": "15314",
         "name": "El Madania 2",
+        "name_ar": "المدنية 2",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "EL MADANIA",
@@ -33412,6 +34130,8 @@
       "properties": {
         "id": "15317",
         "name": "Talassa",
+        "name_ar": "تلعصة",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "TALASSA",
@@ -33439,6 +34159,8 @@
       "properties": {
         "id": "15319",
         "name": "Leghata",
+        "name_ar": "لقاطة",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "LEGHATA",
@@ -33547,6 +34269,8 @@
       "properties": {
         "id": "15324",
         "name": "Ammal",
+        "name_ar": "عمال",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "AMMAL",
@@ -33655,6 +34379,8 @@
       "properties": {
         "id": "15331",
         "name": "Maamora",
+        "name_ar": "المعمورة",
+        "name_ar_source": "derived",
         "wilaya_code": "20",
         "commune_code": null,
         "commune": "MAAMORA",
@@ -33682,6 +34408,8 @@
       "properties": {
         "id": "15332",
         "name": "Sidi Amar",
+        "name_ar": "سيدي عمر",
+        "name_ar_source": "derived",
         "wilaya_code": "20",
         "commune_code": null,
         "commune": "SIDI AMAR",
@@ -33790,6 +34518,8 @@
       "properties": {
         "id": "1536",
         "name": "Amizour",
+        "name_ar": "أميزور",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "AMIZOUR",
@@ -33844,6 +34574,8 @@
       "properties": {
         "id": "1538",
         "name": "Bouinan",
+        "name_ar": "بوعينان",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "BOUINAN",
@@ -33898,6 +34630,8 @@
       "properties": {
         "id": "1539",
         "name": "Chebli",
+        "name_ar": "الشبلي",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "CHEBLI",
@@ -33925,6 +34659,8 @@
       "properties": {
         "id": "1540",
         "name": "Ouled Slama",
+        "name_ar": "اولاد سلامة",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "OULED SLAMA",
@@ -34006,6 +34742,8 @@
       "properties": {
         "id": "1543",
         "name": "Tadjena",
+        "name_ar": "تاجنة",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "TADJENA",
@@ -34141,6 +34879,8 @@
       "properties": {
         "id": "15456",
         "name": "Guertoufa",
+        "name_ar": "قرطوفة",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "GUERTOUFA",
@@ -34168,6 +34908,8 @@
       "properties": {
         "id": "15457",
         "name": "Oued M'Zi",
+        "name_ar": "وادي مزي",
+        "name_ar_source": "derived",
         "wilaya_code": "59",
         "source_wilaya_code": "03",
         "commune_code": "0322",
@@ -34197,6 +34939,8 @@
       "properties": {
         "id": "15458",
         "name": "Bouhamza",
+        "name_ar": "بوحمزة",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "BOUHAMZA",
@@ -34602,6 +35346,8 @@
       "properties": {
         "id": "1548",
         "name": "Tebesbest",
+        "name_ar": "تبسبست",
+        "name_ar_source": "derived",
         "wilaya_code": "55",
         "commune_code": null,
         "commune": "TEBESBEST",
@@ -34737,6 +35483,8 @@
       "properties": {
         "id": "15489",
         "name": "Afir",
+        "name_ar": "أعفير",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "AFIR",
@@ -34764,6 +35512,8 @@
       "properties": {
         "id": "1549",
         "name": "Temacine",
+        "name_ar": "تماسين",
+        "name_ar_source": "derived",
         "wilaya_code": "55",
         "commune_code": null,
         "commune": "TAMACINE",
@@ -34818,6 +35568,8 @@
       "properties": {
         "id": "15491",
         "name": "Timiaouine",
+        "name_ar": "تيمياوين",
+        "name_ar_source": "derived",
         "wilaya_code": "50",
         "commune_code": null,
         "commune": "TIMIAOUINE",
@@ -35007,6 +35759,8 @@
       "properties": {
         "id": "1554",
         "name": "Bir El Ater",
+        "name_ar": "بئر العاتر",
+        "name_ar_source": "derived",
         "wilaya_code": "62",
         "source_wilaya_code": "12",
         "commune_code": "1202",
@@ -35092,6 +35846,8 @@
       "properties": {
         "id": "1557",
         "name": "Boukhadra",
+        "name_ar": "بوخضرة",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "BOUKHADRA",
@@ -35146,6 +35902,8 @@
       "properties": {
         "id": "1558",
         "name": "El Kouif",
+        "name_ar": "الكويف",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "EL KOUIF",
@@ -35200,6 +35958,8 @@
       "properties": {
         "id": "1560",
         "name": "El Meridj",
+        "name_ar": "المريج",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "EL MERIDJ",
@@ -35227,6 +35987,8 @@
       "properties": {
         "id": "1561",
         "name": "El Ogla",
+        "name_ar": "العقلة",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "EL OGLA",
@@ -35254,6 +36016,8 @@
       "properties": {
         "id": "1562",
         "name": "Morsott",
+        "name_ar": "مرسط",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "MORSOTT",
@@ -35281,6 +36045,8 @@
       "properties": {
         "id": "1563",
         "name": "Ouenza",
+        "name_ar": "الونزة",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "OUENZA",
@@ -35416,6 +36182,8 @@
       "properties": {
         "id": "1569",
         "name": "Souahlia",
+        "name_ar": "السواحلية",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "SOUAHLIA",
@@ -35632,6 +36400,8 @@
       "properties": {
         "id": "1582",
         "name": "Boudouaou",
+        "name_ar": "بودواو",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "BOUDOUAOU",
@@ -36226,6 +36996,8 @@
       "properties": {
         "id": "1601",
         "name": "Bouhmama",
+        "name_ar": "بوحمامة",
+        "name_ar_source": "derived",
         "wilaya_code": "40",
         "commune_code": null,
         "commune": "BOUHMAMA",
@@ -36442,6 +37214,8 @@
       "properties": {
         "id": "1609",
         "name": "Ain Tedles",
+        "name_ar": "عين تادلس",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "AIN TEDLES",
@@ -36604,6 +37378,8 @@
       "properties": {
         "id": "1619",
         "name": "Hassi Messaoud",
+        "name_ar": "حاسي مسعود",
+        "name_ar_source": "derived",
         "wilaya_code": "30",
         "commune_code": null,
         "commune": "HASSI MESSAOUD",
@@ -36712,6 +37488,8 @@
       "properties": {
         "id": "1623",
         "name": "Ain Mlila",
+        "name_ar": "عين مليلة",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "AIN M'LILA",
@@ -36982,6 +37760,8 @@
       "properties": {
         "id": "1640",
         "name": "Hadjout",
+        "name_ar": "حجوط",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "HADJOUT",
@@ -37063,6 +37843,8 @@
       "properties": {
         "id": "1646",
         "name": "Khemisti",
+        "name_ar": "خميستي",
+        "name_ar_source": "derived",
         "wilaya_code": "38",
         "commune_code": null,
         "commune": "KHEMISTI",
@@ -37198,6 +37980,8 @@
       "properties": {
         "id": "1652",
         "name": "Tamalous 2",
+        "name_ar": "تمالوس 2",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "TAMALOUS",
@@ -37279,6 +38063,8 @@
       "properties": {
         "id": "1656",
         "name": "El Aricha",
+        "name_ar": "العريشة",
+        "name_ar_source": "derived",
         "wilaya_code": "63",
         "source_wilaya_code": "13",
         "commune_code": "1332",
@@ -37335,6 +38121,8 @@
       "properties": {
         "id": "1658",
         "name": "Chetaibi",
+        "name_ar": "شطايبي",
+        "name_ar_source": "derived",
         "wilaya_code": "23",
         "commune_code": null,
         "commune": "CHETAIBI",
@@ -37443,6 +38231,8 @@
       "properties": {
         "id": "1663",
         "name": "Ain Yagout",
+        "name_ar": "عين ياقوت",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "AIN YAGOUT",
@@ -37470,6 +38260,8 @@
       "properties": {
         "id": "1664",
         "name": "Barika",
+        "name_ar": "بريكة",
+        "name_ar_source": "derived",
         "wilaya_code": "60",
         "source_wilaya_code": "05",
         "commune_code": "0542",
@@ -37555,6 +38347,8 @@
       "properties": {
         "id": "1667",
         "name": "Oued Taga",
+        "name_ar": "وادي الطاقة",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "OUED TAGA",
@@ -37582,6 +38376,8 @@
       "properties": {
         "id": "1668",
         "name": "Timgad",
+        "name_ar": "تيمقاد",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "TIMGAD",
@@ -37609,6 +38405,8 @@
       "properties": {
         "id": "1669",
         "name": "Taghit",
+        "name_ar": "تاغيت",
+        "name_ar_source": "derived",
         "wilaya_code": "08",
         "commune_code": null,
         "commune": "TAGHIT",
@@ -37663,6 +38461,8 @@
       "properties": {
         "id": "1671",
         "name": "Ain Merane",
+        "name_ar": "عين مران",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "AIN MERANE",
@@ -37744,6 +38544,8 @@
       "properties": {
         "id": "1678",
         "name": "Ain Babouche",
+        "name_ar": "عين ببوش",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "AIN BABOUCHE",
@@ -37771,6 +38573,8 @@
       "properties": {
         "id": "1679",
         "name": "Ain Kercha",
+        "name_ar": "عين كرشة",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "AIN KERCHA",
@@ -37798,6 +38602,8 @@
       "properties": {
         "id": "1681",
         "name": "Ksar Sbahi",
+        "name_ar": "قصر الصباحي",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "KSAR SBAHI",
@@ -37852,6 +38658,8 @@
       "properties": {
         "id": "1683",
         "name": "Ain El Assel",
+        "name_ar": "عين العسل",
+        "name_ar_source": "derived",
         "wilaya_code": "36",
         "commune_code": null,
         "commune": "AIN EL ASSEL",
@@ -38014,6 +38822,8 @@
       "properties": {
         "id": "1690",
         "name": "Kherrata 2",
+        "name_ar": "خراطة 2",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "KHERRATA",
@@ -38041,6 +38851,8 @@
       "properties": {
         "id": "1691",
         "name": "Kherrata 1",
+        "name_ar": "خراطة 1",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "KHERRATA",
@@ -38257,6 +39069,8 @@
       "properties": {
         "id": "1702",
         "name": "Hammamet",
+        "name_ar": "الحمامات",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "EL HAMMAMET",
@@ -38338,6 +39152,8 @@
       "properties": {
         "id": "1705",
         "name": "El Madania",
+        "name_ar": "المدنية",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "EL MADANIA",
@@ -38392,6 +39208,8 @@
       "properties": {
         "id": "1707",
         "name": "Baba Hassen",
+        "name_ar": "بابا حسن",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BABA HASSEN",
@@ -38419,6 +39237,8 @@
       "properties": {
         "id": "1708",
         "name": "Beni Messous",
+        "name_ar": "بني مسوس",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "BENI MESSOUS",
@@ -38473,6 +39293,8 @@
       "properties": {
         "id": "1710",
         "name": "Dely Ibrahim",
+        "name_ar": "دالي ابراهيم",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "DELY BRAHIM",
@@ -38500,6 +39322,8 @@
       "properties": {
         "id": "1711",
         "name": "Draria",
+        "name_ar": "الدرارية",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "DRARIA",
@@ -38716,6 +39540,8 @@
       "properties": {
         "id": "1724",
         "name": "El Kseur",
+        "name_ar": "القصر",
+        "name_ar_source": "derived",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": "EL KSEUR",
@@ -38770,6 +39596,8 @@
       "properties": {
         "id": "1727",
         "name": "Beni Mered",
+        "name_ar": "بني مراد",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "BENI MERED",
@@ -38824,6 +39652,8 @@
       "properties": {
         "id": "1730",
         "name": "Boufarik",
+        "name_ar": "بوفاريك",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "BOUFARIK",
@@ -38905,6 +39735,8 @@
       "properties": {
         "id": "1733",
         "name": "Oued El Alleug",
+        "name_ar": "وادي العلايق",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "OUED EL ALLEUG",
@@ -39013,6 +39845,8 @@
       "properties": {
         "id": "1738",
         "name": "Kadiria ",
+        "name_ar": "قادرية",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "KADIRIA",
@@ -39121,6 +39955,8 @@
       "properties": {
         "id": "1743",
         "name": "Beni Haoua",
+        "name_ar": "بني حواء",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "BENI HAOUA",
@@ -39202,6 +40038,8 @@
       "properties": {
         "id": "1746",
         "name": "El Karimia",
+        "name_ar": "الكريمية",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "EL KARIMIA",
@@ -39229,6 +40067,8 @@
       "properties": {
         "id": "1747",
         "name": "Oued Fodda",
+        "name_ar": "وادي الفضة",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "OUED FODDA",
@@ -39283,6 +40123,8 @@
       "properties": {
         "id": "1749",
         "name": "Ouled Fares",
+        "name_ar": "أولاد فارس",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "OULED FARES",
@@ -39366,6 +40208,8 @@
       "properties": {
         "id": "1753",
         "name": "Bougtob",
+        "name_ar": "بوقطب",
+        "name_ar_source": "derived",
         "wilaya_code": "32",
         "commune_code": null,
         "commune": "BOUGTOUB",
@@ -39393,6 +40237,8 @@
       "properties": {
         "id": "1755",
         "name": "Djanet",
+        "name_ar": "جانت",
+        "name_ar_source": "derived",
         "wilaya_code": "56",
         "commune_code": null,
         "commune": "DJANET",
@@ -39420,6 +40266,8 @@
       "properties": {
         "id": "1756",
         "name": "In Amenas",
+        "name_ar": "إن أمناس",
+        "name_ar_source": "derived",
         "wilaya_code": "33",
         "commune_code": null,
         "commune": "IN AMENAS",
@@ -39636,6 +40484,8 @@
       "properties": {
         "id": "1764",
         "name": "Nezla",
+        "name_ar": "النزلة",
+        "name_ar_source": "derived",
         "wilaya_code": "55",
         "commune_code": null,
         "commune": "NEZLA",
@@ -39746,6 +40596,8 @@
       "properties": {
         "id": "1768",
         "name": "Cheria",
+        "name_ar": "الشريعة",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "CHERIA",
@@ -39800,6 +40652,8 @@
       "properties": {
         "id": "1770",
         "name": "El Aouinet",
+        "name_ar": "العوينات",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "EL AOUINET",
@@ -39827,6 +40681,8 @@
       "properties": {
         "id": "1771",
         "name": "Hammamet",
+        "name_ar": "الحمامات",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "HAMMAMET",
@@ -39854,6 +40710,8 @@
       "properties": {
         "id": "1772",
         "name": "Ahmer El Ain",
+        "name_ar": "أحمر العين",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "AHMER EL AIN",
@@ -39935,6 +40793,8 @@
       "properties": {
         "id": "1775",
         "name": "Fouka",
+        "name_ar": "فوكة",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "FOUKA",
@@ -39962,6 +40822,8 @@
       "properties": {
         "id": "1776",
         "name": "Gouraya",
+        "name_ar": "قوراية",
+        "name_ar_source": "derived",
         "wilaya_code": "42",
         "commune_code": null,
         "commune": "GOURAYA",
@@ -39989,6 +40851,8 @@
       "properties": {
         "id": "1777",
         "name": "Reghaia",
+        "name_ar": "رغاية",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "REGHAIA",
@@ -40016,6 +40880,8 @@
       "properties": {
         "id": "1778",
         "name": "Reghaia 2",
+        "name_ar": "رغاية 2",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "REGHAIA",
@@ -40070,6 +40936,8 @@
       "properties": {
         "id": "1781",
         "name": "Oued Sly",
+        "name_ar": "وادي سلي",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "OUED SLY",
@@ -40097,6 +40965,8 @@
       "properties": {
         "id": "1782",
         "name": "Ouled Ben Abdelkader",
+        "name_ar": "أولاد بن عبد القادر",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "OULED BEN ABDELKADER",
@@ -40124,6 +40994,8 @@
       "properties": {
         "id": "1783",
         "name": "Zeboudja",
+        "name_ar": "الزبوجة",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "ZEBOUDJA",
@@ -40178,6 +41050,8 @@
       "properties": {
         "id": "1785",
         "name": "Oum Drou",
+        "name_ar": "أم الدروع",
+        "name_ar_source": "derived",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": "OUM DROU",
@@ -40286,6 +41160,8 @@
       "properties": {
         "id": "1790",
         "name": "Ibn Ziad",
+        "name_ar": "ابن زياد",
+        "name_ar_source": "derived",
         "wilaya_code": "25",
         "commune_code": null,
         "commune": "IBN ZIAD",
@@ -40313,6 +41189,8 @@
       "properties": {
         "id": "1791",
         "name": "Benbadis",
+        "name_ar": "ابن باديس",
+        "name_ar_source": "derived",
         "wilaya_code": "25",
         "commune_code": null,
         "commune": "IBN BADIS",
@@ -40502,6 +41380,8 @@
       "properties": {
         "id": "1798",
         "name": "Ain Smara",
+        "name_ar": "عين السمارة",
+        "name_ar_source": "derived",
         "wilaya_code": "25",
         "commune_code": null,
         "commune": "AIN SMARA",
@@ -40610,6 +41490,8 @@
       "properties": {
         "id": "1802",
         "name": "Lac des Oiseaux",
+        "name_ar": "بحيرة الطيور",
+        "name_ar_source": "derived",
         "wilaya_code": "36",
         "commune_code": null,
         "commune": "LAC DES OISEAUX",
@@ -40799,6 +41681,8 @@
       "properties": {
         "id": "1813",
         "name": "El M Hir",
+        "name_ar": "المهير",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "EL M'HIR",
@@ -40853,6 +41737,8 @@
       "properties": {
         "id": "1816",
         "name": "El Achir",
+        "name_ar": "الياشير",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "EL ACHIR",
@@ -40907,6 +41793,8 @@
       "properties": {
         "id": "1818",
         "name": "Medjana",
+        "name_ar": "مجانة",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "MEDJANA",
@@ -41042,6 +41930,8 @@
       "properties": {
         "id": "1823",
         "name": "Chemora",
+        "name_ar": "الشمرة",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "CHEMORA",
@@ -41069,6 +41959,8 @@
       "properties": {
         "id": "1824",
         "name": "Merouana",
+        "name_ar": "مروانة",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "MEROUANA",
@@ -41096,6 +41988,8 @@
       "properties": {
         "id": "1825",
         "name": "El Madher",
+        "name_ar": "المعذر",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "EL MADHER",
@@ -41123,6 +42017,8 @@
       "properties": {
         "id": "1826",
         "name": "Oued El Ma",
+        "name_ar": "وادي الماء",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "OUED EL MA",
@@ -41150,6 +42046,8 @@
       "properties": {
         "id": "1827",
         "name": "Seriana",
+        "name_ar": "سريانة",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "SERIANA",
@@ -41177,6 +42075,8 @@
       "properties": {
         "id": "1828",
         "name": "Teniet El Abed",
+        "name_ar": "ثنية العابد",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "TENIET EL ABED",
@@ -41231,6 +42131,8 @@
       "properties": {
         "id": "1830",
         "name": "Ourlal",
+        "name_ar": "أورلال",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "OURLAL",
@@ -41258,6 +42160,8 @@
       "properties": {
         "id": "1831",
         "name": "Mchouneche",
+        "name_ar": "مشونش",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "M'CHOUNECHE",
@@ -41312,6 +42216,8 @@
       "properties": {
         "id": "1834",
         "name": "Sidi Khaled",
+        "name_ar": "سيدي خالد",
+        "name_ar_source": "derived",
         "wilaya_code": "51",
         "commune_code": null,
         "commune": "SIDI KHALED",
@@ -41420,6 +42326,8 @@
       "properties": {
         "id": "1838",
         "name": "Djemorah",
+        "name_ar": "جمورة",
+        "name_ar_source": "derived",
         "wilaya_code": "61",
         "source_wilaya_code": "07",
         "commune_code": "0720",
@@ -41476,6 +42384,8 @@
       "properties": {
         "id": "1840",
         "name": "Larbaa",
+        "name_ar": "الأربعاء",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "LARBAA",
@@ -41503,6 +42413,8 @@
       "properties": {
         "id": "1841",
         "name": "Meftah",
+        "name_ar": "مفتاح",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "MEFTAH",
@@ -41530,6 +42442,8 @@
       "properties": {
         "id": "1842",
         "name": "Bougara",
+        "name_ar": "بوقرة",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "BOUGARA",
@@ -41638,6 +42552,8 @@
       "properties": {
         "id": "1846",
         "name": "Guerrouaou",
+        "name_ar": "قرواو",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "GUERROUAOU",
@@ -41665,6 +42581,8 @@
       "properties": {
         "id": "1847",
         "name": "Sidi Daoud",
+        "name_ar": "سيدي داود",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "SIDI DAOUD",
@@ -41719,6 +42637,8 @@
       "properties": {
         "id": "1849",
         "name": "Thenia",
+        "name_ar": "الثنية",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "THENIA",
@@ -41746,6 +42666,8 @@
       "properties": {
         "id": "1850",
         "name": "Beni Amrane",
+        "name_ar": "بني عمران",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "BENI AMRANE",
@@ -41773,6 +42695,8 @@
       "properties": {
         "id": "1851",
         "name": "Larbatache",
+        "name_ar": "الاربعطاش",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "LARBATACHE",
@@ -41800,6 +42724,8 @@
       "properties": {
         "id": "1852",
         "name": "Si Mustapha",
+        "name_ar": "سي مصطفى",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "SI MUSTAPHA",
@@ -41827,6 +42753,8 @@
       "properties": {
         "id": "1853",
         "name": "Souk El Had",
+        "name_ar": "سوق الحد",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "SOUK EL HAD",
@@ -41854,6 +42782,8 @@
       "properties": {
         "id": "1854",
         "name": "Chabet El Ameur",
+        "name_ar": "شعبة العامر",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "CHAABET EL AMEUR",
@@ -42097,6 +43027,8 @@
       "properties": {
         "id": "1864",
         "name": "Messaad",
+        "name_ar": "مسعد",
+        "name_ar_source": "derived",
         "wilaya_code": "66",
         "source_wilaya_code": "17",
         "commune_code": "1717",
@@ -42263,6 +43195,8 @@
       "properties": {
         "id": "1876",
         "name": "Kouinine",
+        "name_ar": "كوينين",
+        "name_ar_source": "derived",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": "KOUININE",
@@ -42290,6 +43224,8 @@
       "properties": {
         "id": "1877",
         "name": "Debila",
+        "name_ar": "الدبيلة",
+        "name_ar_source": "derived",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": "DEBILA",
@@ -42371,6 +43307,8 @@
       "properties": {
         "id": "1880",
         "name": "Taleb Larbi",
+        "name_ar": "الطالب العربي",
+        "name_ar_source": "derived",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": "TALEB LARBI",
@@ -42479,6 +43417,8 @@
       "properties": {
         "id": "1885",
         "name": "Magrane",
+        "name_ar": "المقرن",
+        "name_ar_source": "derived",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": "MAGRANE",
@@ -42641,6 +43581,8 @@
       "properties": {
         "id": "1891",
         "name": "Hammam N Bail",
+        "name_ar": "حمام النبايل",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "HAMMAM N'BAIL",
@@ -42695,6 +43637,8 @@
       "properties": {
         "id": "1893",
         "name": "Bouati Mahmoud",
+        "name_ar": "بوعاتي محمود",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "BOUATI MAHMOUD",
@@ -42722,6 +43666,8 @@
       "properties": {
         "id": "1894",
         "name": "Boumahra Ahmed",
+        "name_ar": "بومهرة أحمد",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "BOUMAHRA AHMED",
@@ -42776,6 +43722,8 @@
       "properties": {
         "id": "1897",
         "name": "Ain Makhlouf",
+        "name_ar": "عين مخلوف",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "AIN MAKHLOUF",
@@ -42803,6 +43751,8 @@
       "properties": {
         "id": "1898",
         "name": "Tamlouka",
+        "name_ar": "تاملوكة",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "TAMLOUKA",
@@ -42830,6 +43780,8 @@
       "properties": {
         "id": "1899",
         "name": "Heliopolis",
+        "name_ar": "هيليوبوليس",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "HELIOPOLIS",
@@ -42884,6 +43836,8 @@
       "properties": {
         "id": "1902",
         "name": "Kaous",
+        "name_ar": "قاوس",
+        "name_ar_source": "derived",
         "wilaya_code": "18",
         "commune_code": null,
         "commune": "KAOUS",
@@ -42911,6 +43865,8 @@
       "properties": {
         "id": "1903",
         "name": "Emir Abdelkader",
+        "name_ar": "الامير عبد القادر",
+        "name_ar_source": "derived",
         "wilaya_code": "18",
         "commune_code": null,
         "commune": "EMIR ABDELKADER",
@@ -43127,6 +44083,8 @@
       "properties": {
         "id": "1912",
         "name": "El Aouana",
+        "name_ar": "العوانة",
+        "name_ar_source": "derived",
         "wilaya_code": "18",
         "commune_code": null,
         "commune": "EL AOUANA",
@@ -43154,6 +44112,8 @@
       "properties": {
         "id": "1913",
         "name": "Taher",
+        "name_ar": "الطاهير",
+        "name_ar_source": "derived",
         "wilaya_code": "18",
         "commune_code": null,
         "commune": "TAHER",
@@ -43235,6 +44195,8 @@
       "properties": {
         "id": "1917",
         "name": "Ain Touila",
+        "name_ar": "عين الطويلة",
+        "name_ar_source": "derived",
         "wilaya_code": "40",
         "commune_code": null,
         "commune": "AIN TOUILA",
@@ -43262,6 +44224,8 @@
       "properties": {
         "id": "1918",
         "name": "El Hamma",
+        "name_ar": "الحامة",
+        "name_ar_source": "derived",
         "wilaya_code": "40",
         "commune_code": null,
         "commune": "EL HAMMA",
@@ -43370,6 +44334,8 @@
       "properties": {
         "id": "1923",
         "name": "Ksar El Hirane",
+        "name_ar": "قصر الحيران",
+        "name_ar_source": "derived",
         "wilaya_code": "03",
         "commune_code": null,
         "commune": "KSAR EL HIRANE",
@@ -43397,6 +44363,8 @@
       "properties": {
         "id": "1924",
         "name": "Gueltat Sidi Saad",
+        "name_ar": "قلتة سيدي سعد",
+        "name_ar_source": "derived",
         "wilaya_code": "59",
         "source_wilaya_code": "03",
         "commune_code": "0310",
@@ -43426,6 +44394,8 @@
       "properties": {
         "id": "1925",
         "name": "Sidi Makhlouf",
+        "name_ar": "سيدي مخلوف",
+        "name_ar_source": "derived",
         "wilaya_code": "03",
         "commune_code": null,
         "commune": "SIDI MAKHLOUF",
@@ -43480,6 +44450,8 @@
       "properties": {
         "id": "1927",
         "name": "Aflou",
+        "name_ar": "آفلو",
+        "name_ar_source": "derived",
         "wilaya_code": "59",
         "source_wilaya_code": "03",
         "commune_code": "0319",
@@ -43592,6 +44564,8 @@
       "properties": {
         "id": "1933",
         "name": "Bou Hanifia",
+        "name_ar": "بوحنيفية",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "BOU HANIFIA",
@@ -43619,6 +44593,8 @@
       "properties": {
         "id": "1935",
         "name": "Ain-Fekan",
+        "name_ar": "عين فكان",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "AIN FEKAN",
@@ -43727,6 +44703,8 @@
       "properties": {
         "id": "1942",
         "name": "Tizi",
+        "name_ar": "تيزي",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "TIZI",
@@ -43781,6 +44759,8 @@
       "properties": {
         "id": "1944",
         "name": "Ain Boucif",
+        "name_ar": "عين بوسيف",
+        "name_ar_source": "derived",
         "wilaya_code": "67",
         "source_wilaya_code": "26",
         "commune_code": "2604",
@@ -43810,6 +44790,8 @@
       "properties": {
         "id": "1945",
         "name": "Ksar El Boukhari",
+        "name_ar": "قصر البخاري",
+        "name_ar_source": "derived",
         "wilaya_code": "67",
         "source_wilaya_code": "26",
         "commune_code": "2635",
@@ -43839,6 +44821,8 @@
       "properties": {
         "id": "1946",
         "name": "Ouamri",
+        "name_ar": "وامري",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "OUAMRI",
@@ -43866,6 +44850,8 @@
       "properties": {
         "id": "1947",
         "name": "Ouzera",
+        "name_ar": "وزرة",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "OUZERA",
@@ -43920,6 +44906,8 @@
       "properties": {
         "id": "1949",
         "name": "Zoubiria",
+        "name_ar": "الزبيرية",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "ZOUBIRIA",
@@ -43947,6 +44935,8 @@
       "properties": {
         "id": "1950",
         "name": "El Azizia",
+        "name_ar": "العزيزية",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "EL AZIZIA",
@@ -43974,6 +44964,8 @@
       "properties": {
         "id": "1951",
         "name": "Souagui",
+        "name_ar": "السواقي",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "SOUAGUI",
@@ -44001,6 +44993,8 @@
       "properties": {
         "id": "1952",
         "name": "Sidi Naamane",
+        "name_ar": "سيدي نعمان",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "SIDI NAAMANE",
@@ -44028,6 +45022,8 @@
       "properties": {
         "id": "1953",
         "name": "Chahbounia",
+        "name_ar": "الشهبونية",
+        "name_ar_source": "derived",
         "wilaya_code": "67",
         "source_wilaya_code": "26",
         "commune_code": "2638",
@@ -44225,6 +45221,8 @@
       "properties": {
         "id": "1962",
         "name": "Teleghma",
+        "name_ar": "التلاغمة",
+        "name_ar_source": "derived",
         "wilaya_code": "43",
         "commune_code": null,
         "commune": "TELARGHEMA",
@@ -44252,6 +45250,8 @@
       "properties": {
         "id": "1964",
         "name": "Sidi Merouane",
+        "name_ar": "سيدي مروان",
+        "name_ar_source": "derived",
         "wilaya_code": "43",
         "commune_code": null,
         "commune": "SIDI MEROUANE",
@@ -44279,6 +45279,8 @@
       "properties": {
         "id": "1966",
         "name": "Achaacha",
+        "name_ar": "عشعاشة",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "ACHAACHA",
@@ -44306,6 +45308,8 @@
       "properties": {
         "id": "1967",
         "name": "Sirat",
+        "name_ar": "سيرات",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "SIRAT",
@@ -44360,6 +45364,8 @@
       "properties": {
         "id": "1969",
         "name": "Hadjadj",
+        "name_ar": "حجاج",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "HADJADJ",
@@ -44414,6 +45420,8 @@
       "properties": {
         "id": "1971",
         "name": "Sour",
+        "name_ar": "سور",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "SOUR",
@@ -44441,6 +45449,8 @@
       "properties": {
         "id": "1972",
         "name": "Fornaka",
+        "name_ar": "فرناقة",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "FORNAKA",
@@ -44495,6 +45505,8 @@
       "properties": {
         "id": "1975",
         "name": "Magra",
+        "name_ar": "مقرة",
+        "name_ar_source": "derived",
         "wilaya_code": "28",
         "commune_code": null,
         "commune": "MAGRA",
@@ -44522,6 +45534,8 @@
       "properties": {
         "id": "1977",
         "name": "Ain El Melh",
+        "name_ar": "عين الملح",
+        "name_ar_source": "derived",
         "wilaya_code": "68",
         "source_wilaya_code": "28",
         "commune_code": "2841",
@@ -44551,6 +45565,8 @@
       "properties": {
         "id": "1978",
         "name": "Ben S Rour",
+        "name_ar": "بن سرور",
+        "name_ar_source": "derived",
         "wilaya_code": "68",
         "source_wilaya_code": "28",
         "commune_code": "2824",
@@ -44580,6 +45596,8 @@
       "properties": {
         "id": "1979",
         "name": "Medjedel",
+        "name_ar": "امجدل",
+        "name_ar_source": "derived",
         "wilaya_code": "68",
         "source_wilaya_code": "28",
         "commune_code": "2842",
@@ -44609,6 +45627,8 @@
       "properties": {
         "id": "1980",
         "name": "Ouled Derradj",
+        "name_ar": "أولاد دراج",
+        "name_ar_source": "derived",
         "wilaya_code": "28",
         "commune_code": null,
         "commune": "OULED DERRADJ",
@@ -44636,6 +45656,8 @@
       "properties": {
         "id": "1981",
         "name": "Ouled Addi Guebala",
+        "name_ar": "أولاد عدي القبالة",
+        "name_ar_source": "derived",
         "wilaya_code": "28",
         "commune_code": null,
         "commune": "OULED ADDI GUEBALA",
@@ -44663,6 +45685,8 @@
       "properties": {
         "id": "1982",
         "name": "Sidi Ameur",
+        "name_ar": "سيدي عامر",
+        "name_ar_source": "derived",
         "wilaya_code": "68",
         "source_wilaya_code": "28",
         "commune_code": "2822",
@@ -44773,6 +45797,8 @@
       "properties": {
         "id": "1988",
         "name": "Mecheria",
+        "name_ar": "المشرية",
+        "name_ar_source": "derived",
         "wilaya_code": "45",
         "commune_code": null,
         "commune": "MECHRIA",
@@ -44908,6 +45934,8 @@
       "properties": {
         "id": "1994",
         "name": "Ain Turk",
+        "name_ar": "عين الترك",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "AIN EL TURK",
@@ -44935,6 +45963,8 @@
       "properties": {
         "id": "1995",
         "name": "Arzew",
+        "name_ar": "أرزيو",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "ARZEW",
@@ -44962,6 +45992,8 @@
       "properties": {
         "id": "1996",
         "name": "Bousfer",
+        "name_ar": "بوسفر",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "BOU SFER",
@@ -44989,6 +46021,8 @@
       "properties": {
         "id": "1997",
         "name": "El Ancor",
+        "name_ar": "العنصر",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "EL ANCOR",
@@ -45070,6 +46104,8 @@
       "properties": {
         "id": "2002",
         "name": "Gdyel",
+        "name_ar": "قديل",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "GDYEL",
@@ -45097,6 +46133,8 @@
       "properties": {
         "id": "2003",
         "name": "Hassi Ben Okba",
+        "name_ar": "حاسي بن عقبة",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "HASSI BEN OKBA",
@@ -45124,6 +46162,8 @@
       "properties": {
         "id": "2004",
         "name": "Hassi Bou Nif",
+        "name_ar": "حاسي بونيف",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "HASSI BOUNIF",
@@ -45286,6 +46326,8 @@
       "properties": {
         "id": "2014",
         "name": "Souk Naamane",
+        "name_ar": "سوق نعمان",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "SOUK NAAMANE",
@@ -45313,6 +46355,8 @@
       "properties": {
         "id": "2016",
         "name": "Sigus",
+        "name_ar": "سيقوس",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "SIGUS",
@@ -45340,6 +46384,8 @@
       "properties": {
         "id": "2017",
         "name": "El Matmar",
+        "name_ar": "المطمر",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "EL MATMAR",
@@ -45367,6 +46413,8 @@
       "properties": {
         "id": "2019",
         "name": "Mazouna",
+        "name_ar": "مازونة",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "MAZOUNA",
@@ -45448,6 +46496,8 @@
       "properties": {
         "id": "2022",
         "name": "Mendes",
+        "name_ar": "منداس",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "MENDES",
@@ -45475,6 +46525,8 @@
       "properties": {
         "id": "2023",
         "name": "El Hmadna",
+        "name_ar": "الحمادنة",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "EL H'MADNA",
@@ -45610,6 +46662,8 @@
       "properties": {
         "id": "2029",
         "name": "Djidiouia",
+        "name_ar": "جديوية",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "DJIDIOUIA",
@@ -45664,6 +46718,8 @@
       "properties": {
         "id": "2031",
         "name": "Moulay Larbi",
+        "name_ar": "مولاي العربي",
+        "name_ar_source": "derived",
         "wilaya_code": "20",
         "commune_code": null,
         "commune": "MOULAY LARBI",
@@ -45799,6 +46855,8 @@
       "properties": {
         "id": "2036",
         "name": "Amoucha",
+        "name_ar": "عموشة",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "AMOUCHA",
@@ -45853,6 +46911,8 @@
       "properties": {
         "id": "2038",
         "name": "Beidha Bordj",
+        "name_ar": "بيضاء برج",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "BEIDHA BORDJ",
@@ -45907,6 +46967,8 @@
       "properties": {
         "id": "2040",
         "name": "El Ouricia",
+        "name_ar": "أوريسيا",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "EL OURICIA",
@@ -45934,6 +46996,8 @@
       "properties": {
         "id": "2041",
         "name": "Babor",
+        "name_ar": "بابور",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "BABOR",
@@ -45988,6 +47052,8 @@
       "properties": {
         "id": "2043",
         "name": "Tizi Nbechar",
+        "name_ar": "تيزي نبشار",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "TIZI N'BECHAR",
@@ -46096,6 +47162,8 @@
       "properties": {
         "id": "2048",
         "name": "Bir El Arch",
+        "name_ar": "بئر العرش",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "BIR EL ARCH",
@@ -46123,6 +47191,8 @@
       "properties": {
         "id": "2049",
         "name": "Ain El Kebira",
+        "name_ar": "عين الكبيرة",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "AIN EL KEBIRA",
@@ -46150,6 +47220,8 @@
       "properties": {
         "id": "2050",
         "name": "El Eulma",
+        "name_ar": "العلمة",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "EL EULMA",
@@ -46231,6 +47303,8 @@
       "properties": {
         "id": "2053",
         "name": "Ain Lahdjar",
+        "name_ar": "عين الحجر",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "AIN LAHDJAR",
@@ -46258,6 +47332,8 @@
       "properties": {
         "id": "2054",
         "name": "Guenzet",
+        "name_ar": "قنزات",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "GUENZET",
@@ -46339,6 +47415,8 @@
       "properties": {
         "id": "2057",
         "name": "Marhoum",
+        "name_ar": "مرحوم",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "MARHOUM",
@@ -46366,6 +47444,8 @@
       "properties": {
         "id": "2058",
         "name": "Mostefa Ben Brahim",
+        "name_ar": "مصطفى بن ابراهيم",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "MOSTEFA BEN BRAHIM",
@@ -46393,6 +47473,8 @@
       "properties": {
         "id": "2059",
         "name": "Ras Elma",
+        "name_ar": "راس الماء",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "RAS EL MA",
@@ -46420,6 +47502,8 @@
       "properties": {
         "id": "2060",
         "name": "Sidi Ali Benyoub",
+        "name_ar": "سيدي علي بن يوب",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "SIDI ALI BENYOUB",
@@ -46474,6 +47558,8 @@
       "properties": {
         "id": "2062",
         "name": "Tessala",
+        "name_ar": "تسالة",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "TESSALA",
@@ -46501,6 +47587,8 @@
       "properties": {
         "id": "2065",
         "name": "Sidi Hamadouche",
+        "name_ar": "سيدي حمادوش",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "SIDI HAMADOUCHE",
@@ -46528,6 +47616,8 @@
       "properties": {
         "id": "2066",
         "name": "Tenira",
+        "name_ar": "تنيرة",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "TENIRA",
@@ -46555,6 +47645,8 @@
       "properties": {
         "id": "2074",
         "name": "Ben Azzouz",
+        "name_ar": "بن عزوز",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "BEN AZZOUZ",
@@ -46636,6 +47728,8 @@
       "properties": {
         "id": "2077",
         "name": "Oum Toub",
+        "name_ar": "أم الطوب",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "OUM TOUB",
@@ -46663,6 +47757,8 @@
       "properties": {
         "id": "2081",
         "name": "Collo",
+        "name_ar": "القل",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "COLLO",
@@ -46690,6 +47786,8 @@
       "properties": {
         "id": "2082",
         "name": "Azzaba",
+        "name_ar": "عزابة",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "AZZABA",
@@ -46717,6 +47815,8 @@
       "properties": {
         "id": "2084",
         "name": "Zitouna",
+        "name_ar": "الزيتونة",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "ZITOUNA",
@@ -46744,6 +47844,8 @@
       "properties": {
         "id": "2086",
         "name": "Zaarouria",
+        "name_ar": "الزعرورية",
+        "name_ar_source": "derived",
         "wilaya_code": "41",
         "commune_code": null,
         "commune": "ZAAROURIA",
@@ -46771,6 +47873,8 @@
       "properties": {
         "id": "2087",
         "name": "Oum El Adhaim",
+        "name_ar": "أم العظايم",
+        "name_ar_source": "derived",
         "wilaya_code": "41",
         "commune_code": null,
         "commune": "OUM EL ADHAIM",
@@ -46906,6 +48010,8 @@
       "properties": {
         "id": "2092",
         "name": "Sedrata",
+        "name_ar": "سدراتة",
+        "name_ar_source": "derived",
         "wilaya_code": "41",
         "commune_code": null,
         "commune": "SEDRATA",
@@ -46933,6 +48039,8 @@
       "properties": {
         "id": "2093",
         "name": "Taoura",
+        "name_ar": "تاورة",
+        "name_ar_source": "derived",
         "wilaya_code": "41",
         "commune_code": null,
         "commune": "TAOURA",
@@ -46960,6 +48068,8 @@
       "properties": {
         "id": "2094",
         "name": "Chebaita Mokhtar",
+        "name_ar": "شبيطة مختار",
+        "name_ar_source": "derived",
         "wilaya_code": "36",
         "commune_code": null,
         "commune": "CHEBAITA MOKHTAR",
@@ -47041,6 +48151,8 @@
       "properties": {
         "id": "2097",
         "name": "Drean",
+        "name_ar": "الذرعان",
+        "name_ar_source": "derived",
         "wilaya_code": "36",
         "commune_code": null,
         "commune": "DREAN",
@@ -47068,6 +48180,8 @@
       "properties": {
         "id": "2099",
         "name": "Ain Youcef",
+        "name_ar": "عين يوسف",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "AIN YOUCEF",
@@ -47095,6 +48209,8 @@
       "properties": {
         "id": "2100",
         "name": "Ben Sekrane",
+        "name_ar": "بن سكران",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "BENSEKRANE",
@@ -47149,6 +48265,8 @@
       "properties": {
         "id": "2103",
         "name": "Hammam Boughrara",
+        "name_ar": "حمام بوغرارة",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "HAMMAM BOUGHRARA",
@@ -47176,6 +48294,8 @@
       "properties": {
         "id": "2104",
         "name": "Hennaya",
+        "name_ar": "الحناية",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "HENNAYA",
@@ -47203,6 +48323,8 @@
       "properties": {
         "id": "2105",
         "name": "Honaine",
+        "name_ar": "حنين",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "HONAINE",
@@ -47230,6 +48352,8 @@
       "properties": {
         "id": "2106",
         "name": "Sidi Abdelli",
+        "name_ar": "سيدي العبدلي",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "SIDI ABDELLI",
@@ -47257,6 +48381,8 @@
       "properties": {
         "id": "2107",
         "name": "Sidi Djillali",
+        "name_ar": "سيدي الجيلالي",
+        "name_ar_source": "derived",
         "wilaya_code": "63",
         "source_wilaya_code": "13",
         "commune_code": "1341",
@@ -47286,6 +48412,8 @@
       "properties": {
         "id": "2108",
         "name": "Mahdia",
+        "name_ar": "مهدية",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "MAHDIA",
@@ -47313,6 +48441,8 @@
       "properties": {
         "id": "2109",
         "name": "Hamadia",
+        "name_ar": "حمادية",
+        "name_ar_source": "derived",
         "wilaya_code": "64",
         "source_wilaya_code": "14",
         "commune_code": "1435",
@@ -47342,6 +48472,8 @@
       "properties": {
         "id": "2110",
         "name": "Ain El Hadid",
+        "name_ar": "عين الحديد",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "AIN EL HADID",
@@ -47450,6 +48582,8 @@
       "properties": {
         "id": "2115",
         "name": "Sougueur",
+        "name_ar": "السوقر",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "SOUGUEUR",
@@ -47477,6 +48611,8 @@
       "properties": {
         "id": "2116",
         "name": "Medrissa",
+        "name_ar": "مدريسة",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "MEDRISSA",
@@ -47504,6 +48640,8 @@
       "properties": {
         "id": "2118",
         "name": "Ain Kermes",
+        "name_ar": "عين كرمس",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "AIN KERMES",
@@ -47614,6 +48752,8 @@
       "properties": {
         "id": "2122",
         "name": "Lazharia",
+        "name_ar": "الأزهرية",
+        "name_ar_source": "derived",
         "wilaya_code": "38",
         "commune_code": null,
         "commune": "LAZHARIA",
@@ -47695,6 +48835,8 @@
       "properties": {
         "id": "2125",
         "name": "Tadmait",
+        "name_ar": "تادمايت",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "TADMAIT",
@@ -47749,6 +48891,8 @@
       "properties": {
         "id": "2127",
         "name": "Mechtras",
+        "name_ar": "مشطراس",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "MECHTRASS",
@@ -47776,6 +48920,8 @@
       "properties": {
         "id": "2128",
         "name": "Beni Douala",
+        "name_ar": "بني دوالة",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "BENI DOUALA",
@@ -47803,6 +48949,8 @@
       "properties": {
         "id": "2129",
         "name": "Tizi Rached",
+        "name_ar": "تيزي راشد",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "TIZI RACHED",
@@ -47830,6 +48978,8 @@
       "properties": {
         "id": "2130",
         "name": "Irdjen",
+        "name_ar": "إيرجن",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "IRDJEN",
@@ -47857,6 +49007,8 @@
       "properties": {
         "id": "2131",
         "name": "Iferhounene",
+        "name_ar": "إفرحونان",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "IFERHOUNENE",
@@ -47911,6 +49063,8 @@
       "properties": {
         "id": "2133",
         "name": "Makouda",
+        "name_ar": "ماكودة",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "MAKOUDA",
@@ -47938,6 +49092,8 @@
       "properties": {
         "id": "2134",
         "name": "Yakourene",
+        "name_ar": "إعكورن",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "YAKOUREN",
@@ -47965,6 +49121,8 @@
       "properties": {
         "id": "2135",
         "name": "Beni Yenni",
+        "name_ar": "بني يني",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "BENI YENNI",
@@ -47992,6 +49150,8 @@
       "properties": {
         "id": "2136",
         "name": "Ouacif",
+        "name_ar": "واسيف",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "OUACIF",
@@ -48046,6 +49206,8 @@
       "properties": {
         "id": "2138",
         "name": "Freha",
+        "name_ar": "فريحة",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "FREHA",
@@ -48235,6 +49397,8 @@
       "properties": {
         "id": "2150",
         "name": "Khemis El Khechna 2",
+        "name_ar": "خميس الخشنة 2",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "KHEMIS EL KHECHNA",
@@ -48316,6 +49480,8 @@
       "properties": {
         "id": "2156",
         "name": "Ouarizane",
+        "name_ar": "واريزان",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "OUARIZANE",
@@ -48532,6 +49698,8 @@
       "properties": {
         "id": "2168",
         "name": "El Bouni",
+        "name_ar": "البوني",
+        "name_ar_source": "derived",
         "wilaya_code": "23",
         "commune_code": null,
         "commune": "EL BOUNI",
@@ -48586,6 +49754,8 @@
       "properties": {
         "id": "2171",
         "name": "El Hadjar",
+        "name_ar": "الحجار",
+        "name_ar_source": "derived",
         "wilaya_code": "23",
         "commune_code": null,
         "commune": "EL HADJAR",
@@ -48613,6 +49783,8 @@
       "properties": {
         "id": "2173",
         "name": "Berrahal",
+        "name_ar": "برحال",
+        "name_ar_source": "derived",
         "wilaya_code": "23",
         "commune_code": null,
         "commune": "BERRAHAL",
@@ -48694,6 +49866,8 @@
       "properties": {
         "id": "2176",
         "name": "Bendaoud",
+        "name_ar": "بن داود",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "BEN DAOUD",
@@ -48721,6 +49895,8 @@
       "properties": {
         "id": "2177",
         "name": "Djaafra",
+        "name_ar": "جعافرة",
+        "name_ar_source": "derived",
         "wilaya_code": "34",
         "commune_code": null,
         "commune": "DJAAFRA",
@@ -48856,6 +50032,8 @@
       "properties": {
         "id": "2183",
         "name": "Ain Djasser",
+        "name_ar": "عين جاسر",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "AIN DJASSER",
@@ -48883,6 +50061,8 @@
       "properties": {
         "id": "2184",
         "name": "Arris",
+        "name_ar": "آريس",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "ARRIS",
@@ -48910,6 +50090,8 @@
       "properties": {
         "id": "2185",
         "name": "Ras El Aioun",
+        "name_ar": "رأس العيون",
+        "name_ar_source": "derived",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": "RAS EL AIOUN",
@@ -48937,6 +50119,8 @@
       "properties": {
         "id": "2186",
         "name": "El Outaya",
+        "name_ar": "الوطاية",
+        "name_ar_source": "derived",
         "wilaya_code": "61",
         "source_wilaya_code": "07",
         "commune_code": "0719",
@@ -49020,6 +50204,8 @@
       "properties": {
         "id": "2189",
         "name": "Ouled Djellal",
+        "name_ar": "أولاد جلال",
+        "name_ar_source": "derived",
         "wilaya_code": "51",
         "commune_code": null,
         "commune": "OULED DJELLAL",
@@ -49047,6 +50233,8 @@
       "properties": {
         "id": "2190",
         "name": "Tolga",
+        "name_ar": "طولقة",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "TOLGA",
@@ -49074,6 +50262,8 @@
       "properties": {
         "id": "2191",
         "name": "Sidi Okba",
+        "name_ar": "سيدي عقبة",
+        "name_ar_source": "derived",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": "SIDI OKBA",
@@ -49263,6 +50453,8 @@
       "properties": {
         "id": "2199",
         "name": "Ain Abid",
+        "name_ar": "عين عبيد",
+        "name_ar_source": "derived",
         "wilaya_code": "25",
         "commune_code": null,
         "commune": "AIN ABID",
@@ -49344,6 +50536,8 @@
       "properties": {
         "id": "2202",
         "name": "Boualem",
+        "name_ar": "بوعلام",
+        "name_ar_source": "derived",
         "wilaya_code": "32",
         "commune_code": null,
         "commune": "BOUALEM",
@@ -49371,6 +50565,8 @@
       "properties": {
         "id": "2203",
         "name": "Rogassa",
+        "name_ar": "روقاصة",
+        "name_ar_source": "derived",
         "wilaya_code": "32",
         "commune_code": null,
         "commune": "ROGASSA",
@@ -49452,6 +50648,8 @@
       "properties": {
         "id": "2208",
         "name": "Hammam Debagh",
+        "name_ar": "حمام دباغ",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "HAMMAM DEBAGH",
@@ -49479,6 +50677,8 @@
       "properties": {
         "id": "2209",
         "name": "Bouchegouf",
+        "name_ar": "بوشقوف",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "BOUCHEGOUF",
@@ -49506,6 +50706,8 @@
       "properties": {
         "id": "2210",
         "name": "Oued Zenati",
+        "name_ar": "وادي الزناتي",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "OUED ZENATI",
@@ -49533,6 +50735,8 @@
       "properties": {
         "id": "2211",
         "name": "Oued Cheham",
+        "name_ar": "وادي الشحم",
+        "name_ar_source": "derived",
         "wilaya_code": "24",
         "commune_code": null,
         "commune": "OUED CHEHAM",
@@ -49560,6 +50764,8 @@
       "properties": {
         "id": "2212",
         "name": "Chekfa",
+        "name_ar": "الشقفة",
+        "name_ar_source": "derived",
         "wilaya_code": "18",
         "commune_code": null,
         "commune": "CHEKFA",
@@ -49587,6 +50793,8 @@
       "properties": {
         "id": "2213",
         "name": "El Milia",
+        "name_ar": "الميلية",
+        "name_ar_source": "derived",
         "wilaya_code": "18",
         "commune_code": null,
         "commune": "EL MILIA",
@@ -49614,6 +50822,8 @@
       "properties": {
         "id": "2214",
         "name": "Texenna",
+        "name_ar": "تاكسنة",
+        "name_ar_source": "derived",
         "wilaya_code": "18",
         "commune_code": null,
         "commune": "TEXENNA",
@@ -49641,6 +50851,8 @@
       "properties": {
         "id": "2215",
         "name": "Sidi Kada",
+        "name_ar": "سيدي قادة",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "SIDI KADA",
@@ -49668,6 +50880,8 @@
       "properties": {
         "id": "2216",
         "name": "El Ghomri",
+        "name_ar": "الغمري",
+        "name_ar_source": "derived",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": "EL GHOMRI",
@@ -49722,6 +50936,8 @@
       "properties": {
         "id": "2221",
         "name": "Sayada",
+        "name_ar": "صيادة",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "SAYADA",
@@ -49749,6 +50965,8 @@
       "properties": {
         "id": "2222",
         "name": "Ouled Boughalem",
+        "name_ar": "أولاد بوغالم",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "OULED BOUGHALEM",
@@ -49803,6 +51021,8 @@
       "properties": {
         "id": "2224",
         "name": "Mesra",
+        "name_ar": "ماسرة",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "MESRA",
@@ -49830,6 +51050,8 @@
       "properties": {
         "id": "2225",
         "name": "Sidi Lakhdar",
+        "name_ar": "سيدي لخضر",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "SIDI LAKHDAR",
@@ -49857,6 +51079,8 @@
       "properties": {
         "id": "2226",
         "name": "Ain Nouissy",
+        "name_ar": "عين نويسي",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "AIN NOUISSY",
@@ -49884,6 +51108,8 @@
       "properties": {
         "id": "2227",
         "name": "Khadra",
+        "name_ar": "خضرة",
+        "name_ar_source": "derived",
         "wilaya_code": "27",
         "commune_code": null,
         "commune": "KHADRA",
@@ -49965,6 +51191,8 @@
       "properties": {
         "id": "2231",
         "name": "Bethioua",
+        "name_ar": "بطيوة",
+        "name_ar_source": "derived",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": "BETHIOUA",
@@ -50154,6 +51382,8 @@
       "properties": {
         "id": "2241",
         "name": "Ain Sebt",
+        "name_ar": "عين السبت",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "AIN SEBT",
@@ -50181,6 +51411,8 @@
       "properties": {
         "id": "2243",
         "name": "Dehamcha",
+        "name_ar": "الدهامشة",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "DEHAMCHA",
@@ -50262,6 +51494,8 @@
       "properties": {
         "id": "2246",
         "name": "Bir Haddada ",
+        "name_ar": "بئر حدادة",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "BIR HADDADA",
@@ -50289,6 +51523,8 @@
       "properties": {
         "id": "2248",
         "name": "Boutaleb",
+        "name_ar": "بوطالب",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "BOUTALEB",
@@ -50478,6 +51714,8 @@
       "properties": {
         "id": "2255",
         "name": "El Kala",
+        "name_ar": "القالة",
+        "name_ar_source": "derived",
         "wilaya_code": "36",
         "commune_code": null,
         "commune": "EL KALA",
@@ -50559,6 +51797,8 @@
       "properties": {
         "id": "2259",
         "name": "Layoune",
+        "name_ar": "العيون",
+        "name_ar_source": "derived",
         "wilaya_code": "38",
         "commune_code": null,
         "commune": "LAAYOUNE",
@@ -50586,6 +51826,8 @@
       "properties": {
         "id": "2260",
         "name": "Boucaid",
+        "name_ar": "بوقائد",
+        "name_ar_source": "derived",
         "wilaya_code": "38",
         "commune_code": null,
         "commune": "BOUCAID",
@@ -50667,6 +51909,8 @@
       "properties": {
         "id": "2264",
         "name": "Draa El Mizan",
+        "name_ar": "ذراع الميزان",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "DRAA EL MIZAN",
@@ -50694,6 +51938,8 @@
       "properties": {
         "id": "2265",
         "name": "Ain El Hammam",
+        "name_ar": "عين الحمام",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "AIN EL HAMMAM",
@@ -50748,6 +51994,8 @@
       "properties": {
         "id": "2268",
         "name": "Berriane",
+        "name_ar": "بريان",
+        "name_ar_source": "derived",
         "wilaya_code": "47",
         "commune_code": null,
         "commune": "BERRIANE",
@@ -50775,6 +52023,8 @@
       "properties": {
         "id": "2269",
         "name": "El Meniaa",
+        "name_ar": "المنيعة",
+        "name_ar_source": "derived",
         "wilaya_code": "58",
         "commune_code": null,
         "commune": "EL MENIA",
@@ -50856,6 +52106,8 @@
       "properties": {
         "id": "2272",
         "name": "Zelfana",
+        "name_ar": "زلفانة",
+        "name_ar_source": "derived",
         "wilaya_code": "47",
         "commune_code": null,
         "commune": "ZELFANA",
@@ -50883,6 +52135,8 @@
       "properties": {
         "id": "2273",
         "name": "Baghai",
+        "name_ar": "بغاي",
+        "name_ar_source": "derived",
         "wilaya_code": "40",
         "commune_code": null,
         "commune": "BAGHAI",
@@ -51099,6 +52353,8 @@
       "properties": {
         "id": "2287",
         "name": "Theniet El Had",
+        "name_ar": "ثنية الاحد",
+        "name_ar_source": "derived",
         "wilaya_code": "38",
         "commune_code": null,
         "commune": "THENIET EL HAD",
@@ -51180,6 +52436,8 @@
       "properties": {
         "id": "2291",
         "name": "Azeffoun",
+        "name_ar": "أزفون",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "AZZEFOUN",
@@ -51234,6 +52492,8 @@
       "properties": {
         "id": "2294",
         "name": "El Ghicha",
+        "name_ar": "الغيشة",
+        "name_ar_source": "derived",
         "wilaya_code": "59",
         "source_wilaya_code": "03",
         "commune_code": "0314",
@@ -51263,6 +52523,8 @@
       "properties": {
         "id": "2295",
         "name": "Hassi Rmel",
+        "name_ar": "حاسي الرمل",
+        "name_ar_source": "derived",
         "wilaya_code": "03",
         "commune_code": null,
         "commune": "HASSI R'MEL",
@@ -51371,6 +52633,8 @@
       "properties": {
         "id": "2303",
         "name": "Baghlia",
+        "name_ar": "بغلية",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "BAGHLIA",
@@ -51425,6 +52689,8 @@
       "properties": {
         "id": "2305",
         "name": "Isser",
+        "name_ar": "يسر",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "ISSER",
@@ -51452,6 +52718,8 @@
       "properties": {
         "id": "2306",
         "name": "Naciria",
+        "name_ar": "الناصرية",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "NACIRIA",
@@ -51479,6 +52747,8 @@
       "properties": {
         "id": "2307",
         "name": "Ouled Moussa",
+        "name_ar": "أولاد موسى",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "OULED MOUSSA",
@@ -51506,6 +52776,8 @@
       "properties": {
         "id": "2308",
         "name": "Zemmouri",
+        "name_ar": "زموري",
+        "name_ar_source": "derived",
         "wilaya_code": "35",
         "commune_code": null,
         "commune": "ZEMMOURI",
@@ -51614,6 +52886,8 @@
       "properties": {
         "id": "2313",
         "name": "Kais",
+        "name_ar": "قايس",
+        "name_ar_source": "derived",
         "wilaya_code": "40",
         "commune_code": null,
         "commune": "KAIS",
@@ -51641,6 +52915,8 @@
       "properties": {
         "id": "2314",
         "name": "Beni Slimane",
+        "name_ar": "بني سليمان",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "BENI SLIMANE",
@@ -51722,6 +52998,8 @@
       "properties": {
         "id": "2318",
         "name": "El Omaria",
+        "name_ar": "العمارية",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "EL OMARIA",
@@ -51749,6 +53027,8 @@
       "properties": {
         "id": "2319",
         "name": "Tablat",
+        "name_ar": "تابلاط",
+        "name_ar_source": "derived",
         "wilaya_code": "26",
         "commune_code": null,
         "commune": "TABLAT",
@@ -51776,6 +53056,8 @@
       "properties": {
         "id": "2321",
         "name": "Sidi Aissa",
+        "name_ar": "سيدي عيسى",
+        "name_ar_source": "derived",
         "wilaya_code": "28",
         "commune_code": null,
         "commune": "SIDI AISSA",
@@ -51830,6 +53112,8 @@
       "properties": {
         "id": "2323",
         "name": "Merahna",
+        "name_ar": "المراهنة",
+        "name_ar_source": "derived",
         "wilaya_code": "41",
         "commune_code": null,
         "commune": "MERAHNA",
@@ -51857,6 +53141,8 @@
       "properties": {
         "id": "2324",
         "name": "Ksar Chellala",
+        "name_ar": "قصر الشلالة",
+        "name_ar_source": "derived",
         "wilaya_code": "64",
         "source_wilaya_code": "14",
         "commune_code": "1429",
@@ -51886,6 +53172,8 @@
       "properties": {
         "id": "2325",
         "name": "Rahouia",
+        "name_ar": "الرحوية",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "RAHOUIA",
@@ -51913,6 +53201,8 @@
       "properties": {
         "id": "2326",
         "name": "Draa Ben Khedda",
+        "name_ar": "ذراع بن خدة",
+        "name_ar_source": "derived",
         "wilaya_code": "15",
         "commune_code": null,
         "commune": "DRAA BEN KHEDDA",
@@ -52129,6 +53419,8 @@
       "properties": {
         "id": "2335",
         "name": "Ain Taya",
+        "name_ar": "عين طاية",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "AIN TAYA",
@@ -52183,6 +53475,8 @@
       "properties": {
         "id": "2339",
         "name": "Yellel",
+        "name_ar": "يلل",
+        "name_ar_source": "derived",
         "wilaya_code": "48",
         "commune_code": null,
         "commune": "YELLEL",
@@ -52210,6 +53504,8 @@
       "properties": {
         "id": "2341",
         "name": "Beni Ourtilane",
+        "name_ar": "بني ورتيلان",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "BENI OURTILANE",
@@ -52237,6 +53533,8 @@
       "properties": {
         "id": "2342",
         "name": "Bougaa",
+        "name_ar": "بوقاعة",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "BOUGAA",
@@ -52264,6 +53562,8 @@
       "properties": {
         "id": "2343",
         "name": "Djemila",
+        "name_ar": "جميلة",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "DJEMILA",
@@ -52372,6 +53672,8 @@
       "properties": {
         "id": "2347",
         "name": "Bab El Assa",
+        "name_ar": "باب العسة",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "BAB EL ASSA",
@@ -52399,6 +53701,8 @@
       "properties": {
         "id": "2348",
         "name": "Ghazaouet",
+        "name_ar": "الغزوات",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "GHAZAOUET",
@@ -52453,6 +53757,8 @@
       "properties": {
         "id": "2352",
         "name": "Remchi",
+        "name_ar": "الرمشي",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "REMCHI",
@@ -52480,6 +53786,8 @@
       "properties": {
         "id": "2353",
         "name": "Sabra",
+        "name_ar": "صبرة",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "SABRA",
@@ -52507,6 +53815,8 @@
       "properties": {
         "id": "2354",
         "name": "Sebdou",
+        "name_ar": "سبدو",
+        "name_ar_source": "derived",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": "SEBDOU",
@@ -52561,6 +53871,8 @@
       "properties": {
         "id": "2356",
         "name": "Hydra",
+        "name_ar": "حيدرة",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "HYDRA",
@@ -52642,6 +53954,8 @@
       "properties": {
         "id": "2362",
         "name": "El Ghedir",
+        "name_ar": "الغدير",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "EL GHEDIR",
@@ -52835,6 +54149,8 @@
       "properties": {
         "id": "2373",
         "name": "Chellal",
+        "name_ar": "الشلال",
+        "name_ar_source": "derived",
         "wilaya_code": "28",
         "commune_code": null,
         "commune": "CHELLAL",
@@ -52918,6 +54234,8 @@
       "properties": {
         "id": "2377",
         "name": "Slim",
+        "name_ar": "سليم",
+        "name_ar_source": "derived",
         "wilaya_code": "68",
         "source_wilaya_code": "28",
         "commune_code": "2843",
@@ -52947,6 +54265,8 @@
       "properties": {
         "id": "2378",
         "name": "Bir Chouhada",
+        "name_ar": "بئر الشهداء",
+        "name_ar_source": "derived",
         "wilaya_code": "04",
         "commune_code": null,
         "commune": "BIR CHOUHADA",
@@ -53001,6 +54321,8 @@
       "properties": {
         "id": "2380",
         "name": "Beni Fouda ",
+        "name_ar": "بني فودة",
+        "name_ar_source": "derived",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": "BENI FOUDA",
@@ -53055,6 +54377,8 @@
       "properties": {
         "id": "2382",
         "name": "Bekkouche Lakhdar",
+        "name_ar": "بكوش لخضر",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "BEKKOUCHE LAKHDAR",
@@ -53082,6 +54406,8 @@
       "properties": {
         "id": "2384",
         "name": "Beni Oulbane",
+        "name_ar": "بني ولبان",
+        "name_ar_source": "derived",
         "wilaya_code": "21",
         "commune_code": null,
         "commune": "BENI OULBANE",
@@ -53163,6 +54489,8 @@
       "properties": {
         "id": "2389",
         "name": "Asfour",
+        "name_ar": "عصفور",
+        "name_ar_source": "derived",
         "wilaya_code": "36",
         "commune_code": null,
         "commune": "ASFOUR",
@@ -53190,6 +54518,8 @@
       "properties": {
         "id": "2390",
         "name": "Zerizer",
+        "name_ar": "زريزر",
+        "name_ar_source": "derived",
         "wilaya_code": "36",
         "commune_code": null,
         "commune": "ZERIZER",
@@ -53217,6 +54547,8 @@
       "properties": {
         "id": "2391",
         "name": "Ain Zerga",
+        "name_ar": "عين الزرقاء",
+        "name_ar_source": "derived",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": "AIN ZERGA",
@@ -53406,6 +54738,8 @@
       "properties": {
         "id": "2407",
         "name": "Dahmouni",
+        "name_ar": "الدحموني",
+        "name_ar_source": "derived",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": "DAHMOUNI",
@@ -53622,6 +54956,8 @@
       "properties": {
         "id": "2424",
         "name": "Ain Beida",
+        "name_ar": "عين البيضاء",
+        "name_ar_source": "derived",
         "wilaya_code": "30",
         "commune_code": null,
         "commune": "AIN BEIDA",
@@ -53649,6 +54985,8 @@
       "properties": {
         "id": "2425",
         "name": "Ain Sefra",
+        "name_ar": "عين الصفراء",
+        "name_ar_source": "derived",
         "wilaya_code": "45",
         "commune_code": null,
         "commune": "AIN SEFRA",
@@ -53703,6 +55041,8 @@
       "properties": {
         "id": "2428",
         "name": "Chiffa",
+        "name_ar": "الشفة",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "CHIFFA",
@@ -53757,6 +55097,8 @@
       "properties": {
         "id": "2430",
         "name": "El Kantara",
+        "name_ar": "القنطرة",
+        "name_ar_source": "derived",
         "wilaya_code": "61",
         "source_wilaya_code": "07",
         "commune_code": "0717",
@@ -53786,6 +55128,8 @@
       "properties": {
         "id": "2433",
         "name": "Kenadsa",
+        "name_ar": "القنادسة",
+        "name_ar_source": "derived",
         "wilaya_code": "08",
         "commune_code": null,
         "commune": "KENADSA",
@@ -53840,6 +55184,8 @@
       "properties": {
         "id": "2435",
         "name": "Rouissat",
+        "name_ar": "الرويسات",
+        "name_ar_source": "derived",
         "wilaya_code": "30",
         "commune_code": null,
         "commune": "ROUISSAT",
@@ -53894,6 +55240,8 @@
       "properties": {
         "id": "2437",
         "name": "Telagh",
+        "name_ar": "تلاغ",
+        "name_ar_source": "derived",
         "wilaya_code": "22",
         "commune_code": null,
         "commune": "TELAGH",
@@ -53975,6 +55323,8 @@
       "properties": {
         "id": "3783",
         "name": "Soumaa",
+        "name_ar": "الصومعة",
+        "name_ar_source": "derived",
         "wilaya_code": "09",
         "commune_code": null,
         "commune": "SOUMAA",
@@ -54110,6 +55460,8 @@
       "properties": {
         "id": "3813",
         "name": "Rahmania",
+        "name_ar": "الرحمانية",
+        "name_ar_source": "derived",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": "RAHMANIA",
@@ -54299,6 +55651,8 @@
       "properties": {
         "id": "4817",
         "name": "Haizer",
+        "name_ar": "حيزر",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "HAIZER",
@@ -54407,6 +55761,8 @@
       "properties": {
         "id": "5166",
         "name": "Raouraoua",
+        "name_ar": "روراوة",
+        "name_ar_source": "derived",
         "wilaya_code": "10",
         "commune_code": null,
         "commune": "RAOURAOUA",
