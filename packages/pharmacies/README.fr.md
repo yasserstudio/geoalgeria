@@ -43,11 +43,13 @@ metadata().wilayas_covered; // 67
 | --- | --- | --- | --- |
 | `pharmacies` | 3 808 | les 3 808 | OpenStreetMap, géocodé, rattaché wilaya/commune |
 
-- **Nommées :** 2 472 · **avec téléphone :** 146 · **avec horaires :** 258 · **avec adresse :** 619 · **avec `dispensing` :** 536
+- **Nommées :** 2 472 · **avec téléphone :** 146 · **avec horaires :** 258 · **avec adresse :** 1 779 · **avec `dispensing` :** 536
 
 **Casse.** Les noms et adresses de pharmacies en caractères latins sont écrits
 en casse normale (« pharmacie Kazi ») ; les sigles comme CNAS restent en
 majuscules.
+
+**Adresses de rue.** Un enregistrement sans adresse dont le point exact se trouve à 25 m au plus d'une rue nommée d'OpenStreetMap (de la desserte à la route principale, jamais une voie express ni une autoroute) porte cette rue et sa commune dans `address`, par exemple « Rue Didouche Mourad, Alger Centre », avec `address_source: "derived_osm_road"`. C'est notre déduction à partir de la carte, pas une adresse donnée par l'exploitant ou un contributeur, et 1 160 enregistrements en portent une. Toute autre `address` n'a pas d'`address_source`. La table correspondante est `quality/road-addresses/` dans le dépôt.
 
 ## Formats
 

@@ -38,6 +38,7 @@ import { communeTable, languageFields, translationTable } from "./language-pass.
 import { postOfficeArabicFields } from "./poste-arabic.mjs";
 import { caseRecord } from "./casing.mjs";
 import { dropLocalityAddress } from "./locality-address.mjs";
+import { withRoadAddresses } from "./road-address.mjs";
 
 /** Write via a temp sibling + rename so a reader never sees a torn file. Not a
  *  whole-directory transaction; a crash between renames can still leave a mix of
@@ -1092,7 +1093,7 @@ let cachedCommuneTable = null;
  *   meta: { sources: object[], license: string, estimatedUniverse?: number|null,
  *           coverageNote?: string, titles?: object, preserve?: string[],
  *           stats?: (rows: object[]) => object },
- *   oldMeta?: object, reviewLedger?: object|null,
+ *   oldMeta?: object, reviewLedger?: object|null, roadAddresses?: object|null,
  *   retiredIds?: Set<string>|null,
  *   retiredMigrations?: Record<string, { merged_into: string, msp_posts?: string[], note: string }>|null,
  * }} input
@@ -1118,6 +1119,7 @@ export function writePackageV2({
   oldMeta = {},
   runMeta = null,
   reviewLedger = undefined,
+  roadAddresses = undefined,
   retiredIds = null,
   retiredMigrations = null,
   retiredPending = null,
@@ -1194,6 +1196,12 @@ export function writePackageV2({
     );
     demoteSharedPoints(rows);
     demoteRoundedPlaceholders(rows);
+    // Then a road address (CONTEXT.md, scripts/lib/road-address.mjs, private tracker #606):
+    // a record still without an address takes the nearest named OSM street from the
+    // package's committed table, marked `address_source: "derived_osm_road"`. It runs
+    // last, after the demotions, so no operator, mapper or reviewed address is replaced
+    // and only a point still `exact` qualifies. `roadAddresses: null` gives no table (test fixtures).
+    rows.splice(0, rows.length, ...withRoadAddresses(rows, pkg, f.file, roadAddresses));
     // Plain codepoint order: localeCompare() without a locale reads the ambient
     // ICU and can reorder committed JSON between machines.
     rows.sort(f.sortRows ?? ((a, b) => (String(a.id) < String(b.id) ? -1 : String(a.id) > String(b.id) ? 1 : 0)));

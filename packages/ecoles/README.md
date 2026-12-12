@@ -92,7 +92,7 @@ cycle `autre`, they're *not* primary schools even though their name contains
 
 **Also on each record:** `isced_levels` (the OSM `isced:level` served, normalized
 to a sorted list like `"1;2"`, on 2,048 records), `address` (from OSM `addr:*`
-tags, on 1,629), and `sector` (`public`/`private` where the map signals it).
+tags, on 1,629, and a road address on 556 more), and `sector` (`public`/`private` where the map signals it).
 
 ## Formats
 
@@ -166,7 +166,7 @@ within this dataset; the matched OSM element is kept as `refs.osm`. `name` is th
 best available display name and is `null` for unnamed points. `cycle` is the
 education level and `kind` the establishment type (see above), each with
 bilingual labels. `isced_levels` and `address` come straight from OSM (`null`
-when the tags are absent). `sector` is `"public"`/`"private"` only when the map
+when the tags are absent, unless a road address fills it). `sector` is `"public"`/`"private"` only when the map
 carries an explicit signal, else `null`. `geo_precision` is `"exact"` for a
 surveyed OSM node or the centre of the school's own outline (ADR 0008), and
 `"approximate"` for the few centres that sit off their outline or are rounded;
@@ -183,6 +183,8 @@ surveyed OSM node or the centre of the school's own outline (ADR 0008), and
 
 **Casing.** Latin school names and addresses are written in normal case ("CEM
 Hakkoumi Kaddour"); acronyms such as CEM, CFPA or INSFP stay in capitals.
+
+**Road addresses.** A record with no address whose exact point lies within 25 m of a named OpenStreetMap street (residential to primary, never a trunk road or motorway) carries that street and its commune as `address`, such as "Rue Didouche Mourad, Alger Centre", marked `address_source: "derived_osm_road"`. It is our inference from the map, not an address the operator or a mapper gave, and 556 records carry one. Any other `address` has no `address_source`. The table behind it is `quality/road-addresses/` in the repository.
 
 **Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/ecoles.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull. A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
 

@@ -139,7 +139,7 @@ enregistrements sont publics, 66 privés, et les 1 222 restants demeurent `null`
 La plupart des cliniques sont privées en pratique, mais la carte ne le dit pas.
 
 **Aussi sur chaque enregistrement :** `speciality` (depuis
-`healthcare:speciality`, sur 165), `address` (depuis les tags `addr:*`, sur 407),
+`healthcare:speciality`, sur 165), `address` (depuis les tags `addr:*`, sur 407, et une adresse de rue sur 299 autres),
 `phone` (sur 116), `opening_hours` (sur 168) et `emergency` (`true` sur les 69
 enregistrements tagués `emergency=yes`, jamais `false` : un silence de la carte
 n'est pas une affirmation d'absence d'urgences).
@@ -147,6 +147,8 @@ n'est pas une affirmation d'absence d'urgences).
 **Casse.** Les noms et adresses des structures de soins en caractères latins sont
 écrits en casse normale (« Clinique ORL ») ; les sigles comme EPH, EHS, CHU ou
 SEMEP restent en majuscules.
+
+**Adresses de rue.** Un enregistrement sans adresse dont le point exact se trouve à 25 m au plus d'une rue nommée d'OpenStreetMap (de la desserte à la route principale, jamais une voie express ni une autoroute) porte cette rue et sa commune dans `address`, par exemple « Rue Didouche Mourad, Alger Centre », avec `address_source: "derived_osm_road"`. C'est notre déduction à partir de la carte, pas une adresse donnée par l'exploitant ou un contributeur, et 299 enregistrements en portent une. Toute autre `address` n'a pas d'`address_source`. La table correspondante est `quality/road-addresses/` dans le dépôt.
 
 ## Formats
 
@@ -216,7 +218,7 @@ data/
 dans ce jeu de données ; l'élément OSM apparié est conservé dans `refs.osm`.
 `name` est le meilleur nom d'affichage disponible et vaut `null` pour les points
 non nommés. `type` porte des libellés bilingues. `speciality`, `address`, `phone`
-et `opening_hours` viennent directement d'OSM (`null` si les tags sont absents).
+et `opening_hours` viennent directement d'OSM (`null` si les tags sont absents, sauf adresse de rue).
 `sector` ne vaut `"public"`/`"private"` que sur signal explicite, sinon `null`.
 `geo_precision` vaut `"exact"` pour un nœud OSM relevé ou le centre du contour de
 l'établissement lui-même (ADR 0008), 1 912 en tout ; les 2 autres valent

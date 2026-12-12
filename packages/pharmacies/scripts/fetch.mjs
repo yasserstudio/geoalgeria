@@ -37,6 +37,7 @@ import { looseKey } from "../../../packages/normalize/index.js";
 import { caseRecord } from "../../../scripts/lib/casing.mjs";
 import { communeTable, languageFields, translationTable } from "../../../scripts/lib/language-pass.mjs";
 import { dropLocalityAddress } from "../../../scripts/lib/locality-address.mjs";
+import { withRoadAddresses } from "../../../scripts/lib/road-address.mjs";
 import { mergeDoubleMappings } from "../../../scripts/lib/merge-double-mappings.mjs";
 import https from "node:https";
 
@@ -551,6 +552,9 @@ async function main() {
   // The shared writer publishes a locality-only address (CONTEXT.md) as
   // null (#605); this writer does not go through it, so it applies the same rule.
   rows = rows.map((r) => dropLocalityAddress(languageFields(r, table, translations, "pharmacies.json"), "pharmacies"));
+  // A record still without an address takes its road address (CONTEXT.md, #606),
+  // last, as writePackageV2 does.
+  rows = withRoadAddresses(rows, "pharmacies", "pharmacies.json");
 
   const cols = [
     "id", "name", "name_fr", "name_ar", "wilaya_code", "commune_code", "commune",

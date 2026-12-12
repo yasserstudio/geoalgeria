@@ -95,7 +95,7 @@ le cycle `autre` – ce ne sont pas des écoles primaires même si leur nom cont
 
 **Aussi sur chaque enregistrement :** `isced_levels` (les niveaux `isced:level`
 d'OSM, normalisés en liste triée comme `"1;2"` – sur 2 048 enregistrements),
-`address` (depuis les tags OSM `addr:*`, sur 1 629) et `sector`
+`address` (depuis les tags OSM `addr:*`, sur 1 629, et une adresse de rue sur 556 autres) et `sector`
 (`public`/`private` là où la carte le signale).
 
 ## Formats
@@ -172,7 +172,7 @@ dans ce jeu de données ; l'élément OSM correspondant est conservé dans
 `refs.osm`. `name` est `null` pour les points non nommés. `cycle` est le niveau
 et `kind` le type d'établissement (voir ci-dessus), chacun avec des libellés
 bilingues. `isced_levels` et `address` proviennent directement d'OSM (`null` si
-les tags sont absents). `sector` vaut `"public"`/`"private"` uniquement en
+les tags sont absents, sauf adresse de rue). `sector` vaut `"public"`/`"private"` uniquement en
 présence d'un signal explicite, sinon `null`. `geo_precision` vaut `"exact"`
 pour un point OSM relevé ou le centre du contour de l'école elle-même (ADR 0008),
 et `"approximate"` pour les rares centres hors de leur contour ou arrondis ;
@@ -191,6 +191,8 @@ et `"approximate"` pour les rares centres hors de leur contour ou arrondis ;
 **Casse.** Les noms et adresses des écoles en caractères latins sont écrits en
 casse normale (« CEM Hakkoumi Kaddour ») ; les sigles comme CEM, CFPA ou INSFP
 restent en majuscules.
+
+**Adresses de rue.** Un enregistrement sans adresse dont le point exact se trouve à 25 m au plus d'une rue nommée d'OpenStreetMap (de la desserte à la route principale, jamais une voie express ni une autoroute) porte cette rue et sa commune dans `address`, par exemple « Rue Didouche Mourad, Alger Centre », avec `address_source: "derived_osm_road"`. C'est notre déduction à partir de la carte, pas une adresse donnée par l'exploitant ou un contributeur, et 556 enregistrements en portent une. Toute autre `address` n'a pas d'`address_source`. La table correspondante est `quality/road-addresses/` dans le dépôt.
 
 **Corrections revues.** Un enregistrement peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/ecoles.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction. Un enregistrement corrigé porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
 

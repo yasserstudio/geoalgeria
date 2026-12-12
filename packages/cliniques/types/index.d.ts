@@ -92,8 +92,13 @@ export interface Clinique {
   sector: CliniqueSector | null;
   /** OSM `healthcare:speciality`, a ";"-joined list (e.g. "gynaecology;paediatrics"); null if absent. */
   speciality: string | null;
-  /** Single-line address from OSM addr:* tags, or null when none are present. */
+  /** Single-line address from OSM addr:* tags, or null when none are present; or a road address (see `address_source`). */
   address: string | null;
+  /**
+   * `"derived_osm_road"` when `address` is the nearest named OSM street within 25 m
+   * and its commune, derived by GeoAlgeria rather than given by a mapper. Absent otherwise.
+   */
+  address_source?: "derived_osm_road";
   /** Phone from OSM `phone` / `contact:phone`, or null. */
   phone: string | null;
   /** Opening hours in OSM syntax (e.g. "24/7"), or null. */

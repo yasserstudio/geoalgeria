@@ -115,8 +115,13 @@ export interface Ecole {
   isced_levels: IscedLevels | null;
   /** Ownership sector when asserted (operator:type or a privé/خاص name), else null. */
   sector: EcoleSector | null;
-  /** Single-line address from OSM addr:* tags, or null when none are present. */
+  /** Single-line address from OSM addr:* tags, or null when none are present; or a road address (see `address_source`). */
   address: string | null;
+  /**
+   * `"derived_osm_road"` when `address` is the nearest named OSM street within 25 m
+   * and its commune, derived by GeoAlgeria rather than given by a mapper. Absent otherwise.
+   */
+  address_source?: "derived_osm_road";
   /** Present only when a reviewed correction was applied to this record. */
   review_status?: ReviewStatus;
   /** ISO date of the reviewed correction. */

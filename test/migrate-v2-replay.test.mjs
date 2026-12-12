@@ -38,6 +38,7 @@ import { foldNameDashes } from "../scripts/lib/no-em-dash.mjs";
 import { communeTable, languageFields, translationTable } from "../scripts/lib/language-pass.mjs";
 import { dropLocalityAddress } from "../scripts/lib/locality-address.mjs";
 import { caseRecord } from "../scripts/lib/casing.mjs";
+import { loadRoadAddresses, withRoadAddresses } from "../scripts/lib/road-address.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf-8"));
@@ -527,6 +528,8 @@ for (const [pkg, file, map] of SPECS) {
     // file are exactly the clusters the runner saw.
     const shared = new Set([...sharedPoints(rows)].map((i) => `${rows[i].lat},${rows[i].lng}`));
 
+    // The writer gives a record still without an address its road address last (#606).
+    const roadTable = loadRoadAddresses(pkg, file);
     for (const v1 of sample) {
       // The runner folds the dash separators out of every published name on its
       // way through writePackageV2 (#294), after the per-record transform this
@@ -570,8 +573,14 @@ for (const [pkg, file, map] of SPECS) {
       // last, so replay it last: an enriched commune_code above is what it derives from.
       // The package's translation table (#491) fills its labels, as in the writer,
       // which then judges the address again with its Arabic in hand (#605).
+      // A road address (#606) comes after both, from the package's committed table.
       assert.deepEqual(
-        dropLocalityAddress(languageFields(produced, COMMUNES_AR, translationTable(pkg), file), pkg),
+        withRoadAddresses(
+          [dropLocalityAddress(languageFields(produced, COMMUNES_AR, translationTable(pkg), file), pkg)],
+          pkg,
+          file,
+          roadTable,
+        )[0],
         shipped,
         `${pkg}/${file}: transform output differs from the committed record ${produced.id}`,
       );

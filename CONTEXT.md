@@ -363,6 +363,10 @@ _Avoid_: title case, display case, normalization (that is the Search key fold)
 An `address` or `address_ar` that, once filler such as "Centre ville", "Chef lieu", "Commune de" or "مركز" is folded away, names only the record's own Commune, in any of its three languages (its Daira or Wilaya only when the record has no commune). It says nothing the record's `commune` field does not, so the shared writer (`dropLocalityAddress` in `scripts/lib/locality-address.mjs`) publishes it as null, before the review ledger and again after the language pass (#605). An Arabic address the language pass translated from the Latin one takes the Latin value with it; a `"derived"` Arabic stand-in beside a Latin address that stays is kept. A street, a quarter, a building or another commune's name is kept, the Daira or Wilaya seat included. Tourisme omits the field instead of publishing null.
 _Avoid_: town-only address, empty address
 
+**Road address**:
+The nearest named OpenStreetMap street to a record with no `address`, with its Commune ("Rue Didouche Mourad, Alger Centre"; Arabic street names take the Arabic commune), published as `address` with `address_source: "derived_osm_road"` (#606). Only `exact` points within 25 m of a residential-to-primary street qualify, never a trunk road, motorway or pedestrian way, and a placeholder name ("Rue H") is refused. It is our inference, never presented as the operator's or a mapper's address. `scripts/derive-road-addresses.mjs` builds the committed table `quality/road-addresses/<pkg>.json` from a road extract; both writers apply it last, after the shared-point demotions (`withRoadAddresses` in `scripts/lib/road-address.mjs`), so it never replaces another address, and an entry whose point has moved is refused. Today: ecoles, cliniques, pharmacies.
+_Avoid_: street address, derived address, geocoded address
+
 ### Search and normalization
 
 **Search key**:

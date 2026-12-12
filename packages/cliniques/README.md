@@ -137,13 +137,15 @@ record can carry its only ownership signal in `name:en`. 614 records are public,
 practice, but the map does not say so, so the field does not pretend to know.
 
 **Also on each record:** `speciality` (from OSM `healthcare:speciality`, on 165
-records), `address` (from `addr:*` tags, on 407), `phone` (on 116),
+records), `address` (from `addr:*` tags, on 407, and a road address on 299 more), `phone` (on 116),
 `opening_hours` (on 168) and `emergency` (`true` on the 69 records tagged
 `emergency=yes`, never `false`: a silent map is not a claim that there is no
 emergency service).
 
 **Casing.** Latin care facility names and addresses are written in normal case
 ("Clinique ORL"); acronyms such as EPH, EHS, CHU or SEMEP stay in capitals.
+
+**Road addresses.** A record with no address whose exact point lies within 25 m of a named OpenStreetMap street (residential to primary, never a trunk road or motorway) carries that street and its commune as `address`, such as "Rue Didouche Mourad, Alger Centre", marked `address_source: "derived_osm_road"`. It is our inference from the map, not an address the operator or a mapper gave, and 299 records carry one. Any other `address` has no `address_source`. The table behind it is `quality/road-addresses/` in the repository.
 
 ## Formats
 
@@ -214,7 +216,7 @@ within this dataset; the matched OSM element is kept as `refs.osm`. `name` is th
 best available display name and is `null` for unnamed points, which the app
 titles by `type` instead. `type` carries bilingual labels. `speciality`,
 `address`, `phone` and `opening_hours` come straight from OSM (`null` when the
-tags are absent). `sector` is `"public"`/`"private"` only when signalled, else
+tags are absent, unless a road address fills it). `sector` is `"public"`/`"private"` only when signalled, else
 `null`. `geo_precision` is `"exact"` for a surveyed OSM node or the centre of the
 facility's own outline (ADR 0008), 1,912 in all; the other 2 are `"approximate"`
 (an outline that could not be measured, a rounded point). `geo_method` records

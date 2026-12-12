@@ -54,10 +54,12 @@ metadata().wilayas_covered; // 67
 | --- | --- | --- | --- |
 | `pharmacies` | 3,808 | all 3,808 | OpenStreetMap, geocoded, wilaya/commune-linked |
 
-- **Named:** 2,472 · **with phone:** 146 · **with opening hours:** 258 · **with address:** 619 · **with `dispensing`:** 536
+- **Named:** 2,472 · **with phone:** 146 · **with opening hours:** 258 · **with address:** 1,779 · **with `dispensing`:** 536
 
 **Casing.** Latin pharmacy names and addresses are written in normal case
 ("pharmacie Kazi"); acronyms such as CNAS stay in capitals.
+
+**Road addresses.** A record with no address whose exact point lies within 25 m of a named OpenStreetMap street (residential to primary, never a trunk road or motorway) carries that street and its commune as `address`, such as "Rue Didouche Mourad, Alger Centre", marked `address_source: "derived_osm_road"`. It is our inference from the map, not an address the operator or a mapper gave, and 1,160 records carry one. Any other `address` has no `address_source`. The table behind it is `quality/road-addresses/` in the repository.
 
 ## Formats
 

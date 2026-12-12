@@ -56,11 +56,11 @@
     },
     {
       "path": "packages/cliniques/data/cliniques.json",
-      "sha256": "796773436bcbcab402e1563740effbc562d77ea5364021f777593aecb3718ce6"
+      "sha256": "38c43663ace92fbf444a988fc8981255e3f88cde4fe365c346b52aec79b94663"
     },
     {
       "path": "packages/cliniques/data/metadata.json",
-      "sha256": "83168cba7023ca53490dbcbc0544c26fc3ec306b514d064ccea89dcf43426199"
+      "sha256": "5d085b6e14509b8b9d9999125a667b6f12e3af22597aa36bd5ba71f43c0545d5"
     },
     {
       "path": "packages/cliniques/data/retired-ids.json",
@@ -96,11 +96,11 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "53e941c1f50a623aad7053df83c8f879b6e3461e0c90fc280c0bb9dc0ad5ea82"
+      "sha256": "ef4f8ce23295bbefec7aa663583874459c4219a3fb2cf0a5b4cb6bfa71736ecf"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
-      "sha256": "63d0a7caad5983f341bb64fd96f3229409a4d801d473848512df2c7d8f6418e3"
+      "sha256": "2ce5efd156996b8f1ced5e6d244606188805e294529fcab87cab45f254dac16c"
     },
     {
       "path": "packages/ecoles/data/retired-ids.json",
@@ -232,11 +232,11 @@
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
-      "sha256": "197bbafe5f615e96ed0742b2907f1cc9dd518f23c4aa2c83b4230c38796c75c3"
+      "sha256": "0ff69c7a8cd4acceb6fe196d50089298c135ee4594ea7b96af7ecabbcf2260ac"
     },
     {
       "path": "packages/pharmacies/data/pharmacies.json",
-      "sha256": "6187454633e3482751301d9a79ca5ec66118b58a9b8f75517eecfc3e660304d9"
+      "sha256": "069acd635a8c9fe447e6e34b361750ab1392735bed8c6af2857ec3c89cce322d"
     },
     {
       "path": "packages/pharmacies/data/retired-ids.json",
@@ -843,7 +843,7 @@
           "private": 66
         },
         "with_phone": 116,
-        "with_address": 407,
+        "with_address": 706,
         "linkage_note": "wilaya_code is derived by point-in-polygon against the 69 wilaya boundaries; commune is the nearest centroid WITHIN that wilaya, so the join never crosses a wilaya boundary. Wilaya is effectively exact, commune is best-effort."
       }
     },
@@ -1025,7 +1025,7 @@
           "private": 44,
           "public": 316
         },
-        "with_address": 1629,
+        "with_address": 2185,
         "cycle_note": "Cycle is inferred from isced:level and the French/Arabic name (CEM→moyen, lycée→secondaire, maternelle/روضة→préscolaire); a bare \"école\"/\"مدرسة\" with no cycle word is classified primaire per Algerian convention, and anything unresolved is \"autre\".",
         "kind_note": "Kind is the establishment type, orthogonal to cycle: most are \"regular\"; \"langues\"/\"coranique\"/\"conduite\"/\"formation\" are special-purpose places OSM files under amenity=school but that sit outside the K-12 ladder (they carry cycle \"autre\"); \"special\" are adapted/special-needs schools (which keep a cycle)."
       }
@@ -1829,7 +1829,7 @@
         "named": 2472,
         "with_phone": 146,
         "with_hours": 258,
-        "with_address": 619,
+        "with_address": 1779,
         "with_dispensing": 536,
         "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
       }
