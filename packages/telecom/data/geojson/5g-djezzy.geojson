@@ -15390,32 +15390,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.587915,
-          36.238275
-        ]
-      },
-      "properties": {
-        "id": "djezzy-978cf32ab9",
-        "name": "Groupement gendarmerie nationale",
-        "wilaya_code": "25",
-        "commune_code": null,
-        "commune": null,
-        "commune_ar": null,
-        "lat": 36.238275,
-        "lng": 6.587915,
-        "geo_precision": "exact",
-        "geo_method": "operator_map",
-        "source": "djezzy",
-        "operator": "djezzy",
-        "technology": "5G",
-        "address": "El Khroub"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.529541,
           35.724856
         ]

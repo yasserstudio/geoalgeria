@@ -12,7 +12,7 @@
 
 </div>
 
-5,234 sports facilities across Algeria, **proximity fields**, stadiums, swimming pools,
+5,229 sports facilities across Algeria, **proximity fields**, stadiums, swimming pools,
 specialized halls, athletics tracks, tennis courts, equestrian centers, nautical bases and
 more, each with its name, facility **type**, address, commune / daïra / wilaya, capacity,
 operational status, PMR accessibility, built and land area, year of reception, and geographic
@@ -27,7 +27,7 @@ npm install @geoalgeria/sports
 ```js
 import sports from "@geoalgeria/sports";
 
-const all = sports.facilities();                    // 5,234
+const all = sports.facilities();                    // 5,229
 const inOran = sports.facilitiesByWilaya(31);       // facilities in wilaya 31
 const pools = sports.facilitiesByType("P25");       // every 25 m pool
 
@@ -45,11 +45,11 @@ const pools = sports.facilitiesByType("P25");       // every 25 m pool
 
 | Type | Code | Count |
 | --- | --- | --- |
-| Terrain sportif de proximité | `TSP` | 3,295 |
+| Terrain sportif de proximité | `TSP` | 3,291 |
 | Aire de jeux football | `AJF` | 436 |
 | Salle OMS | `SOMS` | 340 |
 | Salle spécialisée | `SS` | 203 |
-| Piscine 25 m | `P25` | 160 |
+| Piscine 25 m | `P25` | 159 |
 | Bassin de natation | `BN` | 157 |
 | Piscine de proximité | `PP` | 117 |
 | Terrain de football | `TF` | 87 |
@@ -73,7 +73,7 @@ const pools = sports.facilitiesByType("P25");       // every 25 m pool
 | Centre de formation régional | `CFR` | 1 |
 | Établissement d'éducation physique et sportive | `EPS` | 1 |
 | Parcours d'athlétisme | `PCA` | 1 |
-| **Total** | | **5,234** |
+| **Total** | | **5,229** |
 
 Spanning **69 wilayas**, every facility geocoded, 5,106 to an `exact` point, the
 remaining 128 `approximate`. `wilaya_code` is linked against the
@@ -105,10 +105,10 @@ const all: Facility[] = sports.facilities();
 
 ```
 data/
-  facilities.json            # 5,234 facilities (array)
+  facilities.json            # 5,229 facilities (array)
   metadata.json              # sources, counts, by_type, updated
   csv/facilities.csv         # repo + Release bundle (not in npm tarball)
-  geojson/facilities.geojson # Point features (all 5,234 are geocoded)
+  geojson/facilities.geojson # Point features (all 5,229 are geocoded)
 ```
 
 ## Record shape

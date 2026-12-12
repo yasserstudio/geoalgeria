@@ -74,7 +74,7 @@ dz.communes;                   // les 1 541 communes
 dz.dairas;                     // les 551 daïras
 dz.ecommerce;                  // jeu de données plat pour formulaires d'adresse
 dz.postOffices;                // 3 907 bureaux Algérie Poste
-dz.atms;                       // 2 023 distributeurs automatiques
+dz.atms;                       // 2 022 distributeurs automatiques
 dz.wilayaLineage;              // le code de chaque wilaya sur les cartes à 58 et à 48 wilayas
 dz.burnedArea;                 // hectares brûlés par wilaya et par mois depuis 2001
 
@@ -177,7 +177,7 @@ Téléchargez `data/geojson/communes.geojson` depuis ce dépôt – GeoJSON stan
 | `data/ecommerce/communes.sql` | SQL | 1 541 | Base de données mono-table |
 | `data/delivery/*.json` | JSON | 69 par transporteur | Calcul de zones de livraison |
 | `data/poste/postoffices.json` | JSON | 3 907 | Bureaux de poste (codes réels, coordonnées) |
-| `data/poste/atms.json` | JSON | 2 023 | Emplacements des distributeurs |
+| `data/poste/atms.json` | JSON | 2 022 | Emplacements des distributeurs |
 | `data/poste/csv/*`, `data/poste/geojson/*` | CSV/GeoJSON | – | Données postales pour tableurs / cartes |
 
 > Pour cartographier une seule wilaya, chargez uniquement son fichier, par exemple Alger : `https://cdn.jsdelivr.net/npm/geoalgeria/data/geojson/commune-boundaries/16.geojson`. Chaque fichier contient les entités du fichier national pour cette wilaya, sans modification.
@@ -241,7 +241,7 @@ Ce jeu de données utilise le [versionnement sémantique](https://semver.org/). 
 | [`@geoalgeria/cliniques`](https://www.npmjs.com/package/@geoalgeria/cliniques) | Cliniques et structures de soins, 1 902 polycliniques, salles de soins, centres de santé, maternités et cliniques privées depuis OpenStreetMap, classées par type, bilingues, 66 wilayas |
 | [`@geoalgeria/culture`](https://www.npmjs.com/package/@geoalgeria/culture) | Atlas culturel – sites protégés, musées, théâtres, bibliothèques + établissements culturels (Ministère de la Culture), bilingue, entièrement géolocalisé |
 | [`@geoalgeria/agriculture`](https://www.npmjs.com/package/@geoalgeria/agriculture) | Institutions agricoles – directions des services agricoles (DSA), conservations des forêts, instituts de recherche/formation, chambres d'agriculture, offices et groupes publics (Ministère de l'Agriculture), bilingue, géolocalisé |
-| [`@geoalgeria/ecoles`](https://www.npmjs.com/package/@geoalgeria/ecoles) | Écoles – 11 858 écoles primaires, CEM, lycées et préscolaires classées par cycle, bilingue, les 69 wilayas (OpenStreetMap) |
+| [`@geoalgeria/ecoles`](https://www.npmjs.com/package/@geoalgeria/ecoles) | Écoles – 11 847 écoles primaires, CEM, lycées et préscolaires classées par cycle, bilingue, les 69 wilayas (OpenStreetMap) |
 | [`@geoalgeria/gares-routieres`](https://www.npmjs.com/package/@geoalgeria/gares-routieres) | Gares routières – 74 gares SOGRAL sur 52 wilayas, géolocalisées avec surfaces et rattachement commune/wilaya |
 | [`@geoalgeria/ferroviaire`](https://www.npmjs.com/package/@geoalgeria/ferroviaire) | Rail & transport urbain – 692 nœuds train/tram/métro/télécabine/gondole (SNTF/SETRAM/SEMA), composite Wikidata + OpenStreetMap, bilingue |
 | [`@geoalgeria/buses`](https://www.npmjs.com/package/@geoalgeria/buses) | Réseaux de bus urbains – 50 lignes ETUSA (Alger) avec terminus, nombre d'arrêts, communes et stations desservies (niveau ligne v1) |

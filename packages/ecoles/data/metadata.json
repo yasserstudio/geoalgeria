@@ -4,11 +4,11 @@
   "title_fr": "Écoles d'Algérie",
   "title_ar": "مدارس الجزائر",
   "title_en": "Algeria schools",
-  "record_count": 11849,
-  "geocoded_count": 11849,
+  "record_count": 11847,
+  "geocoded_count": 11847,
   "geocoded_pct": 100,
   "precision": {
-    "exact": 11837,
+    "exact": 11835,
     "approximate": 12
   },
   "estimated_universe": 29702,
@@ -33,16 +33,16 @@
   ],
   "license": "ODbL-1.0",
   "updated": "2026-08-31",
-  "named": 8204,
+  "named": 8202,
   "by_cycle": {
     "primaire": 3776,
     "moyen": 2359,
     "secondaire": 1496,
-    "autre": 3951,
-    "prescolaire": 267
+    "autre": 3950,
+    "prescolaire": 266
   },
   "by_kind": {
-    "regular": 11671,
+    "regular": 11669,
     "formation": 88,
     "coranique": 36,
     "special": 30,

@@ -12,7 +12,7 @@
 
 </div>
 
-**11,849 geocoded schools** across all **69 wilayas** of Algeria, every one with
+**11,847 geocoded schools** across all **69 wilayas** of Algeria, every one with
 coordinates, classified by **cycle** (primaire · moyen/CEM · secondaire/lycée ·
 préscolaire), most with Arabic and/or French names, and commune/wilaya linkage.
 Extracted from **OpenStreetMap** and framed honestly against the 29,702
@@ -27,7 +27,7 @@ npm install @geoalgeria/ecoles
 ```js
 import ecoles from "@geoalgeria/ecoles";
 
-const all = ecoles.ecoles();   // 11,849 geocoded schools
+const all = ecoles.ecoles();   // 11,847 geocoded schools
 
 // Lycées in a wilaya (joins GeoAlgeria's wilaya_code)
 const lyceesSetif = all.filter((e) => e.wilaya_code === "19" && e.cycle === "secondaire");
@@ -38,7 +38,7 @@ const named = all.filter((e) => e.name_fr);
 
 ## What you can build
 
-- **School maps & locators**, coordinates on all 11,849 records, ready for a map
+- **School maps & locators**, coordinates on all 11,847 records, ready for a map
   or nearest-school distance sorting.
 - **Cycle breakdowns** – filter primaire / moyen / secondaire / préscolaire, or
   rank school density per commune/wilaya across the country.
@@ -48,7 +48,7 @@ const named = all.filter((e) => e.name_fr);
 
 | Dataset | Count | Coordinates | Notes |
 | --- | --- | --- | --- |
-| Schools | **11,849** | ✅ all | 8,204 named, 69 wilayas |
+| Schools | **11,847** | ✅ all | 8,202 named, 69 wilayas |
 
 **By cycle**
 
@@ -61,7 +61,7 @@ const named = all.filter((e) => e.name_fr);
 | `autre` | 3,951 | school of undetermined cycle (unnamed, or a name with no cycle word) |
 
 > **This is an OpenStreetMap extract, not an official registry.** Coverage is
-> partial and uneven by wilaya, 11,849 schools mapped against the 29,702
+> partial and uneven by wilaya, 11,847 schools mapped against the 29,702
 > educational institutions the Ministry of National Education publishes on
 > [education.gov.dz](https://www.education.gov.dz) for the 2024-2025 school year,
 > about 40%. That denominator is the ministry's own aggregate, not our estimate.
@@ -116,7 +116,7 @@ const all: Ecole[] = ecoles.ecoles();
 
 ```
 data/
-  ecoles.json              # 11,849 schools (array)
+  ecoles.json              # 11,847 schools (array)
   metadata.json            # sources, counts, coverage, updated
   csv/ecoles.csv           # repo + Release bundle (not in npm tarball)
   geojson/ecoles.geojson   # Point features

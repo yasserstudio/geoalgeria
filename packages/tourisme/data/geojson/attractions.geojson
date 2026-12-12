@@ -7167,32 +7167,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.4214048,
-          36.7402596
-        ]
-      },
-      "properties": {
-        "id": "attraction-124",
-        "name": "Bmpj",
-        "wilaya_code": "21",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7402596,
-        "lng": 6.4214048,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "13943030202"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.0999566,
           35.9584223
         ]

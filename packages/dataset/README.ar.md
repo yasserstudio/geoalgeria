@@ -74,7 +74,7 @@ dz.communes;                   // جميع البلديات الـ 1,541
 dz.dairas;                     // جميع الدوائر الـ 551
 dz.ecommerce;                  // مجموعة بيانات مسطّحة لنماذج العناوين
 dz.postOffices;                // 3,907 مكاتب بريد الجزائر
-dz.atms;                       // 2,023 صراف آلي
+dz.atms;                       // 2,022 صراف آلي
 dz.wilayaLineage;              // رمز كل ولاية في خريطتي 58 و48 ولاية
 dz.burnedArea;                 // الهكتارات المحروقة حسب الولاية والشهر منذ 2001
 
@@ -177,7 +177,7 @@ sqlite3 mydb.sqlite < full.sql
 | `data/ecommerce/communes.sql` | SQL | 1,541 | قاعدة بيانات بجدول واحد |
 | `data/delivery/*.json` | JSON | 69 لكل ناقل | حساب مناطق التوصيل |
 | `data/poste/postoffices.json` | JSON | 3,907 | مكاتب البريد (رموز حقيقية، إحداثيات) |
-| `data/poste/atms.json` | JSON | 2,023 | مواقع الصرافات الآلية |
+| `data/poste/atms.json` | JSON | 2,022 | مواقع الصرافات الآلية |
 | `data/poste/csv/*`، `data/poste/geojson/*` | CSV/GeoJSON | – | بيانات بريدية لجداول البيانات / الخرائط |
 
 > لرسم خريطة ولاية واحدة، حمّل ملفها فقط، مثلا الجزائر العاصمة: `https://cdn.jsdelivr.net/npm/geoalgeria/data/geojson/commune-boundaries/16.geojson`. يحتوي كل ملف على عناصر الملف الوطني الخاصة بتلك الولاية دون أي تغيير.
@@ -241,7 +241,7 @@ sqlite3 mydb.sqlite < full.sql
 | [`@geoalgeria/cliniques`](https://www.npmjs.com/package/@geoalgeria/cliniques) | العيادات ومرافق الرعاية الجوارية، 1,902 عيادة متعددة الخدمات وقاعة علاج ومركز صحي ومصحة توليد وعيادة خاصة من OpenStreetMap، مُصنَّفة حسب النوع، ثنائية اللغة، 66 ولاية |
 | [`@geoalgeria/culture`](https://www.npmjs.com/package/@geoalgeria/culture) | الأطلس الثقافي – مواقع محمية، متاحف، مسارح، مكتبات + مؤسسات ثقافية (وزارة الثقافة)، ثنائي اللغة، كامل الإحداثيات |
 | [`@geoalgeria/agriculture`](https://www.npmjs.com/package/@geoalgeria/agriculture) | المؤسسات الفلاحية – مديريات المصالح الفلاحية، محافظات الغابات، معاهد البحث/التكوين، الغرف الفلاحية، الدواوين والمجمعات العمومية (وزارة الفلاحة)، ثنائي اللغة، بإحداثيات |
-| [`@geoalgeria/ecoles`](https://www.npmjs.com/package/@geoalgeria/ecoles) | المدارس – 11,858 مدرسة ابتدائية ومتوسطة وثانوية وتحضيرية مُصنَّفة حسب الطور، ثنائية اللغة، كل الـ69 ولاية (OpenStreetMap) |
+| [`@geoalgeria/ecoles`](https://www.npmjs.com/package/@geoalgeria/ecoles) | المدارس – 11,847 مدرسة ابتدائية ومتوسطة وثانوية وتحضيرية مُصنَّفة حسب الطور، ثنائية اللغة، كل الـ69 ولاية (OpenStreetMap) |
 | [`@geoalgeria/gares-routieres`](https://www.npmjs.com/package/@geoalgeria/gares-routieres) | المحطات البرية – 74 محطة SOGRAL عبر 52 ولاية، بإحداثيات مع المساحات وربط بالبلدية/الولاية |
 | [`@geoalgeria/ferroviaire`](https://www.npmjs.com/package/@geoalgeria/ferroviaire) | السكك والنقل الحضري – 692 عقدة قطار/ترام/مترو/تلفريك/قمرة (SNTF/SETRAM/SEMA)، تجميع Wikidata + OpenStreetMap، ثنائي اللغة |
 | [`@geoalgeria/buses`](https://www.npmjs.com/package/@geoalgeria/buses) | شبكات الحافلات الحضرية – 50 خط ETUSA (الجزائر) مع المحطات الطرفية وعدد المواقف والبلديات والمحطات المخدومة (مستوى الخط v1) |

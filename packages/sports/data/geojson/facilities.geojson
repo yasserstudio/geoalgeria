@@ -61867,47 +61867,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.3545,
-          34.8875
-        ]
-      },
-      "properties": {
-        "id": "01531",
-        "name": null,
-        "wilaya_code": "13",
-        "commune_code": "1351",
-        "commune": "MANSOURAH",
-        "commune_ar": "المنصورة",
-        "commune_ar_source": "derived",
-        "lat": 34.8875,
-        "lng": -1.3545,
-        "geo_precision": "exact",
-        "geo_method": "sig_mjs",
-        "source": "mjs",
-        "refs": {
-          "mjs": "7a675931-753c-4db2-86a1-f07fb2e9f519"
-        },
-        "type": "TSP",
-        "type_label_fr": "Terrain sportif de proximité",
-        "type_label_ar": "ملعب رياضي جواري",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Local sports ground",
-        "type_label_en_source": "translation",
-        "daira": "MANSOURAH",
-        "address": "centre de police Commune Mansourah",
-        "capacity": 22,
-        "year": null,
-        "operational": true,
-        "pmr": true,
-        "surface_built_m2": 1320,
-        "surface_land_m2": 1320
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.3398,
           34.6296
         ]
@@ -78201,47 +78160,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.5049,
-          36.1827
-        ]
-      },
-      "properties": {
-        "id": "01976",
-        "name": "Piscine Semi Olympique 25 m de Ouled Saber",
-        "wilaya_code": "19",
-        "commune_code": "1947",
-        "commune": "OULED SABOR",
-        "commune_ar": "أولاد صابر",
-        "commune_ar_source": "derived",
-        "lat": 36.1827,
-        "lng": 5.5049,
-        "geo_precision": "exact",
-        "geo_method": "sig_mjs",
-        "source": "mjs",
-        "refs": {
-          "mjs": "d0255044-837c-4eee-9d6c-2cd80ef5c624"
-        },
-        "type": "P25",
-        "type_label_fr": "Piscine 25 m",
-        "type_label_ar": "مسبح 25 م",
-        "type_label_ar_source": "translation",
-        "type_label_en": "25 m swimming pool",
-        "type_label_en_source": "translation",
-        "daira": "GUIDJEL",
-        "address": "Ain Roumane, (École gendarmerie nationale sou officies)Commune Ouled Saber",
-        "capacity": 500,
-        "year": 2009,
-        "operational": true,
-        "pmr": true,
-        "surface_built_m2": 4750,
-        "surface_land_m2": 6700
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.8191,
           35.9733
         ]
@@ -85341,47 +85259,6 @@
         "year": 2005,
         "operational": true,
         "pmr": false,
-        "surface_built_m2": 1125,
-        "surface_land_m2": 1125
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.143934,
-          34.845326
-        ]
-      },
-      "properties": {
-        "id": "02154",
-        "name": "I.N.D",
-        "wilaya_code": "20",
-        "commune_code": "2001",
-        "commune": "SAIDA",
-        "commune_ar": "سعيدة",
-        "commune_ar_source": "derived",
-        "lat": 34.845326,
-        "lng": 0.143934,
-        "geo_precision": "exact",
-        "geo_method": "sig_mjs",
-        "source": "mjs",
-        "refs": {
-          "mjs": "d2212c45-8710-443c-996f-1443e4ea6c44"
-        },
-        "type": "TSP",
-        "type_label_fr": "Terrain sportif de proximité",
-        "type_label_ar": "ملعب رياضي جواري",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Local sports ground",
-        "type_label_en_source": "translation",
-        "daira": "SAIDA",
-        "address": "Centre d'Activite et de Loisir de la Surete Nationale A Saida",
-        "capacity": null,
-        "year": 2010,
-        "operational": true,
-        "pmr": true,
         "surface_built_m2": 1125,
         "surface_land_m2": 1125
       }
@@ -106070,47 +105947,6 @@
         "operational": true,
         "pmr": true,
         "surface_built_m2": 1125,
-        "surface_land_m2": 1125
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.629448,
-          36.362334
-        ]
-      },
-      "properties": {
-        "id": "02666",
-        "name": null,
-        "wilaya_code": "25",
-        "commune_code": "2501",
-        "commune": "CONSTANTINE",
-        "commune_ar": "قسنطينة",
-        "commune_ar_source": "derived",
-        "lat": 36.362334,
-        "lng": 6.629448,
-        "geo_precision": "exact",
-        "geo_method": "sig_mjs",
-        "source": "mjs",
-        "refs": {
-          "mjs": "8694b615-457f-41f1-a3c7-2343d0166eef"
-        },
-        "type": "TSP",
-        "type_label_fr": "Terrain sportif de proximité",
-        "type_label_ar": "ملعب رياضي جواري",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Local sports ground",
-        "type_label_en_source": "translation",
-        "daira": "CONSTANTINE",
-        "address": "Al'interieure de la Gendarmerie El Mansourah Constantine",
-        "capacity": null,
-        "year": 2011,
-        "operational": true,
-        "pmr": null,
-        "surface_built_m2": 11256,
         "surface_land_m2": 1125
       }
     },
@@ -151288,47 +151124,6 @@
         "address": "Lac des Oiseaux",
         "capacity": 12,
         "year": 2009,
-        "operational": true,
-        "pmr": false,
-        "surface_built_m2": 1125,
-        "surface_land_m2": 1125
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.3365,
-          36.7627
-        ]
-      },
-      "properties": {
-        "id": "03776",
-        "name": "groupement gendarmerie el tarf",
-        "wilaya_code": "36",
-        "commune_code": "3601",
-        "commune": "EL-TARF",
-        "commune_ar": "الطارف",
-        "commune_ar_source": "derived",
-        "lat": 36.7627,
-        "lng": 8.3365,
-        "geo_precision": "exact",
-        "geo_method": "sig_mjs",
-        "source": "mjs",
-        "refs": {
-          "mjs": "cb5f4d19-7ed1-40a3-a82b-fbfbd85a7093"
-        },
-        "type": "TSP",
-        "type_label_fr": "Terrain sportif de proximité",
-        "type_label_ar": "ملعب رياضي جواري",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Local sports ground",
-        "type_label_en_source": "translation",
-        "daira": "EL-TARF",
-        "address": "Eltarf",
-        "capacity": 12,
-        "year": 2003,
         "operational": true,
         "pmr": false,
         "surface_built_m2": 1125,

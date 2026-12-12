@@ -96,15 +96,15 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "07cf9cc6197dd1302d153c256e05d10635c161cf3158a1fb97b30496635a4c35"
+      "sha256": "0dbf73e625ef5623e601b4621fd08a591064c7430489b94ad6a39f74dee8102e"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
-      "sha256": "30da6c7c7985558fd684d4c4cad6f97e374a0bcf7614f1ff2d3daf54ff1737ac"
+      "sha256": "edca526da16f60171feab3805b744b9cd5ebb445822da0c1502453af6393bde5"
     },
     {
       "path": "packages/ecoles/data/retired-ids.json",
-      "sha256": "3dedad7822322339b1286b30f7c44dea3fb714a82ccb37ed22992c0b05f3edf5"
+      "sha256": "c3bf908cebdc5be789949d08310e1cdb839f0a7cdcb458e089111e7022358ab0"
     },
     {
       "path": "packages/emploi/data/alem.json",
@@ -244,11 +244,11 @@
     },
     {
       "path": "packages/poste/data/atms.json",
-      "sha256": "912aa8c944810a692ec831341ee01b281383a0d970bf989bcc5c48395445c0f1"
+      "sha256": "af3242cc251f687dafbfa01e1de01e85507fa7941cc2866efc5e03251c74461e"
     },
     {
       "path": "packages/poste/data/metadata.json",
-      "sha256": "bb728657e1572bec12ebcb2400b548379807928737ec869ef1936b0e41e45216"
+      "sha256": "a2dc027985bb6b9faec08e2d8abd884eb7d894c1705b83093d5f7a9211a6f4ae"
     },
     {
       "path": "packages/poste/data/postoffices.json",
@@ -280,19 +280,19 @@
     },
     {
       "path": "packages/sports/data/facilities.json",
-      "sha256": "af39f63ee3a3cd514b44f8fef9dc051bc114136d7b902db72c4045c47048a390"
+      "sha256": "8f2e6bb9669daab6f543d985369067454dc369d5d129acbe023ea98963bb6111"
     },
     {
       "path": "packages/sports/data/metadata.json",
-      "sha256": "2a40552a6a1222ee7238cb18735c868a182aeaebf9201d536ba4e3351ae692f7"
+      "sha256": "ddc685270b87b4cd4d6502ac0dd7420cb3805a93108bdb06597191da5cefd632"
     },
     {
       "path": "packages/sports/data/retired-ids.json",
-      "sha256": "bf9ba0096467d0a7c6be9238b3b0ec60b7e0f50dd4942454680c9ac39aa4caff"
+      "sha256": "445f840f55c763a1e0b68f627e13bd4ca747f0f58ebd3c4ed8c4e37f4397d90c"
     },
     {
       "path": "packages/telecom/data/5g-djezzy.json",
-      "sha256": "7633acf2133c0932fb6e20f92366dd5659b6feef081ac1023ccee7039a0e28ee"
+      "sha256": "62e299a952f1fd6c68a96bdd46b3db186471941938f5fbf03d4df8afdf738a2a"
     },
     {
       "path": "packages/telecom/data/5g-mobilis.json",
@@ -304,11 +304,11 @@
     },
     {
       "path": "packages/telecom/data/metadata.json",
-      "sha256": "85d30678978a7670bf994b54aa17429d174fb621bc51413acfb84327e8945033"
+      "sha256": "192dbdb472b2084f7edf081f624cd67351148a16d706a63c11ef149d475a01a5"
     },
     {
       "path": "packages/tourisme/data/attractions.json",
-      "sha256": "1edef6edfe90da69eada271438c5d4965d0594ec668065de704735b697b9b778"
+      "sha256": "3b066acc1d8d6edb7507ed1d1591573f1229bcb15373fa8794604d25509fbe13"
     },
     {
       "path": "packages/tourisme/data/historic.json",
@@ -316,11 +316,11 @@
     },
     {
       "path": "packages/tourisme/data/lodging.json",
-      "sha256": "796adef8161bb962c10a0257e624b9b61844bf33882d0921ed8c267b4f600ca0"
+      "sha256": "0f060000e7e4be56472e5e98f983e0d5c7e45cecaddca0ba39f986a7c6ad33d3"
     },
     {
       "path": "packages/tourisme/data/metadata.json",
-      "sha256": "ca787eb3783e5fe8c2bf4ff260f825062e914fdb5303506c38abcfb6114985a3"
+      "sha256": "a00ee29a21c336c13b540047ba9c5e235379f866463d2c3e4bc2645b985219a9"
     },
     {
       "path": "packages/tourisme/data/parks.json",
@@ -333,7 +333,7 @@
   ],
   "total_datasets": 26,
   "total_entities": 34,
-  "total_records": 71248,
+  "total_records": 71230,
   "candidates": 2592,
   "reasons": {
     "approximate_coordinate": 1896,
@@ -956,7 +956,7 @@
     },
     {
       "dataset": "ecoles",
-      "total_records": 11849,
+      "total_records": 11847,
       "candidates": 12,
       "reasons": {
         "approximate_coordinate": 12
@@ -968,11 +968,11 @@
         "title_fr": "Écoles d'Algérie",
         "title_ar": "مدارس الجزائر",
         "title_en": "Algeria schools",
-        "record_count": 11849,
-        "geocoded_count": 11849,
+        "record_count": 11847,
+        "geocoded_count": 11847,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 11837,
+          "exact": 11835,
           "approximate": 12
         },
         "estimated_universe": 29702,
@@ -997,16 +997,16 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-08-31",
-        "named": 8204,
+        "named": 8202,
         "by_cycle": {
           "primaire": 3776,
           "moyen": 2359,
           "secondaire": 1496,
-          "autre": 3951,
-          "prescolaire": 267
+          "autre": 3950,
+          "prescolaire": 266
         },
         "by_kind": {
-          "regular": 11671,
+          "regular": 11669,
           "formation": 88,
           "coranique": 36,
           "special": 30,
@@ -1828,7 +1828,7 @@
     },
     {
       "dataset": "poste",
-      "total_records": 5930,
+      "total_records": 5929,
       "candidates": 18,
       "reasons": {
         "inside_adjacent_wilaya": 4,
@@ -1842,11 +1842,11 @@
         "title_fr": "Bureaux de poste et GAB d'Algérie",
         "title_ar": "مكاتب البريد والصرافات الآلية الجزائرية",
         "title_en": "Algeria post offices & ATMs",
-        "record_count": 5930,
-        "geocoded_count": 5916,
+        "record_count": 5929,
+        "geocoded_count": 5915,
         "geocoded_pct": 99.8,
         "precision": {
-          "exact": 5916,
+          "exact": 5915,
           "approximate": 0
         },
         "estimated_universe": null,
@@ -1866,7 +1866,7 @@
           },
           {
             "file": "atms.json",
-            "count": 2023
+            "count": 2022
           }
         ],
         "sources": [
@@ -2039,7 +2039,7 @@
     },
     {
       "dataset": "sports",
-      "total_records": 5234,
+      "total_records": 5229,
       "candidates": 135,
       "reasons": {
         "approximate_coordinate": 128,
@@ -2054,11 +2054,11 @@
         "title_fr": "Infrastructures sportives d'Algérie",
         "title_ar": "المنشآت الرياضية الجزائرية",
         "title_en": "Algeria sports facilities",
-        "record_count": 5234,
-        "geocoded_count": 5234,
+        "record_count": 5229,
+        "geocoded_count": 5229,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 5106,
+          "exact": 5101,
           "approximate": 128
         },
         "estimated_universe": null,
@@ -2086,13 +2086,13 @@
         "by_type": {
           "AJF": 436,
           "BN": 157,
-          "P25": 160,
+          "P25": 159,
           "PA": 56,
           "PP": 117,
           "SF": 81,
           "SOMS": 340,
           "STOMS": 77,
-          "TSP": 3295,
+          "TSP": 3291,
           "BNA": 8,
           "CRP": 4,
           "CT": 33,
@@ -2113,12 +2113,12 @@
           "AJL": 34,
           "PCA": 1
         },
-        "named": 3575
+        "named": 3572
       }
     },
     {
       "dataset": "telecom",
-      "total_records": 4093,
+      "total_records": 4092,
       "candidates": 222,
       "reasons": {
         "approximate_coordinate": 185,
@@ -2134,16 +2134,16 @@
         "title_fr": "Points de couverture 5G en Algérie",
         "title_ar": "نقاط تغطية الجيل الخامس في الجزائر",
         "title_en": "Algeria 5G coverage points",
-        "record_count": 4093,
-        "geocoded_count": 4069,
+        "record_count": 4092,
+        "geocoded_count": 4068,
         "geocoded_pct": 99.4,
         "precision": {
-          "exact": 3884,
+          "exact": 3883,
           "approximate": 185
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "5G presence records from each operator's published coverage map, as claimed by the operators (not measured RF coverage). Djezzy and Mobilis publish cell-site level points; 18 Djezzy records and 6 Mobilis records have their coordinates withheld because the operator's own wilaya and commune labels contradict the published point. Ooredoo publishes covered communes, so its points are commune-level and marked approximate. Mobilis still labels some communes under their pre-2026 mother wilaya; 40 records are reconciled to the current wilaya only where an exact current or official ONS 2021 French or Arabic commune match and polygon containment agree, with source_wilaya_code preserving the operator value, and 8 more carry a reviewed wilaya correction with the evidence that settled it. `commune_ar` is the official Arabic name from the national commune registry wherever a record resolves to a canonical commune, 3,013 of 4,093; the operator's own Arabic label publishes only where nothing resolves, because the operators rewrite that column between pulls and the 2026-10 Mobilis capture moved 46 records off the registry name. Other commune names remain unlinked free text.",
+        "coverage_note": "5G presence records from each operator's published coverage map, as claimed by the operators (not measured RF coverage). Djezzy and Mobilis publish cell-site level points; 18 Djezzy records and 6 Mobilis records have their coordinates withheld because the operator's own wilaya and commune labels contradict the published point. Ooredoo publishes covered communes, so its points are commune-level and marked approximate. Mobilis still labels some communes under their pre-2026 mother wilaya; 40 records are reconciled to the current wilaya only where an exact current or official ONS 2021 French or Arabic commune match and polygon containment agree, with source_wilaya_code preserving the operator value, and 8 more carry a reviewed wilaya correction with the evidence that settled it. `commune_ar` is the official Arabic name from the national commune registry wherever a record resolves to a canonical commune, 3,013 of 4,092; the operator's own Arabic label publishes only where nothing resolves, because the operators rewrite that column between pulls and the 2026-10 Mobilis capture moved 46 records off the registry name. Other commune names remain unlinked free text.",
         "wilayas_covered": 67,
         "bbox": [
           -8.16521,
@@ -2154,7 +2154,7 @@
         "entities": [
           {
             "file": "5g-djezzy.json",
-            "count": 1000
+            "count": 999
           },
           {
             "file": "5g-mobilis.json",
@@ -2197,10 +2197,10 @@
           "5G"
         ],
         "by_technology": {
-          "5G": 4093
+          "5G": 4092
         },
         "by_operator": {
-          "djezzy": 1000,
+          "djezzy": 999,
           "mobilis": 2917,
           "ooredoo": 176
         }
@@ -2208,7 +2208,7 @@
     },
     {
       "dataset": "tourisme",
-      "total_records": 4269,
+      "total_records": 4260,
       "candidates": 200,
       "reasons": {
         "approximate_coordinate": 35,
@@ -2224,11 +2224,11 @@
         "title_fr": "Tourisme en Algérie",
         "title_ar": "السياحة في الجزائر",
         "title_en": "Algeria tourism",
-        "record_count": 4269,
-        "geocoded_count": 4269,
+        "record_count": 4260,
+        "geocoded_count": 4260,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 4234,
+          "exact": 4225,
           "approximate": 35
         },
         "estimated_universe": null,
@@ -2244,7 +2244,7 @@
         "entities": [
           {
             "file": "attractions.json",
-            "count": 1202
+            "count": 1201
           },
           {
             "file": "historic.json",
@@ -2252,7 +2252,7 @@
           },
           {
             "file": "lodging.json",
-            "count": 1579
+            "count": 1571
           },
           {
             "file": "parks.json",
@@ -2292,7 +2292,7 @@
         "license": "Attractions, historic sites, lodging and parks from OpenStreetMap (ODbL 1.0, © OpenStreetMap contributors) and Wikidata (CC0); thermal springs are a factual public listing (ASAL). Per-source terms in citation.",
         "updated": "2026-06-21",
         "by_type": {
-          "artwork": 205,
+          "artwork": 204,
           "museum": 174,
           "theme_park": 78,
           "tourist_attraction": 3,
@@ -2343,11 +2343,11 @@
           "palace": 10,
           "powder_magazine": 1,
           "alpine_hut": 32,
-          "hostel": 216,
-          "hotel": 982,
+          "hostel": 214,
+          "hotel": 978,
           "guest_house": 136,
           "motel": 66,
-          "apartment": 72,
+          "apartment": 70,
           "chalet": 75,
           "forage": 6,
           "source": 117,
@@ -2439,7 +2439,7 @@
     {
       "dataset": "ecoles",
       "entity": "ecoles.json",
-      "total_records": 11849,
+      "total_records": 11847,
       "candidates": 12,
       "reasons": {
         "approximate_coordinate": 12
@@ -2593,7 +2593,7 @@
     {
       "dataset": "poste",
       "entity": "atms.json",
-      "total_records": 2023,
+      "total_records": 2022,
       "candidates": 1,
       "reasons": {
         "missing_coordinate": 1
@@ -2638,7 +2638,7 @@
     {
       "dataset": "sports",
       "entity": "facilities.json",
-      "total_records": 5234,
+      "total_records": 5229,
       "candidates": 135,
       "reasons": {
         "approximate_coordinate": 128,
@@ -2651,7 +2651,7 @@
     {
       "dataset": "telecom",
       "entity": "5g-djezzy.json",
-      "total_records": 1000,
+      "total_records": 999,
       "candidates": 39,
       "reasons": {
         "approximate_coordinate": 9,
@@ -2687,7 +2687,7 @@
     {
       "dataset": "tourisme",
       "entity": "attractions.json",
-      "total_records": 1202,
+      "total_records": 1201,
       "candidates": 79,
       "reasons": {
         "approximate_coordinate": 4,
@@ -2713,7 +2713,7 @@
     {
       "dataset": "tourisme",
       "entity": "lodging.json",
-      "total_records": 1579,
+      "total_records": 1571,
       "candidates": 16,
       "reasons": {
         "inside_adjacent_wilaya": 14,

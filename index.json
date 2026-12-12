@@ -153,11 +153,11 @@
       "package": "@geoalgeria/ecoles",
       "schema_version": "2.0.0",
       "title": "Algeria schools",
-      "record_count": 11849,
-      "geocoded_count": 11849,
+      "record_count": 11847,
+      "geocoded_count": 11847,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 11837,
+        "exact": 11835,
         "approximate": 12
       },
       "coverage": {
@@ -441,11 +441,11 @@
       "package": "@geoalgeria/poste",
       "schema_version": "2.0.0",
       "title": "Algeria post offices & ATMs",
-      "record_count": 5930,
-      "geocoded_count": 5916,
+      "record_count": 5929,
+      "geocoded_count": 5915,
       "geocoded_pct": 99.8,
       "precision": {
-        "exact": 5916,
+        "exact": 5915,
         "approximate": 0
       },
       "wilayas_covered": 69,
@@ -509,11 +509,11 @@
       "package": "@geoalgeria/sports",
       "schema_version": "2.0.0",
       "title": "Algeria sports facilities",
-      "record_count": 5234,
-      "geocoded_count": 5234,
+      "record_count": 5229,
+      "geocoded_count": 5229,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 5106,
+        "exact": 5101,
         "approximate": 128
       },
       "wilayas_covered": 69,
@@ -530,11 +530,11 @@
       "package": "@geoalgeria/telecom",
       "schema_version": "2.0.0",
       "title": "Algeria 5G coverage points",
-      "record_count": 4093,
-      "geocoded_count": 4069,
+      "record_count": 4092,
+      "geocoded_count": 4068,
       "geocoded_pct": 99.4,
       "precision": {
-        "exact": 3884,
+        "exact": 3883,
         "approximate": 185
       },
       "wilayas_covered": 67,
@@ -551,11 +551,11 @@
       "package": "@geoalgeria/tourisme",
       "schema_version": "2.0.0",
       "title": "Algeria tourism",
-      "record_count": 4269,
-      "geocoded_count": 4269,
+      "record_count": 4260,
+      "geocoded_count": 4260,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 4234,
+        "exact": 4225,
         "approximate": 35
       },
       "wilayas_covered": 69,

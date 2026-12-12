@@ -35,10 +35,11 @@ const DATA = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
 const read = (file) => JSON.parse(readFileSync(join(DATA, file), "utf-8"));
 
 /**
- * Military places this package does not publish, keyed by the OpenStreetMap element
- * each record was read from, per layer file.
+ * Military and police places this package does not publish, keyed by the OpenStreetMap
+ * element each record was read from, per layer file.
  *
- * Owner decision of 2026-10-29: no military location anywhere in the project. Current
+ * Owner decision of 2026-10-29: no military location anywhere in the project, extended
+ * on 2026-11-17 to every police place, Gendarmerie and DGSN alike (private tracker #603). Current
  * military and gendarmerie facilities (hotels, messes, clubs, housing, commands, bases,
  * barracks and brigades in use) leave the data and their ids retire; a record that only
  * MENTIONS a military place stays, and colonial-era military heritage stays as heritage.
@@ -54,8 +55,9 @@ const read = (file) => JSON.parse(readFileSync(join(DATA, file), "utf-8"));
  * key keeps the place out of a rebuild.
  */
 const EXCLUDED_OSM = {
-  // 11 military hotels, an army rest centre, the national army club, one military
-  // housing block and one military residential quarter, all still in service.
+  // Military (2026-10-29): 11 military hotels, an army rest centre, the national army
+  // club, one military housing block and one military residential quarter, all still
+  // in service. Police places follow under their own comment.
   "lodging.json": new Set([
     "5548912955", // lodging-1028  السكن العسكري (Mascara)
     "5053631921", // lodging-1097  hotel militaire (Ouargla)
@@ -72,6 +74,16 @@ const EXCLUDED_OSM = {
     "3183735023", // lodging-973   Hotel militaire (Constantine)
     "353023053", // lodging-1236  Centre de repos de l'armee nationale (Boumerdes)
     "354061670", // lodging-532   Cercle National de l'Armee (Alger)
+    // Police (2026-11-17, #603): seven police hotels, hostels and rest centres and
+    // one police housing block.
+    "268611588", // lodging-137   CRF Police Nationale (Bejaia)
+    "5593343523", // lodging-775   نزل الشرطة (Setif)
+    "1211969680", // lodging-859   Hôtel de la Mutuelle Générale de Police (Skikda)
+    "6073008898", // lodging-893   Cité police (Annaba), police housing
+    "5787060240", // lodging-1163  Hôtel de police Denoun (Oran)
+    "7620733385", // lodging-1197  فندق ومحطة الشرطة (Oran)
+    "368243973", // lodging-1237  Centre de repos de la DGSN Boumerdès
+    "1443679111", // lodging-1328  مرقد الشرطة (El Oued)
   ]),
   // A naval command, a gendarmerie brigade and a named army base, none of them
   // historic, that the historic layer had picked up from upstream tagging.
@@ -87,6 +99,8 @@ const EXCLUDED_OSM = {
     "5321704521", // attraction-136   groupement gendarmerie nationale (Annaba)
     "4695836089", // attraction-1193  brigade de gendarmerie (El Oued)
     "4574486989", // attraction-1212  gendarmerie nationale (Touggourt)
+    // Police (2026-11-17, #603): a judicial police brigade tagged as an artwork.
+    "13943030202", // attraction-124   Bmpj (Skikda)
   ]),
 };
 

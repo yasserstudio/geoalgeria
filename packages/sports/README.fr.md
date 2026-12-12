@@ -12,7 +12,7 @@
 
 </div>
 
-5 234 infrastructures sportives à travers l'Algérie – **terrains de proximité**, stades,
+5 229 infrastructures sportives à travers l'Algérie – **terrains de proximité**, stades,
 piscines, salles spécialisées, pistes d'athlétisme, courts de tennis, centres équestres,
 bases nautiques et plus – chacune avec son nom, **type** d'infrastructure, adresse,
 commune / daïra / wilaya, capacité, état de fonctionnement, accessibilité PMR, surfaces
@@ -27,7 +27,7 @@ npm install @geoalgeria/sports
 ```js
 import sports from "@geoalgeria/sports";
 
-const toutes = sports.facilities();                  // 5 234
+const toutes = sports.facilities();                  // 5 229
 const aOran = sports.facilitiesByWilaya(31);         // infrastructures de la wilaya 31
 const piscines = sports.facilitiesByType("P25");     // toutes les piscines 25 m
 ```
@@ -43,11 +43,11 @@ const piscines = sports.facilitiesByType("P25");     // toutes les piscines 25 m
 
 | Type | Code | Nombre |
 | --- | --- | --- |
-| Terrain sportif de proximité | `TSP` | 3 295 |
+| Terrain sportif de proximité | `TSP` | 3 291 |
 | Aire de jeux football | `AJF` | 436 |
 | Salle OMS | `SOMS` | 340 |
 | Salle spécialisée | `SS` | 203 |
-| Piscine 25 m | `P25` | 160 |
+| Piscine 25 m | `P25` | 159 |
 | Bassin de natation | `BN` | 157 |
 | Piscine de proximité | `PP` | 117 |
 | Terrain de football | `TF` | 87 |
@@ -71,7 +71,7 @@ const piscines = sports.facilitiesByType("P25");     // toutes les piscines 25 m
 | Centre de formation régional | `CFR` | 1 |
 | Établissement d'éducation physique et sportive | `EPS` | 1 |
 | Parcours d'athlétisme | `PCA` | 1 |
-| **Total** | | **5 234** |
+| **Total** | | **5 229** |
 
 Couvrant **69 wilayas**, chaque infrastructure géolocalisée – 5 106 sur un point
 `exact`, les 128 restantes `approximate`. `wilaya_code` est relié au modèle de

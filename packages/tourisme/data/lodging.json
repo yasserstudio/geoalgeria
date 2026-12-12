@@ -3025,22 +3025,6 @@
     "type": "hotel"
   },
   {
-    "id": "lodging-1163",
-    "name": "Hôtel de police Denoun",
-    "wilaya_code": "31",
-    "commune_code": null,
-    "commune": null,
-    "lat": 35.7050581,
-    "lng": -0.6401406,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "5787060240"
-    },
-    "type": "hotel"
-  },
-  {
     "id": "lodging-1164",
     "name": "Hôtel la Méditérannée",
     "wilaya_code": "31",
@@ -3677,25 +3661,6 @@
     "address": "Rue de Tlemcen شارع تلمسان",
     "phone": "041219725",
     "website": "http://hotelmedina.net/"
-  },
-  {
-    "id": "lodging-1197",
-    "name": "فندق ومحطة الشرطة",
-    "name_fr": "Police nationale",
-    "name_ar": "فندق ومحطة الشرطة",
-    "wilaya_code": "31",
-    "commune_code": null,
-    "commune": null,
-    "lat": 35.7050502,
-    "lng": -0.6410595,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "7620733385"
-    },
-    "type": "hotel",
-    "phone": "+213 17"
   },
   {
     "id": "lodging-1198",
@@ -4428,23 +4393,6 @@
       "osm": "412935901"
     },
     "type": "motel"
-  },
-  {
-    "id": "lodging-1237",
-    "name": "Centre de repos de la DGSN Boumerdès",
-    "name_ar": "مركز راحة للامن وطني بومرداس",
-    "wilaya_code": "35",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.7657214,
-    "lng": 3.4833426,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "368243973"
-    },
-    "type": "apartment"
   },
   {
     "id": "lodging-1238",
@@ -6156,24 +6104,6 @@
     "type": "hotel"
   },
   {
-    "id": "lodging-1328",
-    "name": "مرقد الشرطة",
-    "name_ar": "مرقد الشرطة",
-    "wilaya_code": "39",
-    "commune_code": null,
-    "commune": null,
-    "lat": 33.5601352,
-    "lng": 6.9249338,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "1443679111"
-    },
-    "type": "hotel",
-    "address": "شارع المجاهد شكيمة علي"
-  },
-  {
     "id": "lodging-1329",
     "name": "مرقد الفاهم",
     "name_fr": "El-Fahem Dortoir",
@@ -6933,22 +6863,6 @@
       "osm": "4382559392"
     },
     "type": "chalet"
-  },
-  {
-    "id": "lodging-137",
-    "name": "CRF Police Nationale",
-    "wilaya_code": "06",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.6392973,
-    "lng": 5.2566283,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "268611588"
-    },
-    "type": "hostel"
   },
   {
     "id": "lodging-1370",
@@ -22895,23 +22809,6 @@
     "type": "hostel"
   },
   {
-    "id": "lodging-775",
-    "name": "نزل الشرطة",
-    "name_ar": "نزل الشرطة",
-    "wilaya_code": "19",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.2839032,
-    "lng": 5.610793,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "5593343523"
-    },
-    "type": "hostel"
-  },
-  {
     "id": "lodging-776",
     "name": "Barakat El Andalous",
     "name_ar": "بركة الاندلس",
@@ -24488,22 +24385,6 @@
     "type": "hotel"
   },
   {
-    "id": "lodging-859",
-    "name": "Hôtel de la Mutuelle Générale de Police",
-    "wilaya_code": "21",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.9027637,
-    "lng": 7.0543211,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "1211969680"
-    },
-    "type": "hotel"
-  },
-  {
     "id": "lodging-86",
     "name": "بوداود",
     "name_ar": "بوداود",
@@ -25114,22 +24995,6 @@
     "source": "osm",
     "refs": {
       "osm": "6073010190"
-    },
-    "type": "apartment"
-  },
-  {
-    "id": "lodging-893",
-    "name": "Cité police",
-    "wilaya_code": "23",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.8639574,
-    "lng": 7.7295297,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "6073008898"
     },
     "type": "apartment"
   },

@@ -103,16 +103,22 @@ const OOREDOO_ID_LABEL = new Map([
   ["OUM EL BOUAGHI", "OUM BOUAGHI"],
 ]);
 
-// Military locations, by site id. Owner decision of 2026-10-29: no military
-// location anywhere in the project, so these never enter the package, whatever a
-// later pull renames them to. The id is this package's stable source key (a hash
-// of operator + coordinates + the operator's own label), so a site keeps its id
-// across pulls and a different site can never take it. Every id here is retired
-// in data/retired-ids.json and never reused. A record whose label only mentions a
-// military place without pinpointing it is not listed: the test is whether the
-// point locates the facility.
+// Military and police locations, by site id, each with the reason it is logged
+// under. Owner decisions of 2026-10-29 (no military location anywhere in the project)
+// and 2026-11-17 (no police place either, Gendarmerie and DGSN alike; private tracker
+// #603), so these never enter the package, whatever a later pull renames them to. The
+// id is this package's stable source key (a hash of operator + coordinates + the
+// operator's own label), so a site keeps its id across pulls and a different site can
+// never take it. Every id here is retired in data/retired-ids.json and never reused. A
+// record whose label only mentions such a place without pinpointing it ("Cite Police
+// Sahraoui_1", a neighbourhood) is not listed: the test is whether the point locates
+// the facility.
 //   - djezzy-e5a11f8ee5 "HOPITAL MILITAIRE DE AIN NAADJA", Kouba (Alger)
-const MILITARY_SITE_IDS = new Set(["djezzy-e5a11f8ee5"]);
+//   - djezzy-978cf32ab9 "Groupement gendarmerie nationale", El Khroub (Constantine)
+const SECURITY_SITE_IDS = new Map([
+  ["djezzy-e5a11f8ee5", "military"],
+  ["djezzy-978cf32ab9", "police"],
+]);
 
 // Algeria bounding box: reject coordinates outside it (catches comma-decimal or
 // swapped lat/lng introduced by a source format change).
@@ -358,13 +364,16 @@ async function main() {
   const extractors = { djezzy: fetchDjezzy, mobilis: fetchMobilis, ooredoo: fetchOoredoo };
   const perOperator = {};
   const failures = [];
-  let military = 0;
+  const excludedBy = {};
   for (const [op, fn] of Object.entries(extractors)) {
     try {
       const sites = await fn();
       // Applied to every operator, on the id, before anything is published.
-      const kept = sites.filter((site) => !MILITARY_SITE_IDS.has(site.id));
-      military += sites.length - kept.length;
+      const kept = sites.filter((site) => {
+        const reason = SECURITY_SITE_IDS.get(site.id);
+        if (reason) excludedBy[reason] = (excludedBy[reason] ?? 0) + 1;
+        return !reason;
+      });
       perOperator[op] = kept;
       console.log(`  ${op}: ${kept.length} sites`);
     } catch (e) {
@@ -381,7 +390,7 @@ async function main() {
   // Emit v2 via the shared writer, mapping each operator's v1-shaped rows
   // through the same per-file maps the cutover used (ids are content-
   // deterministic, so no carry-over pass is needed). Latin names and addresses
-  // are cased here, after the ids (hashed from source text) and the military
+  // are cased here, after the ids (hashed from source text) and the security
   // filter, and before the review ledger; `commune` stays as the operator wrote it.
   const cfg = MIGRATIONS.telecom;
   const files = cfg.files.map((s) => {
@@ -400,10 +409,10 @@ async function main() {
       throw new Error(`source manifest has no retrieval date for ${source.key}-5g`);
     return { ...source, retrieved: capture.retrieved };
   });
-  // A military location that was published once keeps its id reserved forever, so
+  // A military or police location that was published once keeps its id reserved forever, so
   // no later pull can hand that public join key to another site.
   const retiredIds = readRetiredIds(DATA);
-  for (const siteId of MILITARY_SITE_IDS) retiredIds.add(siteId);
+  for (const siteId of SECURITY_SITE_IDS.keys()) retiredIds.add(siteId);
   const { records, metadata } = writePackageV2({
     pkg: "telecom",
     dir: DATA,
@@ -415,8 +424,8 @@ async function main() {
   });
 
   console.log(`  combined: ${records.length} sites across ${metadata.wilayas_covered} wilayas`);
-  if (military)
-    console.log(`  military exclusion: ${military} site(s) left out (Owner decision 2026-10-29)`);
+  for (const [reason, n] of Object.entries(excludedBy))
+    console.log(`  ${reason} exclusion: ${n} site(s) left out (Owner decisions 2026-10-29, 2026-11-17)`);
   if (unmatched.size) console.warn(`  ⚠ unmatched wilaya names: ${[...unmatched].join(", ")}`);
   const totalDropped = dropped.djezzy + dropped.mobilis + dropped.ooredoo;
   if (totalDropped)

@@ -61,23 +61,29 @@ const HEADERS = {
   Accept: "application/json",
 };
 
-// Military locations. Owner decision of 2026-10-29: the project publishes no
-// military location anywhere, so these upstream records never become published
-// ones, however BaridiMap keeps listing them. Keyed on the operator's own id,
-// which is the published id too, so the exclusion holds across every refresh.
-// An office whose ADDRESS merely names the ANP or the gendarmerie is not one of
-// these, nor is one whose name happens to be a person's ("404 AHCENE ASKRI");
-// only a service point sited inside a military facility is listed here.
+// Military and police locations, each with the reason it is logged under. Owner
+// decisions of 2026-10-29 (no military location anywhere in the project) and 2026-11-17
+// (no police place either, Gendarmerie and DGSN alike; private tracker #603), so these
+// upstream records never become published ones, however BaridiMap keeps listing them.
+// Keyed on the operator's own id, which is the published id too, so the exclusion holds
+// across every refresh. An office whose ADDRESS merely names the ANP, the gendarmerie or
+// a "cité police" is not one of these, nor is one whose name happens to be a person's
+// ("404 AHCENE ASKRI"); only a service point sited inside such a facility is listed here.
 //
 // A published id is a join key: the ids dropped here are reserved forever in
 // data/retired-ids.json, so no later record can be handed one. They forward
 // nowhere, because the records are removed and not merged into anything.
-const MILITARY_IDS = {
+const SECURITY_IDS = {
   // Inside the Ain Naadja central military hospital.
-  "postoffices.json": new Set(["2532"]),
-  // Inside the naval school, Mostaganem (13519), and inside the army's family rest
-  // centre (Centre de Repos Familial, CRF) at Sidi Fredj, Staoueli (13104).
-  "atms.json": new Set(["13519", "13104"]),
+  "postoffices.json": new Map([["2532", "military"]]),
+  "atms.json": new Map([
+    // Inside the naval school, Mostaganem (13519), and inside the army's family rest
+    // centre (Centre de Repos Familial, CRF) at Sidi Fredj, Staoueli (13104).
+    ["13519", "military"],
+    ["13104", "military"],
+    // Inside the judicial police directorate at Chateau Neuf, Ben Aknoun (13502).
+    ["13502", "police"],
+  ]),
 };
 
 // ATMs BaridiMap lists with no coordinate, placed at their host post office's own
@@ -216,19 +222,23 @@ async function main() {
   const cfg = MIGRATIONS.poste;
   const mapOf = (f) => cfg.files.find((s) => s.file === f).map;
 
-  // Military locations leave the package before anything else sees them, and each
-  // id they leave behind joins the reserved set, on a live run and on a replay
+  // Military and police locations leave the package before anything else sees them,
+  // and each id they leave behind joins the reserved set, on a live run and on a replay
   // alike, so the ledger states the same thing whichever one applied the removal.
   const retiredIds = readRetiredIds(OUT_DIR);
-  const withoutMilitary = (rows, file) => {
-    const drop = MILITARY_IDS[file];
+  const withoutSecurity = (rows, file) => {
+    const drop = SECURITY_IDS[file];
     const kept = [];
+    const excludedBy = {};
     for (const r of rows) {
-      if (drop.has(String(r.id))) retiredIds.add(String(r.id));
-      else kept.push(r);
+      const reason = drop.get(String(r.id));
+      if (reason) {
+        retiredIds.add(String(r.id));
+        excludedBy[reason] = (excludedBy[reason] ?? 0) + 1;
+      } else kept.push(r);
     }
-    if (kept.length !== rows.length) {
-      console.log(`  military: ${rows.length - kept.length} ${file} record(s) excluded`);
+    for (const [reason, n] of Object.entries(excludedBy)) {
+      console.log(`  ${reason}: ${n} ${file} record(s) excluded`);
     }
     return kept;
   };
@@ -239,16 +249,16 @@ async function main() {
   let atms;
   if (OFFLINE) {
     console.log("Replaying the committed records (no network)…");
-    offices = withoutMilitary(readCommitted(OUT_DIR, "postoffices.json").map((r) => caseRecord(r, "poste")), "postoffices.json");
-    atms = withoutMilitary(readCommitted(OUT_DIR, "atms.json").map((r) => caseRecord(r, "poste")), "atms.json");
+    offices = withoutSecurity(readCommitted(OUT_DIR, "postoffices.json").map((r) => caseRecord(r, "poste")), "postoffices.json");
+    atms = withoutSecurity(readCommitted(OUT_DIR, "atms.json").map((r) => caseRecord(r, "poste")), "atms.json");
   } else {
     console.log("Fetching post offices…");
-    offices = withoutMilitary(
+    offices = withoutSecurity(
       (await getJSON("/postoffices")).map(normPostOffice).map(mapOf("postoffices.json")),
       "postoffices.json",
     );
     console.log("Fetching ATMs…");
-    atms = withoutMilitary(
+    atms = withoutSecurity(
       (await getJSON("/atms")).map(normAtm).map(mapOf("atms.json")),
       "atms.json",
     );
