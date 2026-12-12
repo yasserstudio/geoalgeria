@@ -45930,40 +45930,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.190968,
-          36.747523
-        ]
-      },
-      "properties": {
-        "id": "16-00271",
-        "name": "MDN",
-        "name_fr": "MDN",
-        "name_ar": null,
-        "wilaya_code": "16",
-        "commune_code": "1630",
-        "commune": "Bordj El Kiffan",
-        "commune_ar": "برج الكيفان",
-        "commune_ar_source": "derived",
-        "lat": 36.747523,
-        "lng": 3.190968,
-        "geo_precision": "exact",
-        "geo_method": "osm_node",
-        "source": "osm",
-        "refs": {
-          "osm": "node/3280641444"
-        },
-        "operator": null,
-        "phone": null,
-        "opening_hours": null,
-        "dispensing": null,
-        "address": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.186297,
           36.717428
         ]
@@ -47621,40 +47587,6 @@
         "operator": "Channa Abdelwaheb",
         "phone": "+21321919983",
         "opening_hours": null,
-        "dispensing": null,
-        "address": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.992656,
-          36.744646
-        ]
-      },
-      "properties": {
-        "id": "16-00322",
-        "name": "Pharmacie DGSN",
-        "name_fr": "Pharmacie DGSN",
-        "name_ar": null,
-        "wilaya_code": "16",
-        "commune_code": "1652",
-        "commune": "El Achour",
-        "commune_ar": "العاشور",
-        "commune_ar_source": "derived",
-        "lat": 36.744646,
-        "lng": 2.992656,
-        "geo_precision": "exact",
-        "geo_method": "osm_node",
-        "source": "osm",
-        "refs": {
-          "osm": "node/3923265565"
-        },
-        "operator": null,
-        "phone": null,
-        "opening_hours": "08:30-12:30,15:30-16:00",
         "dispensing": null,
         "address": null
       }

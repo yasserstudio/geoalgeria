@@ -13,7 +13,7 @@
 
 # Aperçu
 
-3 810 pharmacies (officines) réparties sur **67 wilayas**, issues d'**OpenStreetMap**, chaque enregistrement géocodé, bilingue (FR/AR) lorsque nommé, avec téléphone, horaires et un indicateur `dispensing` là où OSM les renseigne, plus le rattachement wilaya/commune.
+3 808 pharmacies (officines) réparties sur **67 wilayas**, issues d'**OpenStreetMap**, chaque enregistrement géocodé, bilingue (FR/AR) lorsque nommé, avec téléphone, horaires et un indicateur `dispensing` là où OSM les renseigne, plus le rattachement wilaya/commune.
 
 ## Installation
 
@@ -41,9 +41,9 @@ metadata().wilayas_covered; // 67
 
 | Jeu de données | Nombre | Coordonnées | Notes |
 | --- | --- | --- | --- |
-| `pharmacies` | 3 810 | les 3 810 | OpenStreetMap, géocodé, rattaché wilaya/commune |
+| `pharmacies` | 3 808 | les 3 808 | OpenStreetMap, géocodé, rattaché wilaya/commune |
 
-- **Nommées :** 2 473 · **avec téléphone :** 146 · **avec horaires :** 259 · **avec adresse :** 1 162 · **avec `dispensing` :** 536
+- **Nommées :** 2 471 · **avec téléphone :** 146 · **avec horaires :** 258 · **avec adresse :** 1 162 · **avec `dispensing` :** 536
 
 **Casse.** Les noms et adresses de pharmacies en caractères latins sont écrits
 en casse normale (« pharmacie Kazi ») ; les sigles comme CNAS restent en
@@ -67,7 +67,7 @@ Là où OpenStreetMap tient une même pharmacie pour deux éléments (un nœud e
 
 ## Précision & couverture
 
-> **Couverture partielle.** 3 810 pharmacies sont cartographiées dans OpenStreetMap face à un estimé de **~11 000 officines** à l'échelle nationale (ordre de grandeur, aucun registre officiel ouvert ; le portail de l'Ordre National des Pharmaciens est hors service). La couverture est inégale selon la wilaya et plus dense au nord, c'est un extrait communautaire, **pas un registre officiel**.
+> **Couverture partielle.** 3 808 pharmacies sont cartographiées dans OpenStreetMap face à un estimé de **~11 000 officines** à l'échelle nationale (ordre de grandeur, aucun registre officiel ouvert ; le portail de l'Ordre National des Pharmaciens est hors service). La couverture est inégale selon la wilaya et plus dense au nord, c'est un extrait communautaire, **pas un registre officiel**.
 >
 > Les coordonnées sont des points OSM (relevés) ou des centroïdes de bâtiment (`geo_method`). La commune est un rapprochement au centroïde le plus proche (au mieux) ; la wilaya est quasi exacte. Noms, téléphones et horaires ne figurent que là où un contributeur OSM les a renseignés.
 
