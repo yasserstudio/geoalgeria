@@ -1,0 +1,679 @@
+{
+  "package": "ferroviaire",
+  "draft": true,
+  "note": "Latin station names with no Wikidata or OpenStreetMap Arabic (#497): our Arabic, marked translation.",
+  "fields": [
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "fr",
+      "script": "latin",
+      "fill": {
+        "ar": "name_ar"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "field": "name",
+      "text": "F'Kirina",
+      "ar": "فكيرينة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Lotta",
+      "ar": "لوتا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Oued Ghir",
+      "ar": "وادي غير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Abadla",
+      "ar": "العبادلة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ben-Zireg",
+      "ar": "بن زيرق",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aïn Douz",
+      "ar": "عين دوز",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Imama",
+      "ar": "الإمامة",
+      "review": "pending",
+      "note": "Imama: unsure of established Arabic (الإمامة / إمامة / إيمامة)"
+    },
+    {
+      "field": "name",
+      "text": "Mansourah",
+      "ar": "المنصورة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Nedroma",
+      "ar": "ندرومة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Oued Chouly",
+      "ar": "وادي الشولي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Oued Zitoun",
+      "ar": "وادي الزيتون",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ouled Benziane",
+      "ar": "أولاد بن زيان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Pasteur",
+      "ar": "باستور",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Souani",
+      "ar": "السواني",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tatenyaya",
+      "ar": "تاتينايا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Télécabine de Tlemcen",
+      "ar": "المصعد الهوائي لتلمسان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Université de Tlemcen",
+      "ar": "جامعة تلمسان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité 2004 Logements",
+      "ar": "حي 2004 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Parc de Loisirs",
+      "ar": "حديقة الترفيه",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Télécabine de Bab El Oued",
+      "ar": "المصعد الهوائي لباب الوادي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Télécabine de Oued Koriche",
+      "ar": "المصعد الهوائي لوادي قريش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "11 décembre 1960",
+      "ar": "11 ديسمبر 1960",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bataille Guedil Ouled Tebben",
+      "ar": "معركة قديل أولاد تبان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bataille Helia Bousselam",
+      "ar": "معركة هيلية بوسلام",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Belil Abdallah",
+      "ar": "بليل عبد الله",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Benchekribou Abdelaziz",
+      "ar": "بن شكريبو عبد العزيز",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Berarma Abdellah",
+      "ar": "برارمة عبد الله",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Berchi Abid",
+      "ar": "برشي عابد",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Bourahla Hocine",
+      "ar": "بوراحلة حسين",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Didouche Mourad",
+      "ar": "ديدوش مراد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Djebel Anini Aïn Roua",
+      "ar": "جبل عنيني عين الروى",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Djebel Boutaleb",
+      "ar": "جبل بوطالب",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Djebel Mokresse Aïn Abessa",
+      "ar": "جبل مقرس عين عباسة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Fatma Djaballah",
+      "ar": "فاطمة جاب الله",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Ferhat Abbas",
+      "ar": "فرحات عباس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Krim Belkacem",
+      "ar": "كريم بلقاسم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Cinq Fusillés",
+      "ar": "المعدومون الخمسة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Frères Martyrs Djemli",
+      "ar": "الإخوة الشهداء جملي",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Med-Larbi Ben Mhidi",
+      "ar": "محمد العربي بن مهيدي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mohamed Boudiaf",
+      "ar": "محمد بوضياف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Oucissa Laïd",
+      "ar": "وسيسة العيد",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Scipion Tombeau Numidien",
+      "ar": "سكيبيو الضريح النوميدي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "4 Horloges",
+      "ar": "الساعات الأربع",
+      "review": "checked",
+      "note": "Les 4 Horloges square; number written as a word, 4 ساعات would read as 4 hours"
+    },
+    {
+      "field": "name",
+      "text": "AADL Benhamouda",
+      "ar": "عدل بن حمودة",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Aïn El Berd",
+      "ar": "عين البرد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Campus",
+      "ar": "الحرم الجامعي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cascade",
+      "ar": "الشلال",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Pins",
+      "ar": "الصنوبر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sidi Brahim",
+      "ar": "سيدي ابراهيم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sidi Hamadouche",
+      "ar": "سيدي حمادوش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sidi Khaled",
+      "ar": "سيدي خالد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Taffamane",
+      "ar": "تافمان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Bouni Zi",
+      "ar": "البوني المنطقة الصناعية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Chalet des Pins",
+      "ar": "شاليه الصنوبر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hamma Bouziane",
+      "ar": "حامة بوزيان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Kef Salah",
+      "ar": "كاف صالح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Zighoud Youcef",
+      "ar": "زيغود يوسف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bou Hanifia",
+      "ar": "بوحنيفية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Guettana",
+      "ar": "القطنة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Froha",
+      "ar": "فروحة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hacine",
+      "ar": "حسين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Halte du Barrage",
+      "ar": "موقف السد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Le Barrage de l'Oued Fergoug",
+      "ar": "سد واد فرقوق",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sahaouria",
+      "ar": "الصحاورية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Yalou",
+      "ar": "يالو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Zahana",
+      "ar": "زهانة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "gare de La Marre-d'Eau",
+      "ar": "محطة لامار دو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ancienne gare d'Arzew",
+      "ar": "محطة أرزيو القديمة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Arbal",
+      "ar": "أربال",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aïn El Bia",
+      "ar": "عين البية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bethioua",
+      "ar": "بطيوة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Douar El Ayayda",
+      "ar": "دوار العيايدة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Kerma",
+      "ar": "الكرمة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gare d'Oran",
+      "ar": "محطة وهران",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Garita",
+      "ar": "غاريتا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Haï El Ksab",
+      "ar": "حي القصب",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Macta",
+      "ar": "المقطع",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mers El Hadjadj",
+      "ar": "مرسى الحجاج",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Achir",
+      "ar": "الياشير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Guemmour",
+      "ar": "القمور",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Baghaï",
+      "ar": "بغاي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Khenchela",
+      "ar": "خنشلة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aïn Seynour",
+      "ar": "عين سينور",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Khedara",
+      "ar": "الخضارة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ouled Dhia",
+      "ar": "أولاد ضياء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Résidence universitaire Medaguine Mohamed",
+      "ar": "الإقامة الجامعية مداقين محمد",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Takouka",
+      "ar": "تاكوكة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tarja",
+      "ar": "طرجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gare de Khemis Miliana",
+      "ar": "محطة خميس مليانة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ancienne gare d'El Biod",
+      "ar": "محطة البيوض القديمة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aïn El Hadjadi",
+      "ar": "عين الحجادي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bir Senia",
+      "ar": "بئر السانية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Boughelaba",
+      "ar": "بوغلابة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Dayet El Kerch",
+      "ar": "ضاية الكرش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Djeniene Bourezg",
+      "ar": "جنين بورزق",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Dra Es Saâ",
+      "ar": "ذراع الساعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Harchaïa",
+      "ar": "الحرشاية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hadjret M'Guil",
+      "ar": "حجرة امقيل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Krebazza",
+      "ar": "كربازة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Oglats",
+      "ar": "العقلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mekalis",
+      "ar": "مكاليس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mocta Deli",
+      "ar": "مقطع الدلي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Moghrar",
+      "ar": "مغرار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Rouïba",
+      "ar": "الرويبة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Teniet Er Relem",
+      "ar": "ثنية الرلم",
+      "review": "pending",
+      "note": "Teniet Er Relem: Arabic of Relem unverified"
+    },
+    {
+      "field": "name",
+      "text": "Tiout",
+      "ar": "تيوت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tirkount",
+      "ar": "تيركونت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gare abandonnée",
+      "ar": "محطة مهجورة",
+      "review": "checked"
+    }
+  ]
+}

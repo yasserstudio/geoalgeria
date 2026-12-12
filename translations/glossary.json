@@ -156,7 +156,10 @@
     {
       "fr": "Place",
       "ar": "ساحة",
-      "status": "approved"
+      "status": "approved",
+      "except_fr": [
+        "Imene's Place"
+      ]
     },
     {
       "fr": "Lotissement",
@@ -223,7 +226,8 @@
       "en": "centre",
       "status": "approved",
       "except_fr": [
-        "Alger Centre"
+        "Alger Centre",
+        "Alger-Centre"
       ]
     },
     {
@@ -328,7 +332,8 @@
         "young people"
       ],
       "except_fr": [
-        "jeunes talents"
+        "jeunes talents",
+        "jeunes filles"
       ],
       "note": "Youth as in Maison de jeunes (دار الشباب). In \"jeunes talents\" it means young: المواهب الشابة, Young talent (owner, 27 Nov 2026)"
     },

@@ -1,0 +1,4884 @@
+{
+  "package": "buses",
+  "draft": true,
+  "note": "Latin Line, Terminus and Station names with no published Arabic (#497): our Arabic, marked translation. Applied to lines.json and stations.json, the files writePackageV2 emits; shapes.json and operators.json are written outside it.",
+  "fields": [
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "fr",
+      "script": "latin",
+      "fill": {
+        "ar": "name_ar"
+      }
+    },
+    {
+      "field": "terminus1",
+      "source": "terminus1",
+      "lang": "fr",
+      "script": "latin",
+      "fill": {
+        "ar": "terminus1_ar"
+      }
+    },
+    {
+      "field": "terminus2",
+      "source": "terminus2",
+      "lang": "fr",
+      "script": "latin",
+      "fill": {
+        "ar": "terminus2_ar"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "field": "name",
+      "text": "Ligne 01",
+      "ar": "الخط 01",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 02",
+      "ar": "الخط 02",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 03",
+      "ar": "الخط 03",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 04",
+      "ar": "الخط 04",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 05",
+      "ar": "الخط 05",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 1",
+      "ar": "الخط 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 2",
+      "ar": "الخط 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 3",
+      "ar": "الخط 3",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 4",
+      "ar": "الخط 4",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 5",
+      "ar": "الخط 5",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 11",
+      "ar": "الخط 11",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 2A",
+      "ar": "الخط 2A",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 2B",
+      "ar": "الخط 2B",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 2C",
+      "ar": "الخط 2C",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 44",
+      "ar": "الخط 44",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 4B",
+      "ar": "الخط 4B",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 4C",
+      "ar": "الخط 4C",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 4E",
+      "ar": "الخط 4E",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne H",
+      "ar": "الخط H",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "ETUS 26 504 logs, Karman",
+      "ar": "ETUS 26 504 مسكن، كرمان",
+      "review": "checked",
+      "note": "code kept Latin: ETUS"
+    },
+    {
+      "field": "name",
+      "text": "ETUS 27",
+      "ar": "ETUS 27",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "ETUS 28",
+      "ar": "ETUS 28",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "ETUS 29 Reverse",
+      "ar": "ETUS 29 عكسي",
+      "review": "checked",
+      "note": "code kept Latin: ETUS"
+    },
+    {
+      "field": "name",
+      "text": "ETUS 30",
+      "ar": "ETUS 30",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "ETUS 31",
+      "ar": "ETUS 31",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "ETUS 32",
+      "ar": "ETUS 32",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "6 : Boukhalfa -> Beni Douala",
+      "ar": "6 : بوخالفة -> بني دوالة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 1A",
+      "ar": "الخط 1A",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 7",
+      "ar": "الخط 7",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne de Bus de la Gare Boukhalfa à Kaf Naâdja",
+      "ar": "خط حافلة من محطة بوخالفة إلى كاف النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne de Timiziart vers Boukhalfa",
+      "ar": "خط من تيميزار نحو بوخالفة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus D: Bach Djarah => Gare Routiere De Baraki",
+      "ar": "حافلة D: باش جراح => محطة نقل المسافرين ببراقي",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Bach Djarah => Gare Routiere De Baraki",
+      "ar": "حافلة: باش جراح => محطة نقل المسافرين ببراقي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Baraki -> El Harrach",
+      "ar": "حافلة: براقي -> الحراش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Chevalley -> Ain Benian",
+      "ar": "حافلة: شوفالي -> عين بنيان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Dergana -> El Kerrouche Reghaia",
+      "ar": "حافلة: درقانة -> الكروش رغاية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Dergana => Aïn Taya",
+      "ar": "حافلة: درقانة => عين طاية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Dergana => Station 2 Mai",
+      "ar": "حافلة: درقانة => محطة 2 ماي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Diar El Gharb 2 => Diar El Gharb 2",
+      "ar": "حافلة: ديار الغرب 2 => ديار الغرب 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Gare Routiere -> Aéroport D'Alger H.B",
+      "ar": "حافلة: محطة نقل المسافرين -> مطار الجزائر H.B",
+      "review": "checked",
+      "note": "acronym kept Latin: H.B"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Gare Routiere -> Place Des Martyrs",
+      "ar": "حافلة: محطة نقل المسافرين -> ساحة الشهداء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Hammadi => El Harrach",
+      "ar": "حافلة: حمادي => الحراش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Place des Martyrs -> Tarek Ibn Ziad",
+      "ar": "حافلة: ساحة الشهداء -> طارق بن زياد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Sidi Abd Allah -> Chevalley",
+      "ar": "حافلة: سيدي عبد الله -> شوفالي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Sidi Abd Allah -> Station 2 Mai",
+      "ar": "حافلة: سيدي عبد الله -> محطة 2 ماي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Zéralda G. R. -> Staouéli",
+      "ar": "حافلة: زرالدة محطة نقل المسافرين -> سطاوالي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Zéralda G.R -> Chevalley",
+      "ar": "حافلة: زرالدة محطة نقل المسافرين -> شوفالي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Zéralda S.M.M-> Ain Tagourait",
+      "ar": "حافلة: زرالدة S.M.M-> عين تاقورايت",
+      "review": "checked",
+      "note": "acronym kept Latin: S.M.M"
+    },
+    {
+      "field": "name",
+      "text": "Chevalley - Zéralda (par Chéraga)",
+      "ar": "شوفالي - زرالدة (عبر الشراقة)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Harrach - Birtouta",
+      "ar": "الحراش - بئر توتة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Harrach - Hai El Badr (par Bachdjerrah)",
+      "ar": "الحراش - حي البدر (عبر باش جراح)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hai El Badr - Djnane Sfari",
+      "ar": "حي البدر - جنان سفاري",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 10: Place du Mai ↔ Bouzaréah",
+      "ar": "الخط 10: ساحة أول ماي ↔ بوزريعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 12: Place des Martyrs ↔ Staoueli",
+      "ar": "الخط 12: ساحة الشهداء ↔ سطاوالي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 14: Place du Mai ↔ Bir Mourad Raïs",
+      "ar": "الخط 14: ساحة أول ماي ↔ بئر مراد رايس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 15: Place du Mai ↔ Grande Poste",
+      "ar": "الخط 15: ساحة أول ماي ↔ البريد المركزي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 16: Place du Mai ↔ El Madania",
+      "ar": "الخط 16: ساحة أول ماي ↔ المدنية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 18: Bachdjarah ↔ Kouba - Hôpital militaire d'Aïn Naâdja",
+      "ar": "الخط 18: باش جراح ↔ القبة - المستشفى العسكري لعين النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 19: Place Aïssat Idir ↔ Bab Ezzouar - Les Hôtels",
+      "ar": "الخط 19: ساحة عيسات إيدير ↔ باب الزوار - الفنادق",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 1: El Harrach ↔ Place Aïssat Idir, via Haï El Badr",
+      "ar": "الخط 1: الحراش ↔ ساحة عيسات إيدير، عبر حي البدر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 21: Bouzaréah ↔ Beni Messous - Sidi Youcef",
+      "ar": "الخط 21: بوزريعة ↔ بني مسوس - سيدي يوسف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 27: Place du Mai ↔ Kouba - Hôpital militaire d'Aïn Naâdja",
+      "ar": "الخط 27: ساحة أول ماي ↔ القبة - المستشفى العسكري لعين النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 31: Place Maurice Audin ↔ Hydra - Place Al Smaa",
+      "ar": "الخط 31: ساحة موريس أودان ↔ حيدرة - ساحة السماع",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 32: Place Maurice Audin ↔ El Madania",
+      "ar": "الخط 32: ساحة موريس أودان ↔ المدنية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 33: Place Maurice Audin ↔ Kouba - Station Kouba, via Bir Mourad Raïs",
+      "ar": "الخط 33: ساحة موريس أودان ↔ القبة - محطة القبة، عبر بئر مراد رايس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 34: Place du Mai ↔ Birkhadem",
+      "ar": "الخط 34: ساحة أول ماي ↔ بئر خادم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 35: Place Maurice Audin ↔ Birkhadem",
+      "ar": "الخط 35: ساحة موريس أودان ↔ بئر خادم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 36: Bab El Oued - Basta Ali ↔ Sidi M'Hamed - Palais du Peuple",
+      "ar": "الخط 36: باب الوادي - بسطة علي ↔ سيدي امحمد - قصر الشعب",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 37: Grande Poste ↔ Oued Koriche",
+      "ar": "الخط 37: البريد المركزي ↔ وادي قريش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 39: Place Maurice Audin ↔ Aéroport d'Alger",
+      "ar": "الخط 39: ساحة موريس أودان ↔ مطار الجزائر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 3: Bouzaréah - Chevalley ↔ Souidania, via Bouchaoui",
+      "ar": "الخط 3: بوزريعة - شوفالي ↔ سويدانية، عبر بوشاوي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 40: Place Maurice Audin ↔ Bouzaréah - Chevalley",
+      "ar": "الخط 40: ساحة موريس أودان ↔ بوزريعة - شوفالي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 43: Ben Aknoun ↔ Grande Poste",
+      "ar": "الخط 43: ابن عكنون ↔ البريد المركزي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 44: Ben Aknoun ↔ Douera - Gare routière",
+      "ar": "الخط 44: ابن عكنون ↔ الدويرة - محطة نقل المسافرين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 45: Place des Martyrs ↔ Bouzaréah",
+      "ar": "الخط 45: ساحة الشهداء ↔ بوزريعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 48: Place du Mai ↔ Ben Aknoun",
+      "ar": "الخط 48: ساحة أول ماي ↔ ابن عكنون",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 4: Place du Mai ↔ Kouba - Ben Omar",
+      "ar": "الخط 4: ساحة أول ماي ↔ القبة - بن عمر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 50: Ben Aknoun ↔ Place des Martyrs",
+      "ar": "الخط 50: ابن عكنون ↔ ساحة الشهداء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 51: Bouzaréah - Chevalley ↔ Ouled Fayet - Plateau",
+      "ar": "الخط 51: بوزريعة - شوفالي ↔ أولاد فايت - الهضبة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 54: Place Maurice Audin ↔ El Mouradia - Lycée Descartes",
+      "ar": "الخط 54: ساحة موريس أودان ↔ المرادية - ثانوية ديكارت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 57: Grande Poste ↔ Ouled Fayet",
+      "ar": "الخط 57: البريد المركزي ↔ أولاد فايت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 58: Place des Martyrs ↔ Bouzaréah - Chevalley",
+      "ar": "الخط 58: ساحة الشهداء ↔ بوزريعة - شوفالي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 59: Bouzaréah - Chevalley ↔ Beni Messous - Sidi Youcef",
+      "ar": "الخط 59: بوزريعة - شوفالي ↔ بني مسوس - سيدي يوسف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 5: El Harrach ↔ Place des Martyrs",
+      "ar": "الخط 5: الحراش ↔ ساحة الشهداء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 66: Bachdjerrah ↔ Place Aïssat Idir",
+      "ar": "الخط 66: باش جراح ↔ ساحة عيسات إيدير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 67: Haï El Badr ↔ Baraki",
+      "ar": "الخط 67: حي البدر ↔ براقي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 6: Place des Martyrs ↔ Kouba - Station Kouba, via Place du Mai",
+      "ar": "الخط 6: ساحة الشهداء ↔ القبة - محطة القبة، عبر ساحة أول ماي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 72: Rouiba - Castor ↔ Place des Martyrs",
+      "ar": "الخط 72: الرويبة - كاستور ↔ ساحة الشهداء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 73: Bachdjarah ↔ Kouba - Station Kouba",
+      "ar": "الخط 73: باش جراح ↔ القبة - محطة القبة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 74: Bachdjarah ↔ Place des Martyrs",
+      "ar": "الخط 74: باش جراح ↔ ساحة الشهداء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 79: Place du Mai ↔ Djasr Kasentina - Station Aïn Naâdja",
+      "ar": "الخط 79: ساحة أول ماي ↔ جسر قسنطينة - محطة عين النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 80: El Harrach ↔ Kouba - Station Kouba",
+      "ar": "الخط 80: الحراش ↔ القبة - محطة القبة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 81: Haï El Badr ↔ Djasr Kasentina - Aïn Naâdja",
+      "ar": "الخط 81: حي البدر ↔ جسر قسنطينة - عين النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 82: El Harrach ↔ Kouba - Station Kouba",
+      "ar": "الخط 82: الحراش ↔ القبة - محطة القبة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 88: Place du Mai ↔ Hydra - Place Al Smaa",
+      "ar": "الخط 88: ساحة أول ماي ↔ حيدرة - ساحة السماع",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 89: Place du Mai ↔ Kouba - Vieux Kouba",
+      "ar": "الخط 89: ساحة أول ماي ↔ القبة - القبة القديمة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 8: Alger-Centre - Station 2 Mai ↔ Raïs Hamidou",
+      "ar": "الخط 8: الجزائر الوسطى - محطة 2 ماي ↔ الرايس حميدو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 90: Place du Mai ↔ Bab El Oued - Basta Ali",
+      "ar": "الخط 90: ساحة أول ماي ↔ باب الوادي - بسطة علي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 92: Bab El Oued - Place Ferhani ↔ Kouba - El Annasser",
+      "ar": "الخط 92: باب الوادي - ساحة فرحاني ↔ القبة - العناصر",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 94: Place Aïssat Idir ↔ Mohammadia - Cité Mokhtar Zerhouni",
+      "ar": "الخط 94: ساحة عيسات إيدير ↔ المحمدية - حي مختار زرهوني",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 98: Bab Ezzouar ↔ Bab El Oued - Place Ferhani",
+      "ar": "الخط 98: باب الزوار ↔ باب الوادي - ساحة فرحاني",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 99: Place du Mai ↔ Aïn Benian",
+      "ar": "الخط 99: ساحة أول ماي ↔ عين بنيان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place des Martyrs - 1e Mai",
+      "ar": "ساحة الشهداء - أول ماي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place des Martyrs - El Annasser",
+      "ar": "ساحة الشهداء - العناصر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 101",
+      "ar": "الخط 101",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 104",
+      "ar": "الخط 104",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 105",
+      "ar": "الخط 105",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 106A",
+      "ar": "الخط 106A",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 106B",
+      "ar": "الخط 106B",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 09",
+      "ar": "الخط 09",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 16",
+      "ar": "الخط 16",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 25",
+      "ar": "الخط 25",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 26",
+      "ar": "الخط 26",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 27",
+      "ar": "الخط 27",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 28",
+      "ar": "الخط 28",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 3B",
+      "ar": "الخط 3B",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 30",
+      "ar": "الخط 30",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 33",
+      "ar": "الخط 33",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 41",
+      "ar": "الخط 41",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L02",
+      "ar": "الخط L02",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L04",
+      "ar": "الخط L04",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L05",
+      "ar": "الخط L05",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L08",
+      "ar": "الخط L08",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L14",
+      "ar": "الخط L14",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L15",
+      "ar": "الخط L15",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L16",
+      "ar": "الخط L16",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L19",
+      "ar": "الخط L19",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L21",
+      "ar": "الخط L21",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L22",
+      "ar": "الخط L22",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L23",
+      "ar": "الخط L23",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L24",
+      "ar": "الخط L24",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L25",
+      "ar": "الخط L25",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L26",
+      "ar": "الخط L26",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L27",
+      "ar": "الخط L27",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L28",
+      "ar": "الخط L28",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L29",
+      "ar": "الخط L29",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L31",
+      "ar": "الخط L31",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L32",
+      "ar": "الخط L32",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L33",
+      "ar": "الخط L33",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L34",
+      "ar": "الخط L34",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L35",
+      "ar": "الخط L35",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L36",
+      "ar": "الخط L36",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L37",
+      "ar": "الخط L37",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne L38",
+      "ar": "الخط L38",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Cité 5 Juillet, Salamandre",
+      "ar": "حي 5 جويلية، صلامندر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 12",
+      "ar": "الخط 12",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 17",
+      "ar": "الخط 17",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne 83",
+      "ar": "الخط 83",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ligne AD-1",
+      "ar": "الخط AD-1",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne AD-2",
+      "ar": "الخط AD-2",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne AD-3",
+      "ar": "الخط AD-3",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne AD-4",
+      "ar": "الخط AD-4",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne AD-5",
+      "ar": "الخط AD-5",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne AD-6",
+      "ar": "الخط AD-6",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne AD-7",
+      "ar": "الخط AD-7",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne AD-8",
+      "ar": "الخط AD-8",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne AD-9",
+      "ar": "الخط AD-9",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne AT-1",
+      "ar": "الخط AT-1",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne AT-3",
+      "ar": "الخط AT-3",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne KM-1",
+      "ar": "الخط KM-1",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne KM-2",
+      "ar": "الخط KM-2",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne KM-3",
+      "ar": "الخط KM-3",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne KM-4",
+      "ar": "الخط KM-4",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Ligne KM-5",
+      "ar": "الخط KM-5",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "terminus1",
+      "text": "GARE ROUTIERE",
+      "ar": "محطة نقل المسافرين",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "ST BOUKHALFA",
+      "ar": "محطة بوخالفة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "TIMIZART LOGHBAR",
+      "ar": "تيميزار لغبار",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Alger-Centre - Station 2 Mai",
+      "ar": "الجزائر الوسطى - محطة 2 ماي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Bab El Oued - Basta Ali",
+      "ar": "باب الوادي - بسطة علي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Bab El Oued - Place Ferhani",
+      "ar": "باب الوادي - ساحة فرحاني",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "terminus1",
+      "text": "Bab Ezzouar",
+      "ar": "باب الزوار",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Bachdjarah",
+      "ar": "باش جراح",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Bachdjerrah",
+      "ar": "باش جراح",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Ben Aknoun",
+      "ar": "ابن عكنون",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Bouzaréah",
+      "ar": "بوزريعة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Bouzaréah - Chevalley",
+      "ar": "بوزريعة - شوفالي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "El Harrach",
+      "ar": "الحراش",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Grande Poste",
+      "ar": "البريد المركزي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Haï El Badr",
+      "ar": "حي البدر",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Place Aïssat Idir",
+      "ar": "ساحة عيسات إيدير",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Place Maurice Audin",
+      "ar": "ساحة موريس أودان",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Place des Martyrs",
+      "ar": "ساحة الشهداء",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Place du Mai",
+      "ar": "ساحة أول ماي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus1",
+      "text": "Rouiba - Castor",
+      "ar": "الرويبة - كاستور",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "ADRAR OUFARNOU",
+      "ar": "أدرار أوفرنو",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "BVD AMIROUCHE",
+      "ar": "شارع عميروش",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "IGHZER OUZARIF",
+      "ar": "إغزر أوزريف",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "SIDI AHMED",
+      "ar": "سيدي أحمد",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "UNIVERSITE",
+      "ar": "الجامعة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "AADL",
+      "ar": "عدل",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "BENI DOUALA",
+      "ar": "بني دوالة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "GARE KAF NAAJA",
+      "ar": "محطة كاف النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "OUED FALI",
+      "ar": "واد فالي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "ST BOUKHALFA",
+      "ar": "محطة بوخالفة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Aéroport d'Alger",
+      "ar": "مطار الجزائر",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Aïn Benian",
+      "ar": "عين بنيان",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Bab El Oued - Basta Ali",
+      "ar": "باب الوادي - بسطة علي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Bab El Oued - Place Ferhani",
+      "ar": "باب الوادي - ساحة فرحاني",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "terminus2",
+      "text": "Bab Ezzouar - Les Hôtels",
+      "ar": "باب الزوار - الفنادق",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Baraki",
+      "ar": "براقي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Ben Aknoun",
+      "ar": "ابن عكنون",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Beni Messous - Sidi Youcef",
+      "ar": "بني مسوس - سيدي يوسف",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Bir Mourad Raïs",
+      "ar": "بئر مراد رايس",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Birkhadem",
+      "ar": "بئر خادم",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Bouzaréah",
+      "ar": "بوزريعة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Bouzaréah - Chevalley",
+      "ar": "بوزريعة - شوفالي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Djasr Kasentina - Aïn Naâdja",
+      "ar": "جسر قسنطينة - عين النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Djasr Kasentina - Station Aïn Naâdja",
+      "ar": "جسر قسنطينة - محطة عين النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Douera - Gare routière",
+      "ar": "الدويرة - محطة نقل المسافرين",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "El Madania",
+      "ar": "المدنية",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "El Mouradia - Lycée Descartes",
+      "ar": "المرادية - ثانوية ديكارت",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Grande Poste",
+      "ar": "البريد المركزي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Hydra - Place Al Smaa",
+      "ar": "حيدرة - ساحة السماع",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Kouba - Ben Omar",
+      "ar": "القبة - بن عمر",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Kouba - El Annasser",
+      "ar": "القبة - العناصر",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Kouba - Hôpital militaire d'Aïn Naâdja",
+      "ar": "القبة - المستشفى العسكري لعين النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Kouba - Station Kouba",
+      "ar": "القبة - محطة القبة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Kouba - Station Kouba, via Bir Mourad Raïs",
+      "ar": "القبة - محطة القبة، عبر بئر مراد رايس",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Kouba - Station Kouba, via Place du Mai",
+      "ar": "القبة - محطة القبة، عبر ساحة أول ماي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Kouba - Vieux Kouba",
+      "ar": "القبة - القبة القديمة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Mohammadia - Cité Mokhtar Zerhouni",
+      "ar": "المحمدية - حي مختار زرهوني",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "terminus2",
+      "text": "Oued Koriche",
+      "ar": "وادي قريش",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Ouled Fayet",
+      "ar": "أولاد فايت",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Ouled Fayet - Plateau",
+      "ar": "أولاد فايت - الهضبة",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Place Aïssat Idir",
+      "ar": "ساحة عيسات إيدير",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Place Aïssat Idir, via Haï El Badr",
+      "ar": "ساحة عيسات إيدير، عبر حي البدر",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Place des Martyrs",
+      "ar": "ساحة الشهداء",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Raïs Hamidou",
+      "ar": "الرايس حميدو",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Sidi M'Hamed - Palais du Peuple",
+      "ar": "سيدي امحمد - قصر الشعب",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Souidania, via Bouchaoui",
+      "ar": "سويدانية، عبر بوشاوي",
+      "review": "checked"
+    },
+    {
+      "field": "terminus2",
+      "text": "Staoueli",
+      "ar": "سطاوالي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Entreprise de Transport Urbain et Suburbain de Béjaïa",
+      "ar": "مؤسسة النقل الحضري وشبه الحضري لبجاية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Entreprise de transport d'Oran",
+      "ar": "مؤسسة النقل لوهران",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Entreprise de transport urbain et suburbain d'Aïn Defla",
+      "ar": "مؤسسة النقل الحضري وشبه الحضري لعين الدفلى",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Entreprise de transport urbain et suburbain de Mostaganem",
+      "ar": "مؤسسة النقل الحضري وشبه الحضري لمستغانم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Entreprise de transport urbain et suburbain de Tiaret",
+      "ar": "مؤسسة النقل الحضري وشبه الحضري لتيارت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Établissement public de transport urbain et suburbain de Tizi Ouzou",
+      "ar": "المؤسسة العمومية للنقل الحضري وشبه الحضري لتيزي وزو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "1e Mai - Ain Naadja",
+      "ar": "أول ماي - عين النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "1e Mai - Ben Aknoun (par Addis Abeba)",
+      "ar": "أول ماي - ابن عكنون (عبر أديس أبابا)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "1e Mai - Ben Omar",
+      "ar": "أول ماي - بن عمر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bachdjerrah =>Aissat Idir",
+      "ar": "باش جراح =>عيسات إيدير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bouzareah - Sidi Youcef",
+      "ar": "بوزريعة - سيدي يوسف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: 1e Mai -> Bab El Oued (Ali Basta)",
+      "ar": "حافلة: أول ماي -> باب الوادي (علي بسطة)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: 1e Mai -> Birkhadem",
+      "ar": "حافلة: أول ماي -> بئر خادم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: 1e Mai -> Palais de la Culture (Diar El Afia)",
+      "ar": "حافلة: أول ماي -> قصر الثقافة (ديار العافية)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: 1er Mai -> Bir Mourad Rais",
+      "ar": "حافلة: أول ماي -> بئر مراد رايس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: 1er Mai -> Bouzareah",
+      "ar": "حافلة: أول ماي -> بوزريعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: 1er Mai -> El Madania",
+      "ar": "حافلة: أول ماي -> المدنية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: 1er Mai -> Grande Poste",
+      "ar": "حافلة: أول ماي -> البريد المركزي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Bach Djarah => Station Ain Naâdja",
+      "ar": "حافلة: باش جراح => محطة عين النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Chevalley -> Souidania",
+      "ar": "حافلة: شوفالي -> سويدانية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Cite 5 Juillet -> Place Ferhani",
+      "ar": "حافلة: حي 5 جويلية -> ساحة فرحاني",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Hydra -> 1er Mai",
+      "ar": "حافلة: حيدرة -> أول ماي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Hydra -> Place Audin",
+      "ar": "حافلة: حيدرة -> ساحة أودان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Place Aissat Idir -> Bab Ezzouar",
+      "ar": "حافلة: ساحة عيسات إيدير -> باب الزوار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Place des Martyrs -> Ben Aknoun",
+      "ar": "حافلة: ساحة الشهداء -> ابن عكنون",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Place des Martyrs -> Rouiba",
+      "ar": "حافلة: ساحة الشهداء -> الرويبة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Station Hai El Badr -> Hopital Militaire",
+      "ar": "حافلة: محطة حي البدر -> المستشفى العسكري",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bus: Vieux Kouba -> Place des Martyrs",
+      "ar": "حافلة: القبة القديمة -> ساحة الشهداء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Chevalley - Sidi Youcef",
+      "ar": "شوفالي - سيدي يوسف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Harrach - 1er Mai (par Hai El Badr)",
+      "ar": "الحراش - أول ماي (عبر حي البدر)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Mouradia => Place Audin",
+      "ar": "المرادية => ساحة أودان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hai El Badr - Baraki",
+      "ar": "حي البدر - براقي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place Aissat Idir - Cité 8 Mai 1945",
+      "ar": "ساحة عيسات إيدير - حي 8 ماي 1945",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place Audin - El Madania",
+      "ar": "ساحة أودان - المدنية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place des Martyrs =>Bach Djarah",
+      "ar": "ساحة الشهداء =>باش جراح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Stade Ferhani - El Annasser",
+      "ar": "ملعب فرحاني - العناصر",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "32 Arrival",
+      "ar": "32 وصول",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "32 depart",
+      "ar": "32 انطلاق",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Agence locale de l'emploi",
+      "ar": "الوكالة المحلية للتشغيل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ancien bureau de l'inspection du travail",
+      "ar": "مكتب مفتشية العمل القديم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ancien centre de l'artisanat traditionnel",
+      "ar": "المركز القديم للصناعة التقليدية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Annexe communale Cité Sonatiba",
+      "ar": "الملحقة البلدية حي سوناتيبا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aïn El-Djenane",
+      "ar": "عين الجنان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Banque Extérieure d'Algérie",
+      "ar": "البنك الخارجي الجزائري",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bebbane Mesbah",
+      "ar": "ببان مصباح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Boutiques Taj Es-Sultan",
+      "ar": "محلات تاج السلطان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bureau de poste",
+      "ar": "مكتب البريد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Carrefour (Cimetière)",
+      "ar": "مفترق الطرق (المقبرة)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Carrefour (Sûreté de Wilaya)",
+      "ar": "مفترق الطرق (أمن الولاية)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Carrefour (Université)",
+      "ar": "مفترق الطرق (الجامعة)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Carrefour (Zaaroura)",
+      "ar": "مفترق الطرق (الزعرورة)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Carrefour Aïn Gassem",
+      "ar": "مفترق عين قاسم",
+      "review": "pending",
+      "note": "Aïn Gassem: Arabic spelling unverified (قاسم / قسام)"
+    },
+    {
+      "field": "name",
+      "text": "Carrefour du Centre Équestre",
+      "ar": "مفترق المركز الفروسي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Centre commercial El-Yousr",
+      "ar": "المركز التجاري اليسر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité 105 Logements",
+      "ar": "حي 105 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité 204 Logements",
+      "ar": "حي 204 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité 220 Logements",
+      "ar": "حي 220 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité 282 Logements",
+      "ar": "حي 282 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité 40 Logements",
+      "ar": "حي 40 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Aïn Mesbah",
+      "ar": "حي عين مصباح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Chara",
+      "ar": "حي شارا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité El Manar 1",
+      "ar": "حي المنار 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité El Manar 2",
+      "ar": "حي المنار 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité El-Hachemi Larbi",
+      "ar": "حي الهاشمي العربي",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cité Errahma",
+      "ar": "حي الرحمة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Es-Sania - Poste Sonelgaz",
+      "ar": "حي السانية - مركز سونلغاز",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Guitoun",
+      "ar": "حي قيطون",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Ibn Badis",
+      "ar": "حي ابن باديس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Kharroubi Miloud (1900 logts)",
+      "ar": "حي خروبي ميلود (1900 مسكن)",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cité administrative des 100 Bureaux",
+      "ar": "الحي الإداري 100 مكتب",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité la Glacière",
+      "ar": "حي لاغلاسيار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Commerces Cité 405 logts",
+      "ar": "محلات تجارية حي 405 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Complexe de proximité El-Madrassa",
+      "ar": "مركب جواري المدرسة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Direction de l'Action Sociale",
+      "ar": "مديرية النشاط الاجتماعي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Direction de la Protection Civile",
+      "ar": "مديرية الحماية المدنية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Direction du Cadastre et de la Conservation Foncière",
+      "ar": "مديرية المسح العقاري والمحافظة العقارية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El-Karia",
+      "ar": "القرية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ensembles résidentiels Zaaroura",
+      "ar": "المجمعات السكنية الزعرورة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Entrée du village",
+      "ar": "مدخل القرية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Garde communale",
+      "ar": "الحرس البلدي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gare routière (Aïn Kasma)",
+      "ar": "محطة نقل المسافرين (عين قسمة)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gare routière (Est)",
+      "ar": "محطة نقل المسافرين (الشرق)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hôpital El-Mitidji",
+      "ar": "مستشفى المتيجي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hôpital Mirveau",
+      "ar": "مستشفى ميرفو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hôpital Youcef Damerdji",
+      "ar": "مستشفى يوسف دمرجي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Immeubles El-Fida",
+      "ar": "عمارات الفداء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Immeubles El-Fida 1",
+      "ar": "عمارات الفداء 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Immeubles El-Fida 2",
+      "ar": "عمارات الفداء 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Institut d'éducation",
+      "ar": "معهد التربية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Institut des sciences agricoles",
+      "ar": "معهد العلوم الفلاحية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Régina",
+      "ar": "لاريجينا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Le Moulin",
+      "ar": "الطاحونة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Librairie Boukanoun",
+      "ar": "مكتبة بوكانون",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Logements LPA Zaaroura",
+      "ar": "السكنات الترقوية المدعمة الزعرورة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Lycée Ibn Rostom",
+      "ar": "ثانوية ابن رستم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Lycée polyvalent",
+      "ar": "ثانوية متعددة التخصصات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Maison de retraite",
+      "ar": "دار المسنين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Marché de légumes Sonatiba",
+      "ar": "سوق الخضر سوناتيبا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Marché du Belvédère",
+      "ar": "سوق بلفيدير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mosquée As-Salam",
+      "ar": "مسجد السلام",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mosquée Cité Et-Toffah",
+      "ar": "مسجد حي التفاح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mosquée de la Cité 282 Logements",
+      "ar": "مسجد حي 282 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Naftal",
+      "ar": "نفطال",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Nouveau lycée",
+      "ar": "الثانوية الجديدة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Nouveau siège de la BADR",
+      "ar": "المقر الجديد لبنك الفلاحة والتنمية الريفية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Parc communal",
+      "ar": "الحظيرة البلدية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Pharmacie Cité AADL",
+      "ar": "صيدلية حي عدل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Polyclinique",
+      "ar": "عيادة متعددة الخدمات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Radio locale",
+      "ar": "الإذاعة المحلية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Restaurant (Université de formation continue)",
+      "ar": "مطعم (جامعة التكوين المتواصل)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Restaurant UFC",
+      "ar": "مطعم جامعة التكوين المتواصل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Rond-point Titanic",
+      "ar": "مدور تيتانيك",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Résidence universitaire des 2 000 Lits",
+      "ar": "الإقامة الجامعية 2000 سرير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Résidence universitaire des 2000 Lits",
+      "ar": "الإقامة الجامعية 2000 سرير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sersou",
+      "ar": "السرسو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Souk El-Fellah (Bellevue)",
+      "ar": "سوق الفلاح (بلفو)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Stade Kaïd Ahmed",
+      "ar": "ملعب قايد أحمد",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Station",
+      "ar": "محطة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Station Affaires Religieuses",
+      "ar": "محطة الشؤون الدينية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Station Karjoua",
+      "ar": "محطة كرجوة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Station de lavage Lekadate",
+      "ar": "محطة غسل لكدات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Station-service Boufateh",
+      "ar": "محطة الخدمات بوفاتح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Terminus Cité Sonatiba",
+      "ar": "المحطة النهائية حي سوناتيبا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Terminus Cité des Pommes",
+      "ar": "المحطة النهائية حي التفاح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tournage Hammani",
+      "ar": "مخرطة حماني",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Trésor public",
+      "ar": "الخزينة العمومية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Unité républicaine de sécurité",
+      "ar": "وحدة الأمن الجمهوري",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Université (Le Jardin)",
+      "ar": "الجامعة (لوجاردان)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Université Karman",
+      "ar": "جامعة كرمان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Université Le Jardin",
+      "ar": "جامعة لوجاردان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "École Primaire",
+      "ar": "مدرسة ابتدائية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "École primaire Base n° 5",
+      "ar": "مدرسة ابتدائية القاعدة رقم 5",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Arrêt Station Beni Douala",
+      "ar": "موقف محطة بني دوالة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Arrêt la mairie",
+      "ar": "موقف البلدية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Casorale : Vers la tour / Beni-Douala / nouvelles gare",
+      "ar": "كازورال : نحو البرج / بني دوالة / المحطة الجديدة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hasnaoua",
+      "ar": "حسناوة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Kef Naâdja",
+      "ar": "كاف النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Tour",
+      "ar": "البرج",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Tour : Vers Beni-Douala / Oued Aissi",
+      "ar": "البرج : نحو بني دوالة / واد عيسي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Tour : Vers centre-ville / station Boukhalfa",
+      "ar": "البرج : نحو مركز المدينة / محطة بوخالفة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Salle des fêtes Yazourenne",
+      "ar": "قاعة الحفلات يزورن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Stade 1er Novembre",
+      "ar": "ملعب أول نوفمبر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Station Beni Douala",
+      "ar": "محطة بني دوالة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Station Boukhalfa",
+      "ar": "محطة بوخالفة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tour",
+      "ar": "البرج",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Vers Station multimodale / nouvelle gare routière",
+      "ar": "نحو المحطة متعددة الوسائط / محطة نقل المسافرين الجديدة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Vers centre-ville / Artisanat",
+      "ar": "نحو مركز المدينة / الصناعة التقليدية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "la mairie",
+      "ar": "البلدية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "04 Chemains",
+      "ar": "04 طرقات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "1er Mai",
+      "ar": "أول ماي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "4 Saison",
+      "ar": "4 فصول",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "5 Maisons",
+      "ar": "5 دور",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "AOTU.A",
+      "ar": "AOTU.A",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "APC Kouba",
+      "ar": "المجلس الشعبي البلدي للقبة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aero Habitat",
+      "ar": "إيروهابيتا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aerohabitat",
+      "ar": "إيروهابيتا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aeroport d'Alger H.B",
+      "ar": "مطار الجزائر H.B",
+      "review": "checked",
+      "note": "acronym kept Latin: H.B"
+    },
+    {
+      "field": "name",
+      "text": "Ain Allah Station de Bus",
+      "ar": "عين الله محطة الحافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Arret La Glacière",
+      "ar": "موقف لاغلاسيار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Arret de bus ONAB",
+      "ar": "موقف حافلات ONAB",
+      "review": "checked",
+      "note": "acronym kept Latin: ONAB"
+    },
+    {
+      "field": "name",
+      "text": "Arrêt Djenane El Kares",
+      "ar": "موقف جنان الكارس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Avenue Ahmed Ghermoul",
+      "ar": "شارع أحمد غرمول",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Azure Plage",
+      "ar": "أزور بلاج",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aérohabitat",
+      "ar": "إيروهابيتا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport Terminal International",
+      "ar": "مطار المحطة الدولية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport d'Alger",
+      "ar": "مطار الجزائر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aïn Benian - Gare routière",
+      "ar": "عين بنيان - محطة نقل المسافرين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aïn Benian Cimetière",
+      "ar": "عين بنيان المقبرة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aïn Naâdja",
+      "ar": "عين النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "BD Abdrrahmane Taleb",
+      "ar": "شارع عبد الرحمان طالب",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bab El Oued",
+      "ar": "باب الوادي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bab El Oued (Ali Basta)",
+      "ar": "باب الوادي (علي بسطة)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bab Ezzouar",
+      "ar": "باب الزوار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bab Ezzouar vers El-Harrach et Alger",
+      "ar": "باب الزوار نحو الحراش والجزائر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Baba Ali",
+      "ar": "بابا علي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bachdjarah la Poste",
+      "ar": "باش جراح البريد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bachdjerrah 2",
+      "ar": "باش جراح 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bains Romains",
+      "ar": "الحمامات الرومانية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Baranes Triouli",
+      "ar": "برانس تريولي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Baro Roudj",
+      "ar": "بارو رودج",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Barreaux rouges",
+      "ar": "بارو روج",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bazita",
+      "ar": "بازيتا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Baïnem",
+      "ar": "بينام",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Baïnem Falaise",
+      "ar": "بينام الجرف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bel Air - La Glacière",
+      "ar": "بل إير - لاغلاسيار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Belvédère",
+      "ar": "بلفيدير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ben Aknoun Station",
+      "ar": "محطة ابن عكنون",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ben Amar",
+      "ar": "بن عمار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Biotic",
+      "ar": "بيوتيك",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bir Khadem Marché",
+      "ar": "بئر خادم السوق",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bir Khadem Stade",
+      "ar": "بئر خادم الملعب",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bir Mourad Rais - CNAS",
+      "ar": "بئر مراد رايس - الصندوق الوطني للتأمينات الاجتماعية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Birtouta",
+      "ar": "بئر توتة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Blue Note",
+      "ar": "Blue Note",
+      "review": "checked",
+      "note": "brand kept Latin"
+    },
+    {
+      "field": "name",
+      "text": "Bois des Cars",
+      "ar": "بوا دي كار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bouchaoui CNR",
+      "ar": "بوشاوي CNR",
+      "review": "checked",
+      "note": "acronym kept Latin: CNR"
+    },
+    {
+      "field": "name",
+      "text": "Bouchaoui Mosquee en-Nasr",
+      "ar": "بوشاوي مسجد النصر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bouchaoui Polyclinique",
+      "ar": "بوشاوي عيادة متعددة الخدمات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bouchaoui École Mouloud Feraoun",
+      "ar": "بوشاوي مدرسة مولود فرعون",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Boulevard Bougara",
+      "ar": "شارع بوقرة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bourouba (Cimetiere)",
+      "ar": "بوروبة (المقبرة)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bourouba (Cimetière)",
+      "ar": "بوروبة (المقبرة)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bouskour",
+      "ar": "بوسكور",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bousmaha",
+      "ar": "بوسماحة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bouzareah",
+      "ar": "بوزريعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bouzaréah - Départ ETUSA",
+      "ar": "بوزريعة - انطلاق إيتوزا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Braidia",
+      "ar": "برايدية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Brise Marine",
+      "ar": "النسيم البحري",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "CEM Abdelhamid Ben Badis",
+      "ar": "متوسطة عبد الحميد بن باديس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "CEM les Freres Boudouara",
+      "ar": "متوسطة الإخوة بودوارة",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "CFPA Ain Taya",
+      "ar": "مركز التكوين المهني والتمهين عين طاية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "CHU Ait Ali Idir",
+      "ar": "المركز الاستشفائي الجامعي آيت علي إدير",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "CIté Gai Soleil",
+      "ar": "حي غاي صولاي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "CNR",
+      "ar": "CNR",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Café Chergui",
+      "ar": "مقهى الشرقي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Calvaire",
+      "ar": "كالفير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Carnot",
+      "ar": "كارنو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Caroubier - Centre Équestre",
+      "ar": "الخروبة - المركز الفروسي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Carrefour Djnane Sfari",
+      "ar": "مفترق جنان سفاري",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Carrefour El Marsa",
+      "ar": "مفترق المرسى",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Carrefour Souidani",
+      "ar": "مفترق سويدانية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Carroubier Gare Routière",
+      "ar": "الخروبة محطة نقل المسافرين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Centre Mokhtar Belkacem",
+      "ar": "مركز مختار بلقاسم",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Centre National de Recherche de Bouchaoui",
+      "ar": "المركز الوطني للبحث ببوشاوي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Centre cynégétique de Zéralda",
+      "ar": "مركز الصيد بزرالدة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cercle National de l'Armee - 2 -",
+      "ar": "النادي الوطني للجيش - 2 -",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cercle National de l'Armée 2",
+      "ar": "النادي الوطني للجيش 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cercle national de l'armée",
+      "ar": "النادي الوطني للجيش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cercle national de l'armée - 2 -",
+      "ar": "النادي الوطني للجيش - 2 -",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Château Boumediene",
+      "ar": "شاتو بومدين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Châteauneuf",
+      "ar": "شاتونوف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Chéraga-Gare routière",
+      "ar": "الشراقة-محطة نقل المسافرين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cimetiere des Martyrs",
+      "ar": "مقبرة الشهداء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cimetière d'Aïn Benian",
+      "ar": "مقبرة عين بنيان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cimetière des Martyrs",
+      "ar": "مقبرة الشهداء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cite 720 Logements 2",
+      "ar": "حي 720 مسكن 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cite El Hayet",
+      "ar": "حي الحياة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cite Faouci",
+      "ar": "حي فاوسي",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cite Fellag Mohamed ( Mimosa)",
+      "ar": "حي فلاق محمد (ميموزا)",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cite Mauriace - Staoueli -",
+      "ar": "حي موريس - سطاوالي -",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cite Maya",
+      "ar": "حي مايا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cite Mer Soleil",
+      "ar": "حي مير صولاي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cite Taher El Ayeb",
+      "ar": "حي طاهر العايب",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cite Youcef Boubaya (Sobimaf)",
+      "ar": "حي يوسف بوباية (سوبيماف)",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cite d'Urgence",
+      "ar": "حي الطوارئ",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité 138 Logements",
+      "ar": "حي 138 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité 720 Logements, Site 2",
+      "ar": "حي 720 مسكن، الموقع 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité AADL Sidi Abdallah",
+      "ar": "حي عدل سيدي عبد الله",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité AADL Sidi Abdellah",
+      "ar": "حي عدل سيدي عبد الله",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Amirouche",
+      "ar": "حي عميروش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Ammar Boukikaz",
+      "ar": "حي عمار بوكيكاز",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cité Boukikaz Amar",
+      "ar": "حي بوكيكاز عمار",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cité DNC",
+      "ar": "حي DNC",
+      "review": "checked",
+      "note": "acronym kept Latin: DNC"
+    },
+    {
+      "field": "name",
+      "text": "Cité El Bahia",
+      "ar": "حي البهية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité En-Nadjah",
+      "ar": "حي النجاح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Ennadjah",
+      "ar": "حي النجاح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Faouci",
+      "ar": "حي فاوسي",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cité La Radieuse",
+      "ar": "حي لاراديوز",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Maya",
+      "ar": "حي مايا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité Rabia Tahar",
+      "ar": "حي ربيعة الطاهر",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cité Universitaire",
+      "ar": "الحي الجامعي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité jeunes filles",
+      "ar": "حي الشابات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Colonne Voirol",
+      "ar": "كولون فوارول",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Colonne Voirole",
+      "ar": "كولون فوارول",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Complexe Touristique",
+      "ar": "المركب السياحي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Copemad",
+      "ar": "كوبيماد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "DG Protection Civile",
+      "ar": "المديرية العامة للحماية المدنية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Dar Diaf",
+      "ar": "دار الضياف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Dayra",
+      "ar": "الدائرة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Deux Moulins",
+      "ar": "دو مولان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Diar Djemaa",
+      "ar": "ديار الجماعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Diar Djemâa",
+      "ar": "ديار الجماعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Diar El Gharb 1",
+      "ar": "ديار الغرب 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Diar El Gharb 2",
+      "ar": "ديار الغرب 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Didouche Mourad (Messonier)",
+      "ar": "ديدوش مراد (ميسونييه)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Djenan Mabrouk",
+      "ar": "جنان مبروك",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Djenane El Kares",
+      "ar": "جنان الكارس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Domaine Hadjeri Ahmed",
+      "ar": "ضيعة حجري أحمد",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Domaine Khalloufi",
+      "ar": "ضيعة خلوفي",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Domaine Si Boualem",
+      "ar": "ضيعة سي بوعلام",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Drid Hocine",
+      "ar": "دريد حسين",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Durafour",
+      "ar": "دورافور",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Dérafour",
+      "ar": "دورافور",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "ETUSA El Harrach",
+      "ar": "إيتوزا الحراش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Echaba",
+      "ar": "الشابة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ecole Supérieur de Banque",
+      "ar": "المدرسة العليا للبنوك",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ecoteh *",
+      "ar": "Ecoteh *",
+      "review": "checked",
+      "note": "brand kept Latin"
+    },
+    {
+      "field": "name",
+      "text": "El Alia",
+      "ar": "العالية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Anassseur Station multimodale",
+      "ar": "العناصر محطة متعددة الوسائط",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Annasser 1",
+      "ar": "العناصر 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Aourassi",
+      "ar": "الأوراسي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Biar",
+      "ar": "الابيار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Biar Stade",
+      "ar": "الابيار الملعب",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Hamiz - Cite en-Naser -",
+      "ar": "الحميز - حي الناصر -",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Hamiz Cite en-Nasr",
+      "ar": "الحميز حي النصر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Hamiz Commissariat de Police",
+      "ar": "الحميز مفوضية الشرطة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Karia ( les Dunes)",
+      "ar": "القرية ( الكثبان)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Kerma",
+      "ar": "الكرمة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Kettar",
+      "ar": "القطار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Madania",
+      "ar": "المدنية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Merdja",
+      "ar": "المرجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Mouradia",
+      "ar": "المرادية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Emiliano Zapata",
+      "ar": "إميليانو زاباتا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Escalier Mécanique",
+      "ar": "السلم الميكانيكي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Fital",
+      "ar": "فيتال",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Fort l'Empreur",
+      "ar": "حصن الإمبراطور",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Foyer",
+      "ar": "الإقامة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Freres El Selami",
+      "ar": "الإخوة السلامي",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Freres Madani",
+      "ar": "الإخوة مداني",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Frères El Sellami",
+      "ar": "الإخوة السلامي",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Frères Hameche",
+      "ar": "الإخوة حامش",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Frères Madani",
+      "ar": "الإخوة مداني",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Gare Routiere Reghaia",
+      "ar": "محطة نقل المسافرين رغاية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gare Routiere de Baraki",
+      "ar": "محطة نقل المسافرين ببراقي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gare Routière Reghaïa",
+      "ar": "محطة نقل المسافرين رغاية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gare Routière de Zéralda",
+      "ar": "محطة نقل المسافرين بزرالدة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gare Routière du Caroubier",
+      "ar": "محطة نقل المسافرين بالخروبة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gare routière Bachdjerrah 2 -ETUSA-",
+      "ar": "محطة نقل المسافرين باش جراح 2 -إيتوزا-",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ghermoul Polyclinique",
+      "ar": "غرمول عيادة متعددة الخدمات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Grand Rocher",
+      "ar": "غران روشي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Grande Poste",
+      "ar": "البريد المركزي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gue de Constantine",
+      "ar": "جسر قسنطينة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gue de Constantine Station de Bus",
+      "ar": "جسر قسنطينة محطة الحافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hamma",
+      "ar": "الحامة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hamoud Boualem",
+      "ar": "حمود بوعلام",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Harcha",
+      "ar": "حرشة",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Haï El Bina",
+      "ar": "حي البناء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Horizons Bleus",
+      "ar": "الآفاق الزرقاء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hotel le Beau Fayet",
+      "ar": "فندق لوبوفاييه",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hussein Dey",
+      "ar": "حسين داي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hôpital Maillot",
+      "ar": "مستشفى مايو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hôpital Militaire",
+      "ar": "المستشفى العسكري",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hôtel Dar Diaf",
+      "ar": "فندق دار الضياف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hôtel Es-Safir",
+      "ar": "فندق السفير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "ITFC",
+      "ar": "ITFC",
+      "review": "checked",
+      "note": "code"
+    },
+    {
+      "field": "name",
+      "text": "Inforba",
+      "ar": "إنفوربا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Intersection Entrée Aïn Benian",
+      "ar": "تقاطع مدخل عين بنيان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Jardin d'Essai",
+      "ar": "حديقة التجارب",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Krim Belkacem",
+      "ar": "كريم بلقاسم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Bridja",
+      "ar": "لابريجا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Bruyère",
+      "ar": "لابرييار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Cote Blanche",
+      "ar": "الساحل الأبيض",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Croix",
+      "ar": "لاكروا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Côte",
+      "ar": "الساحل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Glaciere",
+      "ar": "لاغلاسيار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Glacière",
+      "ar": "لاغلاسيار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Regite",
+      "ar": "لاريجيت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Vigie",
+      "ar": "لافيجي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La cité blanche",
+      "ar": "الحي الأبيض",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Lamara",
+      "ar": "لامارا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Larmaf",
+      "ar": "لارماف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Le marché",
+      "ar": "السوق",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Le phare",
+      "ar": "المنارة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Castors",
+      "ar": "الكاستور",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Dunes",
+      "ar": "الكثبان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Hotels",
+      "ar": "الفنادق",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Jasmins",
+      "ar": "الياسمين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Pompiers",
+      "ar": "رجال الإطفاء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Sources",
+      "ar": "الينابيع",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Tagarins",
+      "ar": "التاغارين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Tamaris",
+      "ar": "تاماريس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Vergers 1",
+      "ar": "البساتين 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Vergers 2",
+      "ar": "البساتين 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les Vergers 2 (Onalait)",
+      "ar": "البساتين 2 (الديوان الوطني للحليب)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Lotissement Michel",
+      "ar": "تجزئة ميشيل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Louni Arezki",
+      "ar": "لوني أرزقي",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Lycee Diplomatique Dergana",
+      "ar": "الثانوية الدبلوماسية درقانة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Lycée Bouamama",
+      "ar": "ثانوية بوعمامة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Lycée Diplomatique Dergana",
+      "ar": "الثانوية الدبلوماسية درقانة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Lycée Tarik Ibn Ziad",
+      "ar": "ثانوية طارق بن زياد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Lycée Zineb Oum El Massakine",
+      "ar": "ثانوية زينب أم المساكين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Maamria",
+      "ar": "المعمرية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mahelma",
+      "ar": "المعالمة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Maillot",
+      "ar": "مايو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Maquam E'Chahid",
+      "ar": "مقام الشهيد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Marcher Ain Naadja",
+      "ar": "سوق عين النعجة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Marché d'Aïn Benian",
+      "ar": "سوق عين بنيان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Maâmria",
+      "ar": "المعمرية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Miramar",
+      "ar": "ميرامار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mokrani 1",
+      "ar": "المقراني 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mosquee Benghazi",
+      "ar": "مسجد بنغازي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mosquée Okba Ibn Nafaa",
+      "ar": "مسجد عقبة بن نافع",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Musset",
+      "ar": "موسيه",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Nouvelle cité 11 décembre 1960",
+      "ar": "الحي الجديد 11 ديسمبر 1960",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Oasis",
+      "ar": "الواحة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Palais du Peuple",
+      "ar": "قصر الشعب",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Palm Beach",
+      "ar": "بالم بيتش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Parc de Beyrouth",
+      "ar": "حديقة بيروت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Parnet",
+      "ar": "بارني",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Pascale",
+      "ar": "باسكال",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Petit Bois",
+      "ar": "الغابة الصغيرة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place 11 Decembre 1960",
+      "ar": "ساحة 11 ديسمبر 1960",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place Al Smaa",
+      "ar": "ساحة السماع",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place Ferhani",
+      "ar": "ساحة فرحاني",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Place Geay",
+      "ar": "ساحة جاي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place des Martyrs",
+      "ar": "ساحة الشهداء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place des Martyrs Reghaia",
+      "ar": "ساحة الشهداء رغاية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place du 11 Décembre",
+      "ar": "ساحة 11 ديسمبر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Plateau, Bologhine",
+      "ar": "الهضبة، بولوغين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Polyclinique Phtisiologie",
+      "ar": "عيادة متعددة الخدمات لطب السل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Polyclinique de Bouchaoui",
+      "ar": "عيادة متعددة الخدمات ببوشاوي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Polyclinique de Phtysiologie",
+      "ar": "عيادة متعددة الخدمات لطب السل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Pont Smar",
+      "ar": "جسر السمار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Pont des Fusilles",
+      "ar": "جسر المعدومين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Port Saïd",
+      "ar": "بورسعيد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Quatre Chemins",
+      "ar": "الطرقات الأربعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Quatre Saisons",
+      "ar": "الفصول الأربعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Raïs Hamidou 1",
+      "ar": "الرايس حميدو 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Raïs Hamidou 2",
+      "ar": "الرايس حميدو 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Reber",
+      "ar": "ريبير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Remilla B.E.O",
+      "ar": "ريميلا B.E.O",
+      "review": "checked",
+      "note": "acronym kept Latin: B.E.O"
+    },
+    {
+      "field": "name",
+      "text": "Residece",
+      "ar": "الإقامة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Residence",
+      "ar": "الإقامة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Residence El Baraka",
+      "ar": "الإقامة البركة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Rochelle",
+      "ar": "روشيل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Rond-point Chéraga",
+      "ar": "مدور الشراقة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Rouiba Castor",
+      "ar": "الرويبة كاستور",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Rue Ahmed Ouaked",
+      "ar": "شارع أحمد واكد",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Rue Kaci Ameur",
+      "ar": "شارع قاسي عامر",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Résidence El Baraka",
+      "ar": "الإقامة البركة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "SEAAL Heuraoua",
+      "ar": "سيال هراوة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "SNTP",
+      "ar": "SNTP",
+      "review": "checked",
+      "note": "acronym kept Latin: SNTP"
+    },
+    {
+      "field": "name",
+      "text": "Saint Raphaël",
+      "ar": "سان رافاييل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Saïd Hamdine",
+      "ar": "سعيد حمدين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Scala",
+      "ar": "سكالا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Secouto",
+      "ar": "سيكوتو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Secoutto",
+      "ar": "سيكوتو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Seminaire",
+      "ar": "سيمينير",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sidi Abdellah",
+      "ar": "سيدي عبد الله",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sidi M'hamed",
+      "ar": "سيدي امحمد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sidi Rezine",
+      "ar": "سيدي رزين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sogral Caroubier",
+      "ar": "سوغرال الخروبة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sortie Bouchaoui",
+      "ar": "مخرج بوشاوي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Souachette",
+      "ar": "سواشات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Souk El Fellah",
+      "ar": "سوق الفلاح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Soumam",
+      "ar": "الصومام",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Soummam",
+      "ar": "الصومام",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Stade Mohamed Iguer",
+      "ar": "ملعب محمد إيقر",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Staouali",
+      "ar": "سطاوالي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Station Bir Morade Rais",
+      "ar": "محطة بئر مراد رايس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Station Hai El Badr",
+      "ar": "محطة حي البدر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Station Services",
+      "ar": "محطة الخدمات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Station Souidania",
+      "ar": "محطة سويدانية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Station de Taxi Inter-Wilaya",
+      "ar": "محطة سيارات الأجرة بين الولايات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "TVC ( ISFF)",
+      "ar": "TVC ( ISFF)",
+      "review": "checked",
+      "note": "acronym kept Latin: TVC, ISFF"
+    },
+    {
+      "field": "name",
+      "text": "Tagara",
+      "ar": "تاغارة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Triolet",
+      "ar": "تريوليه",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "USTHB",
+      "ar": "جامعة هواري بومدين للعلوم والتكنولوجيا",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Varrefour Souidani Boudjemaa",
+      "ar": "مفترق سويداني بوجمعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Vieux Kouba",
+      "ar": "القبة القديمة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Zerzouria",
+      "ar": "الزرزورية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Zéralda - Protection civile",
+      "ar": "زرالدة - الحماية المدنية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Zéralda Protection Civile",
+      "ar": "زرالدة الحماية المدنية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Zéralda S.M.M",
+      "ar": "زرالدة S.M.M",
+      "review": "checked",
+      "note": "acronym kept Latin: S.M.M"
+    },
+    {
+      "field": "name",
+      "text": "arrêt les Quatre Chemins",
+      "ar": "موقف الطرقات الأربعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "la Concorde",
+      "ar": "لاكونكورد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "la city blanche",
+      "ar": "الحي الأبيض",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "École Mohamed Baaziz",
+      "ar": "مدرسة محمد بعزيز",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "École Supérieure d'Hôtellerie et de Restauration d'Alger",
+      "ar": "المدرسة العليا للفندقة والإطعام بالجزائر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "1000 Logts",
+      "ar": "1000 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "1006 Logts 1",
+      "ar": "1006 مسكن 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "1006 Logts 2",
+      "ar": "1006 مسكن 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "1014 Logts",
+      "ar": "1014 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "407 Logts",
+      "ar": "407 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "5 eme Arrondissment",
+      "ar": "المقاطعة 5",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "50 Logts",
+      "ar": "50 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "500 Logs 1",
+      "ar": "500 مسكن 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "500 Logs 1 bus stop",
+      "ar": "500 مسكن 1 موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "500 Logs 2",
+      "ar": "500 مسكن 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "500 Logs 2 bus stop",
+      "ar": "500 مسكن 2 موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "600 Logs",
+      "ar": "600 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "600 Logs bus stop",
+      "ar": "600 مسكن موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "AADL 1",
+      "ar": "عدل 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "AADL 2",
+      "ar": "عدل 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aldjazzar",
+      "ar": "الجزار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bizard",
+      "ar": "بيزار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Boussekine",
+      "ar": "بوسكين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "CNEP",
+      "ar": "الصندوق الوطني للتوفير والاحتياط",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "CPA",
+      "ar": "القرض الشعبي الجزائري",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "CPA bus stop",
+      "ar": "القرض الشعبي الجزائري موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cadastre",
+      "ar": "المسح العقاري",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Chadli 1",
+      "ar": "شاذلي 1",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Chadli 1 bus stop",
+      "ar": "شاذلي 1 موقف حافلات",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Chadli 2 bus platform",
+      "ar": "شاذلي 2 رصيف حافلات",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Chadli 2 bus stop",
+      "ar": "شاذلي 2 موقف حافلات",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Ecole Primaire",
+      "ar": "مدرسة ابتدائية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Hassi",
+      "ar": "الحاسي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "GR ETUS",
+      "ar": "محطة نقل المسافرين ETUS",
+      "review": "checked",
+      "note": "code kept Latin: ETUS"
+    },
+    {
+      "field": "name",
+      "text": "Gaoua 1",
+      "ar": "قاوة 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gaoua 2",
+      "ar": "قاوة 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Guessab ETUS",
+      "ar": "قصاب ETUS",
+      "review": "checked",
+      "note": "code kept Latin: ETUS"
+    },
+    {
+      "field": "name",
+      "text": "Guessab bus stop",
+      "ar": "قصاب موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hidhab 1 bus platform",
+      "ar": "الهضاب 1 رصيف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hidhab 1 bus stop",
+      "ar": "الهضاب 1 موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hidhab 2 bus platform",
+      "ar": "الهضاب 2 رصيف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hidhab 2 bus stop",
+      "ar": "الهضاب 2 موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hidhab 3 bus platform",
+      "ar": "الهضاب 3 رصيف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hidhab 3 bus stop",
+      "ar": "الهضاب 3 موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hidhab 4 bus platform",
+      "ar": "الهضاب 4 رصيف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hidhab 4 bus stop",
+      "ar": "الهضاب 4 موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hidhab 5 bus platform",
+      "ar": "الهضاب 5 رصيف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hidhab 6 Bus Platform",
+      "ar": "الهضاب 6 رصيف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hidhab 6 Bus Stop",
+      "ar": "الهضاب 6 موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Htatba",
+      "ar": "الحطاطبة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Kaaboub",
+      "ar": "كعبوب",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "La Cite",
+      "ar": "الحي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Laararsa 1",
+      "ar": "العرارسة 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Laararsa 1 bus stop",
+      "ar": "العرارسة 1 موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Laararsa 2",
+      "ar": "العرارسة 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Laararsa 2 bus stop",
+      "ar": "العرارسة 2 موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Les tours",
+      "ar": "الأبراج",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mahdi ETUS",
+      "ar": "المهدي ETUS",
+      "review": "checked",
+      "note": "code kept Latin: ETUS"
+    },
+    {
+      "field": "name",
+      "text": "Malizia ETUS",
+      "ar": "ماليزيا ETUS",
+      "review": "checked",
+      "note": "code kept Latin: ETUS"
+    },
+    {
+      "field": "name",
+      "text": "Maternite",
+      "ar": "دار الأمومة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Parc bus stop",
+      "ar": "الحديقة موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Plateforme de bus de l'Université de Sétif",
+      "ar": "رصيف حافلات جامعة سطيف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Rempart",
+      "ar": "السور",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Samu ETUS",
+      "ar": "سامو ETUS",
+      "review": "checked",
+      "note": "code kept Latin: ETUS"
+    },
+    {
+      "field": "name",
+      "text": "Samu bus stop",
+      "ar": "سامو موقف حافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sonalgaz",
+      "ar": "سونلغاز",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Souk",
+      "ar": "السوق",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Stade 500 logts",
+      "ar": "ملعب 500 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Stop",
+      "ar": "موقف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "University of Setif Bus Stop",
+      "ar": "موقف حافلات جامعة سطيف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "arret 5",
+      "ar": "موقف 5",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Beaux Arts",
+      "ar": "الفنون الجميلة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ben Haoua",
+      "ar": "بن هاوة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cheikh Ibn Eddine",
+      "ar": "الشيخ ابن الدين",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Cité 400 Logements",
+      "ar": "حي 400 مسكن",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité 5 Juillet",
+      "ar": "حي 5 جويلية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité 5 Juillet - Centre",
+      "ar": "حي 5 جويلية - مركز",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Cité CIA",
+      "ar": "حي CIA",
+      "review": "checked",
+      "note": "acronym kept Latin: CIA"
+    },
+    {
+      "field": "name",
+      "text": "Cour de la Culture",
+      "ar": "فناء الثقافة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Pont du 17 Octobre",
+      "ar": "جسر 17 أكتوبر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Route Oued Ain Sefra",
+      "ar": "طريق واد عين الصفراء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "SAA",
+      "ar": "الشركة الوطنية للتأمين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Université de Mostaganem",
+      "ar": "جامعة مستغانم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Kerrouche",
+      "ar": "الكروش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hamadi bus",
+      "ar": "حمادي حافلة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mouaïcia",
+      "ar": "المعيسية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aïn Tagourait - Cite 140 Logts -",
+      "ar": "عين تاقورايت - حي 140 مسكن -",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bou Ismaïl - la Poste -",
+      "ar": "بواسماعيل - البريد -",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bouharoun - CEM Gouadri Mohamed",
+      "ar": "بوهارون - متوسطة قوادري محمد",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Bousmaïl Gare Routière",
+      "ar": "بواسماعيل محطة نقل المسافرين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bousmaïl Protection Civile",
+      "ar": "بواسماعيل الحماية المدنية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "CDER - UDES",
+      "ar": "CDER - UDES",
+      "review": "checked",
+      "note": "acronym kept Latin: CDER, UDES"
+    },
+    {
+      "field": "name",
+      "text": "CFPA Kracheni Mohamed",
+      "ar": "مركز التكوين المهني والتمهين كراشني محمد",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Centre de Repos El Modjahidine",
+      "ar": "مركز راحة المجاهدين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Entree Bouharoun",
+      "ar": "مدخل بوهارون",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Fouka Marine",
+      "ar": "فوكة مارين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Khemisti - Station Services -",
+      "ar": "خميستي - محطة الخدمات -",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Khemisti Marine - Port -",
+      "ar": "خميستي مارين - الميناء -",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Place du 1er Novembre",
+      "ar": "ساحة أول نوفمبر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Plage Colonel Abbas",
+      "ar": "شاطئ العقيد عباس",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Arrêt l'Escadron",
+      "ar": "موقف السرب",
+      "review": "pending",
+      "note": "Escadron: unit term unsure (سرب / سرية)"
+    }
+  ]
+}

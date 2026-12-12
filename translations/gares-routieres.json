@@ -1,0 +1,912 @@
+{
+  "package": "gares-routieres",
+  "draft": true,
+  "note": "SOGRAL station names and addresses, published in French only (#497): our Arabic, marked translation.",
+  "fields": [
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "fr",
+      "script": "latin",
+      "fill": {
+        "ar": "name_ar"
+      }
+    },
+    {
+      "field": "address",
+      "source": "address",
+      "lang": "fr",
+      "script": "latin",
+      "fill": {
+        "ar": "address_ar"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "field": "address",
+      "text": "Route nationale N°06 Zone Industriel Adrar",
+      "ar": "الطريق الوطني رقم 06 المنطقة الصناعية أدرار",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale n°52 Reggane",
+      "ar": "الطريق الوطني رقم 52 رقان",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Hammadia Chlef",
+      "ar": "الحمادية الشلف",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale des poids Lourds Laghouat",
+      "ar": "الطريق الوطني للوزن الثقيل الأغواط",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Saada Oum El Bouaghi",
+      "ar": "حي سعادة أم البواقي",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale n° 03 Commune de Batna",
+      "ar": "الطريق الوطني رقم 03 بلدية باتنة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "04 Chemins, Bejaia 06000",
+      "ar": "04 طرقات، بجاية 06000",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Commune El Hadjeb Biskra",
+      "ar": "بلدية الحاجب بسكرة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale N°46 Tolga Biskra",
+      "ar": "الطريق الوطني رقم 46 طولقة بسكرة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale n°06 debdaba Béchar",
+      "ar": "الطريق الوطني رقم 06 الدبدابة بشار",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Ramoul Blida",
+      "ar": "حي رمول البليدة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Rue Kebir Mohamed Larbaa",
+      "ar": "شارع كبير محمد الأربعاء",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale N°18 Vers Aïn Bessem Bouira.",
+      "ar": "الطريق الوطني رقم 18 نحو عين بسام البويرة.",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale n°08 Sour El Ghozlane",
+      "ar": "الطريق الوطني رقم 08 سور الغزلان",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Zone D'activité TDC Tamanrasset",
+      "ar": "منطقة النشاط TDC تمنراست",
+      "review": "checked",
+      "note": "brand kept Latin"
+    },
+    {
+      "field": "address",
+      "text": "Route Elma Lebiodh Chréa",
+      "ar": "طريق الماء الأبيض الشريعة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route de Constantine Tébessa",
+      "ar": "طريق قسنطينة تبسة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Zone D'activité El Ouenza",
+      "ar": "منطقة النشاط الونزة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Abou Techfine Tlemcen",
+      "ar": "أبو تاشفين تلمسان",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Tebouda Sebdou",
+      "ar": "حي تبودة سبدو",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité djerba Maghnia",
+      "ar": "حي جربة مغنية",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route de Ain Guessam Tiaret",
+      "ar": "طريق عين قاسم تيارت",
+      "review": "pending",
+      "note": "Ain Guessam: Arabic spelling unverified (قاسم / قسام)"
+    },
+    {
+      "field": "address",
+      "text": "Avenue de l’ALN B.P n°412 – 16040 – Hussein Dey (Alger)",
+      "ar": "شارع جيش التحرير الوطني صندوق بريد رقم 412 - 16040 - حسين داي (الجزائر)",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité El souk Hassi Bahbah",
+      "ar": "حي السوق حاسي بحبح",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale N°46 route de Boussaâda Djelfa",
+      "ar": "الطريق الوطني رقم 46 طريق بوسعادة الجلفة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité de la gare ferroviaire Jijel",
+      "ar": "حي محطة القطار جيجل",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Mohamed Boudiaf Sétif",
+      "ar": "حي محمد بوضياف سطيف",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Commune Sdi Boubkeur saida",
+      "ar": "بلدية سيدي بوبكر سعيدة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Commune de Ouled Brahim Saida",
+      "ar": "بلدية أولاد إبراهيم سعيدة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale n°94 Saida",
+      "ar": "الطريق الوطني رقم 94 سعيدة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale nord Sidi Djilali Sidi Bel Abbès",
+      "ar": "الطريق الوطني شمال سيدي جيلالي سيدي بلعباس",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Avenue de l'ALN  Annaba",
+      "ar": "شارع جيش التحرير الوطني عنابة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale N°44 El Bouni Annaba",
+      "ar": "الطريق الوطني رقم 44 البوني عنابة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route stratégique n 21 Guelma",
+      "ar": "الطريق الاستراتيجي رقم 21 قالمة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Bentellis Constantine",
+      "ar": "حي بن تليس قسنطينة",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "address",
+      "text": "Nouvelle ville universitaire 2 Ali Mendjeli El khroub",
+      "ar": "المدينة الجامعية الجديدة 2 علي منجلي الخروب",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "zone industrielle 01 palma Constantine.",
+      "ar": "المنطقة الصناعية 01 بالما قسنطينة.",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale N°1 Médea",
+      "ar": "الطريق الوطني رقم 1 المدية",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "cité 05 Juillet 1962 Mostaganem",
+      "ar": "حي 05 جويلية 1962 مستغانم",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Sonitex M'sila",
+      "ar": "حي سونيتكس المسيلة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Mekid Djilali Bouhanifia",
+      "ar": "حي مقيد جيلالي بوحنيفية",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "address",
+      "text": "Croisés des chemins Ghardaïa El Menia route des poids lourd",
+      "ar": "مفترق الطرق غرداية المنيعة طريق الوزن الثقيل",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Rue d’Aflou El Bayadh",
+      "ar": "شارع آفلو البيض",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "In Amenas Wilaya d'Illizi",
+      "ar": "إن أمناس ولاية إليزي",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route de l'aéroport Illizi",
+      "ar": "طريق المطار إليزي",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route des annassers Bordj Bou Arreridj",
+      "ar": "طريق العناصر برج بوعريريج",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "croisée des chemins deux routes nationales 84/16  Dréan El Taref",
+      "ar": "مفترق الطرق الطريقان الوطنيان 84/16 الذرعان الطارف",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité El Nasr 37000 Tindouf",
+      "ar": "حي النصر 37000 تندوف",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Halile Tissemsilt",
+      "ar": "حي حليلي تيسمسيلت",
+      "review": "pending",
+      "note": "Cité Halile: Arabic spelling unverified; person's name: our spelling"
+    },
+    {
+      "field": "address",
+      "text": "Cité 19 mars 1962",
+      "ar": "حي 19 مارس 1962",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Le Grand Maghreb Chechar Khenchla",
+      "ar": "حي المغرب الكبير ششار خنشلة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route de meskiana Khenchla",
+      "ar": "طريق مسكيانة خنشلة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Lahousnia M'daourouche Souk Ahras",
+      "ar": "حي الحوسنية مداوروش سوق أهراس",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Skanska Souk Ahras 41000.",
+      "ar": "حي سكانسكا سوق أهراس 41000.",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "N°391 Classe 11 Commune de Tipaza",
+      "ar": "رقم 391 القسم 11 بلدية تيبازة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité El wiam Mecheria",
+      "ar": "حي الوئام المشرية",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale n°06 Aïn Sefra",
+      "ar": "الطريق الوطني رقم 06 عين الصفراء",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale n°06 Naâma",
+      "ar": "الطريق الوطني رقم 06 النعامة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Hai zitoune route d’Oran Aïn Témouchent",
+      "ar": "حي الزيتون طريق وهران عين تموشنت",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Rue Mohamed khemisti Aïn Témouchent",
+      "ar": "شارع محمد خميستي عين تموشنت",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Bouheraoua commune de ghardaia",
+      "ar": "بوهراوة بلدية غرداية",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Commune de Ben Daoud Relizane",
+      "ar": "بلدية بن داود غليزان",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale N°51 Timimoun",
+      "ar": "الطريق الوطني رقم 51 تيميمون",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Rue El Charef Aougrout Timimoun",
+      "ar": "شارع الشارف أوقروت تيميمون",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale n°46 Ouled Djellal",
+      "ar": "الطريق الوطني رقم 46 أولاد جلال",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Zone Industrielle Ain Salah",
+      "ar": "المنطقة الصناعية إن صالح",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Rue les dunes 01 commune Touggourt",
+      "ar": "شارع الكثبان 01 بلدية تقرت",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "cité 19 Mars 1962 Djamaa",
+      "ar": "حي 19 مارس 1962 جامعة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route El Bayadh Aflou",
+      "ar": "طريق البيض آفلو",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route nationale n°16 Bir El Ater",
+      "ar": "الطريق الوطني رقم 16 بئر العاتر",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Cité Ahmed Zabana route nationale n°01 Ain Oussara",
+      "ar": "حي أحمد زبانة الطريق الوطني رقم 01 عين وسارة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Route Ain El Ibel Messaad",
+      "ar": "طريق عين الإبل مسعد",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Adrar",
+      "ar": "أدرار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Reggan",
+      "ar": "رقان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Chlef",
+      "ar": "الشلف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Laghouat",
+      "ar": "الأغواط",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Oum El Bouaghi",
+      "ar": "أم البواقي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Batna",
+      "ar": "باتنة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bejaia",
+      "ar": "بجاية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Biskra",
+      "ar": "بسكرة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tolga",
+      "ar": "طولقة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bechar",
+      "ar": "بشار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Blida",
+      "ar": "البليدة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Larbaa",
+      "ar": "الأربعاء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bouira",
+      "ar": "البويرة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sour El Ghozlane",
+      "ar": "سور الغزلان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tamanrasset",
+      "ar": "تمنراست",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Chrea",
+      "ar": "الشريعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ouenza",
+      "ar": "الونزة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tebessa",
+      "ar": "تبسة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Maghenia",
+      "ar": "مغنية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sebdou",
+      "ar": "سبدو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tlemcen",
+      "ar": "تلمسان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tiaret",
+      "ar": "تيارت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Alger",
+      "ar": "الجزائر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Djelfa",
+      "ar": "الجلفة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Hassi Bahbah",
+      "ar": "حاسي بحبح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Jijel",
+      "ar": "جيجل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Setif",
+      "ar": "سطيف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ouled Brahim",
+      "ar": "أولاد إبراهيم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Saida",
+      "ar": "سعيدة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sidi Boubker",
+      "ar": "سيدي بوبكر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sidi Bel Abbes",
+      "ar": "سيدي بلعباس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Annaba",
+      "ar": "عنابة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sidi Brahim",
+      "ar": "سيدي إبراهيم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Guelma",
+      "ar": "قالمة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Constantine - Ali Mendjili",
+      "ar": "قسنطينة - علي منجلي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Constantine - Pole d'Echange",
+      "ar": "قسنطينة - قطب التبادل",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Constantine - Sahraoui Tahar",
+      "ar": "قسنطينة - صحراوي الطاهر",
+      "review": "checked",
+      "note": "person's name: our spelling"
+    },
+    {
+      "field": "name",
+      "text": "Medea",
+      "ar": "المدية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mostaganem",
+      "ar": "مستغانم",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "M'Sila",
+      "ar": "المسيلة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bouhnififia",
+      "ar": "بوحنيفية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ouargla",
+      "ar": "ورقلة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Bayadh",
+      "ar": "البيض",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Illizi",
+      "ar": "إليزي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "In Amenas",
+      "ar": "إن أمناس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "BBA",
+      "ar": "BBA",
+      "review": "checked",
+      "note": "acronym kept Latin"
+    },
+    {
+      "field": "name",
+      "text": "Bouhadjar",
+      "ar": "بوحجار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Drean",
+      "ar": "الذرعان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tindouf",
+      "ar": "تندوف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tissemssilt",
+      "ar": "تيسمسيلت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Oued",
+      "ar": "الوادي",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Chechar",
+      "ar": "ششار",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Khenchla",
+      "ar": "خنشلة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mdaourouche",
+      "ar": "مداوروش",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Souk Ahras",
+      "ar": "سوق أهراس",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Tipaza",
+      "ar": "تيبازة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ain Sefra",
+      "ar": "عين الصفراء",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Mechrea",
+      "ar": "المشرية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Naama",
+      "ar": "النعامة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ain Temouchent 01",
+      "ar": "عين تموشنت 01",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ain Temouchent 02",
+      "ar": "عين تموشنت 02",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Gherdaia",
+      "ar": "غرداية",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Relizane",
+      "ar": "غليزان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aougrout",
+      "ar": "أوقروت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Timimoune",
+      "ar": "تيميمون",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ouled Djellal",
+      "ar": "أولاد جلال",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "In Saleh",
+      "ar": "إن صالح",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Touggourt",
+      "ar": "تقرت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Djanet",
+      "ar": "جانت",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Djamaa",
+      "ar": "جامعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aflou",
+      "ar": "آفلو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Bir El Ater",
+      "ar": "بئر العاتر",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Ain Oussara",
+      "ar": "عين وسارة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Messaad",
+      "ar": "مسعد",
+      "review": "checked"
+    }
+  ]
+}
