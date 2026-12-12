@@ -4,11 +4,11 @@
   "title_fr": "Tourisme en Algérie",
   "title_ar": "السياحة في الجزائر",
   "title_en": "Algeria tourism",
-  "record_count": 4259,
-  "geocoded_count": 4259,
+  "record_count": 4258,
+  "geocoded_count": 4258,
   "geocoded_pct": 100,
   "precision": {
-    "exact": 4224,
+    "exact": 4223,
     "approximate": 35
   },
   "estimated_universe": null,
@@ -28,7 +28,7 @@
     },
     {
       "file": "historic.json",
-      "count": 1179
+      "count": 1178
     },
     {
       "file": "lodging.json",
@@ -100,7 +100,7 @@
     "boundary_stone": 2,
     "bridge": 2,
     "building": 5,
-    "castle": 136,
+    "castle": 135,
     "church": 1,
     "church_building": 5,
     "château": 1,

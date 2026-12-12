@@ -94,6 +94,8 @@ const EXCLUDED_OSM = {
     "155362197", // historic-251  Commandement des Forces Navales (Alger)
     "1329600495", // historic-267  Gendarmerie de Oued Athmania (Mila)
     "10136173319", // historic-385  قاعدة الشهيد هداد (Tindouf)
+    // Military (2026-12-12, #603 audit): a fort inside the naval base in service.
+    "9248254171", // historic-376  قلعة المرسى الكبير (Oran)
   ]),
   // Three gendarmerie nationale units upstream had tagged as an artwork and two
   // viewpoints.

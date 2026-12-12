@@ -312,7 +312,7 @@
     },
     {
       "path": "packages/tourisme/data/historic.json",
-      "sha256": "438c171d37e303a1a9bc7f718fddf0dfeaca941f259e6779dbf0b531274ea978"
+      "sha256": "b49221a4379731e4a548723bbf493c2247d00f0a92b123c8341bea0b35e7bebd"
     },
     {
       "path": "packages/tourisme/data/lodging.json",
@@ -320,7 +320,7 @@
     },
     {
       "path": "packages/tourisme/data/metadata.json",
-      "sha256": "d3c524c15cbb97bbffa6490a6d32cd75f22aceb2b2787d70a0f74c4830b79b16"
+      "sha256": "ebf51779977a15ba78398c23287ef2e8f0dad03a4deed6afa2e489eea49bd157"
     },
     {
       "path": "packages/tourisme/data/parks.json",
@@ -333,7 +333,7 @@
   ],
   "total_datasets": 26,
   "total_entities": 34,
-  "total_records": 71229,
+  "total_records": 71228,
   "candidates": 2526,
   "reasons": {
     "approximate_coordinate": 1893,
@@ -2216,7 +2216,7 @@
     },
     {
       "dataset": "tourisme",
-      "total_records": 4259,
+      "total_records": 4258,
       "candidates": 200,
       "reasons": {
         "approximate_coordinate": 35,
@@ -2232,11 +2232,11 @@
         "title_fr": "Tourisme en Algérie",
         "title_ar": "السياحة في الجزائر",
         "title_en": "Algeria tourism",
-        "record_count": 4259,
-        "geocoded_count": 4259,
+        "record_count": 4258,
+        "geocoded_count": 4258,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 4224,
+          "exact": 4223,
           "approximate": 35
         },
         "estimated_universe": null,
@@ -2256,7 +2256,7 @@
           },
           {
             "file": "historic.json",
-            "count": 1179
+            "count": 1178
           },
           {
             "file": "lodging.json",
@@ -2328,7 +2328,7 @@
           "boundary_stone": 2,
           "bridge": 2,
           "building": 5,
-          "castle": 136,
+          "castle": 135,
           "church": 1,
           "church_building": 5,
           "château": 1,
@@ -2708,7 +2708,7 @@
     {
       "dataset": "tourisme",
       "entity": "historic.json",
-      "total_records": 1179,
+      "total_records": 1178,
       "candidates": 62,
       "reasons": {
         "approximate_coordinate": 13,
