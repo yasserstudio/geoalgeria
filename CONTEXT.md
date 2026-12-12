@@ -178,6 +178,10 @@ A named service on a **ground** transport network (bus, rail, tram), running ove
 _Avoid_: route, service
 _Note_: "route" is reserved for aviation, below. A Line is a service with many stops; a Route is one nonstop leg between two airports. The `_Avoid_` above is scoped to ground transport and does not apply to `@geoalgeria/aviation`.
 
+**Shape**:
+The drawn path of one bus Line, one MultiLineString from OSM, carrying a copy of its Line's name and termini so a map feature can label itself (`shapes.json`). A Line has at most one Shape; a Line without one stays in the directory.
+_Avoid_: route, geometry, trace
+
 **Line identity**:
 What makes two sources describe the same Line: its Operator plus its line number, compared without leading zeros ("02" is "2"). A lettered variant ("106B") is a different Line from its bare number.
 _Avoid_: ref match
