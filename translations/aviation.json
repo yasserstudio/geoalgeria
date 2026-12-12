@@ -1,6 +1,5 @@
 {
   "package": "aviation",
-  "draft": true,
   "note": "Airport names and addresses ANAC publishes in French only (#497): our Arabic and English, marked translation.",
   "fields": [
     {
@@ -313,7 +312,7 @@
       "field": "name",
       "text": "Aéroport d’Alger - Houari Boumediene",
       "ar": "مطار الجزائر - هواري بومدين",
-      "en": "Houari Boumediene Airport",
+      "en": "Algiers - Houari Boumediene Airport",
       "review": "checked"
     },
     {

@@ -69,6 +69,8 @@ const setif = gares.stationsByWilaya(19);
 أحرف عادية: "CONSTANTINE - POLE D'ECHANGE" يصبح "Constantine - Pole d'Echange".
 وتبقى المختصرات مثل BBA أو ALN بأحرف كبيرة.
 
+الأسماء والعناوين بالعربية. تنشر SOGRAL بالفرنسية فقط، لذا فإن `name_ar` و`address_ar` ترجمتنا المراجَعة، موسومة `"translation"` في `name_ar_source` و`address_ar_source` (ADR 0007).
+
 ## المصدر
 
 البيانات من **سوقرال – EPE SOGRAL Spa**، اعتمادًا على نسخة سجل سوقرال التي جُلبت من

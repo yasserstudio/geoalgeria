@@ -124,6 +124,8 @@ stay in capitals.
 
 **Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/ferroviaire.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull. A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
 
+Arabic names. A station with a Latin name and no Arabic on Wikidata or OpenStreetMap carries our reviewed translation in `name_ar`, marked `"translation"` in `name_ar_source` (ADR 0007).
+
 ## Source & licence
 
 A composite of **Wikidata** (CC0) and **OpenStreetMap** (© OpenStreetMap contributors,

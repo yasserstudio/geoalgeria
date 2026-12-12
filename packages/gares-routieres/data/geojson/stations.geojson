@@ -13,6 +13,8 @@
       "properties": {
         "id": "01-01",
         "name": "Adrar",
+        "name_ar": "أدرار",
+        "name_ar_source": "translation",
         "wilaya_code": "01",
         "commune_code": "0101",
         "commune": "Adrar",
@@ -29,6 +31,8 @@
         },
         "official_name": "Gare routière Ouchan Messaoud",
         "address": "Route nationale N°06 Zone Industriel Adrar",
+        "address_ar": "الطريق الوطني رقم 06 المنطقة الصناعية أدرار",
+        "address_ar_source": "translation",
         "surface_total_m2": 1966,
         "surface_built_m2": 983
       }
@@ -45,6 +49,8 @@
       "properties": {
         "id": "01-02",
         "name": "Reggan",
+        "name_ar": "رقان",
+        "name_ar_source": "translation",
         "wilaya_code": "01",
         "commune_code": "0104",
         "commune": "Reggane",
@@ -61,6 +67,8 @@
         },
         "official_name": "Gare routière Reggane",
         "address": "Route nationale n°52 Reggane",
+        "address_ar": "الطريق الوطني رقم 52 رقان",
+        "address_ar_source": "translation",
         "surface_total_m2": 16000,
         "surface_built_m2": 1000
       }
@@ -77,6 +85,8 @@
       "properties": {
         "id": "02-01",
         "name": "Chlef",
+        "name_ar": "الشلف",
+        "name_ar_source": "translation",
         "wilaya_code": "02",
         "commune_code": "0201",
         "commune": "Chlef",
@@ -93,6 +103,8 @@
         },
         "official_name": "Gare routière Karouzi Ben Abdallah",
         "address": "Hammadia Chlef",
+        "address_ar": "الحمادية الشلف",
+        "address_ar_source": "translation",
         "surface_total_m2": 50000,
         "surface_built_m2": 13000
       }
@@ -109,6 +121,8 @@
       "properties": {
         "id": "03-01",
         "name": "Laghouat",
+        "name_ar": "الأغواط",
+        "name_ar_source": "translation",
         "wilaya_code": "03",
         "commune_code": "0301",
         "commune": "Laghouat",
@@ -125,6 +139,8 @@
         },
         "official_name": "Gare routière Ben Mbarek Tahar",
         "address": "Route nationale des poids Lourds Laghouat",
+        "address_ar": "الطريق الوطني للوزن الثقيل الأغواط",
+        "address_ar_source": "translation",
         "surface_total_m2": 50000,
         "surface_built_m2": 5000
       }
@@ -141,6 +157,8 @@
       "properties": {
         "id": "04-01",
         "name": "Oum El Bouaghi",
+        "name_ar": "أم البواقي",
+        "name_ar_source": "translation",
         "wilaya_code": "04",
         "commune_code": "0401",
         "commune": "Oum El Bouaghi",
@@ -157,6 +175,8 @@
         },
         "official_name": "Gare routière des dix Martyrs de Djabel El Tarf Oum El Bouaghi",
         "address": "Cité Saada Oum El Bouaghi",
+        "address_ar": "حي سعادة أم البواقي",
+        "address_ar_source": "translation",
         "surface_total_m2": 29000,
         "surface_built_m2": 5372
       }
@@ -173,6 +193,8 @@
       "properties": {
         "id": "05-01",
         "name": "Batna",
+        "name_ar": "باتنة",
+        "name_ar_source": "translation",
         "wilaya_code": "05",
         "commune_code": "0501",
         "commune": "Batna",
@@ -189,6 +211,8 @@
         },
         "official_name": "Gare routière Echahid Mohamed Arar",
         "address": "Route nationale n° 03 Commune de Batna",
+        "address_ar": "الطريق الوطني رقم 03 بلدية باتنة",
+        "address_ar_source": "translation",
         "surface_total_m2": 40000,
         "surface_built_m2": 4353
       }
@@ -205,6 +229,8 @@
       "properties": {
         "id": "06-01",
         "name": "Bejaia",
+        "name_ar": "بجاية",
+        "name_ar_source": "translation",
         "wilaya_code": "06",
         "commune_code": "0601",
         "commune": "Bejaia",
@@ -221,6 +247,8 @@
         },
         "official_name": "Gare routière Zernouh Mohamed dit Hourani",
         "address": "04 Chemins, Bejaia 06000",
+        "address_ar": "04 طرقات، بجاية 06000",
+        "address_ar_source": "translation",
         "surface_total_m2": 44660,
         "surface_built_m2": 2100
       }
@@ -237,6 +265,8 @@
       "properties": {
         "id": "07-01",
         "name": "Biskra",
+        "name_ar": "بسكرة",
+        "name_ar_source": "translation",
         "wilaya_code": "07",
         "commune_code": "0732",
         "commune": "El Hadjeb",
@@ -253,6 +283,8 @@
         },
         "official_name": "Gare routière 05 juillet 1962",
         "address": "Commune El Hadjeb Biskra",
+        "address_ar": "بلدية الحاجب بسكرة",
+        "address_ar_source": "translation",
         "surface_total_m2": 93194,
         "surface_built_m2": 687975
       }
@@ -269,6 +301,8 @@
       "properties": {
         "id": "07-02",
         "name": "Tolga",
+        "name_ar": "طولقة",
+        "name_ar_source": "translation",
         "wilaya_code": "07",
         "commune_code": "0721",
         "commune": "Tolga",
@@ -285,6 +319,8 @@
         },
         "official_name": "Gare routière Tolga",
         "address": "Route nationale N°46 Tolga Biskra",
+        "address_ar": "الطريق الوطني رقم 46 طولقة بسكرة",
+        "address_ar_source": "translation",
         "surface_total_m2": 20000,
         "surface_built_m2": 91154
       }
@@ -301,6 +337,8 @@
       "properties": {
         "id": "08-01",
         "name": "Bechar",
+        "name_ar": "بشار",
+        "name_ar_source": "translation",
         "wilaya_code": "08",
         "commune_code": "0801",
         "commune": "Bechar",
@@ -317,6 +355,8 @@
         },
         "official_name": "Gare routière Rezoug Mohamed Béchar",
         "address": "Route nationale n°06 debdaba Béchar",
+        "address_ar": "الطريق الوطني رقم 06 الدبدابة بشار",
+        "address_ar_source": "translation",
         "surface_total_m2": 29400,
         "surface_built_m2": 6370
       }
@@ -333,6 +373,8 @@
       "properties": {
         "id": "09-01",
         "name": "Blida",
+        "name_ar": "البليدة",
+        "name_ar_source": "translation",
         "wilaya_code": "09",
         "commune_code": "0901",
         "commune": "Blida",
@@ -349,6 +391,8 @@
         },
         "official_name": "Gare routière Chahid Farouk Baila Blida",
         "address": "Cité Ramoul Blida",
+        "address_ar": "حي رمول البليدة",
+        "address_ar_source": "translation",
         "surface_total_m2": 56000,
         "surface_built_m2": 1200
       }
@@ -365,6 +409,8 @@
       "properties": {
         "id": "09-02",
         "name": "Larbaa",
+        "name_ar": "الأربعاء",
+        "name_ar_source": "translation",
         "wilaya_code": "09",
         "commune_code": "0921",
         "commune": "Larbaa",
@@ -381,6 +427,8 @@
         },
         "official_name": "Gare routière Echahid Tetbirt Mohamed",
         "address": "Rue Kebir Mohamed Larbaa",
+        "address_ar": "شارع كبير محمد الأربعاء",
+        "address_ar_source": "translation",
         "surface_total_m2": 14000,
         "surface_built_m2": 500
       }
@@ -397,6 +445,8 @@
       "properties": {
         "id": "10-01",
         "name": "Bouira",
+        "name_ar": "البويرة",
+        "name_ar_source": "translation",
         "wilaya_code": "10",
         "commune_code": "1001",
         "commune": "Bouira",
@@ -413,6 +463,8 @@
         },
         "official_name": "Gare routière Aigoune Mohamed Dit Antar",
         "address": "Route nationale N°18 Vers Aïn Bessem Bouira.",
+        "address_ar": "الطريق الوطني رقم 18 نحو عين بسام البويرة.",
+        "address_ar_source": "translation",
         "surface_total_m2": 41300,
         "surface_built_m2": 1290
       }
@@ -429,6 +481,8 @@
       "properties": {
         "id": "10-02",
         "name": "Sour El Ghozlane",
+        "name_ar": "سور الغزلان",
+        "name_ar_source": "translation",
         "wilaya_code": "10",
         "commune_code": "1038",
         "commune": "Sour El Ghozlane",
@@ -445,6 +499,8 @@
         },
         "official_name": "Gare routière Mansouri El Mougafi",
         "address": "Route nationale n°08 Sour El Ghozlane",
+        "address_ar": "الطريق الوطني رقم 08 سور الغزلان",
+        "address_ar_source": "translation",
         "surface_total_m2": 15000,
         "surface_built_m2": 723
       }
@@ -461,6 +517,8 @@
       "properties": {
         "id": "11-01",
         "name": "Tamanrasset",
+        "name_ar": "تمنراست",
+        "name_ar_source": "translation",
         "wilaya_code": "11",
         "commune_code": "1101",
         "commune": "Tamanrasset",
@@ -477,6 +535,8 @@
         },
         "official_name": "Gare routière El Moudjahid Zennani Abderrahmane",
         "address": "Zone D'activité TDC Tamanrasset",
+        "address_ar": "منطقة النشاط TDC تمنراست",
+        "address_ar_source": "translation",
         "surface_total_m2": 20000,
         "surface_built_m2": 1507
       }
@@ -493,6 +553,8 @@
       "properties": {
         "id": "12-01",
         "name": "Tebessa",
+        "name_ar": "تبسة",
+        "name_ar_source": "translation",
         "wilaya_code": "12",
         "commune_code": "1201",
         "commune": "Tébessa",
@@ -509,6 +571,8 @@
         },
         "official_name": "Gare routière El Moudjahid Hocine Ait Ahmed",
         "address": "Route de Constantine Tébessa",
+        "address_ar": "طريق قسنطينة تبسة",
+        "address_ar_source": "translation",
         "surface_total_m2": 57439,
         "surface_built_m2": 4068
       }
@@ -525,6 +589,8 @@
       "properties": {
         "id": "12-02",
         "name": "Chrea",
+        "name_ar": "الشريعة",
+        "name_ar_source": "translation",
         "wilaya_code": "12",
         "commune_code": "1203",
         "commune": "Cheria",
@@ -541,6 +607,8 @@
         },
         "official_name": "Gare routière Chréa",
         "address": "Route Elma Lebiodh Chréa",
+        "address_ar": "طريق الماء الأبيض الشريعة",
+        "address_ar_source": "translation",
         "surface_total_m2": 10000,
         "surface_built_m2": 1106
       }
@@ -557,6 +625,8 @@
       "properties": {
         "id": "12-03",
         "name": "Ouenza",
+        "name_ar": "الونزة",
+        "name_ar_source": "translation",
         "wilaya_code": "12",
         "commune_code": "1219",
         "commune": "Ouenza",
@@ -573,6 +643,8 @@
         },
         "official_name": "Gare routière 18 Février Ouenza",
         "address": "Zone D'activité El Ouenza",
+        "address_ar": "منطقة النشاط الونزة",
+        "address_ar_source": "translation",
         "surface_total_m2": 20000,
         "surface_built_m2": 800
       }
@@ -589,6 +661,8 @@
       "properties": {
         "id": "13-01",
         "name": "Tlemcen",
+        "name_ar": "تلمسان",
+        "name_ar_source": "translation",
         "wilaya_code": "13",
         "commune_code": "1301",
         "commune": "Tlemcen",
@@ -605,6 +679,8 @@
         },
         "official_name": "Gare routière Yahia Bachir",
         "address": "Abou Techfine Tlemcen",
+        "address_ar": "أبو تاشفين تلمسان",
+        "address_ar_source": "translation",
         "surface_total_m2": 70673,
         "surface_built_m2": 3902
       }
@@ -621,6 +697,8 @@
       "properties": {
         "id": "13-02",
         "name": "Sebdou",
+        "name_ar": "سبدو",
+        "name_ar_source": "translation",
         "wilaya_code": "13",
         "commune_code": "1335",
         "commune": "Sebdou",
@@ -637,6 +715,8 @@
         },
         "official_name": "Gare routière Sebdou",
         "address": "Cité Tebouda Sebdou",
+        "address_ar": "حي تبودة سبدو",
+        "address_ar_source": "translation",
         "surface_total_m2": 45000,
         "surface_built_m2": 292
       }
@@ -653,6 +733,8 @@
       "properties": {
         "id": "13-03",
         "name": "Maghenia",
+        "name_ar": "مغنية",
+        "name_ar_source": "translation",
         "wilaya_code": "13",
         "commune_code": "1327",
         "commune": "Maghnia",
@@ -669,6 +751,8 @@
         },
         "official_name": "Gare routière Maghnia",
         "address": "Cité djerba Maghnia",
+        "address_ar": "حي جربة مغنية",
+        "address_ar_source": "translation",
         "surface_total_m2": 63513,
         "surface_built_m2": 545492
       }
@@ -685,6 +769,8 @@
       "properties": {
         "id": "14-02",
         "name": "Tiaret",
+        "name_ar": "تيارت",
+        "name_ar_source": "translation",
         "wilaya_code": "14",
         "commune_code": "1401",
         "commune": "Tiaret",
@@ -701,6 +787,8 @@
         },
         "official_name": "Gare routière Echahid Yettouche El Hadj",
         "address": "Route de Ain Guessam Tiaret",
+        "address_ar": "طريق عين قاسمة تيارت",
+        "address_ar_source": "translation",
         "surface_total_m2": 40000,
         "surface_built_m2": 3000
       }
@@ -717,6 +805,8 @@
       "properties": {
         "id": "16-01",
         "name": "Alger",
+        "name_ar": "الجزائر",
+        "name_ar_source": "translation",
         "wilaya_code": "16",
         "commune_code": "1617",
         "commune": "Hussein Dey",
@@ -733,6 +823,8 @@
         },
         "official_name": "La gare routière des Grands Invalides de la guerre de libération nationale",
         "address": "Avenue de l’ALN B.P n°412 – 16040 – Hussein Dey (Alger)",
+        "address_ar": "شارع جيش التحرير الوطني صندوق بريد رقم 412 - 16040 - حسين داي (الجزائر)",
+        "address_ar_source": "translation",
         "surface_total_m2": 13000,
         "surface_built_m2": 8000
       }
@@ -749,6 +841,8 @@
       "properties": {
         "id": "17-01",
         "name": "Djelfa",
+        "name_ar": "الجلفة",
+        "name_ar_source": "translation",
         "wilaya_code": "17",
         "commune_code": "1701",
         "commune": "Djelfa",
@@ -765,6 +859,8 @@
         },
         "official_name": "Gare routière Djelfa",
         "address": "Route nationale N°46 route de Boussaâda Djelfa",
+        "address_ar": "الطريق الوطني رقم 46 طريق بوسعادة الجلفة",
+        "address_ar_source": "translation",
         "surface_total_m2": 60000,
         "surface_built_m2": 1950
       }
@@ -781,6 +877,8 @@
       "properties": {
         "id": "17-02",
         "name": "Hassi Bahbah",
+        "name_ar": "حاسي بحبح",
+        "name_ar_source": "translation",
         "wilaya_code": "17",
         "commune_code": "1704",
         "commune": "Hassi Bahbah",
@@ -797,6 +895,8 @@
         },
         "official_name": "Gare routière Hassi Bahbah",
         "address": "Cité El souk Hassi Bahbah",
+        "address_ar": "حي السوق حاسي بحبح",
+        "address_ar_source": "translation",
         "surface_total_m2": 20000,
         "surface_built_m2": 1000
       }
@@ -813,6 +913,8 @@
       "properties": {
         "id": "18-01",
         "name": "Jijel",
+        "name_ar": "جيجل",
+        "name_ar_source": "translation",
         "wilaya_code": "18",
         "commune_code": "1801",
         "commune": "Jijel",
@@ -829,6 +931,8 @@
         },
         "official_name": "Gare routière Jijel",
         "address": "Cité de la gare ferroviaire Jijel",
+        "address_ar": "حي محطة القطار جيجل",
+        "address_ar_source": "translation",
         "surface_total_m2": 26500,
         "surface_built_m2": 1840
       }
@@ -845,6 +949,8 @@
       "properties": {
         "id": "19-01",
         "name": "Setif",
+        "name_ar": "سطيف",
+        "name_ar_source": "translation",
         "wilaya_code": "19",
         "commune_code": "1901",
         "commune": "Setif",
@@ -861,6 +967,8 @@
         },
         "official_name": "Gare routière Mohamed Boudiaf Sétif",
         "address": "Cité Mohamed Boudiaf Sétif",
+        "address_ar": "حي محمد بوضياف سطيف",
+        "address_ar_source": "translation",
         "surface_total_m2": 4000,
         "surface_built_m2": 1200
       }
@@ -877,6 +985,8 @@
       "properties": {
         "id": "20-01",
         "name": "Saida",
+        "name_ar": "سعيدة",
+        "name_ar_source": "translation",
         "wilaya_code": "20",
         "commune_code": "2001",
         "commune": "Saida",
@@ -893,6 +1003,8 @@
         },
         "official_name": "Gare routière Saida",
         "address": "Route nationale n°94 Saida",
+        "address_ar": "الطريق الوطني رقم 94 سعيدة",
+        "address_ar_source": "translation",
         "surface_total_m2": 67000,
         "surface_built_m2": 2252
       }
@@ -909,6 +1021,8 @@
       "properties": {
         "id": "20-02",
         "name": "Sidi Boubker",
+        "name_ar": "سيدي بوبكر",
+        "name_ar_source": "translation",
         "wilaya_code": "20",
         "commune_code": "2009",
         "commune": "Sidi Boubekeur",
@@ -925,6 +1039,8 @@
         },
         "official_name": "Gare routière Echahid Fedah Abdelkader",
         "address": "Commune Sdi Boubkeur saida",
+        "address_ar": "بلدية سيدي بوبكر سعيدة",
+        "address_ar_source": "translation",
         "surface_total_m2": 10995,
         "surface_built_m2": 537
       }
@@ -941,6 +1057,8 @@
       "properties": {
         "id": "20-03",
         "name": "Ouled Brahim",
+        "name_ar": "أولاد إبراهيم",
+        "name_ar_source": "translation",
         "wilaya_code": "20",
         "commune_code": "2014",
         "commune": "Ouled Brahim",
@@ -957,6 +1075,8 @@
         },
         "official_name": "Gare routière Echahid Boukhacha Moulai El Arbi",
         "address": "Commune de Ouled Brahim Saida",
+        "address_ar": "بلدية أولاد إبراهيم سعيدة",
+        "address_ar_source": "translation",
         "surface_total_m2": 9951,
         "surface_built_m2": 380
       }
@@ -973,6 +1093,8 @@
       "properties": {
         "id": "22-01",
         "name": "Sidi Bel Abbes",
+        "name_ar": "سيدي بلعباس",
+        "name_ar_source": "translation",
         "wilaya_code": "22",
         "commune_code": "2201",
         "commune": "Sidi Bel-Abbes",
@@ -989,6 +1111,8 @@
         },
         "official_name": "Gare routiére Echahid Ben Amiar Slimane dit Kheireddine.",
         "address": "Route nationale nord Sidi Djilali Sidi Bel Abbès",
+        "address_ar": "الطريق الوطني شمال سيدي جيلالي سيدي بلعباس",
+        "address_ar_source": "translation",
         "surface_total_m2": 35343,
         "surface_built_m2": 3361
       }
@@ -1005,6 +1129,8 @@
       "properties": {
         "id": "23-01",
         "name": "Annaba",
+        "name_ar": "عنابة",
+        "name_ar_source": "translation",
         "wilaya_code": "23",
         "commune_code": "2305",
         "commune": "El Bouni",
@@ -1021,6 +1147,8 @@
         },
         "official_name": "Gare routière Mohamed Mounib Sendid",
         "address": "Route nationale N°44 El Bouni Annaba",
+        "address_ar": "الطريق الوطني رقم 44 البوني عنابة",
+        "address_ar_source": "translation",
         "surface_total_m2": 60000,
         "surface_built_m2": 1899
       }
@@ -1037,6 +1165,8 @@
       "properties": {
         "id": "23-02",
         "name": "Sidi Brahim",
+        "name_ar": "سيدي إبراهيم",
+        "name_ar_source": "translation",
         "wilaya_code": "23",
         "commune_code": "2301",
         "commune": "Annaba",
@@ -1053,6 +1183,8 @@
         },
         "official_name": "Gare routière Sidi Brahim",
         "address": "Avenue de l'ALN  Annaba",
+        "address_ar": "شارع جيش التحرير الوطني عنابة",
+        "address_ar_source": "translation",
         "surface_total_m2": 14000,
         "surface_built_m2": 1400
       }
@@ -1069,6 +1201,8 @@
       "properties": {
         "id": "24-01",
         "name": "Guelma",
+        "name_ar": "قالمة",
+        "name_ar_source": "translation",
         "wilaya_code": "24",
         "commune_code": "2401",
         "commune": "Guelma",
@@ -1085,6 +1219,8 @@
         },
         "official_name": "Gare routière El Moudjahid Décédé Boudefa Ahmed",
         "address": "Route stratégique n 21 Guelma",
+        "address_ar": "الطريق الاستراتيجي رقم 21 قالمة",
+        "address_ar_source": "translation",
         "surface_total_m2": 25328,
         "surface_built_m2": 2169
       }
@@ -1101,6 +1237,8 @@
       "properties": {
         "id": "25-01",
         "name": "Constantine - Sahraoui Tahar",
+        "name_ar": "قسنطينة - صحراوي الطاهر",
+        "name_ar_source": "translation",
         "wilaya_code": "25",
         "commune_code": "2501",
         "commune": "Constantine",
@@ -1117,6 +1255,8 @@
         },
         "official_name": "Gare de l'Est Sahraoui Tahar Constantine",
         "address": "Cité Bentellis Constantine",
+        "address_ar": "حي بن تليس قسنطينة",
+        "address_ar_source": "translation",
         "surface_total_m2": 21027,
         "surface_built_m2": 1577
       }
@@ -1133,6 +1273,8 @@
       "properties": {
         "id": "25-02",
         "name": "Constantine - Pole d'Echange",
+        "name_ar": "قسنطينة - قطب التبادل",
+        "name_ar_source": "translation",
         "wilaya_code": "25",
         "commune_code": "2501",
         "commune": "Constantine",
@@ -1149,6 +1291,8 @@
         },
         "official_name": "Gare routière Palma Constantine",
         "address": "zone industrielle 01 palma Constantine.",
+        "address_ar": "المنطقة الصناعية 01 بالما قسنطينة.",
+        "address_ar_source": "translation",
         "surface_total_m2": 2102799,
         "surface_built_m2": 0
       }
@@ -1165,6 +1309,8 @@
       "properties": {
         "id": "25-03",
         "name": "Constantine - Ali Mendjili",
+        "name_ar": "قسنطينة - علي منجلي",
+        "name_ar_source": "translation",
         "wilaya_code": "25",
         "commune_code": "2506",
         "commune": "El Khroub",
@@ -1181,6 +1327,8 @@
         },
         "official_name": "Gare routière Ali Mendjeli",
         "address": "Nouvelle ville universitaire 2 Ali Mendjeli El khroub",
+        "address_ar": "المدينة الجامعية الجديدة 2 علي منجلي الخروب",
+        "address_ar_source": "translation",
         "surface_total_m2": 20000,
         "surface_built_m2": 10000
       }
@@ -1197,6 +1345,8 @@
       "properties": {
         "id": "26-01",
         "name": "Medea",
+        "name_ar": "المدية",
+        "name_ar_source": "translation",
         "wilaya_code": "26",
         "commune_code": "2654",
         "commune": "Draa Essamar",
@@ -1213,6 +1363,8 @@
         },
         "official_name": "Gare routière Mèdea",
         "address": "Route nationale N°1 Médea",
+        "address_ar": "الطريق الوطني رقم 1 المدية",
+        "address_ar_source": "translation",
         "surface_total_m2": 17000,
         "surface_built_m2": 1750
       }
@@ -1229,6 +1381,8 @@
       "properties": {
         "id": "27-01",
         "name": "Mostaganem",
+        "name_ar": "مستغانم",
+        "name_ar_source": "translation",
         "wilaya_code": "27",
         "commune_code": "2701",
         "commune": "Mostaganem",
@@ -1245,6 +1399,8 @@
         },
         "official_name": "Gare routiére 5 Juillet 1962",
         "address": "cité 05 Juillet 1962 Mostaganem",
+        "address_ar": "حي 05 جويلية 1962 مستغانم",
+        "address_ar_source": "translation",
         "surface_total_m2": 29285,
         "surface_built_m2": 296243
       }
@@ -1261,6 +1417,8 @@
       "properties": {
         "id": "28-01",
         "name": "M'Sila",
+        "name_ar": "المسيلة",
+        "name_ar_source": "translation",
         "wilaya_code": "28",
         "commune_code": "2801",
         "commune": "M'Sila",
@@ -1277,6 +1435,8 @@
         },
         "official_name": "Gare routière Echahid Didouche Mourad",
         "address": "Cité Sonitex M'sila",
+        "address_ar": "حي سونيتكس المسيلة",
+        "address_ar_source": "translation",
         "surface_total_m2": 30000,
         "surface_built_m2": 840
       }
@@ -1293,6 +1453,8 @@
       "properties": {
         "id": "29-01",
         "name": "Bouhnififia",
+        "name_ar": "بوحنيفية",
+        "name_ar_source": "translation",
         "wilaya_code": "29",
         "commune_code": "2903",
         "commune": "Tizi",
@@ -1309,6 +1471,8 @@
         },
         "official_name": "Gare routière Chahid Djaizi Abdelkader",
         "address": "Cité Mekid Djilali Bouhanifia",
+        "address_ar": "حي مقيد جيلالي بوحنيفية",
+        "address_ar_source": "translation",
         "surface_total_m2": 13000,
         "surface_built_m2": 1200
       }
@@ -1325,6 +1489,8 @@
       "properties": {
         "id": "30-01",
         "name": "Ouargla",
+        "name_ar": "ورقلة",
+        "name_ar_source": "translation",
         "wilaya_code": "30",
         "commune_code": "3001",
         "commune": "Ouargla",
@@ -1341,6 +1507,8 @@
         },
         "official_name": "Gare routière 11 Décembre 1960",
         "address": "Croisés des chemins Ghardaïa El Menia route des poids lourd",
+        "address_ar": "مفترق الطرق غرداية المنيعة طريق الوزن الثقيل",
+        "address_ar_source": "translation",
         "surface_total_m2": 60000,
         "surface_built_m2": 2946
       }
@@ -1357,6 +1525,8 @@
       "properties": {
         "id": "32-01",
         "name": "El Bayadh",
+        "name_ar": "البيض",
+        "name_ar_source": "translation",
         "wilaya_code": "32",
         "commune_code": "3201",
         "commune": "El Bayadh",
@@ -1373,6 +1543,8 @@
         },
         "official_name": "Gare routière Martyrs Frères Sayad",
         "address": "Rue d’Aflou El Bayadh",
+        "address_ar": "شارع آفلو البيض",
+        "address_ar_source": "translation",
         "surface_total_m2": 19370,
         "surface_built_m2": 600
       }
@@ -1389,6 +1561,8 @@
       "properties": {
         "id": "33-02",
         "name": "In Amenas",
+        "name_ar": "إن أمناس",
+        "name_ar_source": "translation",
         "wilaya_code": "33",
         "commune_code": "3306",
         "commune": "In Amenas",
@@ -1405,6 +1579,8 @@
         },
         "official_name": "Gare routière Laheza Bobo In Amenas",
         "address": "In Amenas Wilaya d'Illizi",
+        "address_ar": "إن أمناس ولاية إليزي",
+        "address_ar_source": "translation",
         "surface_total_m2": 20500,
         "surface_built_m2": 2065
       }
@@ -1421,6 +1597,8 @@
       "properties": {
         "id": "33-03",
         "name": "Illizi",
+        "name_ar": "إليزي",
+        "name_ar_source": "translation",
         "wilaya_code": "33",
         "commune_code": "3301",
         "commune": "Illizi",
@@ -1437,6 +1615,8 @@
         },
         "official_name": "Gare routière d'Illizi",
         "address": "Route de l'aéroport Illizi",
+        "address_ar": "طريق المطار إليزي",
+        "address_ar_source": "translation",
         "surface_total_m2": 30000,
         "surface_built_m2": 6095
       }
@@ -1453,6 +1633,8 @@
       "properties": {
         "id": "34-01",
         "name": "BBA",
+        "name_ar": "BBA",
+        "name_ar_source": "translation",
         "wilaya_code": "34",
         "commune_code": "3401",
         "commune": "Bordj Bou Arreridj",
@@ -1469,6 +1651,8 @@
         },
         "official_name": "La gare routière Chahid Saoudi Abdelhafid",
         "address": "Route des annassers Bordj Bou Arreridj",
+        "address_ar": "طريق العناصر برج بوعريريج",
+        "address_ar_source": "translation",
         "surface_total_m2": 50000,
         "surface_built_m2": 800
       }
@@ -1485,6 +1669,8 @@
       "properties": {
         "id": "36-01",
         "name": "Bouhadjar",
+        "name_ar": "بوحجار",
+        "name_ar_source": "translation",
         "wilaya_code": "36",
         "commune_code": "3602",
         "commune": "Bouhadjar",
@@ -1517,6 +1703,8 @@
       "properties": {
         "id": "36-02",
         "name": "Drean",
+        "name_ar": "الذرعان",
+        "name_ar_source": "translation",
         "wilaya_code": "36",
         "commune_code": "3613",
         "commune": "Drean",
@@ -1533,6 +1721,8 @@
         },
         "official_name": "Gare routière El Moudjahid Klai Tahar",
         "address": "croisée des chemins deux routes nationales 84/16  Dréan El Taref",
+        "address_ar": "مفترق الطرق الطريقان الوطنيان 84/16 الذرعان الطارف",
+        "address_ar_source": "translation",
         "surface_total_m2": 24000,
         "surface_built_m2": 172019
       }
@@ -1549,6 +1739,8 @@
       "properties": {
         "id": "37-01",
         "name": "Tindouf",
+        "name_ar": "تندوف",
+        "name_ar_source": "translation",
         "wilaya_code": "37",
         "commune_code": "3701",
         "commune": "Tindouf",
@@ -1565,6 +1757,8 @@
         },
         "official_name": "Gare routière Bataille de Merkala 1956",
         "address": "Cité El Nasr 37000 Tindouf",
+        "address_ar": "حي النصر 37000 تندوف",
+        "address_ar_source": "translation",
         "surface_total_m2": 8000,
         "surface_built_m2": 2000
       }
@@ -1581,6 +1775,8 @@
       "properties": {
         "id": "38-01",
         "name": "Tissemssilt",
+        "name_ar": "تيسمسيلت",
+        "name_ar_source": "translation",
         "wilaya_code": "38",
         "commune_code": "3801",
         "commune": "Tissemsilt",
@@ -1597,6 +1793,8 @@
         },
         "official_name": "Gare routière Dendane Abdelkader",
         "address": "Cité Halile Tissemsilt",
+        "address_ar": "حي حليل تيسمسيلت",
+        "address_ar_source": "translation",
         "surface_total_m2": 38000,
         "surface_built_m2": 16000
       }
@@ -1613,6 +1811,8 @@
       "properties": {
         "id": "39-01",
         "name": "El Oued",
+        "name_ar": "الوادي",
+        "name_ar_source": "translation",
         "wilaya_code": "39",
         "commune_code": "3901",
         "commune": "El-Oued",
@@ -1629,6 +1829,8 @@
         },
         "official_name": "Gare routière El Moudjahid Ben Amar Lakhdar",
         "address": "Cité 19 mars 1962",
+        "address_ar": "حي 19 مارس 1962",
+        "address_ar_source": "translation",
         "surface_total_m2": 50000,
         "surface_built_m2": 3666
       }
@@ -1645,6 +1847,8 @@
       "properties": {
         "id": "40-01",
         "name": "Khenchla",
+        "name_ar": "خنشلة",
+        "name_ar_source": "translation",
         "wilaya_code": "40",
         "commune_code": "4001",
         "commune": "Khenchela",
@@ -1661,6 +1865,8 @@
         },
         "official_name": "Gare routière Ferhat Ben Belkacem",
         "address": "Route de meskiana Khenchla",
+        "address_ar": "طريق مسكيانة خنشلة",
+        "address_ar_source": "translation",
         "surface_total_m2": 19600,
         "surface_built_m2": 1500
       }
@@ -1677,6 +1883,8 @@
       "properties": {
         "id": "40-02",
         "name": "Chechar",
+        "name_ar": "ششار",
+        "name_ar_source": "translation",
         "wilaya_code": "40",
         "commune_code": "4011",
         "commune": "Chechar",
@@ -1693,6 +1901,8 @@
         },
         "official_name": "Gare routière Youssfi Abdelmadjid Ben El Hadj Mohamed",
         "address": "Cité Le Grand Maghreb Chechar Khenchla",
+        "address_ar": "حي المغرب الكبير ششار خنشلة",
+        "address_ar_source": "translation",
         "surface_total_m2": 6320,
         "surface_built_m2": 400
       }
@@ -1709,6 +1919,8 @@
       "properties": {
         "id": "41-01",
         "name": "Souk Ahras",
+        "name_ar": "سوق أهراس",
+        "name_ar_source": "translation",
         "wilaya_code": "41",
         "commune_code": "4101",
         "commune": "Souk Ahras",
@@ -1725,6 +1937,8 @@
         },
         "official_name": "Gare routière Araibia Mbarek Ben El Boussiri .",
         "address": "Cité Skanska Souk Ahras 41000.",
+        "address_ar": "حي سكانسكا سوق أهراس 41000.",
+        "address_ar_source": "translation",
         "surface_total_m2": 32000,
         "surface_built_m2": 1910
       }
@@ -1741,6 +1955,8 @@
       "properties": {
         "id": "41-02",
         "name": "Mdaourouche",
+        "name_ar": "مداوروش",
+        "name_ar_source": "translation",
         "wilaya_code": "41",
         "commune_code": "4115",
         "commune": "M'daourouche",
@@ -1757,6 +1973,8 @@
         },
         "official_name": "Gare routière El Moudjahid  Houasnia Abdallah",
         "address": "Cité Lahousnia M'daourouche Souk Ahras",
+        "address_ar": "حي الحوسنية مداوروش سوق أهراس",
+        "address_ar_source": "translation",
         "surface_total_m2": 11000,
         "surface_built_m2": 432
       }
@@ -1773,6 +1991,8 @@
       "properties": {
         "id": "42-01",
         "name": "Tipaza",
+        "name_ar": "تيبازة",
+        "name_ar_source": "translation",
         "wilaya_code": "42",
         "commune_code": "4201",
         "commune": "Tipaza",
@@ -1789,6 +2009,8 @@
         },
         "official_name": "Gare routière Ibrahim El sahli",
         "address": "N°391 Classe 11 Commune de Tipaza",
+        "address_ar": "رقم 391 القسم 11 بلدية تيبازة",
+        "address_ar_source": "translation",
         "surface_total_m2": 27000,
         "surface_built_m2": 2959
       }
@@ -1805,6 +2027,8 @@
       "properties": {
         "id": "45-01",
         "name": "Mechrea",
+        "name_ar": "المشرية",
+        "name_ar_source": "translation",
         "wilaya_code": "45",
         "commune_code": "4502",
         "commune": "Mecheria",
@@ -1821,6 +2045,8 @@
         },
         "official_name": "Gare routière Echahid Chouaki Tayeb",
         "address": "Cité El wiam Mecheria",
+        "address_ar": "حي الوئام المشرية",
+        "address_ar_source": "translation",
         "surface_total_m2": 15000,
         "surface_built_m2": 4770
       }
@@ -1837,6 +2063,8 @@
       "properties": {
         "id": "45-02",
         "name": "Ain Sefra",
+        "name_ar": "عين الصفراء",
+        "name_ar_source": "translation",
         "wilaya_code": "45",
         "commune_code": "4503",
         "commune": "Ain Sefra",
@@ -1853,6 +2081,8 @@
         },
         "official_name": "Gare routière Echahid Ben Amara Boutkhil",
         "address": "Route nationale n°06 Aïn Sefra",
+        "address_ar": "الطريق الوطني رقم 06 عين الصفراء",
+        "address_ar_source": "translation",
         "surface_total_m2": 23000,
         "surface_built_m2": 2000
       }
@@ -1869,6 +2099,8 @@
       "properties": {
         "id": "45-03",
         "name": "Naama",
+        "name_ar": "النعامة",
+        "name_ar_source": "translation",
         "wilaya_code": "45",
         "commune_code": "4501",
         "commune": "Naama",
@@ -1885,6 +2117,8 @@
         },
         "official_name": "Gare routière Naâma",
         "address": "Route nationale n°06 Naâma",
+        "address_ar": "الطريق الوطني رقم 06 النعامة",
+        "address_ar_source": "translation",
         "surface_total_m2": 40000,
         "surface_built_m2": 1500
       }
@@ -1901,6 +2135,8 @@
       "properties": {
         "id": "46-01",
         "name": "Ain Temouchent 01",
+        "name_ar": "عين تموشنت 01",
+        "name_ar_source": "translation",
         "wilaya_code": "46",
         "commune_code": "4601",
         "commune": "Ain Temouchent",
@@ -1917,6 +2153,8 @@
         },
         "official_name": "Gare routière Aïn Témouchent 1",
         "address": "Rue Mohamed khemisti Aïn Témouchent",
+        "address_ar": "شارع محمد خميستي عين تموشنت",
+        "address_ar_source": "translation",
         "surface_total_m2": 20000,
         "surface_built_m2": 9700
       }
@@ -1933,6 +2171,8 @@
       "properties": {
         "id": "46-02",
         "name": "Ain Temouchent 02",
+        "name_ar": "عين تموشنت 02",
+        "name_ar_source": "translation",
         "wilaya_code": "46",
         "commune_code": "4604",
         "commune": "Hammam Bou Hadjar",
@@ -1949,6 +2189,8 @@
         },
         "official_name": "Gare routière Mohamed Ykrelef Beloufa",
         "address": "Hai zitoune route d’Oran Aïn Témouchent",
+        "address_ar": "حي الزيتون طريق وهران عين تموشنت",
+        "address_ar_source": "translation",
         "surface_total_m2": 9084,
         "surface_built_m2": 1383
       }
@@ -1965,6 +2207,8 @@
       "properties": {
         "id": "47-01",
         "name": "Gherdaia",
+        "name_ar": "غرداية",
+        "name_ar_source": "translation",
         "wilaya_code": "47",
         "commune_code": "4701",
         "commune": "Ghardaia",
@@ -1981,6 +2225,8 @@
         },
         "official_name": "Gare routière de transport des voyageurs Ghardaïa",
         "address": "Bouheraoua commune de ghardaia",
+        "address_ar": "بوهراوة بلدية غرداية",
+        "address_ar_source": "translation",
         "surface_total_m2": 40000,
         "surface_built_m2": 3200
       }
@@ -1997,6 +2243,8 @@
       "properties": {
         "id": "48-01",
         "name": "Relizane",
+        "name_ar": "غليزان",
+        "name_ar_source": "translation",
         "wilaya_code": "48",
         "commune_code": "4835",
         "commune": "Bendaoud",
@@ -2013,6 +2261,8 @@
         },
         "official_name": "Gare routière Ben Daoued Relizane",
         "address": "Commune de Ben Daoud Relizane",
+        "address_ar": "بلدية بن داود غليزان",
+        "address_ar_source": "translation",
         "surface_total_m2": 80000,
         "surface_built_m2": 14800
       }
@@ -2029,6 +2279,8 @@
       "properties": {
         "id": "49-01",
         "name": "Aougrout",
+        "name_ar": "أوقروت",
+        "name_ar_source": "translation",
         "wilaya_code": "49",
         "commune_code": "4908",
         "commune": "Aougrout",
@@ -2045,6 +2297,8 @@
         },
         "official_name": "Gare routière Mazouzi Ben Amar Aougrout",
         "address": "Rue El Charef Aougrout Timimoun",
+        "address_ar": "شارع الشارف أوقروت تيميمون",
+        "address_ar_source": "translation",
         "surface_total_m2": 20000,
         "surface_built_m2": 400
       }
@@ -2061,6 +2315,8 @@
       "properties": {
         "id": "49-02",
         "name": "Timimoune",
+        "name_ar": "تيميمون",
+        "name_ar_source": "translation",
         "wilaya_code": "49",
         "commune_code": "4901",
         "commune": "Timimoun",
@@ -2077,6 +2333,8 @@
         },
         "official_name": "Gare routière El Moudjahid Zaoui Ben Mbarak",
         "address": "Route nationale N°51 Timimoun",
+        "address_ar": "الطريق الوطني رقم 51 تيميمون",
+        "address_ar_source": "translation",
         "surface_total_m2": 15000,
         "surface_built_m2": 2500
       }
@@ -2093,6 +2351,8 @@
       "properties": {
         "id": "51-01",
         "name": "Ouled Djellal",
+        "name_ar": "أولاد جلال",
+        "name_ar_source": "translation",
         "wilaya_code": "51",
         "commune_code": "5101",
         "commune": "Ouled Djellal",
@@ -2109,6 +2369,8 @@
         },
         "official_name": "Gare routière Chala El Hafnaoui",
         "address": "Route nationale n°46 Ouled Djellal",
+        "address_ar": "الطريق الوطني رقم 46 أولاد جلال",
+        "address_ar_source": "translation",
         "surface_total_m2": 19992,
         "surface_built_m2": 713
       }
@@ -2125,6 +2387,8 @@
       "properties": {
         "id": "53-01",
         "name": "In Saleh",
+        "name_ar": "إن صالح",
+        "name_ar_source": "translation",
         "wilaya_code": "53",
         "commune_code": "5301",
         "commune": "Ain Salah",
@@ -2140,6 +2404,8 @@
         },
         "official_name": "Gare routière Ain Salah",
         "address": "Zone Industrielle Ain Salah",
+        "address_ar": "المنطقة الصناعية إن صالح",
+        "address_ar_source": "translation",
         "surface_total_m2": 30000,
         "surface_built_m2": 1420
       }
@@ -2156,6 +2422,8 @@
       "properties": {
         "id": "55-01",
         "name": "Touggourt",
+        "name_ar": "تقرت",
+        "name_ar_source": "translation",
         "wilaya_code": "55",
         "commune_code": "5501",
         "commune": "Touggourt",
@@ -2172,6 +2440,8 @@
         },
         "official_name": "Gare routière Didouche Mourad TOUGGOURT",
         "address": "Rue les dunes 01 commune Touggourt",
+        "address_ar": "شارع الكثبان 01 بلدية تقرت",
+        "address_ar_source": "translation",
         "surface_total_m2": 60000,
         "surface_built_m2": 2500
       }
@@ -2188,6 +2458,8 @@
       "properties": {
         "id": "56-01",
         "name": "Djanet",
+        "name_ar": "جانت",
+        "name_ar_source": "translation",
         "wilaya_code": "56",
         "commune_code": "5601",
         "commune": "Djanet",
@@ -2220,6 +2492,8 @@
       "properties": {
         "id": "57-01",
         "name": "Djamaa",
+        "name_ar": "جامعة",
+        "name_ar_source": "translation",
         "wilaya_code": "57",
         "commune_code": "5706",
         "commune": "Djamaa",
@@ -2236,6 +2510,8 @@
         },
         "official_name": "Gare routière El Moudjahid Lakhdar Ben Amar Djamaa",
         "address": "cité 19 Mars 1962 Djamaa",
+        "address_ar": "حي 19 مارس 1962 جامعة",
+        "address_ar_source": "translation",
         "surface_total_m2": 19760,
         "surface_built_m2": 736
       }
@@ -2252,6 +2528,8 @@
       "properties": {
         "id": "59-01",
         "name": "Aflou",
+        "name_ar": "آفلو",
+        "name_ar_source": "translation",
         "wilaya_code": "59",
         "commune_code": "0319",
         "commune": "Aflou",
@@ -2268,6 +2546,8 @@
         },
         "official_name": "Gare routière Hakimi Mohamed Ben Chikh",
         "address": "Route El Bayadh Aflou",
+        "address_ar": "طريق البيض آفلو",
+        "address_ar_source": "translation",
         "surface_total_m2": 46000,
         "surface_built_m2": 6270
       }
@@ -2284,6 +2564,8 @@
       "properties": {
         "id": "62-01",
         "name": "Bir El Ater",
+        "name_ar": "بئر العاتر",
+        "name_ar_source": "translation",
         "wilaya_code": "62",
         "commune_code": "1202",
         "commune": "Bir El Ater",
@@ -2300,6 +2582,8 @@
         },
         "official_name": "Gare routière El Moudjahid Berai Salah Ben Ibrahim",
         "address": "Route nationale n°16 Bir El Ater",
+        "address_ar": "الطريق الوطني رقم 16 بئر العاتر",
+        "address_ar_source": "translation",
         "surface_total_m2": 10000,
         "surface_built_m2": 1106
       }
@@ -2316,6 +2600,8 @@
       "properties": {
         "id": "65-01",
         "name": "Ain Oussara",
+        "name_ar": "عين وسارة",
+        "name_ar_source": "translation",
         "wilaya_code": "65",
         "commune_code": "1731",
         "commune": "Aïn Ouessara",
@@ -2332,6 +2618,8 @@
         },
         "official_name": "Gare routière Ain Oussara",
         "address": "Cité Ahmed Zabana route nationale n°01 Ain Oussara",
+        "address_ar": "حي أحمد زبانة الطريق الوطني رقم 01 عين وسارة",
+        "address_ar_source": "translation",
         "surface_total_m2": 35000,
         "surface_built_m2": 1000
       }
@@ -2348,6 +2636,8 @@
       "properties": {
         "id": "66-01",
         "name": "Messaad",
+        "name_ar": "مسعد",
+        "name_ar_source": "translation",
         "wilaya_code": "66",
         "commune_code": "1717",
         "commune": "Messaad",
@@ -2364,6 +2654,8 @@
         },
         "official_name": "Gare routière Messaad",
         "address": "Route Ain El Ibel Messaad",
+        "address_ar": "طريق عين الإبل مسعد",
+        "address_ar_source": "translation",
         "surface_total_m2": 20000,
         "surface_built_m2": 1000
       }

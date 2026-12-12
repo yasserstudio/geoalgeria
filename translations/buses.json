@@ -1,6 +1,5 @@
 {
   "package": "buses",
-  "draft": true,
   "note": "Latin Line, Terminus and Station names with no published Arabic (#497): our Arabic, marked translation. Applied to lines.json and stations.json, the files writePackageV2 emits; shapes.json and operators.json are written outside it.",
   "fields": [
     {
@@ -1797,9 +1796,9 @@
     {
       "field": "name",
       "text": "Carrefour Aïn Gassem",
-      "ar": "مفترق عين قاسم",
-      "review": "pending",
-      "note": "Aïn Gassem: Arabic spelling unverified (قاسم / قسام)"
+      "ar": "مفترق عين قاسمة",
+      "review": "checked",
+      "note": "OSM names nearby Tiaret stops ملتقى الطرق (عين قاسمة); El Bilad writes طريق عين قاسمة"
     },
     {
       "field": "name",
@@ -2483,7 +2482,7 @@
     {
       "field": "name",
       "text": "Aéroport Terminal International",
-      "ar": "مطار المحطة الدولية",
+      "ar": "المحطة الدولية للمطار",
       "review": "checked"
     },
     {
@@ -3982,6 +3981,13 @@
     },
     {
       "field": "name",
+      "text": "Re maison",
+      "ar": "دار ري",
+      "review": "checked",
+      "note": "unclear OSM name (node checked 12 Dec): Maison as دار per the glossary, Re transliterated"
+    },
+    {
+      "field": "name",
       "text": "Reber",
       "ar": "ريبير",
       "review": "checked"
@@ -4194,6 +4200,13 @@
       "text": "Station de Taxi Inter-Wilaya",
       "ar": "محطة سيارات الأجرة بين الولايات",
       "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sup",
+      "ar": "سوب",
+      "review": "checked",
+      "note": "unclear OSM name, transliterated as written (OSM node checked 12 Dec)"
     },
     {
       "field": "name",
@@ -4876,9 +4889,87 @@
     {
       "field": "name",
       "text": "Arrêt l'Escadron",
-      "ar": "موقف السرب",
-      "review": "pending",
-      "note": "Escadron: unit term unsure (سرب / سرية)"
+      "ar": "موقف إسكادرون",
+      "review": "checked",
+      "note": "transliterated as said locally; unit term left as a name"
+    },
+    {
+      "field": "name",
+      "text": "University of Setif Bus Platform",
+      "ar": "رصيف حافلات جامعة سطيف",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Plateau, Bologhine.",
+      "ar": "بلاتو، بولوغين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Plateau",
+      "ar": "بلاتو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Carrefour de l'Entrée d'Aïn Benian",
+      "ar": "مفترق مدخل عين البنيان",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Arret de bus",
+      "ar": "موقف الحافلات",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Stade 1er Novembre Vers centre-ville / station Boukhalfa",
+      "ar": "ملعب أول نوفمبر نحو مركز المدينة / محطة بوخالفة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "El Karia (Les Dunes)",
+      "ar": "القرية (الكثبان)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Lycée Zeineb Oum El Massakine",
+      "ar": "ثانوية زينب أم المساكين",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Raïs Hamidou -2-",
+      "ar": "الرايس حميدو 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Raïs Hamidou -1-",
+      "ar": "الرايس حميدو 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sidi Abd Allah",
+      "ar": "سيدي عبد الله",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Sekoto",
+      "ar": "سكوتو",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Reber bouzareah",
+      "ar": "ريبر بوزريعة",
+      "review": "checked"
     }
   ]
 }

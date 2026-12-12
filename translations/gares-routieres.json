@@ -1,6 +1,5 @@
 {
   "package": "gares-routieres",
-  "draft": true,
   "note": "SOGRAL station names and addresses, published in French only (#497): our Arabic, marked translation.",
   "fields": [
     {
@@ -154,9 +153,9 @@
     {
       "field": "address",
       "text": "Route de Ain Guessam Tiaret",
-      "ar": "طريق عين قاسم تيارت",
-      "review": "pending",
-      "note": "Ain Guessam: Arabic spelling unverified (قاسم / قسام)"
+      "ar": "طريق عين قاسمة تيارت",
+      "review": "checked",
+      "note": "El Bilad writes طريق عين قاسمة (Tiaret)"
     },
     {
       "field": "address",
@@ -319,9 +318,9 @@
     {
       "field": "address",
       "text": "Cité Halile Tissemsilt",
-      "ar": "حي حليلي تيسمسيلت",
-      "review": "pending",
-      "note": "Cité Halile: Arabic spelling unverified; person's name: our spelling"
+      "ar": "حي حليل تيسمسيلت",
+      "review": "checked",
+      "note": "no published Arabic found; our transliteration"
     },
     {
       "field": "address",

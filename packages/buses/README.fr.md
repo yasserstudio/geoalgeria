@@ -76,6 +76,8 @@ majuscules.
 
 **Corrections revues.** Une station peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/buses.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction. Une station corrigée porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
 
+Noms en arabe. Quand une ligne, un terminus ou un arrêt a un nom latin sans arabe publié, `name_ar`, `terminus1_ar` et `terminus2_ar` portent notre traduction relue, marquée `"translation"` dans le champ `_source` correspondant (ADR 0007). Un nom arabe de la source est `"publisher"` ou sans marque.
+
 ## Source & licence
 
 Les attributs ETUSA issus de **fr.wikipedia** sont sous **CC BY-SA 4.0**. Les tracés,

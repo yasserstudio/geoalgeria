@@ -53,6 +53,10 @@ export interface Station {
   name_fr: string | null;
   /** Arabic name, or null. */
   name_ar: string | null;
+  /** Where `name_ar` comes from (ADR 0007): "publisher" (the source's own) or
+   *  "translation" (ours, #497). Absent where `name` itself is Arabic: an
+   *  unmarked value is the source's own. */
+  name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
   wilaya_code: string;
   /** Commune (ONS) code as a 4-digit string, best-effort. Null when unresolved. */

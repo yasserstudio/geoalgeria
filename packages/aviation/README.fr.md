@@ -154,6 +154,8 @@ en casse normale : « Aéroport de JIJEL/FERHAT ABBAS » devient « Aéroport de
 Jijel/Ferhat Abbas », et les noms des extrémités des liaisons suivent. Les
 sigles comme ENNA ou AVA restent en majuscules.
 
+Noms d'aéroports en arabe et en anglais. L'ANAC publie ses 33 aéroports en français uniquement, et les 3 fiches OurAirports sont nommées ici en français : `name_ar`, `name_en` et `address_ar` sont donc notre traduction relue (`"translation"` dans `name_ar_source`, `name_en_source` et `address_ar_source`, ADR 0007).
+
 ## Source
 
 Les données proviennent de l'**ANAC – Autorité Nationale de l'Aviation Civile**, via la carte

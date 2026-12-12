@@ -30,6 +30,11 @@ export interface Station {
   id: string;
   /** Station display name (distinguishes multiple stations per city). */
   name: string;
+  /** Station name in Arabic: ours, as SOGRAL publishes French only (#497). */
+  name_ar: string;
+  /** Where `name_ar` comes from (ADR 0007): "publisher" (the source's own) or
+   *  "translation" (ours, from translations/<package>.json, #497). */
+  name_ar_source: "publisher" | "derived" | "translation" | (string & {});
   /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
   wilaya_code: string;
   /** Commune (ONS) code as a 4-digit string. */
@@ -58,6 +63,11 @@ export interface Station {
   official_name: string;
   /** Postal address. */
   address: string | null;
+  /** Postal address in Arabic: ours (#497). Present whenever `address` is. */
+  address_ar?: string;
+  /** Where `address_ar` comes from (ADR 0007): "publisher" (the source's own) or
+   *  "translation" (ours, from translations/<package>.json, #497). */
+  address_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Total surface area, in m². */
   surface_total_m2: number;
   /** Built/covered surface area, in m². */

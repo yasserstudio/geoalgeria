@@ -31,6 +31,16 @@ export interface Airport {
   id: string;
   /** Official airport name in French. */
   name: string;
+  /** Airport name in Arabic: ours, as ANAC publishes French only (#497). */
+  name_ar: string;
+  /** Where `name_ar` comes from (ADR 0007): "publisher" (the source's own) or
+   *  "translation" (ours, from translations/<package>.json, #497). */
+  name_ar_source: "publisher" | "derived" | "translation" | (string & {});
+  /** Airport name in English: ours (#497). */
+  name_en: string;
+  /** Where `name_en` comes from (ADR 0007): "publisher" (the source's own) or
+   *  "translation" (ours, from translations/<package>.json, #497). */
+  name_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
   wilaya_code: string;
   /** ANAC's original Wilaya code when a reviewed correction changed the linkage. */
@@ -62,6 +72,11 @@ export interface Airport {
   /** Postal address as listed by ANAC, or null on the OurAirports supplements,
    *  which have no upstream contact fields. */
   address: string | null;
+  /** Postal address in Arabic: ours (#497). Present whenever `address` is. */
+  address_ar?: string;
+  /** Where `address_ar` comes from (ADR 0007): "publisher" (the source's own) or
+   *  "translation" (ours, from translations/<package>.json, #497). */
+  address_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Contact phone, or null if none is given. */
   phone: string | null;
   /** Official website URL, or null, see `address`. */

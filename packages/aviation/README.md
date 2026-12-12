@@ -153,6 +153,8 @@ when you *only* need airport data.
 "Aéroport de JIJEL/FERHAT ABBAS" becomes "Aéroport de Jijel/Ferhat Abbas", and
 the route endpoint names follow. Acronyms such as ENNA or AVA stay in capitals.
 
+Arabic and English airport names. ANAC publishes its 33 airports in French only, and the 3 OurAirports records are named in French here too, so `name_ar`, `name_en` and `address_ar` are our reviewed translation (`"translation"` in `name_ar_source`, `name_en_source` and `address_ar_source`, ADR 0007).
+
 ## Source
 
 Data comes from **ANAC – Autorité Nationale de l'Aviation Civile**, via the public

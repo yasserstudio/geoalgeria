@@ -13,6 +13,10 @@
       "properties": {
         "id": "daad",
         "name": "Aéroport de Bou Saada/Ain Eddis",
+        "name_ar": "مطار بوسعادة/عين الديس",
+        "name_ar_source": "translation",
+        "name_en": "Bou Saada - Ain Eddis Airport",
+        "name_en_source": "translation",
         "wilaya_code": "68",
         "commune_code": null,
         "commune": null,
@@ -28,6 +32,8 @@
         "icao": "DAAD",
         "iata": "BUJ",
         "address": "BP 278/ Bou Saada",
+        "address_ar": "صندوق بريد 278/ بوسعادة",
+        "address_ar_source": "translation",
         "phone": "+213 35 43 47 78",
         "website": "https://aeroports-egsa-alger.dz/fr/1.html"
       }
@@ -44,6 +50,10 @@
       "properties": {
         "id": "daae",
         "name": "Aéroport de Bejaia/Soummam ‐Abane Ramdane",
+        "name_ar": "مطار بجاية/الصومام - عبان رمضان",
+        "name_ar_source": "translation",
+        "name_en": "Bejaia - Soummam - Abane Ramdane Airport",
+        "name_en_source": "translation",
         "wilaya_code": "06",
         "commune_code": null,
         "commune": null,
@@ -59,6 +69,8 @@
         "icao": "DAAE",
         "iata": "BJA",
         "address": "Soummam‐Abane Ramdane‐ Bejaia",
+        "address_ar": "الصومام - عبان رمضان - بجاية",
+        "address_ar_source": "translation",
         "phone": "+213 34183036",
         "website": "https://aeroports-egsa-alger.dz/fr/11.html"
       }
@@ -75,6 +87,10 @@
       "properties": {
         "id": "daag",
         "name": "Aéroport d’Alger - Houari Boumediene",
+        "name_ar": "مطار الجزائر - هواري بومدين",
+        "name_ar_source": "translation",
+        "name_en": "Algiers - Houari Boumediene Airport",
+        "name_en_source": "translation",
         "wilaya_code": "16",
         "commune_code": null,
         "commune": null,
@@ -90,6 +106,8 @@
         "icao": "DAAG",
         "iata": "ALG",
         "address": "Alger BP 164 Dar El Beida",
+        "address_ar": "الجزائر صندوق بريد 164 الدار البيضاء",
+        "address_ar_source": "translation",
         "phone": "+21323199230",
         "website": "https://www.aeroportalger.dz/"
       }
@@ -106,6 +124,10 @@
       "properties": {
         "id": "daaj",
         "name": "Aéroport de Djanet / Tiska-Djanet",
+        "name_ar": "مطار جانت / تيسكا - جانت",
+        "name_ar_source": "translation",
+        "name_en": "Djanet - Tiska Airport",
+        "name_en_source": "translation",
         "wilaya_code": "56",
         "commune_code": null,
         "commune": null,
@@ -121,6 +143,8 @@
         "icao": "DAAJ",
         "iata": "DJG",
         "address": "Aéroport de Djanet / Tiska BP 29. ‐Djanet",
+        "address_ar": "مطار جانت / تيسكا صندوق بريد 29. - جانت",
+        "address_ar_source": "translation",
         "phone": "+213 29481502",
         "website": "https://aeroports-egsa-alger.dz/fr/13.html"
       }
@@ -137,6 +161,10 @@
       "properties": {
         "id": "daap",
         "name": "Aéroport de Illizi/Takhamalt",
+        "name_ar": "مطار إليزي/تخمالت",
+        "name_ar_source": "translation",
+        "name_en": "Illizi - Takhamalt Airport",
+        "name_en_source": "translation",
         "wilaya_code": "33",
         "commune_code": null,
         "commune": null,
@@ -152,6 +180,8 @@
         "icao": "DAAP",
         "iata": "VVZ",
         "address": "Aéroport de Illizi/Takhamalt BP 39 ‐Illizi",
+        "address_ar": "مطار إليزي/تخمالت صندوق بريد 39 - إليزي",
+        "address_ar_source": "translation",
         "phone": "+213 29413013",
         "website": "https://aeroports-egsa-alger.dz/fr/5.html"
       }
@@ -168,6 +198,10 @@
       "properties": {
         "id": "daas",
         "name": "Aéroport de Setif /8 Mai 45",
+        "name_ar": "مطار سطيف /8 ماي 45",
+        "name_ar_source": "translation",
+        "name_en": "Setif 8 May 45 Airport",
+        "name_en_source": "translation",
         "wilaya_code": "19",
         "commune_code": null,
         "commune": null,
@@ -183,6 +217,8 @@
         "icao": "DAAS",
         "iata": "QSF",
         "address": "Aéroport de Setif /8 Mai 45 ‐ BP 219 /Sétif",
+        "address_ar": "مطار سطيف /8 ماي 45 - صندوق بريد 219 /سطيف",
+        "address_ar_source": "translation",
         "phone": "+213 36 543135",
         "website": "https://www.egsa-constantine.dz/index.php/aeroports/aeroport-de-setif-08-mai-1945"
       }
@@ -199,6 +235,10 @@
       "properties": {
         "id": "daat",
         "name": "Aéroport de Tamanrasset - Aguenar - Hadj Bey Akhamok",
+        "name_ar": "مطار تمنراست - آقنار - الحاج باي أخاموك",
+        "name_ar_source": "translation",
+        "name_en": "Tamanrasset - Aguenar - Hadj Bey Akhamok Airport",
+        "name_en_source": "translation",
         "wilaya_code": "11",
         "commune_code": null,
         "commune": null,
@@ -214,6 +254,8 @@
         "icao": "DAAT",
         "iata": "TMR",
         "address": "Aéroport de Tamenghasset/Aguenar-Hadj Bey Akhamok- BP 38/Tamenghasset",
+        "address_ar": "مطار تمنراست/آقنار - الحاج باي أخاموك - صندوق بريد 38/تمنراست",
+        "address_ar_source": "translation",
         "phone": "+21329330031",
         "website": "https://aeroports-egsa-alger.dz/fr/16.html"
       }
@@ -230,6 +272,10 @@
       "properties": {
         "id": "daav",
         "name": "Aéroport de Jijel/Ferhat Abbas",
+        "name_ar": "مطار جيجل/فرحات عباس",
+        "name_ar_source": "translation",
+        "name_en": "Jijel - Ferhat Abbas Airport",
+        "name_en_source": "translation",
         "wilaya_code": "18",
         "commune_code": null,
         "commune": null,
@@ -245,6 +291,8 @@
         "icao": "DAAV",
         "iata": "GJL",
         "address": "Aéroport de Jijel/Ferhat Abbas BP :37- Taher / Jijel",
+        "address_ar": "مطار جيجل/فرحات عباس صندوق بريد: 37 - الطاهير / جيجل",
+        "address_ar_source": "translation",
         "phone": "+213 34 544408",
         "website": "https://www.egsa-constantine.dz/index.php/aeroports/aeroport-de-jijel-ferhat-abbas"
       }
@@ -261,6 +309,10 @@
       "properties": {
         "id": "daay",
         "name": "Aéroport de Mécheria",
+        "name_ar": "مطار المشرية",
+        "name_ar_source": "translation",
+        "name_en": "Mecheria Airport",
+        "name_en_source": "translation",
         "wilaya_code": "45",
         "commune_code": null,
         "commune": null,
@@ -292,6 +344,10 @@
       "properties": {
         "id": "dabb",
         "name": "Aéroport Annaba - Rabah Bitat",
+        "name_ar": "مطار عنابة - رابح بيطاط",
+        "name_ar_source": "translation",
+        "name_en": "Annaba - Rabah Bitat Airport",
+        "name_en_source": "translation",
         "wilaya_code": "23",
         "source_wilaya_code": "36",
         "commune_code": null,
@@ -308,6 +364,8 @@
         "icao": "DABB",
         "iata": "AAE",
         "address": "Rabah Bitat BP 296‐ Annaba",
+        "address_ar": "رابح بيطاط صندوق بريد 296 - عنابة",
+        "address_ar_source": "translation",
         "phone": "+21338529071",
         "website": "https://www.egsa-constantine.dz/index.php/aeroports/aeroport-d-annaba-rabah-bitat",
         "review_status": "corrected",
@@ -330,6 +388,10 @@
       "properties": {
         "id": "dabc",
         "name": "Aéroport de Constantine - Mohamed Boudiaf",
+        "name_ar": "مطار قسنطينة - محمد بوضياف",
+        "name_ar_source": "translation",
+        "name_en": "Constantine - Mohamed Boudiaf Airport",
+        "name_en_source": "translation",
         "wilaya_code": "25",
         "commune_code": null,
         "commune": null,
@@ -345,6 +407,8 @@
         "icao": "DABC",
         "iata": "CZL",
         "address": "AVA, Aéroport de Constantine",
+        "address_ar": "AVA، مطار قسنطينة",
+        "address_ar_source": "translation",
         "phone": "+21331810125",
         "website": "https://www.egsa-constantine.dz/index.php/aeroports/aeroport-de-constantine-mohamed-boudiaf"
       }
@@ -361,6 +425,10 @@
       "properties": {
         "id": "dabs",
         "name": "Aéroport de Tébessa - Cheikh Larbi Tébessi",
+        "name_ar": "مطار تبسة - الشيخ العربي التبسي",
+        "name_ar_source": "translation",
+        "name_en": "Tebessa - Cheikh Larbi Tebessi Airport",
+        "name_en_source": "translation",
         "wilaya_code": "12",
         "commune_code": null,
         "commune": null,
@@ -376,6 +444,8 @@
         "icao": "DABS",
         "iata": "TEE",
         "address": "Aéroport de Tebessa/Cheikh Larbi Tébessi BP 78‐Tebessa",
+        "address_ar": "مطار تبسة/الشيخ العربي التبسي صندوق بريد 78 - تبسة",
+        "address_ar_source": "translation",
         "phone": null,
         "website": "https://www.egsa-constantine.dz/index.php/aeroports/aeroport-de-tebessa-cheikh-larbi-tebessi"
       }
@@ -392,6 +462,10 @@
       "properties": {
         "id": "dabt",
         "name": "Aéroport Batna/ Mostepha Ben Boulaid",
+        "name_ar": "مطار باتنة/مصطفى بن بولعيد",
+        "name_ar_source": "translation",
+        "name_en": "Batna - Mostepha Ben Boulaid Airport",
+        "name_en_source": "translation",
         "wilaya_code": "05",
         "commune_code": null,
         "commune": null,
@@ -407,6 +481,8 @@
         "icao": "DABT",
         "iata": "BLJ",
         "address": "Batna-Mostepha Ben Boulaid aeroport",
+        "address_ar": "باتنة - مطار مصطفى بن بولعيد",
+        "address_ar_source": "translation",
         "phone": "+213 33 870152",
         "website": "https://www.egsa-constantine.dz/index.php/aeroports/aeroport-de-batna-mostefa-ben-boulaid"
       }
@@ -423,6 +499,10 @@
       "properties": {
         "id": "dafh",
         "name": "Aéroport de Hassi R'Mel - Tilrhemt",
+        "name_ar": "مطار حاسي الرمل - تيلغمت",
+        "name_ar_source": "translation",
+        "name_en": "Hassi R'Mel - Tilrhemt Airport",
+        "name_en_source": "translation",
         "wilaya_code": "03",
         "commune_code": null,
         "commune": null,
@@ -454,6 +534,10 @@
       "properties": {
         "id": "daob",
         "name": "Aéroport Tiaret - Abdelhafid Boussouf Bou Chekif",
+        "name_ar": "مطار تيارت - عبد الحفيظ بوصوف بوشقيف",
+        "name_ar_source": "translation",
+        "name_en": "Tiaret - Abdelhafid Boussouf Bou Chekif Airport",
+        "name_en_source": "translation",
         "wilaya_code": "14",
         "commune_code": null,
         "commune": null,
@@ -469,6 +553,8 @@
         "icao": "DAOB",
         "iata": "TID",
         "address": "Aéroport Tiaret / Abdelhafid Boussouf Bou Chekif ‐BP 12/Tiaret",
+        "address_ar": "مطار تيارت / عبد الحفيظ بوصوف بوشقيف - صندوق بريد 12/تيارت",
+        "address_ar_source": "translation",
         "phone": "+213 46240005",
         "website": "https://egsa-oran.dz/index.php/aeroport-de-tiaret/"
       }
@@ -485,6 +571,10 @@
       "properties": {
         "id": "daof",
         "name": "Aéroport de Tindouf",
+        "name_ar": "مطار تندوف",
+        "name_ar_source": "translation",
+        "name_en": "Tindouf Airport",
+        "name_en_source": "translation",
         "wilaya_code": "37",
         "commune_code": null,
         "commune": null,
@@ -500,6 +590,8 @@
         "icao": "DAOF",
         "iata": "TIN",
         "address": "AVA, Direction de la Sécurité Aéronautique BP 72 /Tindouf",
+        "address_ar": "AVA، مديرية السلامة الجوية صندوق بريد 72 /تندوف",
+        "address_ar_source": "translation",
         "phone": "+213 49370017",
         "website": "https://egsa-oran.dz/index.php/aeroport-de-tindouf/"
       }
@@ -516,6 +608,10 @@
       "properties": {
         "id": "daoi",
         "name": "Aéroport de Chlef",
+        "name_ar": "مطار الشلف",
+        "name_ar_source": "translation",
+        "name_en": "Chlef Airport",
+        "name_en_source": "translation",
         "wilaya_code": "02",
         "commune_code": null,
         "commune": null,
@@ -531,6 +627,8 @@
         "icao": "DAOI",
         "iata": "CFK",
         "address": "Aboubakr Belkaid Airport, Chlef",
+        "address_ar": "مطار أبو بكر بلقايد، الشلف",
+        "address_ar_source": "translation",
         "phone": "+213 27728032",
         "website": "https://aeroports-egsa-alger.dz/fr/15.html"
       }
@@ -547,6 +645,10 @@
       "properties": {
         "id": "daon",
         "name": "Aéroport de Tlemcen - Zenata - Messali El Hadj",
+        "name_ar": "مطار تلمسان - زناتة - مصالي الحاج",
+        "name_ar_source": "translation",
+        "name_en": "Tlemcen - Zenata - Messali El Hadj Airport",
+        "name_en_source": "translation",
         "wilaya_code": "13",
         "commune_code": null,
         "commune": null,
@@ -562,6 +664,8 @@
         "icao": "DAON",
         "iata": "TLM",
         "address": "Aéroport de Tlemcen/Zenata-Messali El Hadj/BP50- Zenata/Tlemcen",
+        "address_ar": "مطار تلمسان/زناتة - مصالي الحاج/صندوق بريد 50 - زناتة/تلمسان",
+        "address_ar_source": "translation",
         "phone": "+21343403149",
         "website": "https://egsa-oran.dz/index.php/nos-aeroports/"
       }
@@ -578,6 +682,10 @@
       "properties": {
         "id": "daoo",
         "name": "Aéroport d’Oran - Ahmed Benbella",
+        "name_ar": "مطار وهران - أحمد بن بلة",
+        "name_ar_source": "translation",
+        "name_en": "Oran - Ahmed Benbella Airport",
+        "name_en_source": "translation",
         "wilaya_code": "31",
         "commune_code": null,
         "commune": null,
@@ -593,6 +701,8 @@
         "icao": "DAOO",
         "iata": "ORN",
         "address": "Aéroportd’ORAN/Ahmed BenbellaBP13 -Oran",
+        "address_ar": "مطار وهران/أحمد بن بلة صندوق بريد 13 - وهران",
+        "address_ar_source": "translation",
         "phone": "+21341591067",
         "website": "https://egsa-oran.dz/index.php/aeroport-doran/"
       }
@@ -609,6 +719,10 @@
       "properties": {
         "id": "daor",
         "name": "Aéroport de Bechar/Boudghene Ben Ali Lotf",
+        "name_ar": "مطار بشار/بودغن بن علي لطفي",
+        "name_ar_source": "translation",
+        "name_en": "Bechar - Boudghene Ben Ali Lotfi Airport",
+        "name_en_source": "translation",
         "wilaya_code": "08",
         "commune_code": null,
         "commune": null,
@@ -624,6 +738,8 @@
         "icao": "DAOR",
         "iata": "CBH",
         "address": "Boudghene Ben Ali Lotfi‐ BP: 69/Bechar",
+        "address_ar": "بودغن بن علي لطفي - صندوق بريد: 69/بشار",
+        "address_ar_source": "translation",
         "phone": "+213 49221909",
         "website": "https://egsa-oran.dz/index.php/aeroport-de-bechar/"
       }
@@ -640,6 +756,10 @@
       "properties": {
         "id": "daov",
         "name": "Aéroport de Ghriss",
+        "name_ar": "مطار غريس",
+        "name_ar_source": "translation",
+        "name_en": "Ghriss Airport",
+        "name_en_source": "translation",
         "wilaya_code": "29",
         "commune_code": null,
         "commune": null,
@@ -655,6 +775,8 @@
         "icao": "DAOV",
         "iata": "MUW",
         "address": "Aéroport de Ghriss BP 12 - Ghriss",
+        "address_ar": "مطار غريس صندوق بريد 12 - غريس",
+        "address_ar_source": "translation",
         "phone": "+213 45715911",
         "website": "https://egsa-oran.dz/index.php/aeroport-de-mascara/"
       }
@@ -671,6 +793,10 @@
       "properties": {
         "id": "daoy",
         "name": "Aéroport d'EL Bayadh",
+        "name_ar": "مطار البيض",
+        "name_ar_source": "translation",
+        "name_en": "El Bayadh Airport",
+        "name_en_source": "translation",
         "wilaya_code": "32",
         "commune_code": null,
         "commune": null,
@@ -686,6 +812,8 @@
         "icao": "DAOY",
         "iata": "EBH",
         "address": "Aéroport d’El Bayadh BP 209 RP/ El Bayadh",
+        "address_ar": "مطار البيض صندوق بريد 209 RP/ البيض",
+        "address_ar_source": "translation",
         "phone": "+213 49667806",
         "website": "https://egsa-oran.dz/index.php/aeroport-de-el-bayadh/"
       }
@@ -702,6 +830,10 @@
       "properties": {
         "id": "datg",
         "name": "Aéroport d’IN Guezzam",
+        "name_ar": "مطار عين قزام",
+        "name_ar_source": "translation",
+        "name_en": "In Guezzam Airport",
+        "name_en_source": "translation",
         "wilaya_code": "54",
         "commune_code": null,
         "commune": null,
@@ -717,6 +849,8 @@
         "icao": "DATG",
         "iata": "INF",
         "address": "Aéroport d’IN Guezzam / In Guezzam",
+        "address_ar": "مطار عين قزام / عين قزام",
+        "address_ar_source": "translation",
         "phone": "+213 29 351123",
         "website": "https://aeroports-egsa-alger.dz/fr/7.html"
       }
@@ -733,6 +867,10 @@
       "properties": {
         "id": "datm",
         "name": "Aéroport de Bordj Mokhtar - Bordj Mokhtar",
+        "name_ar": "مطار برج مختار - برج مختار",
+        "name_ar_source": "translation",
+        "name_en": "Bordj Mokhtar Airport",
+        "name_en_source": "translation",
         "wilaya_code": "50",
         "commune_code": null,
         "commune": null,
@@ -748,6 +886,8 @@
         "icao": "DATM",
         "iata": "BMW",
         "address": "Bordj Mokhtar",
+        "address_ar": "برج مختار",
+        "address_ar_source": "translation",
         "phone": "+213 49329304",
         "website": "https://egsa-oran.dz/index.php/aeroport-de-bordj-badji-mokhtar/"
       }
@@ -764,6 +904,10 @@
       "properties": {
         "id": "daua",
         "name": "Aéroport d’Adrar - Touat - Cheikh Sidi Mohamed Belkebir",
+        "name_ar": "مطار أدرار - توات - الشيخ سيدي محمد بلكبير",
+        "name_ar_source": "translation",
+        "name_en": "Adrar Touat - Cheikh Sidi Mohamed Belkebir Airport",
+        "name_en_source": "translation",
         "wilaya_code": "01",
         "commune_code": null,
         "commune": null,
@@ -779,6 +923,8 @@
         "icao": "DAUA",
         "iata": "AZR",
         "address": "Touat‐Cheikh Sidi Mohamed Belkebir BP15‐Adrar",
+        "address_ar": "توات - الشيخ سيدي محمد بلكبير صندوق بريد 15 - أدرار",
+        "address_ar_source": "translation",
         "phone": "+21349358003",
         "website": "https://egsa-oran.dz/index.php/aeroport-de-adrar/"
       }
@@ -795,6 +941,10 @@
       "properties": {
         "id": "daub",
         "name": "Aéroport de Biskra/ Mohamed Khider",
+        "name_ar": "مطار بسكرة/محمد خيضر",
+        "name_ar_source": "translation",
+        "name_en": "Biskra - Mohamed Khider Airport",
+        "name_en_source": "translation",
         "wilaya_code": "07",
         "commune_code": null,
         "commune": null,
@@ -810,6 +960,8 @@
         "icao": "DAUB",
         "iata": "BSK",
         "address": "ENNA – Direction de la Sécurité Aéronautique BP 27 star Melouk Biskra, Biskra",
+        "address_ar": "المؤسسة الوطنية للملاحة الجوية - مديرية السلامة الجوية صندوق بريد 27 ستار ملوك بسكرة، بسكرة",
+        "address_ar_source": "translation",
         "phone": "+213 33543005",
         "website": "https://www.egsa-constantine.dz/index.php/aeroports/aeroport-de-biskra-mohamed-kheider"
       }
@@ -826,6 +978,10 @@
       "properties": {
         "id": "daue",
         "name": "Aéroport d’El Golea",
+        "name_ar": "مطار المنيعة",
+        "name_ar_source": "translation",
+        "name_en": "El Golea Airport",
+        "name_en_source": "translation",
         "wilaya_code": "58",
         "commune_code": null,
         "commune": null,
@@ -841,6 +997,8 @@
         "icao": "DAUE",
         "iata": "ELG",
         "address": "Aéroport d’El Golea BP 30- El Golea",
+        "address_ar": "مطار المنيعة صندوق بريد 30 - المنيعة",
+        "address_ar_source": "translation",
         "phone": "+213 29210735",
         "website": "https://aeroports-egsa-alger.dz/fr/6.html"
       }
@@ -857,6 +1015,10 @@
       "properties": {
         "id": "daug",
         "name": "Aéroport de Ghardaïa - Noumérat Moufdi Zakaria",
+        "name_ar": "مطار غرداية - نومرات مفدي زكرياء",
+        "name_ar_source": "translation",
+        "name_en": "Ghardaia - Noumerat Moufdi Zakaria Airport",
+        "name_en_source": "translation",
         "wilaya_code": "47",
         "commune_code": null,
         "commune": null,
@@ -872,6 +1034,8 @@
         "icao": "DAUG",
         "iata": "GHA",
         "address": "Aéroport de Ghardaia/Noumérat‐Moufdi Zakaria BP 123/Ghardaia",
+        "address_ar": "مطار غرداية/نومرات - مفدي زكرياء صندوق بريد 123/غرداية",
+        "address_ar_source": "translation",
         "phone": "+21329295555",
         "website": "https://aeroports-egsa-alger.dz/fr/14.html"
       }
@@ -888,6 +1052,10 @@
       "properties": {
         "id": "dauh",
         "name": "Aéroport de Hassi Messaoud - Oued Irara - Krim Belkacem",
+        "name_ar": "مطار حاسي مسعود - واد إيرارة - كريم بلقاسم",
+        "name_ar_source": "translation",
+        "name_en": "Hassi Messaoud - Oued Irara - Krim Belkacem Airport",
+        "name_en_source": "translation",
         "wilaya_code": "30",
         "commune_code": null,
         "commune": null,
@@ -903,6 +1071,8 @@
         "icao": "DAUH",
         "iata": "HME",
         "address": "Aéroport de Hassi Messaoud/Oued Irara‐Krim Belkacem BP 130",
+        "address_ar": "مطار حاسي مسعود/واد إيرارة - كريم بلقاسم صندوق بريد 130",
+        "address_ar_source": "translation",
         "phone": "+21329741885",
         "website": "https://aeroports-egsa-alger.dz/fr/10.html"
       }
@@ -919,6 +1089,10 @@
       "properties": {
         "id": "daui",
         "name": "Aéroport de In Salah BP 23 - In Salah",
+        "name_ar": "مطار إن صالح صندوق بريد 23 - إن صالح",
+        "name_ar_source": "translation",
+        "name_en": "In Salah Airport",
+        "name_en_source": "translation",
         "wilaya_code": "53",
         "commune_code": null,
         "commune": null,
@@ -934,6 +1108,8 @@
         "icao": "DAUI",
         "iata": "INZ",
         "address": "Aéroport de In Salah BP 23 - In Salah",
+        "address_ar": "مطار إن صالح صندوق بريد 23 - إن صالح",
+        "address_ar_source": "translation",
         "phone": "+213 29366103",
         "website": "https://aeroports-egsa-alger.dz/fr/4.html"
       }
@@ -950,6 +1126,10 @@
       "properties": {
         "id": "dauk",
         "name": "Aéroport de Touggourt /Sidi Mahdi",
+        "name_ar": "مطار تقرت /سيدي مهدي",
+        "name_ar_source": "translation",
+        "name_en": "Touggourt - Sidi Mahdi Airport",
+        "name_en_source": "translation",
         "wilaya_code": "55",
         "commune_code": null,
         "commune": null,
@@ -965,6 +1145,8 @@
         "icao": "DAUK",
         "iata": "TGR",
         "address": "Aéroport de Touggourt /Sidi Mahdi ‐BP 47 / Touggourt",
+        "address_ar": "مطار تقرت /سيدي مهدي - صندوق بريد 47 / تقرت",
+        "address_ar_source": "translation",
         "phone": "+213 29 69 31 45",
         "website": "https://aeroports-egsa-alger.dz/fr/8.html"
       }
@@ -981,6 +1163,10 @@
       "properties": {
         "id": "daul",
         "name": "Aéroport de Laghouat - Moulay Ahmed Medeghri",
+        "name_ar": "مطار الأغواط - مولاي أحمد مدغري",
+        "name_ar_source": "translation",
+        "name_en": "Laghouat - Moulay Ahmed Medeghri Airport",
+        "name_en_source": "translation",
         "wilaya_code": "03",
         "commune_code": null,
         "commune": null,
@@ -1012,6 +1198,10 @@
       "properties": {
         "id": "dauo",
         "name": "Aéroport d’El Oued/Guemar",
+        "name_ar": "مطار الوادي/قمار",
+        "name_ar_source": "translation",
+        "name_en": "El Oued - Guemar Airport",
+        "name_en_source": "translation",
         "wilaya_code": "39",
         "commune_code": null,
         "commune": null,
@@ -1027,6 +1217,8 @@
         "icao": "DAUO",
         "iata": "ELU",
         "address": "Aéroport d’El Oued/Guemar BP 110 / El Oued",
+        "address_ar": "مطار الوادي/قمار صندوق بريد 110 / الوادي",
+        "address_ar_source": "translation",
         "phone": "+213 32101015",
         "website": "https://aeroports-egsa-alger.dz/fr/17.html"
       }
@@ -1043,6 +1235,10 @@
       "properties": {
         "id": "daut",
         "name": "Aéroport de Timimoun",
+        "name_ar": "مطار تيميمون",
+        "name_ar_source": "translation",
+        "name_en": "Timimoun Airport",
+        "name_en_source": "translation",
         "wilaya_code": "49",
         "commune_code": null,
         "commune": null,
@@ -1058,6 +1254,8 @@
         "icao": "DAUT",
         "iata": "TMX",
         "address": "Aéroport de Timimoun ‐ BP 440/ Timimoun",
+        "address_ar": "مطار تيميمون - صندوق بريد 440/ تيميمون",
+        "address_ar_source": "translation",
         "phone": "+213 49305706",
         "website": "https://egsa-oran.dz/index.php/aeroport-de-timimoun/"
       }
@@ -1074,6 +1272,10 @@
       "properties": {
         "id": "dauu",
         "name": "Aéroport de Ouargla/Ain Beida",
+        "name_ar": "مطار ورقلة/عين البيضاء",
+        "name_ar_source": "translation",
+        "name_en": "Ouargla - Ain Beida Airport",
+        "name_en_source": "translation",
         "wilaya_code": "30",
         "commune_code": null,
         "commune": null,
@@ -1089,6 +1291,8 @@
         "icao": "DAUU",
         "iata": "OGX",
         "address": "Aéroport de Ouargla‐ BP 11 /Ouargla",
+        "address_ar": "مطار ورقلة - صندوق بريد 11 /ورقلة",
+        "address_ar_source": "translation",
         "phone": "+213 29774906",
         "website": "https://aeroports-egsa-alger.dz/fr/2.html"
       }
@@ -1105,6 +1309,10 @@
       "properties": {
         "id": "dauz",
         "name": "Aéroport de Zarzaitine - In Aménas",
+        "name_ar": "مطار زرزايتين - إن أمناس",
+        "name_ar_source": "translation",
+        "name_en": "Zarzaitine - In Amenas Airport",
+        "name_en_source": "translation",
         "wilaya_code": "33",
         "commune_code": null,
         "commune": null,
@@ -1120,6 +1328,8 @@
         "icao": "DAUZ",
         "iata": "IAM",
         "address": "Aéroport de In Amenas B.P 51 /In Amenas",
+        "address_ar": "مطار إن أمناس صندوق بريد 51 /إن أمناس",
+        "address_ar_source": "translation",
         "phone": "+213 29 45 13",
         "website": "https://aeroports-egsa-alger.dz/fr/12.html"
       }

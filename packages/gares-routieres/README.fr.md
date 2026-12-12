@@ -86,6 +86,8 @@ sont écrits en casse normale : « CONSTANTINE - POLE D'ECHANGE » devient
 « Constantine - Pole d'Echange ». Les sigles comme BBA ou ALN restent en
 majuscules.
 
+Noms et adresses en arabe. La SOGRAL publie en français uniquement : `name_ar` et `address_ar` sont donc notre traduction relue, marquée `"translation"` dans `name_ar_source` et `address_ar_source` (ADR 0007).
+
 ## Source
 
 Données de **SOGRAL – EPE SOGRAL Spa** (Société de Gestion des Gares Routières d'Algérie),

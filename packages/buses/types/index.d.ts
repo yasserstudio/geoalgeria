@@ -35,6 +35,8 @@ export interface BusLine {
   name: string | null;
   name_fr?: string;
   name_ar?: string;
+  /** Where `name_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #497). */
+  name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   wilaya_code: string;
   commune_code: null;
   commune: null;
@@ -52,9 +54,13 @@ export interface BusLine {
   terminus1: string | null;
   terminus1_fr?: string;
   terminus1_ar?: string;
+  /** Where `terminus1_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #497). */
+  terminus1_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   terminus2: string | null;
   terminus2_fr?: string;
   terminus2_ar?: string;
+  /** Where `terminus2_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #497). */
+  terminus2_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   stops: number | null;
   major_stops: number | null;
   service_hours: BusServiceHours[];
@@ -79,6 +85,9 @@ export interface BusStation {
   name: string | null;
   name_fr: string | null;
   name_ar: string | null;
+  /** Where `name_ar` comes from (ADR 0007): "publisher" (the source's own) or
+   *  "translation" (ours, #497). */
+  name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   wilaya_code: string;
   commune_code: null;
   commune: null;

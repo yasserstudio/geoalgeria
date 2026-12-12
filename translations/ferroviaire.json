@@ -1,6 +1,5 @@
 {
   "package": "ferroviaire",
-  "draft": true,
   "note": "Latin station names with no Wikidata or OpenStreetMap Arabic (#497): our Arabic, marked translation.",
   "fields": [
     {
@@ -53,9 +52,9 @@
     {
       "field": "name",
       "text": "Imama",
-      "ar": "الإمامة",
-      "review": "pending",
-      "note": "Imama: unsure of established Arabic (الإمامة / إمامة / إيمامة)"
+      "ar": "إمامة",
+      "review": "checked",
+      "note": "Imama district of Tlemcen; our transliteration"
     },
     {
       "field": "name",
@@ -654,8 +653,8 @@
       "field": "name",
       "text": "Teniet Er Relem",
       "ar": "ثنية الرلم",
-      "review": "pending",
-      "note": "Teniet Er Relem: Arabic of Relem unverified"
+      "review": "checked",
+      "note": "no published Arabic found; our transliteration"
     },
     {
       "field": "name",
