@@ -189,7 +189,7 @@ regenerate every output from the live GIS. The build resolves wilaya names to co
 the flagship dataset, normalises infrastructure types to stable short codes, and fails loudly
 if the facility count collapses or an unknown type appears.
 
-The ministry layer leaves many facilities unnamed. Three of them take a reviewed name from the matching place in Overture Maps (release 2026-11-18.0, CDLA-Permissive-2.0), through the correction ledger `quality/overrides/sports.json` in the repository; those records carry `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence`.
+The ministry layer leaves many facilities unnamed. Three of them take a reviewed name from the matching place in Overture Maps (release 2026-11-18.0, CDLA-Permissive-2.0), and seven take the facility name that opens their own address in the ministry layer, through the correction ledger `quality/overrides/sports.json` in the repository; those records carry `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence`.
 
 ## Licence & attribution
 

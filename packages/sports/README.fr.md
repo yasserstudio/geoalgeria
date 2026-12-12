@@ -103,7 +103,7 @@ Données du **Ministère de la Jeunesse et des Sports**, via le SIG public
 (<https://sig.mjs.gov.dz/dashboard/viewer>). Exécutez `npm run fetch` pour régénérer les
 données depuis le GIS en direct.
 
-La couche du ministère laisse beaucoup d'installations sans nom. Trois d'entre elles reçoivent un nom revu, celui du lieu correspondant dans Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0), via le registre de corrections `quality/overrides/sports.json` du dépôt ; ces enregistrements portent `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence`.
+La couche du ministère laisse beaucoup d'installations sans nom. Trois d'entre elles reçoivent un nom revu, celui du lieu correspondant dans Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0), et sept autres le nom d'installation qui ouvre leur propre adresse dans la couche du ministère, via le registre de corrections `quality/overrides/sports.json` du dépôt ; ces enregistrements portent `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence`.
 
 ## Licence et attribution
 
