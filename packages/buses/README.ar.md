@@ -73,6 +73,8 @@ const etusa = buses.linesByOperator("ETUSA"); // 76
 "DOMAINE SI BOUALEM" يصبح "Domaine Si Boualem". وتبقى مختصرات المشغلين مثل ETUSA
 أو ETUS ورموز الخطوط مثل "AD-1" بأحرف كبيرة.
 
+**تصحيحات مُراجَعة.** يمكن أن تتلقّى المحطة تصحيحًا مُراجَعًا من سجل تصحيحات المشروع (`quality/overrides/buses.json` في المستودع)، مثل اسم أضافه مساهمو OpenStreetMap بعد سحبنا للبيانات. وتحمل المحطة المصحَّحة أيضًا `review_status` و`reviewed_at` و`reviewed_by` و`review_evidence` (الروابط العامة التي يستند إليها التصحيح)، وفي ملف CSV هذه الأعمدة الأربعة.
+
 ## المصدر والرخصة
 
 خصائص خطوط ETUSA من **fr.wikipedia** برخصة **CC BY-SA 4.0**. المسارات والاتجاهات والمحطات

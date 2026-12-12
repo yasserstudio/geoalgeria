@@ -97,6 +97,14 @@ export interface BusStation {
   roles: string[];
   highway: string | null;
   public_transport: string | null;
+  /** Present only when a reviewed correction was applied to this record. */
+  review_status?: "corrected";
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction rests on. */
+  review_evidence?: string[];
 }
 
 export interface BusOperator {

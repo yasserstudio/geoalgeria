@@ -92,6 +92,8 @@ through the reviewed ETUSA Operator scope and marked `wilaya_method: "operator_s
 becomes "Domaine Si Boualem". Operator acronyms such as ETUSA or ETUS and line
 codes such as "AD-1" stay in capitals.
 
+**Reviewed corrections.** A Station can take a reviewed correction from the project's correction ledger (`quality/overrides/buses.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull. A corrected Station also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
+
 ## Sources and licences
 
 ETUSA Line attributes come from French Wikipedia under **CC BY-SA 4.0**. Shapes,

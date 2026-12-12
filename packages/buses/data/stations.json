@@ -15384,8 +15384,8 @@
   },
   {
     "id": "osm-node-1166448693",
-    "name": null,
-    "name_fr": null,
+    "name": "El Biar",
+    "name_fr": "El Biar",
     "name_ar": null,
     "wilaya_code": "16",
     "commune_code": null,
@@ -15412,7 +15412,13 @@
       "platform"
     ],
     "highway": "bus_stop",
-    "public_transport": "platform"
+    "public_transport": "platform",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/1166448693"
+    ]
   },
   {
     "id": "osm-node-1166453231",
@@ -17951,7 +17957,7 @@
   },
   {
     "id": "osm-node-2523134689",
-    "name": null,
+    "name": "Inforba",
     "name_fr": "Inforba",
     "name_ar": null,
     "wilaya_code": "16",
@@ -17978,7 +17984,13 @@
       "platform"
     ],
     "highway": "bus_stop",
-    "public_transport": "platform"
+    "public_transport": "platform",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2523134689"
+    ]
   },
   {
     "id": "osm-node-2536027667",
@@ -29320,8 +29332,8 @@
   },
   {
     "id": "osm-node-5379379953",
-    "name": null,
-    "name_fr": null,
+    "name": "El Biar",
+    "name_fr": "El Biar",
     "name_ar": null,
     "wilaya_code": "16",
     "commune_code": null,
@@ -29348,7 +29360,13 @@
       "stop"
     ],
     "highway": null,
-    "public_transport": "stop_position"
+    "public_transport": "stop_position",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5379379953"
+    ]
   },
   {
     "id": "osm-node-5379379954",

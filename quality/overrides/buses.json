@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "dataset": "buses",
+  "reviewer": "geoalgeria-osm-name-review",
+  "reviewed_at": "2026-12-12",
+  "decisions": [
+    {
+      "file": "stations.json",
+      "record_id": "osm-node-1166448693",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604: the record shipped nameless; its OpenStreetMap object has since been named (name:en=El Biar).",
+      "expect": {
+        "name": null,
+        "name_fr": null
+      },
+      "patch": {
+        "name": "El Biar",
+        "name_fr": "El Biar"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1166448693",
+          "checked_at": "2026-12-12",
+          "note": "Live OSM tags read 12 Dec: name:en=El Biar."
+        }
+      ]
+    },
+    {
+      "file": "stations.json",
+      "record_id": "osm-node-5379379953",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604: the record shipped nameless; its OpenStreetMap object has since been named (name:en=El Biar).",
+      "expect": {
+        "name": null,
+        "name_fr": null
+      },
+      "patch": {
+        "name": "El Biar",
+        "name_fr": "El Biar"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/5379379953",
+          "checked_at": "2026-12-12",
+          "note": "Live OSM tags read 12 Dec: name:en=El Biar."
+        }
+      ]
+    },
+    {
+      "file": "stations.json",
+      "record_id": "osm-node-2523134689",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604: the record shipped with name_fr only and no name; its OpenStreetMap object now carries name:en=INFORBA, the same as its name:fr, so name takes it.",
+      "expect": {
+        "name": null,
+        "name_fr": "Inforba"
+      },
+      "patch": {
+        "name": "Inforba"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/2523134689",
+          "checked_at": "2026-12-12",
+          "note": "Live OSM tags read 12 Dec: name:en=INFORBA, name:fr=INFORBA."
+        }
+      ]
+    }
+  ]
+}

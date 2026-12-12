@@ -74,6 +74,8 @@ normale : « DOMAINE SI BOUALEM » devient « Domaine Si Boualem ». Les sigles
 d'opérateurs comme ETUSA ou ETUS et les codes de ligne comme « AD-1 » restent en
 majuscules.
 
+**Corrections revues.** Une station peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/buses.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction. Une station corrigée porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
+
 ## Source & licence
 
 Les attributs ETUSA issus de **fr.wikipedia** sont sous **CC BY-SA 4.0**. Les tracés,
