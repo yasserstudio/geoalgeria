@@ -9,7 +9,8 @@
 // "M'Sila"), a word glued to a number is cased ("119Logements"), "CH-" reads
 // "Ch-", and a French ordinal is written joined to its number ("1 ER" to "1er").
 // The ordinal takes the French abbreviation (Académie française, Imprimerie
-// nationale): "1ER" reads "1er", "1ERE" "1re", "4EME" "4e".
+// nationale): "1ER" reads "1er", "1ERE" "1re", "4EME" "4e". Before a month it is a
+// date, always "1er" ("01 ERE NOVEMBRE" reads "1er Novembre").
 //
 // Conservative on purpose: only words written entirely in capitals change, so a
 // name the source already cased by hand ("MoKhtri", "cité Djamel") is kept, and
@@ -94,6 +95,16 @@ function ordinalAbbreviation(number, suffix) {
   if (Number(number) !== 1) return `${number}e`;
   return `${number}${/^[EÈ]RE$/.test(suffix) ? "re" : "er"}`;
 }
+/** French month names, unaccented and lower case, with the misspellings sources use ("Novambre", "Nouvembre"). */
+const MONTH = /^(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre|novambre|nouvembre)$/;
+/** Whether the word after `end` in `value` is a month: "1ERE NOVEMBRE" is a date, not a first place. */
+function beforeMonth(value, end) {
+  const next = /^\s+(\p{L}+)/u.exec(value.slice(end));
+  return next !== null && MONTH.test(next[1].normalize("NFD").replace(/\p{M}/gu, "").toLowerCase());
+}
+/** An ordinal as it should read: the first of a month is always "1er", its leading zero dropped ("01 ERE NOVEMBRE"). */
+const ordinalAt = (value, end, number, suffix) =>
+  Number(number) === 1 && beforeMonth(value, end) ? "1er" : ordinalAbbreviation(number, suffix);
 /** A letter run glued to a number is cased only from this length: shorter runs are codes ("SEC48", "ESO001016"). */
 const GLUED_MIN = 4;
 
@@ -154,7 +165,13 @@ function words(value, extraKeep) {
     if (spaced && /^\d+$/.test(prev.from) && SPACED_ORDINAL.test(word)) {
       out.pop();
       const from = value.slice(prev.index, match.index + word.length);
-      out.push({ index: prev.index, from, to: ordinalAbbreviation(prev.from, word) });
+      out.push({ index: prev.index, from, to: ordinalAt(value, match.index + word.length, prev.from, word) });
+      continue;
+    }
+    const glued = ORDINAL.exec(word);
+    if (glued) {
+      out.push({ index: match.index, from: word, to: ordinalAt(value, match.index + word.length, glued[1], glued[2]) });
+      first = false;
       continue;
     }
     const afterArticle = spaced && ARTICLE.test(prev.from);

@@ -16,13 +16,16 @@ const values = [...new Set([...shipped, ...allCaps])];
 const NON_LATIN = /[^\p{Script=Latin}]/gu;
 // The one change that is not a change of case (#586): a French ordinal joins its
 // number and takes its abbreviation, "1 ER NOVEMBRE" reads "1er Novembre" and
-// "4EME" reads "4e" (only 1 takes "er" or "re"). The properties below compare against
-// the input with that done.
-const abbreviation = (n, suffix) => n + (Number(n) !== 1 ? "E" : /^[EÈ]RE$/.test(suffix) ? "RE" : "ER");
+// "4EME" reads "4e" (only 1 takes "er" or "re"); before a month the first is a date,
+// "1ER" with no leading zero. The properties below compare against the input with that done.
+const MONTH = /^\s+(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre|novambre|nouvembre)(?!\p{L})/iu;
+const isDate = (rest) => MONTH.test(rest.normalize("NFD").replace(/\p{M}/gu, ""));
+const abbreviation = (n, suffix, rest) =>
+  Number(n) === 1 && isDate(rest) ? "1ER" : n + (Number(n) !== 1 ? "E" : /^[EÈ]RE$/.test(suffix) ? "RE" : "ER");
 const abbreviateOrdinals = (s) =>
   s
     .replace(/(?<![\p{L}\d'’.°-])(\d+)\s+(ERE|ER|EME|EM|ÈRE|ÈME)(?![\p{L}\d'’.°-])/gu, "$1$2")
-    .replace(/(?<![\p{Script=Latin}\d'’.°])(\d+)(ERE|ER|EME|EM|ÈRE|ÈME)(?![\p{Script=Latin}\d'’.°])/gu, (_, n, suffix) => abbreviation(n, suffix));
+    .replace(/(?<![\p{Script=Latin}\d'’.°])(\d+)(ERE|ER|EME|EM|ÈRE|ÈME)(?![\p{Script=Latin}\d'’.°])/gu, (match, n, suffix, at, whole) => abbreviation(n, suffix, whole.slice(at + match.length)));
 
 /** Up to 20 counter-examples, for a readable failure. */
 const failing = (predicate) => values.filter((value) => !predicate(value, caseLatin(value))).slice(0, 20);

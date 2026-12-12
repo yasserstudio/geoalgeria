@@ -70,7 +70,6 @@ describe("caseLatin", () => {
   it("writes French ordinals as 1er, 1re and 4e, joined to their number", () => {
     assert.equal(caseLatin("RUE 1 ER NOVEMBRE"), "Rue 1er Novembre");
     assert.equal(caseLatin("AVENUE DU 1ER NOVEMBRE"), "Avenue du 1er Novembre");
-    assert.equal(caseLatin("Cite 01 ERE Novembre"), "Cite 01re Novembre");
     assert.equal(caseLatin("1ERE PLAGE"), "1re Plage");
     assert.equal(caseLatin("1 ÈRE PLAGE"), "1re Plage");
     assert.equal(caseLatin("CITE SAADA 4EME TRANCHE"), "Cite Saada 4e Tranche");
@@ -78,9 +77,23 @@ describe("caseLatin", () => {
     assert.equal(caseLatin("2ÈME ETAGE"), "2e Etage");
     assert.equal(caseLatin("CITE ELNASSIM 3EM TRANCHE"), "Cite Elnassim 3e Tranche");
     assert.equal(caseLatin("RUE 1EME NOVEMBRE"), "Rue 1er Novembre");
-    assert.equal(caseLatin("RUE 01 EM NOVEMBRE"), "Rue 01er Novembre");
+    assert.equal(caseLatin("LOT 01 EM ILOT"), "Lot 01er Ilot");
     assert.equal(caseLatin("2ER ETAGE"), "2e Etage");
     assert.equal(caseLatin("21 ERE TRANCHE"), "21e Tranche");
+  });
+
+  // An ordinal before a month is a date, and the first of the month is always the
+  // masculine "1er", whatever the source wrote, with its leading zero dropped. The
+  // feminine "1re" stays for any other noun ("1re Tranche").
+  it("writes the first of a month as 1er", () => {
+    assert.equal(caseLatin("CENTRE VILLE PLACE 01 ERE NOUVEMBRE"), "Centre Ville Place 1er Nouvembre");
+    assert.equal(caseLatin("CITE 1ERE NOVEMBRE"), "Cite 1er Novembre");
+    assert.equal(caseLatin("RUE 01ER MAI"), "Rue 1er Mai");
+    assert.equal(caseLatin("RUE 1 EME NOVAMBRE"), "Rue 1er Novambre");
+    assert.equal(caseLatin("RUE DU 1ERE FÉVRIER"), "Rue du 1er Février");
+    assert.equal(caseLatin("Cite 01 ERE Novembre"), "Cite 1er Novembre");
+    assert.equal(caseLatin("01 ERE TRANCHE"), "01re Tranche");
+    assert.equal(caseLatin("1ERE MAISON"), "1re Maison");
   });
 
   it("leaves an ordinal the source already wrote in lower case", () => {
