@@ -321,3 +321,47 @@ test("a merged mosque keeps OpenStreetMap's French name even when its English la
   assert.equal(row.name_fr_source, "publisher");
   assert.equal(row.name_ar, "مسجد الإمام مالك بن أنس");
 });
+
+// A `name` or `address` field mixes scripts: most mosques and most pharmacy
+// addresses are already Arabic. `script: "latin"` scopes a table field to records
+// whose source text is Latin only, so an Arabic name is neither filled nor required
+// to carry the other languages by this table (#496).
+const latinOnlyTable = {
+  ...mosqueTable,
+  fields: [{ ...mosqueTable.fields[0], script: "latin" }],
+};
+
+test("a Latin-only table field leaves an Arabic source name alone (#496)", () => {
+  const arabic = { id: "16-0002", name: "مسجد الفتح", name_ar: "مسجد الفتح", source: "osm" };
+  const row = languageFields(arabic, communes, latinOnlyTable);
+  assert.deepEqual(row, arabic);
+  assert.deepEqual(languageProblems(row, { enabled: [], translations: latinOnlyTable }), []);
+});
+
+test("a Latin-only table field leaves a mixed-script source name alone (#496)", () => {
+  const mixed = { id: "16-0003", name: "Mosquée El Feth مسجد الفتح", name_ar: null, source: "osm" };
+  assert.deepEqual(languageFields(mixed, communes, latinOnlyTable), mixed);
+  assert.deepEqual(languageProblems(mixed, { enabled: [], translations: latinOnlyTable }), []);
+});
+
+test("a Latin-only table field still fills and checks a Latin source name (#496)", () => {
+  const row = languageFields(wikidataMosque(), communes, latinOnlyTable);
+  assert.equal(row.name_ar, "مسجد الإمام مالك بن أنس");
+  assert.deepEqual(languageProblems(row, { enabled: [], translations: latinOnlyTable }), []);
+  const unfilled = wikidataMosque({ name: "Another mosque", name_fr: "Another mosque" });
+  assert.match(languageProblems(languageFields(unfilled, communes, latinOnlyTable), { enabled: [], translations: latinOnlyTable }).join("\n"), /name_ar is missing/);
+});
+
+test("a table field with an unknown script is refused (#496)", () => {
+  const typo = { ...mosqueTable, fields: [{ ...mosqueTable.fields[0], script: "Latin" }] };
+  assert.throws(() => languageFields(wikidataMosque(), communes, typo), /unknown script "Latin"/);
+});
+
+test("a translation is removed and refused once its source text is no longer Latin-only (#496)", () => {
+  const filled = languageFields(wikidataMosque(), communes, latinOnlyTable);
+  const nowMixed = { ...filled, name: "Imam Malik bin Anas mosque in Akabli مسجد" };
+  assert.match(languageProblems(nowMixed, { enabled: [], translations: latinOnlyTable }).join("\n"), /name_ar.*not covered/);
+  const row = languageFields(nowMixed, communes, latinOnlyTable);
+  assert.equal(row.name_ar, undefined);
+  assert.equal(row.name_fr, undefined);
+});

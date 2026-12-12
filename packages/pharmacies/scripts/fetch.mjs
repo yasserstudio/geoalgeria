@@ -35,7 +35,7 @@ import { TIFINAGH_LETTER, splitByScript, stripLeadingMarks } from "../../../scri
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
 import { looseKey } from "../../../packages/normalize/index.js";
 import { caseRecord } from "../../../scripts/lib/casing.mjs";
-import { communeTable, languageFields } from "../../../scripts/lib/language-pass.mjs";
+import { communeTable, languageFields, translationTable } from "../../../scripts/lib/language-pass.mjs";
 import { mergeDoubleMappings } from "../../../scripts/lib/merge-double-mappings.mjs";
 import https from "node:https";
 
@@ -528,9 +528,12 @@ async function main() {
   const reviewed = reviewLedgerFor("pharmacies", ["pharmacies.json"]).apply("pharmacies.json", rows);
   rows = reviewed.records;
   console.log(`  review ledger: ${reviewed.stats.patched} patched, ${reviewed.stats.excluded} excluded`);
-  // Each missing language field from the first rung that has it (ADR 0007).
+  // Each missing language field from the first rung that has it (ADR 0007), names
+  // and addresses from translations/pharmacies.json (#496): this writer is not
+  // writePackageV2, so it passes the table itself.
   const table = communeTable();
-  rows = rows.map((r) => languageFields(r, table));
+  const translations = translationTable("pharmacies");
+  rows = rows.map((r) => languageFields(r, table, translations, "pharmacies.json"));
 
   const cols = [
     "id", "name", "name_fr", "name_ar", "wilaya_code", "commune_code", "commune",

@@ -5,8 +5,8 @@ source publishes a language, that is what ships. When it does not, the value com
 from the table here, and the record says so with `<field>_source: "translation"`.
 
 One file per package, `translations/<package>.json`, plus one shared
-`glossary.json`. The writer (`scripts/lib/v2-transforms.mjs`) applies the table on
-every re-emit, and the validator (`scripts/validate-packages.mjs`) refuses a record
+`glossary.json`. The writer (`scripts/lib/v2-transforms.mjs`, or for pharmacies its
+own `packages/pharmacies/scripts/fetch.mjs`) applies the table on every re-emit, and the validator (`scripts/validate-packages.mjs`) refuses a record
 whose table field is missing a language or its `_source`.
 
 ## Table format
@@ -54,6 +54,12 @@ is checked, then re-emit. `note` (optional) is for the reader, never published.
 - `ours` (optional): languages where an unmarked value already in the data was
   written by our own fetch script, not the publisher. The table replaces it and marks
   it `translation`. Without `ours`, an unmarked value is the publisher's and is kept.
+- `script` (optional): `"latin"` limits the field to records whose source text has
+  a Latin letter and no Arabic one. Any other value is refused. `name` and `address`
+  mix scripts (most mosque names and most pharmacy addresses are already Arabic), so
+  a table translating the Latin ones neither fills nor requires the other languages
+  on an Arabic or mixed text; a translation left on such a record is removed on the
+  next emit and refused by validation (#496).
 - `ours_if_entry` (optional): like `ours`, but only on a record the table has a
   checked entry for and whose value is a copy of the source text. Use it when our
   fetch misfiled the source text into another language's field: the Wikidata English
@@ -104,7 +110,8 @@ Arabic-source entry is checked through its French.
    `CODEX-BRIEF.md`). New entries start as `"pending"`.
 2. Review each entry and set `"checked"`.
 3. Re-emit the package: `node scripts/apply-overrides.mjs <package>` (for
-   enseignement-superieur, `node scripts/fetch.mjs --cache` in its folder; never
+   enseignement-superieur, `node scripts/fetch.mjs --cache` in its folder; for
+   pharmacies, `node scripts/fetch.mjs --reemit` in its folder; never
    apply-overrides for buses, enseignement-superieur or livraison), then
    `node scripts/build-catalog.mjs` and `pnpm review:accuracy`.
 4. `pnpm validate` and `pnpm test`.

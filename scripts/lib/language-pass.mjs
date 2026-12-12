@@ -15,7 +15,8 @@
 // own writer and calls it from packages/pharmacies/scripts/fetch.mjs. It is stateless per
 // record: a value with no `_source` is the publisher's and is never changed, except in
 // a language a translation table declares `ours` (our own fetch script wrote it), or
-// `ours_if_entry` on a record the table has a checked entry for (#496); a
+// `ours_if_entry` on a record the table has a checked entry for (#496); a table field
+// with `script: "latin"` skips a record whose source text is Arabic or mixed; a
 // value we derived is derived again on every pass, so a corrected Communes name
 // follows on the next emit and a publisher value arriving in a later fetch replaces
 // ours; a translation follows its table's checked entry, and is removed when there is
@@ -27,6 +28,7 @@ import { fileURLToPath } from "node:url";
 import { canonicalCommunes, padCommuneCode } from "./commune-index.mjs";
 import { caseLatin } from "../../packages/schema/index.js";
 import { PLACE_NAME_FILES, placeNameArabic } from "./place-name-ar.mjs";
+import { ARABIC_LETTER, LATIN_LETTER } from "./name-script.mjs";
 
 const TRANSLATIONS = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "translations");
 
@@ -177,11 +179,30 @@ function without(record, field) {
 /** The table's fields that apply to one file: a field naming a `file` applies to that file only. */
 const fieldsFor = (table, file) => (table?.fields ?? []).filter((spec) => !spec.file || spec.file === file);
 
+/**
+ * Whether a table field covers one record's source text. A field with
+ * `script: "latin"` covers Latin-only text: `name` and `address` mix scripts (most
+ * mosques and most pharmacy addresses are already Arabic), and the table
+ * translates only the Latin ones (#496).
+ */
+function covers(spec, record) {
+  const text = record[spec.source];
+  if (spec.script == null) return true;
+  if (spec.script === "latin") return LATIN_LETTER.test(text) && !ARABIC_LETTER.test(text);
+  throw new Error(`translation table field ${spec.field}: unknown script ${JSON.stringify(spec.script)}`);
+}
+
 /** The record with each table field's missing languages filled from its checked entry. */
 function translatedFields(record, table, file) {
   let out = record;
   for (const spec of fieldsFor(table, file)) {
     if (missing(out[spec.source])) continue;
+    if (!covers(spec, out)) {
+      // Source text the field no longer covers (now Arabic or mixed): our translation of
+      // the old text is stale, so it goes; a publisher value stays.
+      for (const field of Object.values(spec.fill)) if (out[`${field}_source`] === "translation") out = without(out, field);
+      continue;
+    }
     const entry = entryFor(table, spec, out);
     let anchor = spec.source;
     for (const lang of LANGUAGES) {
@@ -251,6 +272,12 @@ export function languageProblems(record, { enabled, sources = [], translations =
   // table change has not been re-emitted into fails.
   for (const spec of fieldsFor(translations, file)) {
     if (missing(record[spec.source])) continue;
+    if (!covers(spec, record)) {
+      for (const field of Object.values(spec.fill))
+        if (record[`${field}_source`] === "translation")
+          problems.push(`${field} is marked translation but its source text is not covered by translations/${translations.package}.json`);
+      continue;
+    }
     const entry = entryFor(translations, spec, record);
     for (const lang of LANGUAGES) {
       const field = spec.fill[lang];

@@ -1,0 +1,21 @@
+{
+  "package": "mosquees",
+  "draft": true,
+  "note": "Wikidata mosques whose only label is English (#496, Owner 12 Dec 2026): our French and Arabic, marked translation. name_fr holding a copy of the English label is replaced only where an entry is checked (ours_if_entry); an OpenStreetMap French name is kept. Latin names only: Arabic names are the publisher's.",
+  "fields": [
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "en",
+      "script": "latin",
+      "fill": {
+        "fr": "name_fr",
+        "ar": "name_ar"
+      },
+      "ours_if_entry": [
+        "fr"
+      ]
+    }
+  ],
+  "entries": []
+}
