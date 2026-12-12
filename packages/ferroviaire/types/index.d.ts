@@ -32,6 +32,9 @@ export type GeoPrecision = "exact" | "approximate" | null;
  *  real Wikidata or OSM point. */
 export type GeoMethod = "osm_node" | "osm_way" | "wikidata";
 
+/** A reviewed correction from the package's correction ledger. */
+export type ReviewStatus = "corrected";
+
 /** External identifiers keyed by source system. At least one is present. */
 export interface Refs {
   /** Wikidata QID, present when the Station matched a Wikidata entity. */
@@ -83,6 +86,14 @@ export interface Station {
   operator: Operator | null;
   /** Transit network (tram/metro city network), or null when not applicable. */
   network: Network | null;
+  /** Present only when a reviewed correction was applied to this record. */
+  review_status?: ReviewStatus;
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction rests on. */
+  review_evidence?: string[];
 }
 
 /** One provenance entry in `metadata.sources[]`. */

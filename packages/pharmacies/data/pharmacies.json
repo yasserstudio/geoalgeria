@@ -15697,8 +15697,8 @@
   },
   {
     "id": "09-00079",
-    "name": null,
-    "name_fr": null,
+    "name": "Pharmacie Maouch",
+    "name_fr": "Pharmacie Maouch",
     "name_ar": null,
     "wilaya_code": "09",
     "commune_code": "0925",
@@ -15717,7 +15717,13 @@
     "phone": null,
     "opening_hours": null,
     "dispensing": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/8505025317"
+    ]
   },
   {
     "id": "09-00080",

@@ -49,17 +49,17 @@ const named = all.filter((e) => e.name_fr);
 
 | Jeu de données | Nombre | Coordonnées | Notes |
 | --- | --- | --- | --- |
-| Écoles | **11 847** | ✅ toutes | 8 202 nommées, 69 wilayas |
+| Écoles | **11 847** | ✅ toutes | 8 228 nommées, 69 wilayas |
 
 **Par cycle**
 
 | Cycle | Nombre | Signification |
 | --- | --- | --- |
-| `primaire` | 3 776 | école primaire (CITE 1) |
-| `moyen` | 2 359 | collège d'enseignement moyen / CEM (CITE 2) |
-| `secondaire` | 1 496 | lycée (CITE 3) |
-| `prescolaire` | 267 | préscolaire / maternelle / روضة (CITE 0) |
-| `autre` | 3 951 | école de cycle indéterminé (non nommée, ou nom sans mot de cycle) |
+| `primaire` | 3 778 | école primaire (CITE 1) |
+| `moyen` | 2 362 | collège d'enseignement moyen / CEM (CITE 2) |
+| `secondaire` | 1 497 | lycée (CITE 3) |
+| `prescolaire` | 266 | préscolaire / maternelle / روضة (CITE 0) |
+| `autre` | 3 944 | école de cycle indéterminé (non nommée, ou nom sans mot de cycle) |
 
 > **Il s'agit d'un extrait OpenStreetMap, pas d'un registre officiel.** La
 > couverture est partielle et inégale selon les wilayas, 11 847 écoles
@@ -191,6 +191,8 @@ et `"approximate"` pour les rares centres hors de leur contour ou arrondis ;
 **Casse.** Les noms et adresses des écoles en caractères latins sont écrits en
 casse normale (« CEM Hakkoumi Kaddour ») ; les sigles comme CEM, CFPA ou INSFP
 restent en majuscules.
+
+**Corrections revues.** Un enregistrement peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/ecoles.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction. Un enregistrement corrigé porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
 
 ## Besoin aussi des divisions administratives ?
 

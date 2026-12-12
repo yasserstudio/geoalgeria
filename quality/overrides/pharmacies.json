@@ -421,6 +421,24 @@
           "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
         }
       ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "09-00079",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604: the record shipped nameless; its OpenStreetMap object has since been named (name:en=Pharmacie MAOUCH). The writers do not read name:en, so the name lands through this ledger.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Maouch", "name_fr": "Pharmacie Maouch" },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/8505025317",
+          "checked_at": "2026-12-12",
+          "note": "Live OSM tags read 12 Dec: name:en=Pharmacie MAOUCH."
+        }
+      ]
     }
   ]
 }

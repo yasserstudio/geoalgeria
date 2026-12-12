@@ -52,7 +52,7 @@ const urgences = all.filter((c) => c.emergency);
 
 | Dataset | Count | Coordinates | Notes |
 | --- | --- | --- | --- |
-| Care facilities | **1,902** | ✅ all | 1,595 named, 66 wilayas |
+| Care facilities | **1,902** | ✅ all | 1,598 named, 66 wilayas |
 
 **By type**
 
@@ -93,7 +93,7 @@ matched *before* the bare word "hôpital"/مستشفى, because Algerian mappers
 word for proximity structures too (10 records name themselves both ways, e.g.
 "Polyclinique des consultations spécialisées" tagged `name:ar=مستشفى بودغن`). The
 plain word "clinique"/عيادة/مصحة counts as a facility word too, one rank below
-the three specific types. Everything left over is `clinique`, including the 307
+the three specific types. Everything left over is `clinique`, including the 304
 unnamed clinic-tagged points, which the tag alone already identifies as care
 facilities.
 
@@ -226,6 +226,8 @@ which. `wilaya_code` joins to GeoAlgeria's `wilaya_code`.
 > `commune` as the nearest centroid **within that wilaya**, so the join can never
 > cross a wilaya boundary. Wilaya is effectively exact; commune is best-effort
 > (centroid proximity, not polygon containment).
+
+**Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/cliniques.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull. A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
 
 ## Need the administrative divisions too?
 

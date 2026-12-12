@@ -18,6 +18,9 @@ export type GeoPrecision = "exact" | "approximate";
  *  the facility's OSM building/area. */
 export type GeoMethod = "osm_node" | "osm_centroid";
 
+/** A reviewed correction from the package's correction ledger. */
+export type ReviewStatus = "corrected";
+
 /** Kind of care facility, classified from the French + Arabic name. */
 export type CliniqueType =
   | "polyclinique" // polyclinique / عيادة متعددة الخدمات (public proximity tier)
@@ -98,6 +101,14 @@ export interface Clinique {
   /** `true` when OSM tags `emergency=yes`; null when it says nothing (never false:
    *  a silent map is not a claim that there is no emergency service). */
   emergency: true | null;
+  /** Present only when a reviewed correction was applied to this record. */
+  review_status?: ReviewStatus;
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction rests on. */
+  review_evidence?: string[];
 }
 
 /** One provenance entry in `metadata.sources[]`. */

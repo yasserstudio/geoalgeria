@@ -48,17 +48,17 @@ const named = all.filter((e) => e.name_fr);
 
 | Dataset | Count | Coordinates | Notes |
 | --- | --- | --- | --- |
-| Schools | **11,847** | ✅ all | 8,202 named, 69 wilayas |
+| Schools | **11,847** | ✅ all | 8,228 named, 69 wilayas |
 
 **By cycle**
 
 | Cycle | Count | Meaning |
 | --- | --- | --- |
-| `primaire` | 3,776 | école primaire (ISCED 1) |
-| `moyen` | 2,359 | collège d'enseignement moyen / CEM (ISCED 2) |
-| `secondaire` | 1,496 | lycée (ISCED 3) |
-| `prescolaire` | 267 | préscolaire / maternelle / روضة (ISCED 0) |
-| `autre` | 3,951 | school of undetermined cycle (unnamed, or a name with no cycle word) |
+| `primaire` | 3,778 | école primaire (ISCED 1) |
+| `moyen` | 2,362 | collège d'enseignement moyen / CEM (ISCED 2) |
+| `secondaire` | 1,497 | lycée (ISCED 3) |
+| `prescolaire` | 266 | préscolaire / maternelle / روضة (ISCED 0) |
+| `autre` | 3,944 | school of undetermined cycle (unnamed, or a name with no cycle word) |
 
 > **This is an OpenStreetMap extract, not an official registry.** Coverage is
 > partial and uneven by wilaya, 11,847 schools mapped against the 29,702
@@ -183,6 +183,8 @@ surveyed OSM node or the centre of the school's own outline (ADR 0008), and
 
 **Casing.** Latin school names and addresses are written in normal case ("CEM
 Hakkoumi Kaddour"); acronyms such as CEM, CFPA or INSFP stay in capitals.
+
+**Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/ecoles.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull. A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
 
 ## Need the administrative divisions too?
 

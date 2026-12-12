@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "dataset": "mosquees",
+  "reviewer": "geoalgeria-osm-name-review",
+  "reviewed_at": "2026-12-12",
+  "decisions": [
+    {
+      "file": "mosquees.json",
+      "record_id": "31-0003",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604: the record shipped nameless; its OpenStreetMap object has since been named (name=مسجد الشيخ محمد بلكير; name:fr=Mosquée Cheikh Mohamed Belkir).",
+      "expect": { "name": null, "name_fr": null, "name_ar": null },
+      "patch": { "name": "مسجد الشيخ محمد بلكير", "name_fr": "Mosquée Cheikh Mohamed Belkir", "name_ar": "مسجد الشيخ محمد بلكير" },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/10938390779",
+          "checked_at": "2026-12-12",
+          "note": "Live OSM tags read 12 Dec: name=مسجد الشيخ محمد بلكير; name:fr=Mosquée Cheikh Mohamed Belkir."
+        }
+      ]
+    }
+  ]
+}

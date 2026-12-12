@@ -18,6 +18,9 @@ export type GeoPrecision = "exact" | "approximate" | null;
 /** How the coordinate was obtained. */
 export type GeoMethod = "osm_node" | "osm_relation" | "osm_way" | "wikidata";
 
+/** A reviewed correction from the package's correction ledger. */
+export type ReviewStatus = "corrected";
+
 /** External identifiers keyed by source system. */
 export interface Refs {
   /** OSM element id (e.g. "way/292876445"), present when an OSM feature matched. */
@@ -62,6 +65,14 @@ export interface Mosquee {
   refs: Refs;
   /** Denomination, or null when unknown. */
   denomination: Denomination | null;
+  /** Present only when a reviewed correction was applied to this record. */
+  review_status?: ReviewStatus;
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction rests on. */
+  review_evidence?: string[];
 }
 
 /** One provenance entry in `metadata.sources[]`. */

@@ -255130,9 +255130,9 @@
   },
   {
     "id": "31-0003",
-    "name": null,
-    "name_fr": null,
-    "name_ar": null,
+    "name": "مسجد الشيخ محمد بلكير",
+    "name_fr": "Mosquée Cheikh Mohamed Belkir",
+    "name_ar": "مسجد الشيخ محمد بلكير",
     "wilaya_code": "31",
     "commune_code": "3101",
     "commune": "Oran",
@@ -255146,7 +255146,13 @@
     "refs": {
       "osm": "node/10938390779"
     },
-    "denomination": null
+    "denomination": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/10938390779"
+    ]
   },
   {
     "id": "31-0004",

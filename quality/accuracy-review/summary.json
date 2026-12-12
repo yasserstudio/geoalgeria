@@ -56,11 +56,11 @@
     },
     {
       "path": "packages/cliniques/data/cliniques.json",
-      "sha256": "fbf1ef3d6616ef744c61100912d5353e7f18b1c3144c2daa2932b7f9be25ae5a"
+      "sha256": "796773436bcbcab402e1563740effbc562d77ea5364021f777593aecb3718ce6"
     },
     {
       "path": "packages/cliniques/data/metadata.json",
-      "sha256": "a6b66ba04b60f78bee0657e84f8fefecc3ccf8f894ab3905974e8c9fbd79a6c8"
+      "sha256": "83168cba7023ca53490dbcbc0544c26fc3ec306b514d064ccea89dcf43426199"
     },
     {
       "path": "packages/cliniques/data/retired-ids.json",
@@ -96,11 +96,11 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "6c6af7dc98936870340c6891f30047251b708d6f92b79384c26f9ea149e048d8"
+      "sha256": "53e941c1f50a623aad7053df83c8f879b6e3461e0c90fc280c0bb9dc0ad5ea82"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
-      "sha256": "405a0473b50b0f2a46485bab6fc7b87105a489c741edb9ccde05791ad54eaec9"
+      "sha256": "63d0a7caad5983f341bb64fd96f3229409a4d801d473848512df2c7d8f6418e3"
     },
     {
       "path": "packages/ecoles/data/retired-ids.json",
@@ -140,7 +140,7 @@
     },
     {
       "path": "packages/ferroviaire/data/stations.json",
-      "sha256": "cb9342fdb5ecd1fce9b79ba59d04c42eed89f92a19f5e747dd913aea2c8b1d83"
+      "sha256": "24e8703cb3aae121374c97bfb19c6438956ea2c60fa2ced64f68eb918fa4a000"
     },
     {
       "path": "packages/formation-professionnelle/data/establishments.json",
@@ -216,11 +216,11 @@
     },
     {
       "path": "packages/mosquees/data/metadata.json",
-      "sha256": "34e73479a5687483e4d7591974495cb1f084e514268d44a0938648939af38f86"
+      "sha256": "8bd26b08aeffe2ec7c94b5699d96ce9bce09460dbe67ff26936f5ed671a1defd"
     },
     {
       "path": "packages/mosquees/data/mosquees.json",
-      "sha256": "a2bfc34575170c89a6478d88b36223372aa42f82545e53a26c3040521b1cb72f"
+      "sha256": "32f5485322ae35cfe6630a0a33c22d718350287abd5224a8cf8ce9f93c261934"
     },
     {
       "path": "packages/ooredoo/data/metadata.json",
@@ -232,11 +232,11 @@
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
-      "sha256": "dda9ecc9df86e00000296547fc19555157847b536735b5e08ce6cbd6a4107e69"
+      "sha256": "197bbafe5f615e96ed0742b2907f1cc9dd518f23c4aa2c83b4230c38796c75c3"
     },
     {
       "path": "packages/pharmacies/data/pharmacies.json",
-      "sha256": "cafadd329b4732f68bbf775e61c4f2214ac0e157255013e8c274d4b172e09aee"
+      "sha256": "6187454633e3482751301d9a79ca5ec66118b58a9b8f75517eecfc3e660304d9"
     },
     {
       "path": "packages/pharmacies/data/retired-ids.json",
@@ -830,7 +830,7 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-08-31",
-        "named": 1595,
+        "named": 1598,
         "by_type": {
           "polyclinique": 405,
           "clinique": 1135,
@@ -1005,12 +1005,12 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-08-31",
-        "named": 8202,
+        "named": 8228,
         "by_cycle": {
-          "primaire": 3776,
-          "moyen": 2359,
-          "secondaire": 1496,
-          "autre": 3950,
+          "primaire": 3778,
+          "moyen": 2362,
+          "secondaire": 1497,
+          "autre": 3944,
           "prescolaire": 266
         },
         "by_kind": {
@@ -1725,7 +1725,7 @@
         ],
         "license": "MIT AND ODbL-1.0",
         "updated": "2026-06-25",
-        "named": 19783,
+        "named": 19784,
         "by_source": {
           "osm": 1662,
           "wikidata": 13200,
@@ -1826,7 +1826,7 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-10-22",
-        "named": 2471,
+        "named": 2472,
         "with_phone": 146,
         "with_hours": 258,
         "with_address": 619,

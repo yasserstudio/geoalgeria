@@ -857,8 +857,8 @@
   },
   {
     "id": "08-002",
-    "name": null,
-    "name_fr": null,
+    "name": "Ben-Zireg",
+    "name_fr": "Ben-Zireg",
     "name_ar": null,
     "wilaya_code": "08",
     "commune_code": "0801",
@@ -876,7 +876,13 @@
     "type": "rail",
     "line": null,
     "operator": "SNTF",
-    "network": null
+    "network": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/9357961826"
+    ]
   },
   {
     "id": "08-003",

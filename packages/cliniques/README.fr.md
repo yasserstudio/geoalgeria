@@ -52,7 +52,7 @@ const urgences = all.filter((c) => c.emergency);
 
 | Jeu de données | Nombre | Coordonnées | Notes |
 | --- | --- | --- | --- |
-| Structures de soins | **1 902** | ✅ toutes | 1 595 nommées, 66 wilayas |
+| Structures de soins | **1 902** | ✅ toutes | 1 598 nommées, 66 wilayas |
 
 **Par type**
 
@@ -96,7 +96,7 @@ algériens emploient aussi pour des structures de proximité (10 enregistrements
 portent les deux, par ex. « Polyclinique des consultations spécialisées » avec
 `name:ar=مستشفى بودغن`). Le mot simple « clinique »/عيادة/مصحة compte aussi comme
 mot de structure, un rang sous les trois types précis. Le reste est `clinique`,
-y compris les 307 points non nommés tagués `clinic`, que le tag suffit à
+y compris les 304 points non nommés tagués `clinic`, que le tag suffit à
 identifier comme structures de soins.
 
 **Ce qui a été exclu, et pourquoi.** L'extraction ramène 2 962 éléments OSM ;
@@ -230,6 +230,8 @@ l'établissement lui-même (ADR 0008), 1 912 en tout ; les 2 autres valent
 > **à l'intérieur de cette wilaya**, de sorte que la jointure ne franchit jamais
 > une limite de wilaya. La wilaya est de fait exacte ; la commune reste
 > approchée (proximité de centroïde, pas inclusion dans un polygone).
+
+**Corrections revues.** Un enregistrement peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/cliniques.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction. Un enregistrement corrigé porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
 
 ## Besoin aussi des divisions administratives ?
 

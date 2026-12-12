@@ -26,7 +26,7 @@ export const CASING_FIELDS = Object.freeze(["name", "name_fr", "address", "adres
  * read this table; add a package here, never a patch in a builder.
  */
 export const PACKAGE_CASE_KEEP = Object.freeze({
-  ecoles: Object.freeze(["EM", "EP", "ITE"]),
+  ecoles: Object.freeze(["EM", "EP", "HSE", "IAGN", "ITE", "LEC"]),
   "enseignement-superieur": Object.freeze(["EP"]),
   poste: Object.freeze(["EP"]),
   sports: Object.freeze(["ITE"]),

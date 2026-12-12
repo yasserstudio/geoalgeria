@@ -64,6 +64,8 @@ import stations from "@geoalgeria/ferroviaire/data/stations.json" with { type: "
 normale : « Cité Universitaire CUBE 1 » devient « Cité Universitaire Cube 1 ».
 Les sigles comme SNTF, IGMO ou USTO restent en majuscules.
 
+**Corrections revues.** Un enregistrement peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/ferroviaire.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction. Un enregistrement corrigé porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
+
 ## Source & licence
 
 Composite de **Wikidata** (CC0) et **OpenStreetMap** (© contributeurs OpenStreetMap,

@@ -1427,8 +1427,8 @@
   },
   {
     "id": "02-00022",
-    "name": null,
-    "name_fr": null,
+    "name": "El Amal",
+    "name_fr": "El Amal",
     "name_ar": null,
     "wilaya_code": "02",
     "commune_code": "0224",
@@ -1454,7 +1454,13 @@
     "address": null,
     "phone": null,
     "opening_hours": null,
-    "emergency": null
+    "emergency": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/6371448889"
+    ]
   },
   {
     "id": "02-00023",
@@ -12277,8 +12283,8 @@
   },
   {
     "id": "13-00016",
-    "name": null,
-    "name_fr": null,
+    "name": "Clinique Bouzour",
+    "name_fr": "Clinique Bouzour",
     "name_ar": null,
     "wilaya_code": "13",
     "commune_code": "1301",
@@ -12304,7 +12310,13 @@
     "address": null,
     "phone": null,
     "opening_hours": null,
-    "emergency": null
+    "emergency": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4848442023"
+    ]
   },
   {
     "id": "13-00017",
@@ -40983,8 +40995,8 @@
   },
   {
     "id": "31-00056",
-    "name": null,
-    "name_fr": null,
+    "name": "clinique el mawloud",
+    "name_fr": "clinique el mawloud",
     "name_ar": null,
     "wilaya_code": "31",
     "commune_code": "3103",
@@ -41010,7 +41022,13 @@
     "address": null,
     "phone": null,
     "opening_hours": null,
-    "emergency": null
+    "emergency": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/8038634713"
+    ]
   },
   {
     "id": "31-00057",

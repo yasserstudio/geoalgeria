@@ -15,6 +15,9 @@ export type GeoPrecision = "exact" | "approximate" | null;
  *  the school's own OSM outline (ADR 0008). */
 export type GeoMethod = "osm_node" | "osm_centroid";
 
+/** A reviewed correction from the package's correction ledger. */
+export type ReviewStatus = "corrected";
+
 /** Education cycle in the Algerian system. */
 export type EcoleCycle =
   | "primaire" // école primaire (ISCED 1)
@@ -114,6 +117,14 @@ export interface Ecole {
   sector: EcoleSector | null;
   /** Single-line address from OSM addr:* tags, or null when none are present. */
   address: string | null;
+  /** Present only when a reviewed correction was applied to this record. */
+  review_status?: ReviewStatus;
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction rests on. */
+  review_evidence?: string[];
 }
 
 /** One provenance entry in `metadata.sources[]`. */

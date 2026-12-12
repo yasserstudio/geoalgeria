@@ -6223,8 +6223,8 @@
   },
   {
     "id": "02-00060",
-    "name": null,
-    "name_fr": null,
+    "name": "Lycée Belhadj Abdelhadi Charef",
+    "name_fr": "Lycée Belhadj Abdelhadi Charef",
     "name_ar": null,
     "wilaya_code": "02",
     "commune_code": "0232",
@@ -6253,12 +6253,18 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5424238621"
+    ]
   },
   {
     "id": "02-00061",
-    "name": null,
-    "name_fr": null,
+    "name": "Lycée Daalouze Al Hadj",
+    "name_fr": "Lycée Daalouze Al Hadj",
     "name_ar": null,
     "wilaya_code": "02",
     "commune_code": "0232",
@@ -6287,7 +6293,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5424355722"
+    ]
   },
   {
     "id": "02-00062",
@@ -6971,8 +6983,8 @@
   },
   {
     "id": "02-00082",
-    "name": null,
-    "name_fr": null,
+    "name": "El Khawarizmi",
+    "name_fr": "El Khawarizmi",
     "name_ar": null,
     "wilaya_code": "02",
     "commune_code": "0224",
@@ -7001,7 +7013,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/6371448187"
+    ]
   },
   {
     "id": "02-00083",
@@ -27371,9 +27389,9 @@
   },
   {
     "id": "05-00075",
-    "name": null,
+    "name": "نادي البليغ",
     "name_fr": null,
-    "name_ar": null,
+    "name_ar": "نادي البليغ",
     "wilaya_code": "05",
     "commune_code": "0501",
     "commune": "Batna",
@@ -27401,7 +27419,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": "Boulevard Fellah Aissa, 05000"
+    "address": "Boulevard Fellah Aissa, 05000",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/8404469417"
+    ]
   },
   {
     "id": "05-00076",
@@ -38455,8 +38479,8 @@
   },
   {
     "id": "06-00098",
-    "name": null,
-    "name_fr": null,
+    "name": "Ecole primaire de farhoun",
+    "name_fr": "Ecole primaire de farhoun",
     "name_ar": null,
     "wilaya_code": "06",
     "commune_code": "0642",
@@ -38485,7 +38509,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5856192385"
+    ]
   },
   {
     "id": "06-00099",
@@ -39645,8 +39675,8 @@
   },
   {
     "id": "06-00133",
-    "name": null,
-    "name_fr": null,
+    "name": "Ecole primaire Ibelaiden Fatima",
+    "name_fr": "Ecole primaire Ibelaiden Fatima",
     "name_ar": null,
     "wilaya_code": "06",
     "commune_code": "0625",
@@ -39661,11 +39691,11 @@
     "refs": {
       "osm": "way/1373087465"
     },
-    "cycle": "autre",
-    "cycle_label_fr": "École (cycle non précisé)",
-    "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+    "cycle": "primaire",
+    "cycle_label_fr": "École primaire",
+    "cycle_label_ar": "مدرسة ابتدائية",
     "cycle_label_ar_source": "translation",
-    "cycle_label_en": "School (level not specified)",
+    "cycle_label_en": "Primary school",
     "cycle_label_en_source": "translation",
     "kind": "regular",
     "kind_label_fr": "École ordinaire",
@@ -39675,7 +39705,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1373087465"
+    ]
   },
   {
     "id": "06-00134",
@@ -55149,7 +55185,7 @@
   },
   {
     "id": "09-00031",
-    "name": null,
+    "name": "Ilm center",
     "name_fr": null,
     "name_ar": null,
     "wilaya_code": "09",
@@ -55179,11 +55215,17 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/6071449285"
+    ]
   },
   {
     "id": "09-00032",
-    "name": null,
+    "name": "LEC Lahrech education center",
     "name_fr": null,
     "name_ar": null,
     "wilaya_code": "09",
@@ -55213,7 +55255,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/6071449385"
+    ]
   },
   {
     "id": "09-00033",
@@ -55319,7 +55367,7 @@
   },
   {
     "id": "09-00036",
-    "name": null,
+    "name": "Clever tech",
     "name_fr": null,
     "name_ar": null,
     "wilaya_code": "09",
@@ -55349,7 +55397,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/7119230088"
+    ]
   },
   {
     "id": "09-00037",
@@ -78439,9 +78493,9 @@
   },
   {
     "id": "12-00133",
-    "name": null,
-    "name_fr": null,
-    "name_ar": null,
+    "name": "متوسطة عقبة بن نافع",
+    "name_fr": "CEM Okba Ibn Nafaa",
+    "name_ar": "متوسطة عقبة بن نافع",
     "wilaya_code": "12",
     "commune_code": "1206",
     "commune": "Lahouidjbet",
@@ -78455,11 +78509,11 @@
     "refs": {
       "osm": "way/431454791"
     },
-    "cycle": "autre",
-    "cycle_label_fr": "École (cycle non précisé)",
-    "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+    "cycle": "moyen",
+    "cycle_label_fr": "Collège d'enseignement moyen (CEM)",
+    "cycle_label_ar": "متوسطة",
     "cycle_label_ar_source": "translation",
-    "cycle_label_en": "School (level not specified)",
+    "cycle_label_en": "Middle school (CEM)",
     "cycle_label_en_source": "translation",
     "kind": "regular",
     "kind_label_fr": "École ordinaire",
@@ -78469,7 +78523,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/431454791"
+    ]
   },
   {
     "id": "12-00134",
@@ -78813,9 +78873,9 @@
   },
   {
     "id": "12-00144",
-    "name": null,
-    "name_fr": null,
-    "name_ar": null,
+    "name": "ثانوية قردي عرفة",
+    "name_fr": "Lycée Guerdi Arfa",
+    "name_ar": "ثانوية قردي عرفة",
     "wilaya_code": "12",
     "commune_code": "1213",
     "commune": "El Ogla",
@@ -78829,11 +78889,11 @@
     "refs": {
       "osm": "way/519119209"
     },
-    "cycle": "autre",
-    "cycle_label_fr": "École (cycle non précisé)",
-    "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+    "cycle": "secondaire",
+    "cycle_label_fr": "Lycée",
+    "cycle_label_ar": "ثانوية",
     "cycle_label_ar_source": "translation",
-    "cycle_label_en": "School (level not specified)",
+    "cycle_label_en": "Secondary school",
     "cycle_label_en_source": "translation",
     "kind": "regular",
     "kind_label_fr": "École ordinaire",
@@ -78843,7 +78903,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/519119209"
+    ]
   },
   {
     "id": "12-00145",
@@ -80411,9 +80477,9 @@
   },
   {
     "id": "13-00016",
-    "name": null,
+    "name": "صايم خلوفي",
     "name_fr": null,
-    "name_ar": null,
+    "name_ar": "صايم خلوفي",
     "wilaya_code": "22",
     "commune_code": "2220",
     "commune": "Hassi Zahana",
@@ -80441,7 +80507,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/11899041369"
+    ]
   },
   {
     "id": "13-00017",
@@ -113391,7 +113463,7 @@
   },
   {
     "id": "16-00153",
-    "name": null,
+    "name": "Benzoui school",
     "name_fr": null,
     "name_ar": null,
     "wilaya_code": "16",
@@ -113421,7 +113493,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4770704321"
+    ]
   },
   {
     "id": "16-00154",
@@ -113459,8 +113537,8 @@
   },
   {
     "id": "16-00155",
-    "name": null,
-    "name_fr": null,
+    "name": "BBC école",
+    "name_fr": "BBC école",
     "name_ar": null,
     "wilaya_code": "16",
     "commune_code": "1650",
@@ -113489,7 +113567,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4775853322"
+    ]
   },
   {
     "id": "16-00156",
@@ -113629,8 +113713,8 @@
   },
   {
     "id": "16-00160",
-    "name": null,
-    "name_fr": null,
+    "name": "IAGN",
+    "name_fr": "IAGN",
     "name_ar": null,
     "wilaya_code": "16",
     "commune_code": "1653",
@@ -113659,7 +113743,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4839418226"
+    ]
   },
   {
     "id": "16-00161",
@@ -114853,7 +114943,7 @@
   },
   {
     "id": "16-00196",
-    "name": null,
+    "name": "tayf school",
     "name_fr": null,
     "name_ar": null,
     "wilaya_code": "16",
@@ -114883,11 +114973,17 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5349496221"
+    ]
   },
   {
     "id": "16-00197",
-    "name": null,
+    "name": "Management Development International (Business School)",
     "name_fr": null,
     "name_ar": null,
     "wilaya_code": "16",
@@ -114917,7 +115013,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5360855621"
+    ]
   },
   {
     "id": "16-00198",
@@ -161705,9 +161807,9 @@
   },
   {
     "id": "18-00006",
-    "name": null,
-    "name_fr": null,
-    "name_ar": null,
+    "name": "المدرسة الإبتدائية محمود بوسيف",
+    "name_fr": "École primaire Mahmoud Bouseif",
+    "name_ar": "المدرسة الإبتدائية محمود بوسيف",
     "wilaya_code": "18",
     "commune_code": "1819",
     "commune": "Boussif Ouled Askeur",
@@ -161721,11 +161823,11 @@
     "refs": {
       "osm": "node/13081563472"
     },
-    "cycle": "autre",
-    "cycle_label_fr": "École (cycle non précisé)",
-    "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+    "cycle": "primaire",
+    "cycle_label_fr": "École primaire",
+    "cycle_label_ar": "مدرسة ابتدائية",
     "cycle_label_ar_source": "translation",
-    "cycle_label_en": "School (level not specified)",
+    "cycle_label_en": "Primary school",
     "cycle_label_en_source": "translation",
     "kind": "regular",
     "kind_label_fr": "École ordinaire",
@@ -161735,7 +161837,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/13081563472"
+    ]
   },
   {
     "id": "18-00007",
@@ -187409,8 +187517,8 @@
   },
   {
     "id": "19-00430",
-    "name": null,
-    "name_fr": null,
+    "name": "CEM Djelloule laguoune",
+    "name_fr": "CEM Djelloule laguoune",
     "name_ar": null,
     "wilaya_code": "19",
     "commune_code": "1947",
@@ -187425,11 +187533,11 @@
     "refs": {
       "osm": "way/377107400"
     },
-    "cycle": "autre",
-    "cycle_label_fr": "École (cycle non précisé)",
-    "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+    "cycle": "moyen",
+    "cycle_label_fr": "Collège d'enseignement moyen (CEM)",
+    "cycle_label_ar": "متوسطة",
     "cycle_label_ar_source": "translation",
-    "cycle_label_en": "School (level not specified)",
+    "cycle_label_en": "Middle school (CEM)",
     "cycle_label_en_source": "translation",
     "kind": "regular",
     "kind_label_fr": "École ordinaire",
@@ -187439,7 +187547,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/377107400"
+    ]
   },
   {
     "id": "19-00431",
@@ -201485,9 +201599,9 @@
   },
   {
     "id": "21-00096",
-    "name": null,
-    "name_fr": null,
-    "name_ar": null,
+    "name": "متوسطة العبزة محمد",
+    "name_fr": "CEM Abza Mohamed",
+    "name_ar": "متوسطة العبزة محمد",
     "wilaya_code": "21",
     "commune_code": "2128",
     "commune": "Oum Toub",
@@ -201501,11 +201615,11 @@
     "refs": {
       "osm": "way/1503454109"
     },
-    "cycle": "autre",
-    "cycle_label_fr": "École (cycle non précisé)",
-    "cycle_label_ar": "مدرسة (المستوى غير محدد)",
+    "cycle": "moyen",
+    "cycle_label_fr": "Collège d'enseignement moyen (CEM)",
+    "cycle_label_ar": "متوسطة",
     "cycle_label_ar_source": "translation",
-    "cycle_label_en": "School (level not specified)",
+    "cycle_label_en": "Middle school (CEM)",
     "cycle_label_en_source": "translation",
     "kind": "regular",
     "kind_label_fr": "École ordinaire",
@@ -201515,7 +201629,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1503454109"
+    ]
   },
   {
     "id": "21-00097",
@@ -206755,9 +206875,9 @@
   },
   {
     "id": "22-00003",
-    "name": null,
+    "name": "متوسطة هلال علي",
     "name_fr": null,
-    "name_ar": null,
+    "name_ar": "متوسطة هلال علي",
     "wilaya_code": "22",
     "commune_code": "2220",
     "commune": "Hassi Zahana",
@@ -206785,7 +206905,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/11899033769"
+    ]
   },
   {
     "id": "22-00004",
@@ -226611,9 +226737,9 @@
   },
   {
     "id": "25-00086",
-    "name": null,
+    "name": "الهادف العكي",
     "name_fr": null,
-    "name_ar": null,
+    "name_ar": "الهادف العكي",
     "wilaya_code": "25",
     "commune_code": "2506",
     "commune": "El Khroub",
@@ -226641,7 +226767,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1145579829"
+    ]
   },
   {
     "id": "25-00087",
@@ -249391,7 +249523,7 @@
   },
   {
     "id": "29-00021",
-    "name": null,
+    "name": "ahmed zabana high school",
     "name_fr": null,
     "name_ar": null,
     "wilaya_code": "29",
@@ -249421,7 +249553,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4768158821"
+    ]
   },
   {
     "id": "29-00022",
@@ -262413,8 +262551,8 @@
   },
   {
     "id": "31-00078",
-    "name": null,
-    "name_fr": null,
+    "name": "École Weldex-HSE",
+    "name_fr": "École Weldex-HSE",
     "name_ar": null,
     "wilaya_code": "31",
     "commune_code": "3101",
@@ -262443,7 +262581,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5495791226"
+    ]
   },
   {
     "id": "31-00079",
@@ -289137,8 +289281,8 @@
   },
   {
     "id": "35-00058",
-    "name": null,
-    "name_fr": null,
+    "name": "cetic formation",
+    "name_fr": "cetic formation",
     "name_ar": null,
     "wilaya_code": "35",
     "commune_code": "3501",
@@ -289167,7 +289311,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": null,
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/6149405885"
+    ]
   },
   {
     "id": "35-00059",
@@ -376415,9 +376565,9 @@
   },
   {
     "id": "51-00116",
-    "name": null,
-    "name_fr": null,
-    "name_ar": null,
+    "name": "ثانوية المجاهد بوجلين محمد بلقاسم",
+    "name_fr": "Lycée Boudjelline Mohamed Belkacem",
+    "name_ar": "ثانوية المجاهد بوجلين محمد بلقاسم",
     "wilaya_code": "51",
     "commune_code": "5101",
     "commune": "Ouled Djellal",
@@ -376445,7 +376595,13 @@
     "kind_label_en_source": "translation",
     "isced_levels": "3",
     "sector": null,
-    "address": null
+    "address": null,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-name-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/829959891"
+    ]
   },
   {
     "id": "51-00117",

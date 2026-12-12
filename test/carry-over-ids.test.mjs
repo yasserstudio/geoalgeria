@@ -331,9 +331,9 @@ test("writeRetiredIds: an empty ledger already on disk is removed", (t) => {
   assert.equal(existsSync(join(dir, "retired-ids.json")), false);
 });
 
-// mosquees, not sante: writePackageV2 loads quality/overrides/<pkg>.json by the
-// package name, and sante has a reviewed-correction ledger whose records this
-// one-row fixture does not contain.
+// reviewLedger: null, because writePackageV2 otherwise loads
+// quality/overrides/<pkg>.json by the package name, and that ledger's records
+// (mosquees has one since #604) are not in this one-row fixture.
 test("writePackageV2: a package with no retirement ships no ledger", (t) => {
   const dir = mkdtempSync(join(tmpdir(), "geoalgeria-writer-ledger-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
@@ -361,6 +361,7 @@ test("writePackageV2: a package with no retirement ships no ledger", (t) => {
       updated: "2026-09-30",
       retrieved: "2026-09-30",
       retiredIds,
+      reviewLedger: null,
     });
   write(new Set());
   assert.equal(existsSync(join(dir, "retired-ids.json")), false);
