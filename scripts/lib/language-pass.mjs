@@ -14,7 +14,8 @@
 // file's own afterReview pass, so it sees the reviewed commune. pharmacies has its
 // own writer and calls it from packages/pharmacies/scripts/fetch.mjs. It is stateless per
 // record: a value with no `_source` is the publisher's and is never changed, except in
-// a language a translation table declares `ours` (our own fetch script wrote it); a
+// a language a translation table declares `ours` (our own fetch script wrote it), or
+// `ours_if_entry` on a record the table has a checked entry for (#496); a
 // value we derived is derived again on every pass, so a corrected Communes name
 // follows on the next emit and a publisher value arriving in a later fetch replaces
 // ours; a translation follows its table's checked entry, and is removed when there is
@@ -159,12 +160,12 @@ function entryFor(table, spec, record) {
 
 /**
  * Whether one language of a field is ours to write: empty, marked `translation`, or
- * unmarked in a language the table declares `ours` (our own fetch script wrote it).
+ * unmarked where the table makes it ours (`ours`, or `ours_if_entry` with a checked entry).
  * A publisher or named-source value is not.
  */
-function isOurs(record, field, oursUnmarked) {
+function isOurs(record, field, unmarkedIsOurs) {
   const source = record[`${field}_source`];
-  return missing(record[field]) || source === "translation" || (source == null && oursUnmarked);
+  return missing(record[field]) || source === "translation" || (source == null && unmarkedIsOurs);
 }
 
 /** The record without `field` and its `_source`, key order otherwise kept. */
@@ -187,7 +188,12 @@ function translatedFields(record, table, file) {
       const field = spec.fill[lang];
       if (!field) continue;
       const unmarked = out[`${field}_source`] == null;
-      if (isOurs(out, field, spec.ours?.includes(lang))) {
+      // `ours_if_entry`: an unmarked value is ours only where our fetch misfiled the
+      // source text itself (a Wikidata English label copied into name_fr, #496) and the
+      // table has a checked entry; a different value, such as OSM's name:fr, is kept.
+      const misfiled = textMatchKey(out[field]) === textMatchKey(out[spec.source]) && !missing(entry?.[lang]);
+      const unmarkedIsOurs = spec.ours?.includes(lang) || (spec.ours_if_entry?.includes(lang) && misfiled);
+      if (isOurs(out, field, unmarkedIsOurs)) {
         const translated = entry?.[lang];
         // No checked entry any more (withdrawn, or the source text changed): ours is
         // removed, so the record fails validation instead of shipping a stale value.

@@ -261,3 +261,63 @@ test("checked text entries that differ only by case agree on every language, sin
   }
   assert.deepEqual(conflicts, []);
 });
+
+// Mosques from Wikidata whose only label is English (#496, Owner 12 Dec 2026): the
+// fetch put that English label in name_fr too. The table reads the English name as
+// its source and writes our French and Arabic; an unmarked name_fr is ours to replace
+// only on a record the table has a checked entry for, so an OpenStreetMap mosque's
+// own French name is kept.
+const mosqueTable = {
+  package: "mosquees",
+  fields: [{ field: "name", source: "name", lang: "en", fill: { fr: "name_fr", ar: "name_ar" }, ours_if_entry: ["fr"] }],
+  entries: [
+    {
+      field: "name",
+      text: "Imam Malik bin Anas mosque in Akabli",
+      fr: "Mosquée Imam Malik ibn Anas",
+      ar: "مسجد الإمام مالك بن أنس",
+      review: "checked",
+    },
+  ],
+};
+
+const wikidataMosque = (fields = {}) => ({
+  id: "01-0001",
+  name: "Imam Malik bin Anas mosque in Akabli",
+  name_fr: "Imam Malik bin Anas mosque in Akabli",
+  name_ar: null,
+  wilaya_code: "01",
+  source: "wikidata",
+  ...fields,
+});
+
+test("an English source name fills French and Arabic, replacing the English label in name_fr (#496)", () => {
+  const row = languageFields(wikidataMosque(), communes, mosqueTable);
+  assert.equal(row.name, "Imam Malik bin Anas mosque in Akabli");
+  assert.equal(row.name_fr, "Mosquée Imam Malik ibn Anas");
+  assert.equal(row.name_fr_source, "translation");
+  assert.equal(row.name_ar, "مسجد الإمام مالك بن أنس");
+  assert.equal(row.name_ar_source, "translation");
+  assert.deepEqual(languageProblems(row, { enabled: [], translations: mosqueTable }), []);
+});
+
+test("an unmarked French name with no table entry is the publisher's and is kept (#496)", () => {
+  const osm = { id: "16-0001", name: "Mosquée El Feth", name_fr: "Mosquée El Feth", name_ar: "مسجد الفتح", source: "osm" };
+  const row = languageFields(osm, communes, mosqueTable);
+  assert.equal(row.name_fr, "Mosquée El Feth");
+  assert.equal(row.name_fr_source, "publisher");
+  assert.equal(row.name_ar_source, "publisher");
+});
+
+test("an English source name passes twice to the same record (#496)", () => {
+  const once = languageFields(wikidataMosque(), communes, mosqueTable);
+  assert.deepEqual(languageFields(once, communes, mosqueTable), once);
+});
+
+test("a merged mosque keeps OpenStreetMap's French name even when its English label has an entry (#496)", () => {
+  const merged = wikidataMosque({ name_fr: "Mosquée Imam Malik", source: "wikidata+osm" });
+  const row = languageFields(merged, communes, mosqueTable);
+  assert.equal(row.name_fr, "Mosquée Imam Malik");
+  assert.equal(row.name_fr_source, "publisher");
+  assert.equal(row.name_ar, "مسجد الإمام مالك بن أنس");
+});

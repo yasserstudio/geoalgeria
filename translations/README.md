@@ -48,11 +48,17 @@ is checked, then re-emit. `note` (optional) is for the reader, never published.
 - `field`: the name entries refer to.
 - `source`: the published field holding the source text. It is never changed and
   never gets a `_source`.
-- `lang`: the source text's language (`fr` or `ar`).
+- `lang`: the source text's language (`fr`, `ar`, or `en` for a name a source gives
+  only in English, such as a Wikidata mosque label).
 - `fill`: the published field each other language is written to.
 - `ours` (optional): languages where an unmarked value already in the data was
   written by our own fetch script, not the publisher. The table replaces it and marks
   it `translation`. Without `ours`, an unmarked value is the publisher's and is kept.
+- `ours_if_entry` (optional): like `ours`, but only on a record the table has a
+  checked entry for and whose value is a copy of the source text. Use it when our
+  fetch misfiled the source text into another language's field: the Wikidata English
+  label it put in a mosque's `name_fr` is replaced, while an OpenStreetMap French
+  name, which differs from the source text, is kept (#496).
 
 `entries`, one per distinct source text:
 
