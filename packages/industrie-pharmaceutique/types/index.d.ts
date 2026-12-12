@@ -13,10 +13,10 @@ export type PharmaRole = "fabricant";
  *  `null` when the record has no coordinate at all. */
 export type GeoPrecision = "exact" | "approximate" | null;
 
-/** Which centroid the point came from: the register publishes no
- *  coordinates, so every Manufacturer sits on a commune (or, unresolved, a
- *  wilaya) centroid. */
-export type GeoMethod = "commune_centroid" | "wilaya_centroid";
+/** How the point was obtained. The register publishes no coordinates, so a
+ *  Manufacturer sits on a commune (or, unresolved, a wilaya) centroid, unless a
+ *  reviewed correction placed it on its OpenStreetMap object (`osm_point`). */
+export type GeoMethod = "commune_centroid" | "wilaya_centroid" | "osm_point";
 
 /** An approved pharmaceutical/medical-device Manufacturer. */
 export interface PharmaManufacturer {
@@ -36,13 +36,13 @@ export interface PharmaManufacturer {
   /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
    *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
   commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
-  /** Latitude (commune or wilaya centroid). */
+  /** Latitude (commune or wilaya centroid, or a reviewed OpenStreetMap point). */
   lat: number;
-  /** Longitude (commune or wilaya centroid). */
+  /** Longitude (commune or wilaya centroid, or a reviewed OpenStreetMap point). */
   lng: number;
-  /** Always "approximate": the register publishes no coordinates, so every point is a centroid. */
-  geo_precision: "approximate";
-  /** Which centroid `lat`/`lng` came from. */
+  /** "approximate" for a centroid; "exact" only for a reviewed `osm_point`. */
+  geo_precision: "exact" | "approximate";
+  /** How `lat`/`lng` were obtained: which centroid, or `osm_point`. */
   geo_method: GeoMethod;
   /** Provenance key into `metadata.sources[]`: always "mip". */
   source: "mip";
@@ -67,6 +67,15 @@ export interface PharmaManufacturer {
   nature_label_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** URL slug. */
   slug: string;
+  /** Present only when a reviewed correction was applied to this record
+   *  (quality/overrides/), e.g. a point moved onto its OpenStreetMap object. */
+  review_status?: "corrected";
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction was checked against. */
+  review_evidence?: string[];
 }
 
 /** One provenance entry in `metadata.sources[]`. */
@@ -87,10 +96,10 @@ export interface Metadata {
   title_ar: string;
   title_en: string;
   record_count: number;
-  /** Records with coordinates: all of them (centroid-geocoded). */
+  /** Records with coordinates: all of them (centroids, plus reviewed OpenStreetMap points). */
   geocoded_count: number;
   geocoded_pct: number;
-  /** Count by `geo_precision`: always all-approximate for this dataset. */
+  /** Count by `geo_precision`: `exact` counts reviewed OpenStreetMap points. */
   precision: { exact: number; approximate: number };
   estimated_universe: number | null;
   coverage_pct: number | null;

@@ -64,8 +64,9 @@ institutionsByWilaya(16).map((r) => r.name);
 
 | Valeur | Nombre | Signification |
 | --- | --- | --- |
-| `commune_centroid` | 89 | L'adresse correspond à une commune ; centroïde de cette commune |
-| `wilaya_centroid` | 107 | Pas de commune dans l'adresse ; centroïde du chef-lieu de wilaya |
+| `commune_centroid` | 87 | L'adresse correspond à une commune ; centroïde de cette commune |
+| `wilaya_centroid` | 103 | Pas de commune dans l'adresse ; centroïde du chef-lieu de wilaya |
+| `osm_point` | 6 | Correction vérifiée : l'objet OpenStreetMap de l'institution elle-même (`geo_precision: "exact"`) |
 
 > Les DSA couvrent les **58 wilayas**. Les Conservations des Forêts (48) et les Chambres d'Agriculture (49) utilisent le découpage **48 wilayas** d'avant 2019 – les wilayas du Sud y sont rattachées à leurs wilayas mères.
 
@@ -86,7 +87,7 @@ Extraites de l'annuaire du MADR (`madr.gov.dz/contact/دليل-الهاتف/`, a
 
 ## Sur la précision
 
-> Les noms, la wilaya, l'adresse et le tél./fax sont **officiels** (annuaire du MADR). L'annuaire ne contient **aucune coordonnée** : chaque enregistrement est placé au centroïde de la commune nommée dans son adresse, ou – à défaut – au centroïde du chef-lieu de wilaya (voir `geo_method`; `geo_precision` vaut `"approximate"` pour chaque enregistrement – aucun de ces points n'est relevé sur le terrain). Ce sont des emplacements approximatifs de la *wilaya/commune*, pas des points de bâtiments relevés.
+> Les noms, la wilaya, l'adresse et le tél./fax sont **officiels** (annuaire du MADR). L'annuaire ne contient **aucune coordonnée** : chaque enregistrement est placé au centroïde de la commune nommée dans son adresse, ou – à défaut – au centroïde du chef-lieu de wilaya (voir `geo_method`; `geo_precision` vaut `"approximate"`). Ce sont des emplacements approximatifs de la *wilaya/commune*, pas des points de bâtiments relevés. Exception : 6 institutions placées par une correction vérifiée sur leur propre objet OpenStreetMap (`geo_method: "osm_point"`, `geo_precision: "exact"`).
 
 ## Source & licence
 

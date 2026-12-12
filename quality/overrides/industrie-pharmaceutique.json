@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "dataset": "industrie-pharmaceutique",
+  "reviewer": "geoalgeria-osm-review",
+  "reviewed_at": "2026-12-12",
+  "decisions": [
+    {
+      "file": "industrie-pharmaceutique.json",
+      "record_id": "16-pp-36",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.856 km away.",
+      "expect": {
+        "lat": 36.7359,
+        "lng": 3.3402,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1643",
+        "commune": "Reghaia"
+      },
+      "patch": {
+        "lat": 36.733989,
+        "lng": 3.330894,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/8941969828",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Linde Gas Algérie' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Linde Gas Algérie', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "industrie-pharmaceutique.json",
+      "record_id": "16-pp-15",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is an industrial building or office of the operator, not identifiable as this manufacturing site. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.753333,
+        "lng": 2.894444,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1645"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/270455370",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hikma Pharma Algeria', 3.146 km from the published point."
+        }
+      ]
+    }
+  ]
+}

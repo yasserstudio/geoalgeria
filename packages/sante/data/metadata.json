@@ -8,8 +8,8 @@
   "geocoded_count": 589,
   "geocoded_pct": 89.4,
   "precision": {
-    "exact": 136,
-    "approximate": 453
+    "exact": 202,
+    "approximate": 387
   },
   "estimated_universe": null,
   "coverage_pct": null,
@@ -60,8 +60,8 @@
     "public": 659
   },
   "by_geo_method": {
-    "commune_centroid": 453,
-    "osm_point": 122,
+    "commune_centroid": 387,
+    "osm_point": 188,
     "wikidata_point": 3,
     "owner_verified": 11
   },

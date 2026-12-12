@@ -95,10 +95,10 @@
     "commune": "Aoulef",
     "commune_ar": "أولف",
     "commune_ar_source": "derived",
-    "lat": 26.96667,
-    "lng": 1.08333,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 26.973397,
+    "lng": 1.089269,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "3583",
@@ -111,7 +111,14 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-aoulef"
+    "slug": "etablissement-public-hospitalier-aoulef",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/relation/6419100",
+      "https://www.wikidata.org/wiki/Q18785603"
+    ]
   },
   {
     "id": "01-eph-03",
@@ -380,10 +387,10 @@
     "commune": "Sobha",
     "commune_ar": "الصبحة",
     "commune_ar_source": "derived",
-    "lat": 36.110035,
-    "lng": 1.110123,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.105313,
+    "lng": 1.105041,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "3602",
@@ -396,7 +403,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-sobha-2"
+    "slug": "etablissement-public-hospitalier-sobha-2",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4036926239"
+    ]
   },
   {
     "id": "02-eph-05",
@@ -1050,10 +1063,10 @@
     "commune": "Ain Beida",
     "commune_ar": "عين البيضاء",
     "commune_ar_source": "derived",
-    "lat": 35.798133,
-    "lng": 7.392173,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.789932,
+    "lng": 7.382426,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "3869",
@@ -1066,7 +1079,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-ain-beida-zerdani-salah"
+    "slug": "etablissement-public-hospitalier-ain-beida-zerdani-salah",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/584250120"
+    ]
   },
   {
     "id": "04-eph-02",
@@ -1446,10 +1465,10 @@
     "commune": "Aïn Touta",
     "commune_ar": "عين التوتة",
     "commune_ar_source": "derived",
-    "lat": 35.375209,
-    "lng": 5.894213,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.379701,
+    "lng": 5.897207,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "3884",
@@ -1462,7 +1481,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-ain-touta"
+    "slug": "etablissement-public-hospitalier-ain-touta",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/783003391"
+    ]
   },
   {
     "id": "05-eph-03",
@@ -1783,10 +1808,10 @@
     "commune": "Aïn Touta",
     "commune_ar": "عين التوتة",
     "commune_ar_source": "derived",
-    "lat": 35.375209,
-    "lng": 5.894213,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.367618,
+    "lng": 5.896017,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4394",
@@ -1800,7 +1825,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-ain-touta-2"
+    "slug": "etablissement-public-de-sante-de-proximite-ain-touta-2",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4231482591"
+    ]
   },
   {
     "id": "05-epsp-04",
@@ -2256,10 +2287,10 @@
     "commune": "Aokas",
     "commune_ar": "أوقاس",
     "commune_ar_source": "derived",
-    "lat": 36.6333,
-    "lng": 5.25,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.637586,
+    "lng": 5.240436,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4422",
@@ -2272,7 +2303,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-daokas"
+    "slug": "etablissement-public-hospitalier-daokas",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/695848762"
+    ]
   },
   {
     "id": "06-eph-04",
@@ -2340,10 +2377,10 @@
     "commune": "Souk El Tenine",
     "commune_ar": "سوق الاثنين",
     "commune_ar_source": "derived",
-    "lat": 36.625652,
-    "lng": 5.336022,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.628824,
+    "lng": 5.339233,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4448",
@@ -2356,7 +2393,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-souk-el-thenine"
+    "slug": "etablissement-public-hospitalier-souk-el-thenine",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/6655121204"
+    ]
   },
   {
     "id": "06-epsp-01",
@@ -2538,10 +2581,10 @@
     "commune": "Sidi-Aich",
     "commune_ar": "سيدي عيش",
     "commune_ar_source": "derived",
-    "lat": 36.612944,
-    "lng": 4.688298,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.613618,
+    "lng": 4.688291,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4442",
@@ -2554,7 +2597,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-sidi-aich"
+    "slug": "etablissement-public-de-sante-de-proximite-sidi-aich",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/342137734"
+    ]
   },
   {
     "id": "06-epsp-08",
@@ -3084,10 +3133,10 @@
     "commune": "Abadla",
     "commune_ar": "العبادلة",
     "commune_ar_source": "derived",
-    "lat": 31.019,
-    "lng": -2.72387,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 31.001594,
+    "lng": -2.746518,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4470",
@@ -3101,7 +3150,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-abadla-2"
+    "slug": "etablissement-public-hospitalier-abadla-2",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/257159516"
+    ]
   },
   {
     "id": "08-eph-03",
@@ -3141,10 +3196,10 @@
     "commune": "Beni-Ounif",
     "commune_ar": "بني ونيف",
     "commune_ar_source": "derived",
-    "lat": 32.049243,
-    "lng": -1.2514,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 32.044164,
+    "lng": -1.245379,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4486",
@@ -3157,7 +3212,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-beni-ounif"
+    "slug": "etablissement-public-hospitalier-beni-ounif",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1126550352"
+    ]
   },
   {
     "id": "08-eph-05",
@@ -3225,10 +3286,10 @@
     "commune": "Bechar",
     "commune_ar": "بشار",
     "commune_ar_source": "derived",
-    "lat": 31.61667,
-    "lng": -2.21667,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 31.623615,
+    "lng": -2.21817,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4474",
@@ -3241,7 +3302,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-bechar"
+    "slug": "etablissement-public-de-sante-de-proximite-bechar",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/273852213"
+    ]
   },
   {
     "id": "08-epsp-03",
@@ -3448,10 +3515,10 @@
     "commune": "Boufarik",
     "commune_ar": "بوفاريك",
     "commune_ar_source": "derived",
-    "lat": 36.57413,
-    "lng": 2.910833,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.576538,
+    "lng": 2.909339,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4490",
@@ -3464,7 +3531,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-boufarik"
+    "slug": "etablissement-public-hospitalier-boufarik",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/222155068"
+    ]
   },
   {
     "id": "09-eph-03",
@@ -3476,10 +3549,10 @@
     "commune": "El-Affroun",
     "commune_ar": "العفرون",
     "commune_ar_source": "derived",
-    "lat": 36.4701,
-    "lng": 2.625,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.471607,
+    "lng": 2.628552,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4492",
@@ -3492,7 +3565,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-el-affroun"
+    "slug": "etablissement-public-hospitalier-el-affroun",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/194423218"
+    ]
   },
   {
     "id": "09-eph-04",
@@ -3504,10 +3583,10 @@
     "commune": "Meftah",
     "commune_ar": "مفتاح",
     "commune_ar_source": "derived",
-    "lat": 36.6204,
-    "lng": 3.22248,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.5954,
+    "lng": 3.219138,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4494",
@@ -3520,7 +3599,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-meftah"
+    "slug": "etablissement-public-hospitalier-meftah",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/373345377"
+    ]
   },
   {
     "id": "09-epsp-01",
@@ -4286,10 +4371,10 @@
     "commune": "El Aouinet",
     "commune_ar": "العوينات",
     "commune_ar_source": "derived",
-    "lat": 35.867,
-    "lng": 7.887778,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.860909,
+    "lng": 7.89011,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4536",
@@ -4302,7 +4387,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-el-aouinet"
+    "slug": "etablissement-public-hospitalier-el-aouinet",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/380652284"
+    ]
   },
   {
     "id": "12-eph-06",
@@ -4534,10 +4625,10 @@
     "commune": "Tlemcen",
     "commune_ar": "تلمسان",
     "commune_ar_source": "derived",
-    "lat": 34.882777,
-    "lng": -1.316667,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 34.875467,
+    "lng": -1.327188,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "3751",
@@ -4550,7 +4641,13 @@
     "type_label_en": "University Hospital Centre",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "centre-hospitalo-universitaire-tlemcen"
+    "slug": "centre-hospitalo-universitaire-tlemcen",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/360172031"
+    ]
   },
   {
     "id": "13-ehs-01",
@@ -4618,10 +4715,10 @@
     "commune": "Maghnia",
     "commune_ar": "مغنية",
     "commune_ar_source": "derived",
-    "lat": 34.85345,
-    "lng": -1.730556,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 34.839023,
+    "lng": -1.734496,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4556",
@@ -4634,7 +4731,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-maghnia"
+    "slug": "etablissement-public-hospitalier-maghnia",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/305687419"
+    ]
   },
   {
     "id": "13-eph-03",
@@ -4646,10 +4749,10 @@
     "commune": "Nédroma",
     "commune_ar": "ندرومة",
     "commune_ar_source": "derived",
-    "lat": 35.01361,
-    "lng": -1.748,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.017857,
+    "lng": -1.758353,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4562",
@@ -4662,7 +4765,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-nedroma"
+    "slug": "etablissement-public-hospitalier-nedroma",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/253186683"
+    ]
   },
   {
     "id": "13-eph-04",
@@ -5625,10 +5734,10 @@
     "commune": "Larbaa Nath Irathen",
     "commune_ar": "الأربعاء ناث إيراثن",
     "commune_ar_source": "derived",
-    "lat": 36.63667,
-    "lng": 4.206709,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.644686,
+    "lng": 4.199238,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4616",
@@ -5641,7 +5750,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-larbaa-nath-iraten"
+    "slug": "etablissement-public-hospitalier-larbaa-nath-iraten",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/319119439"
+    ]
   },
   {
     "id": "15-eph-07",
@@ -6380,10 +6495,10 @@
     "commune": "Ain Taya",
     "commune_ar": "عين طاية",
     "commune_ar_source": "derived",
-    "lat": 36.785253,
-    "lng": 3.2869,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.789887,
+    "lng": 3.295434,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4678",
@@ -6396,7 +6511,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-ain-taya"
+    "slug": "etablissement-public-hospitalier-ain-taya",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/245174975"
+    ]
   },
   {
     "id": "16-eph-02",
@@ -6436,10 +6557,10 @@
     "commune": "El Biar",
     "commune_ar": "الابيار",
     "commune_ar_source": "derived",
-    "lat": 36.7677,
-    "lng": 3.0297,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.773764,
+    "lng": 3.040384,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4680",
@@ -6452,7 +6573,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-el-biar-djillali-belkhenchir"
+    "slug": "etablissement-public-hospitalier-el-biar-djillali-belkhenchir",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/55035272"
+    ]
   },
   {
     "id": "16-eph-04",
@@ -6550,10 +6677,10 @@
     "commune": "Rouiba",
     "commune_ar": "الرويبة",
     "commune_ar_source": "derived",
-    "lat": 36.725909,
-    "lng": 3.28079,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.734764,
+    "lng": 3.286195,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4684",
@@ -6566,7 +6693,14 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-rouiba"
+    "slug": "etablissement-public-hospitalier-rouiba",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/366377637",
+      "https://www.wikidata.org/wiki/Q48758517"
+    ]
   },
   {
     "id": "16-eph-08",
@@ -6578,10 +6712,10 @@
     "commune": "Zeralda",
     "commune_ar": "زرالدة",
     "commune_ar_source": "derived",
-    "lat": 36.694615,
-    "lng": 2.827796,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.700246,
+    "lng": 2.843908,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4686",
@@ -6594,7 +6728,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-zeralda"
+    "slug": "etablissement-public-hospitalier-zeralda",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/245965237"
+    ]
   },
   {
     "id": "16-epsp-01",
@@ -6859,10 +6999,10 @@
     "commune": "Zeralda",
     "commune_ar": "زرالدة",
     "commune_ar_source": "derived",
-    "lat": 36.694615,
-    "lng": 2.827796,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.709202,
+    "lng": 2.844335,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4702",
@@ -6875,7 +7015,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-zeralda"
+    "slug": "etablissement-public-de-sante-de-proximite-zeralda",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/482709087"
+    ]
   },
   {
     "id": "17-ehs-01",
@@ -7025,10 +7171,10 @@
     "commune": "Djelfa",
     "commune_ar": "الجلفة",
     "commune_ar_source": "derived",
-    "lat": 34.67279,
-    "lng": 3.25,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 34.663326,
+    "lng": 3.264252,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "3783",
@@ -7041,7 +7187,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-djelfa"
+    "slug": "etablissement-public-hospitalier-djelfa",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/359642546"
+    ]
   },
   {
     "id": "17-eph-06",
@@ -7053,10 +7205,10 @@
     "commune": "El Idrissia",
     "commune_ar": "الإدريسية",
     "commune_ar_source": "derived",
-    "lat": 34.454851,
-    "lng": 2.524745,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 34.456443,
+    "lng": 2.531071,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4720",
@@ -7069,7 +7221,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-el-idrissia"
+    "slug": "etablissement-public-hospitalier-el-idrissia",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/266330131"
+    ]
   },
   {
     "id": "17-eph-07",
@@ -7439,10 +7597,10 @@
     "commune": "Jijel",
     "commune_ar": "جيجل",
     "commune_ar_source": "derived",
-    "lat": 36.82055,
-    "lng": 5.7667,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.801305,
+    "lng": 5.74456,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4740",
@@ -7455,7 +7613,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-jijel"
+    "slug": "etablissement-public-de-sante-de-proximite-jijel",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2559131846"
+    ]
   },
   {
     "id": "18-epsp-04",
@@ -7495,10 +7659,10 @@
     "commune": "Taher",
     "commune_ar": "الطاهير",
     "commune_ar_source": "derived",
-    "lat": 36.763,
-    "lng": 5.8979,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.781793,
+    "lng": 5.900124,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4744",
@@ -7511,7 +7675,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-taher"
+    "slug": "etablissement-public-de-sante-de-proximite-taher",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/180643072"
+    ]
   },
   {
     "id": "18-epsp-06",
@@ -8455,10 +8625,10 @@
     "commune": "Collo",
     "commune_ar": "القل",
     "commune_ar_source": "derived",
-    "lat": 37.0072,
-    "lng": 6.5609,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 37.009697,
+    "lng": 6.557808,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4820",
@@ -8471,7 +8641,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-collo"
+    "slug": "etablissement-public-hospitalier-collo",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/386001096"
+    ]
   },
   {
     "id": "21-eph-03",
@@ -8563,10 +8739,10 @@
     "commune": "Tamalous",
     "commune_ar": "تمالوس",
     "commune_ar_source": "derived",
-    "lat": 36.835754,
-    "lng": 6.6417,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.83912,
+    "lng": 6.640308,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4818",
@@ -8579,7 +8755,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-tamalous"
+    "slug": "etablissement-public-hospitalier-tamalous",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/250854958"
+    ]
   },
   {
     "id": "21-eph-07",
@@ -8956,10 +9138,10 @@
     "commune": "Ras El Ma",
     "commune_ar": "راس الماء",
     "commune_ar_source": "derived",
-    "lat": 34.497361,
-    "lng": -0.805598,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 34.499046,
+    "lng": -0.803334,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5553",
@@ -8973,7 +9155,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-ras-el-ma-2"
+    "slug": "etablissement-public-hospitalier-ras-el-ma-2",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5020195232"
+    ]
   },
   {
     "id": "22-eph-04",
@@ -9069,10 +9257,10 @@
     "commune": "Telagh",
     "commune_ar": "تلاغ",
     "commune_ar_source": "derived",
-    "lat": 34.794959,
-    "lng": -0.5722,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 34.779352,
+    "lng": -0.564361,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4834",
@@ -9085,7 +9273,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-telagh"
+    "slug": "etablissement-public-hospitalier-telagh",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/206501539"
+    ]
   },
   {
     "id": "22-epsp-01",
@@ -9863,10 +10057,10 @@
     "commune": "Tamlouka",
     "commune_ar": "تاملوكة",
     "commune_ar_source": "derived",
-    "lat": 36.15,
-    "lng": 7.14154,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.160577,
+    "lng": 7.139177,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "4949",
@@ -9879,7 +10073,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-tamlouka"
+    "slug": "etablissement-public-de-sante-de-proximite-tamlouka",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/322978833"
+    ]
   },
   {
     "id": "24-epsp-06",
@@ -10417,10 +10617,10 @@
     "commune": "Berrouaghia",
     "commune_ar": "البرواقية",
     "commune_ar_source": "derived",
-    "lat": 36.13516,
-    "lng": 2.911,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.135046,
+    "lng": 2.914627,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5004",
@@ -10433,7 +10633,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-berrouaghia"
+    "slug": "etablissement-public-hospitalier-berrouaghia",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/187960952"
+    ]
   },
   {
     "id": "26-eph-04",
@@ -11130,10 +11336,10 @@
     "commune": "Sidi Ali",
     "commune_ar": "سيدي علي",
     "commune_ar_source": "derived",
-    "lat": 36.096779,
-    "lng": 0.414874,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.097619,
+    "lng": 0.41369,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5030",
@@ -11146,7 +11352,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-sidi-ali"
+    "slug": "etablissement-public-de-sante-de-proximite-sidi-ali",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4235356392"
+    ]
   },
   {
     "id": "27-epsp-06",
@@ -11377,10 +11589,10 @@
     "commune": "Sidi Aïssa",
     "commune_ar": "سيدي عيسى",
     "commune_ar_source": "derived",
-    "lat": 35.886389,
-    "lng": 3.77236,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.892301,
+    "lng": 3.767194,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5064",
@@ -11393,7 +11605,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-sidi-aissa"
+    "slug": "etablissement-public-hospitalier-sidi-aissa",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/314737198"
+    ]
   },
   {
     "id": "28-epsp-01",
@@ -11483,10 +11701,10 @@
     "commune": "M'Sila",
     "commune_ar": "المسيلة",
     "commune_ar_source": "derived",
-    "lat": 35.71,
-    "lng": 4.5472,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.702985,
+    "lng": 4.539178,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5062",
@@ -11499,7 +11717,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-msila"
+    "slug": "etablissement-public-de-sante-de-proximite-msila",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1000919167"
+    ]
   },
   {
     "id": "28-epsp-05",
@@ -11623,10 +11847,10 @@
     "commune": "Ghriss",
     "commune_ar": "غريس",
     "commune_ar_source": "derived",
-    "lat": 35.248175,
-    "lng": 0.160451,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.248171,
+    "lng": 0.152838,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5099",
@@ -11639,7 +11863,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-ghriss"
+    "slug": "etablissement-public-hospitalier-ghriss",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/313879842"
+    ]
   },
   {
     "id": "29-eph-02",
@@ -11793,10 +12023,10 @@
     "commune": "Tighennif",
     "commune_ar": "تيغنيف",
     "commune_ar_source": "derived",
-    "lat": 35.414314,
-    "lng": 0.329233,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.42209,
+    "lng": 0.322071,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5094",
@@ -11809,7 +12039,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-tighennif"
+    "slug": "etablissement-public-hospitalier-tighennif",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/313828001"
+    ]
   },
   {
     "id": "29-epsp-01",
@@ -12046,10 +12282,10 @@
     "commune": "Hassi Messaoud",
     "commune_ar": "حاسي مسعود",
     "commune_ar_source": "derived",
-    "lat": 31.7019,
-    "lng": 6.073,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 31.690359,
+    "lng": 6.064263,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5118",
@@ -12062,7 +12298,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-hassi-messaoud"
+    "slug": "etablissement-public-hospitalier-hassi-messaoud",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/783029547"
+    ]
   },
   {
     "id": "30-eph-03",
@@ -13329,10 +13571,10 @@
     "commune": "Debdeb",
     "commune_ar": "دبداب",
     "commune_ar_source": "derived",
-    "lat": 29.967108,
-    "lng": 9.422727,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 29.966699,
+    "lng": 9.424503,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5193",
@@ -13345,7 +13587,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-debdab"
+    "slug": "etablissement-public-de-sante-de-proximite-debdab",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2482469616"
+    ]
   },
   {
     "id": "33-epsp-03",
@@ -13545,10 +13793,10 @@
     "commune": "Mansoura",
     "commune_ar": "المنصورة",
     "commune_ar_source": "derived",
-    "lat": 36.08725,
-    "lng": 4.46,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.070783,
+    "lng": 4.473964,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5208",
@@ -13561,7 +13809,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-mansoura"
+    "slug": "etablissement-public-hospitalier-mansoura",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/314330600"
+    ]
   },
   {
     "id": "34-eph-04",
@@ -13573,10 +13827,10 @@
     "commune": "Medjana",
     "commune_ar": "مجانة",
     "commune_ar_source": "derived",
-    "lat": 36.1319,
-    "lng": 4.669,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.130376,
+    "lng": 4.666821,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5217",
@@ -13589,7 +13843,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-medjana"
+    "slug": "etablissement-public-hospitalier-medjana",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/377967631"
+    ]
   },
   {
     "id": "34-eph-05",
@@ -13825,10 +14085,10 @@
     "commune": "Dellys",
     "commune_ar": "دلس",
     "commune_ar_source": "derived",
-    "lat": 36.913272,
-    "lng": 3.914094,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.916698,
+    "lng": 3.895193,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5230",
@@ -13841,7 +14101,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-dellys"
+    "slug": "etablissement-public-hospitalier-dellys",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/783106322"
+    ]
   },
   {
     "id": "35-eph-03",
@@ -13853,10 +14119,10 @@
     "commune": "Thenia",
     "commune_ar": "الثنية",
     "commune_ar_source": "derived",
-    "lat": 36.7254,
-    "lng": 3.553889,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.728363,
+    "lng": 3.554922,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5232",
@@ -13869,7 +14135,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-thenia"
+    "slug": "etablissement-public-hospitalier-thenia",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/314611182"
+    ]
   },
   {
     "id": "35-epsp-01",
@@ -14077,10 +14349,10 @@
     "commune": "El Tarf",
     "commune_ar": "الطارف",
     "commune_ar_source": "derived",
-    "lat": 36.766719,
-    "lng": 8.317,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.763438,
+    "lng": 8.324095,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5249",
@@ -14093,7 +14365,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-el-taref"
+    "slug": "etablissement-public-hospitalier-el-taref",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/459850980"
+    ]
   },
   {
     "id": "36-epsp-01",
@@ -14105,10 +14383,10 @@
     "commune": "Bouhadjar",
     "commune_ar": "بوحجار",
     "commune_ar_source": "derived",
-    "lat": 36.503417,
-    "lng": 8.110556,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.502795,
+    "lng": 8.108307,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5246",
@@ -14121,7 +14399,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-bouhadjar"
+    "slug": "etablissement-public-de-sante-de-proximite-bouhadjar",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4380188090"
+    ]
   },
   {
     "id": "36-epsp-02",
@@ -14331,10 +14615,10 @@
     "commune": "Bordj Bounaama",
     "commune_ar": "برج بونعامة",
     "commune_ar_source": "derived",
-    "lat": 35.850502,
-    "lng": 1.617085,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.869963,
+    "lng": 1.618016,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5268",
@@ -14347,7 +14631,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-bordj-bounaama"
+    "slug": "etablissement-public-hospitalier-bordj-bounaama",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/334767319"
+    ]
   },
   {
     "id": "38-eph-02",
@@ -14359,10 +14649,10 @@
     "commune": "Theniet El Had",
     "commune_ar": "ثنية الاحد",
     "commune_ar_source": "derived",
-    "lat": 35.87111,
-    "lng": 2.016708,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.878407,
+    "lng": 2.019805,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5271",
@@ -14375,7 +14665,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-theniet-el-had"
+    "slug": "etablissement-public-hospitalier-theniet-el-had",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/311169872"
+    ]
   },
   {
     "id": "38-eph-03",
@@ -14387,10 +14683,10 @@
     "commune": "Tissemsilt",
     "commune_ar": "تيسمسيلت",
     "commune_ar_source": "derived",
-    "lat": 35.60722,
-    "lng": 1.8108,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.602184,
+    "lng": 1.821008,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5272",
@@ -14403,7 +14699,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-tissemsilt"
+    "slug": "etablissement-public-hospitalier-tissemsilt",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/308557382"
+    ]
   },
   {
     "id": "38-epsp-01",
@@ -14443,10 +14745,10 @@
     "commune": "Theniet El Had",
     "commune_ar": "ثنية الاحد",
     "commune_ar_source": "derived",
-    "lat": 35.87111,
-    "lng": 2.016708,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.869814,
+    "lng": 2.029857,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5267",
@@ -14459,7 +14761,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-theniet-el-had"
+    "slug": "etablissement-public-de-sante-de-proximite-theniet-el-had",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4575963174"
+    ]
   },
   {
     "id": "38-epsp-03",
@@ -14972,10 +15280,10 @@
     "commune": "Kais",
     "commune_ar": "قايس",
     "commune_ar_source": "derived",
-    "lat": 35.494639,
-    "lng": 6.924305,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.49066,
+    "lng": 6.934776,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5314",
@@ -14988,7 +15296,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-kais"
+    "slug": "etablissement-public-hospitalier-kais",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/339556853"
+    ]
   },
   {
     "id": "40-eph-07",
@@ -15028,10 +15342,10 @@
     "commune": "Chechar",
     "commune_ar": "ششار",
     "commune_ar_source": "derived",
-    "lat": 35.038331,
-    "lng": 7.004261,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.03842,
+    "lng": 7.007964,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5316",
@@ -15044,7 +15358,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-chechar"
+    "slug": "etablissement-public-de-sante-de-proximite-chechar",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/393194021"
+    ]
   },
   {
     "id": "40-epsp-02",
@@ -15141,10 +15461,10 @@
     "commune": "Khenchela",
     "commune_ar": "خنشلة",
     "commune_ar_source": "derived",
-    "lat": 35.4358,
-    "lng": 7.1433,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.42481,
+    "lng": 7.148203,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5310",
@@ -15157,7 +15477,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-khenchela"
+    "slug": "etablissement-public-de-sante-de-proximite-khenchela",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1485514385"
+    ]
   },
   {
     "id": "40-epsp-06",
@@ -15311,10 +15637,10 @@
     "commune": "Taoura",
     "commune_ar": "تاورة",
     "commune_ar_source": "derived",
-    "lat": 36.17,
-    "lng": 8.04028,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.169235,
+    "lng": 8.034533,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5329",
@@ -15327,7 +15653,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-taoura"
+    "slug": "etablissement-public-hospitalier-taoura",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/473839238"
+    ]
   },
   {
     "id": "41-epsp-01",
@@ -15597,10 +15929,10 @@
     "commune": "Hadjout",
     "commune_ar": "حجوط",
     "commune_ar_source": "derived",
-    "lat": 36.51257,
-    "lng": 2.414289,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.5098,
+    "lng": 2.412269,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5360",
@@ -15613,7 +15945,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-hadjout"
+    "slug": "etablissement-public-hospitalier-hadjout",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/224810445"
+    ]
   },
   {
     "id": "42-eph-03",
@@ -15681,10 +16019,10 @@
     "commune": "Tipaza",
     "commune_ar": "تيبازة",
     "commune_ar_source": "derived",
-    "lat": 36.591944,
-    "lng": 2.443,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.586548,
+    "lng": 2.462265,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5355",
@@ -15697,7 +16035,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-tipaza"
+    "slug": "etablissement-public-hospitalier-tipaza",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/464200318"
+    ]
   },
   {
     "id": "42-epsp-01",
@@ -15849,10 +16193,10 @@
     "commune": "Chelghoum Laid",
     "commune_ar": "شلغوم العيد",
     "commune_ar_source": "derived",
-    "lat": 36.160563,
-    "lng": 6.167329,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.170185,
+    "lng": 6.161062,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5385",
@@ -15865,7 +16209,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-chelghoum-laid"
+    "slug": "etablissement-public-hospitalier-chelghoum-laid",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4143356492"
+    ]
   },
   {
     "id": "43-eph-02",
@@ -16245,10 +16595,10 @@
     "commune": "Khemis-Miliana",
     "commune_ar": "خميس مليانة",
     "commune_ar_source": "derived",
-    "lat": 36.261,
-    "lng": 2.220167,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.257736,
+    "lng": 2.232961,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5400",
@@ -16261,7 +16611,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-khemis-miliana"
+    "slug": "etablissement-public-hospitalier-khemis-miliana",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/1231927460"
+    ]
   },
   {
     "id": "44-eph-04",
@@ -16273,10 +16629,10 @@
     "commune": "Miliana",
     "commune_ar": "مليانة",
     "commune_ar_source": "derived",
-    "lat": 36.3055,
-    "lng": 2.232591,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.301886,
+    "lng": 2.224395,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5401",
@@ -16289,7 +16645,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-meliana"
+    "slug": "etablissement-public-hospitalier-meliana",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/relation/3387603"
+    ]
   },
   {
     "id": "44-eph-05",
@@ -16800,10 +17162,10 @@
     "commune": "Beni Saf",
     "commune_ar": "بني صاف",
     "commune_ar_source": "derived",
-    "lat": 35.300474,
-    "lng": -1.382036,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.305321,
+    "lng": -1.383608,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5440",
@@ -16816,7 +17178,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-beni-saf"
+    "slug": "etablissement-public-hospitalier-beni-saf",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/235460596"
+    ]
   },
   {
     "id": "46-eph-04",
@@ -16912,10 +17280,10 @@
     "commune": "Beni Saf",
     "commune_ar": "بني صاف",
     "commune_ar_source": "derived",
-    "lat": 35.300474,
-    "lng": -1.382036,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 35.298956,
+    "lng": -1.386429,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5437",
@@ -16928,7 +17296,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-beni-saf"
+    "slug": "etablissement-public-de-sante-de-proximite-beni-saf",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5350226279"
+    ]
   },
   {
     "id": "46-epsp-03",
@@ -17412,10 +17786,10 @@
     "commune": "Sidi M'hamed Benali",
     "commune_ar": "سيدي أمحمد بن علي",
     "commune_ar_source": "derived",
-    "lat": 36.144722,
-    "lng": 0.843056,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 36.145182,
+    "lng": 0.841395,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5474",
@@ -17428,7 +17802,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-sidi-mhamed-benali"
+    "slug": "etablissement-public-de-sante-de-proximite-sidi-mhamed-benali",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/8672415717"
+    ]
   },
   {
     "id": "48-epsp-04",
@@ -17524,10 +17904,10 @@
     "commune": "Timimoun",
     "commune_ar": "تيميمون",
     "commune_ar_source": "derived",
-    "lat": 29.25,
-    "lng": 0.228592,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 29.256035,
+    "lng": 0.234225,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5485",
@@ -17540,7 +17920,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-timimoun"
+    "slug": "etablissement-public-hospitalier-timimoun",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/320728587"
+    ]
   },
   {
     "id": "49-epsp-01",
@@ -18151,10 +18537,10 @@
     "commune": "El-Hadjira",
     "commune_ar": "الحجيرة",
     "commune_ar_source": "derived",
-    "lat": 32.613046,
-    "lng": 5.51259,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 32.617492,
+    "lng": 5.511968,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5517",
@@ -18167,7 +18553,13 @@
     "type_label_en": "Local Public Health Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-de-sante-de-proximite-el-hadjira"
+    "slug": "etablissement-public-de-sante-de-proximite-el-hadjira",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/430175692"
+    ]
   },
   {
     "id": "55-epsp-02",
@@ -18207,10 +18599,10 @@
     "commune": "Djanet",
     "commune_ar": "جانت",
     "commune_ar_source": "derived",
-    "lat": 24.552707,
-    "lng": 9.484194,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 24.477243,
+    "lng": 9.509547,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "msp",
     "refs": {
       "msp": "5535",
@@ -18223,7 +18615,13 @@
     "type_label_en": "Public Hospital Establishment",
     "type_label_en_source": "translation",
     "sector": "public",
-    "slug": "etablissement-public-hospitalier-djanet"
+    "slug": "etablissement-public-hospitalier-djanet",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/355334829"
+    ]
   },
   {
     "id": "56-epsp-01",

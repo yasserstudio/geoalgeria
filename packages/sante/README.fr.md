@@ -16,8 +16,8 @@
 direction de la santé – établissements publics hospitaliers (EPH), de santé de
 proximité (EPSP), hospitaliers spécialisés (EHS) et centres hospitalo-universitaires
 (CHU) du **Ministère de la Santé (MSP)**, bilingues français/arabe, **587
-géolocalisés** (123 sur un point précis OpenStreetMap/Wikidata, 11 vérifiés à la
-main, 453 sur un centroïde de commune) avec rattachement commune/wilaya. Un
+géolocalisés** (189 sur un point précis OpenStreetMap/Wikidata, 11 vérifiés à la
+main, 387 sur un centroïde de commune) avec rattachement commune/wilaya. Un
 établissement, le CHU de Béjaïa, fonctionne sur trois sites : il livre donc **2
 enregistrements de site** (`site_of`) en plus du sien, soit 659 enregistrements.
 Livré en JSON, CSV, GeoJSON et TypeScript. Fait partie de
@@ -82,17 +82,17 @@ const mappable = all.filter((e) => e.lat != null);
 
 | Valeur | Nombre | Signification |
 | --- | --- | --- |
-| `exact` | 136 | point précis : un établissement OSM ou Wikidata dans la commune, ou une position vérifiée à la main |
-| `approximate` | 453 | centroïde de la commune de l'établissement |
+| `exact` | 202 | point précis : un établissement OSM ou Wikidata dans la commune, ou une position vérifiée à la main |
+| `approximate` | 387 | centroïde de la commune de l'établissement |
 | `null` | 70 | localité non rattachée à une commune – pas de coordonnées (`lat`/`lng` aussi `null`) |
 
 **Par méthode d'obtention** (`geo_method`)
 
 | Valeur | Nombre | Signification |
 | --- | --- | --- |
-| `osm_point` | 122 | point précis d'un établissement OpenStreetMap dans la commune |
+| `osm_point` | 188 | point précis d'un établissement OpenStreetMap dans la commune |
 | `wikidata_point` | 3 | point précis d'un établissement Wikidata dans la commune |
-| `commune_centroid` | 453 | centroïde de la commune de l'établissement (approximatif) |
+| `commune_centroid` | 387 | centroïde de la commune de l'établissement (approximatif) |
 | `owner_verified` | 11 | position relevée sur la carte par le propriétaire du projet, via le registre de corrections révisées |
 | `null` | 70 | aucune méthode – l'enregistrement n'a pas de coordonnées |
 

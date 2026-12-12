@@ -8,12 +8,12 @@
   "geocoded_count": 196,
   "geocoded_pct": 100,
   "precision": {
-    "exact": 0,
-    "approximate": 196
+    "exact": 6,
+    "approximate": 190
   },
   "estimated_universe": null,
   "coverage_pct": null,
-  "coverage_note": "Agricultural institutions (training institutes, research, services) from the MADR; all positions are wilaya- or commune-centroid approximations (no surveyed points).",
+  "coverage_note": "Agricultural institutions (training institutes, research, services) from the MADR; positions are wilaya- or commune-centroid approximations, except institutions a reviewed correction placed on their OpenStreetMap object (geo_method osm_point).",
   "wilayas_covered": 58,
   "bbox": [
     -8.12724,
@@ -46,8 +46,9 @@
     "public": 196
   },
   "by_geo_method": {
-    "wilaya_centroid": 107,
-    "commune_centroid": 89
+    "wilaya_centroid": 103,
+    "commune_centroid": 87,
+    "osm_point": 6
   },
   "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
 }

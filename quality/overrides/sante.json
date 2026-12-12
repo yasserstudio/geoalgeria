@@ -318,6 +318,2456 @@
         }
       ],
       "reviewed_at": "2026-10-02"
+    },
+    {
+      "file": "sante.json",
+      "record_id": "01-eph-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two: the Wikidata point 80 m away is a coarse coordinate imported from Wikipedia and counts as corroboration only. The record stood on a commune centroid, 0.952 km away.",
+      "expect": {
+        "lat": 26.96667,
+        "lng": 1.08333,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0112",
+        "commune": "Aoulef"
+      },
+      "patch": {
+        "lat": 26.973397,
+        "lng": 1.089269,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/relation/6419100",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital d'Aoulef' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital d'Aoulef', inside the commune outline."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q18785603",
+          "checked_at": "2026-12-12",
+          "note": "Wikidata P625 point of the same hospital, 80 m from the OpenStreetMap object. Imported from Wikipedia at about 0.01 degree precision, so it is a rounded placeholder, not a Vote (ADR 0001); kept as corroboration."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "02-eph-04",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.696 km away.",
+      "expect": {
+        "lat": 36.110035,
+        "lng": 1.110123,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0208",
+        "commune": "Sobha"
+      },
+      "patch": {
+        "lat": 36.105313,
+        "lng": 1.105041,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/4036926239",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de SOBHA' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de SOBHA', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "04-eph-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.267 km away.",
+      "expect": {
+        "lat": 35.798133,
+        "lng": 7.392173,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0402",
+        "commune": "Ain Beida"
+      },
+      "patch": {
+        "lat": 35.789932,
+        "lng": 7.382426,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/584250120",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'مستشفى زرداني' (Geofabrik Algeria extract of 2026-12-11), matched on its `name:fr` tag 'Hôpital Salah Zerdani', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "05-eph-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.568 km away.",
+      "expect": {
+        "lat": 35.375209,
+        "lng": 5.894213,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0545",
+        "commune": "Aïn Touta"
+      },
+      "patch": {
+        "lat": 35.379701,
+        "lng": 5.897207,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/783003391",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Aïn Touta' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Aïn Touta', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "06-eph-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.977 km away.",
+      "expect": {
+        "lat": 36.6333,
+        "lng": 5.25,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0622",
+        "commune": "Aokas"
+      },
+      "patch": {
+        "lat": 36.637586,
+        "lng": 5.240436,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/695848762",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital d'Aokas' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital d'Aokas', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "06-eph-06",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.454 km away.",
+      "expect": {
+        "lat": 36.625652,
+        "lng": 5.336022,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0608",
+        "commune": "Souk El Tenine"
+      },
+      "patch": {
+        "lat": 36.628824,
+        "lng": 5.339233,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/6655121204",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital Souk El Tenine مستشفى سوق الاثنين' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital Souk El Tenine مستشفى سوق الاثنين', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "08-eph-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 2.899 km away.",
+      "expect": {
+        "lat": 31.019,
+        "lng": -2.72387,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0817",
+        "commune": "Abadla"
+      },
+      "patch": {
+        "lat": 31.001594,
+        "lng": -2.746518,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/257159516",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'مستشفى عبادلة' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'مستشفى عبادلة', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "08-eph-04",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.801 km away.",
+      "expect": {
+        "lat": 32.049243,
+        "lng": -1.2514,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0821",
+        "commune": "Beni-Ounif"
+      },
+      "patch": {
+        "lat": 32.044164,
+        "lng": -1.245379,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/1126550352",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital Beni Ounif' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital Beni Ounif', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "09-eph-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.299 km away.",
+      "expect": {
+        "lat": 36.57413,
+        "lng": 2.910833,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0920",
+        "commune": "Boufarik"
+      },
+      "patch": {
+        "lat": 36.576538,
+        "lng": 2.909339,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/222155068",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Boufarik' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Boufarik', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "09-eph-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.359 km away.",
+      "expect": {
+        "lat": 36.4701,
+        "lng": 2.625,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0910",
+        "commune": "El-Affroun"
+      },
+      "patch": {
+        "lat": 36.471607,
+        "lng": 2.628552,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/194423218",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital d'El Affroun' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital d'El Affroun', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "09-eph-04",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 2.796 km away.",
+      "expect": {
+        "lat": 36.6204,
+        "lng": 3.22248,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0918",
+        "commune": "Meftah"
+      },
+      "patch": {
+        "lat": 36.5954,
+        "lng": 3.219138,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/373345377",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Meftah' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Meftah', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "12-eph-05",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.709 km away.",
+      "expect": {
+        "lat": 35.867,
+        "lng": 7.887778,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1205",
+        "commune": "El Aouinet"
+      },
+      "patch": {
+        "lat": 35.860909,
+        "lng": 7.89011,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/380652284",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital d'El Aouinet' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital d'El Aouinet', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "13-chu-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.258 km away.",
+      "expect": {
+        "lat": 34.882777,
+        "lng": -1.316667,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1301",
+        "commune": "Tlemcen"
+      },
+      "patch": {
+        "lat": 34.875467,
+        "lng": -1.327188,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/360172031",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital Dr Tidjani Damerdji' (Geofabrik Algeria extract of 2026-12-11), matched on its `alt_name` tag 'centre hospitalo-universitaire Tlemcen', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "13-eph-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.644 km away.",
+      "expect": {
+        "lat": 34.85345,
+        "lng": -1.730556,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1327",
+        "commune": "Maghnia"
+      },
+      "patch": {
+        "lat": 34.839023,
+        "lng": -1.734496,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/305687419",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPH Chaabane Hamdoun' (Geofabrik Algeria extract of 2026-12-11), matched on its `alt_name` tag 'Hôpital de Maghnia', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "13-eph-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.055 km away.",
+      "expect": {
+        "lat": 35.01361,
+        "lng": -1.748,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1340",
+        "commune": "Nédroma"
+      },
+      "patch": {
+        "lat": 35.017857,
+        "lng": -1.758353,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/253186683",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPH Nedroma' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPH Nedroma', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "15-eph-06",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.113 km away.",
+      "expect": {
+        "lat": 36.63667,
+        "lng": 4.206709,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1521",
+        "commune": "Larbaa Nath Irathen"
+      },
+      "patch": {
+        "lat": 36.644686,
+        "lng": 4.199238,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/319119439",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Larbâa N'Aït Irathen' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Larbâa N'Aït Irathen', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "16-eph-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.918 km away.",
+      "expect": {
+        "lat": 36.785253,
+        "lng": 3.2869,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1638",
+        "commune": "Ain Taya"
+      },
+      "patch": {
+        "lat": 36.789887,
+        "lng": 3.295434,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/245174975",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital d'Aïn Taya' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital d'Aïn Taya', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "16-eph-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.166 km away.",
+      "expect": {
+        "lat": 36.7677,
+        "lng": 3.0297,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1610",
+        "commune": "El Biar"
+      },
+      "patch": {
+        "lat": 36.773764,
+        "lng": 3.040384,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/55035272",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPH Djillali Belkhenchir - El Biar' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPH Djillali Belkhenchir - El Biar', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "16-eph-07",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two: the Wikidata point 300 m away is a coarse coordinate imported from Wikipedia and counts as corroboration only. The record stood on a commune centroid, 1.096 km away.",
+      "expect": {
+        "lat": 36.725909,
+        "lng": 3.28079,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1642",
+        "commune": "Rouiba"
+      },
+      "patch": {
+        "lat": 36.734764,
+        "lng": 3.286195,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/366377637",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Rouiba' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Rouiba', inside the commune outline."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q48758517",
+          "checked_at": "2026-12-12",
+          "note": "Wikidata P625 point of the same hospital, 300 m from the OpenStreetMap object. Imported from Wikipedia at about 0.01 degree precision, so it is a rounded placeholder, not a Vote (ADR 0001); kept as corroboration."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "16-eph-08",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.567 km away.",
+      "expect": {
+        "lat": 36.694615,
+        "lng": 2.827796,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1646",
+        "commune": "Zeralda"
+      },
+      "patch": {
+        "lat": 36.700246,
+        "lng": 2.843908,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/245965237",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Zéralda' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Zéralda', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "17-eph-05",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.675 km away.",
+      "expect": {
+        "lat": 34.67279,
+        "lng": 3.25,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1701",
+        "commune": "Djelfa"
+      },
+      "patch": {
+        "lat": 34.663326,
+        "lng": 3.264252,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/359642546",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'مستشفى الجلفة' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'مستشفى الجلفة', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "17-eph-06",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.606 km away.",
+      "expect": {
+        "lat": 34.454851,
+        "lng": 2.524745,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1714",
+        "commune": "El Idrissia"
+      },
+      "patch": {
+        "lat": 34.456443,
+        "lng": 2.531071,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/266330131",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'مستشفى الإدريسية' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'مستشفى الإدريسية', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "21-eph-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.39 km away.",
+      "expect": {
+        "lat": 37.0072,
+        "lng": 6.5609,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "2110",
+        "commune": "Collo"
+      },
+      "patch": {
+        "lat": 37.009697,
+        "lng": 6.557808,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/386001096",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Collo' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Collo', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "21-eph-06",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.394 km away.",
+      "expect": {
+        "lat": 36.835754,
+        "lng": 6.6417,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "2126",
+        "commune": "Tamalous"
+      },
+      "patch": {
+        "lat": 36.83912,
+        "lng": 6.640308,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/250854958",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Tamalous' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Tamalous', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "22-eph-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.279 km away.",
+      "expect": {
+        "lat": 34.497361,
+        "lng": -0.805598,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "2223",
+        "commune": "Ras El Ma"
+      },
+      "patch": {
+        "lat": 34.499046,
+        "lng": -0.803334,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/5020195232",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPH ras el ma' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPH ras el ma', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "22-eph-07",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.877 km away.",
+      "expect": {
+        "lat": 34.794959,
+        "lng": -0.5722,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "2205",
+        "commune": "Telagh"
+      },
+      "patch": {
+        "lat": 34.779352,
+        "lng": -0.564361,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/206501539",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'مستشفى حديد عيسى تلاغ' (Geofabrik Algeria extract of 2026-12-11), matched on its `name:fr` tag 'Hôpital de Telagh', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "26-eph-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.326 km away.",
+      "expect": {
+        "lat": 36.13516,
+        "lng": 2.911,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "2647",
+        "commune": "Berrouaghia"
+      },
+      "patch": {
+        "lat": 36.135046,
+        "lng": 2.914627,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/187960952",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'المؤسسة العمومية الاستشفائية -البرواقية-' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'المؤسسة العمومية الاستشفائية -البرواقية-', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "28-eph-06",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.805 km away.",
+      "expect": {
+        "lat": 35.886389,
+        "lng": 3.77236,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "2816",
+        "commune": "Sidi Aïssa"
+      },
+      "patch": {
+        "lat": 35.892301,
+        "lng": 3.767194,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/314737198",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPH Sidi Aissa' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPH Sidi Aissa', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "29-eph-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.691 km away.",
+      "expect": {
+        "lat": 35.248175,
+        "lng": 0.160451,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "2912",
+        "commune": "Ghriss"
+      },
+      "patch": {
+        "lat": 35.248171,
+        "lng": 0.152838,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/313879842",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Ghriss' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Ghriss', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "29-eph-07",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.081 km away.",
+      "expect": {
+        "lat": 35.414314,
+        "lng": 0.329233,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "2906",
+        "commune": "Tighennif"
+      },
+      "patch": {
+        "lat": 35.42209,
+        "lng": 0.322071,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/313828001",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Tighennif' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Tighennif', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "30-eph-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.526 km away.",
+      "expect": {
+        "lat": 31.7019,
+        "lng": 6.073,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3004",
+        "commune": "Hassi Messaoud"
+      },
+      "patch": {
+        "lat": 31.690359,
+        "lng": 6.064263,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/783029547",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'مستشفى حاسي مسعود' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'مستشفى حاسي مسعود', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "34-eph-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 2.22 km away.",
+      "expect": {
+        "lat": 36.08725,
+        "lng": 4.46,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3404",
+        "commune": "Mansoura"
+      },
+      "patch": {
+        "lat": 36.070783,
+        "lng": 4.473964,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/314330600",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'مستشفى المنصورة' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'مستشفى المنصورة', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "34-eph-04",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.259 km away.",
+      "expect": {
+        "lat": 36.1319,
+        "lng": 4.669,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3413",
+        "commune": "Medjana"
+      },
+      "patch": {
+        "lat": 36.130376,
+        "lng": 4.666821,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/377967631",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Medjana' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Medjana', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "35-eph-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.723 km away.",
+      "expect": {
+        "lat": 36.913272,
+        "lng": 3.914094,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3528",
+        "commune": "Dellys"
+      },
+      "patch": {
+        "lat": 36.916698,
+        "lng": 3.895193,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/783106322",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital Dellys' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital Dellys', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "35-eph-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.342 km away.",
+      "expect": {
+        "lat": 36.7254,
+        "lng": 3.553889,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3515",
+        "commune": "Thenia"
+      },
+      "patch": {
+        "lat": 36.728363,
+        "lng": 3.554922,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/314611182",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'E.P.H Thenia' (Geofabrik Algeria extract of 2026-12-11), matched on its `name:ar` tag 'المؤسسة العمومية الإستشفائية للثنية', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "36-eph-04",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.73 km away.",
+      "expect": {
+        "lat": 36.766719,
+        "lng": 8.317,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3601",
+        "commune": "El Tarf"
+      },
+      "patch": {
+        "lat": 36.763438,
+        "lng": 8.324095,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/459850980",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'مستشفى الطارف' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'مستشفى الطارف', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "38-eph-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 2.166 km away.",
+      "expect": {
+        "lat": 35.850502,
+        "lng": 1.617085,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3802",
+        "commune": "Bordj Bounaama"
+      },
+      "patch": {
+        "lat": 35.869963,
+        "lng": 1.618016,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/334767319",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Bordj Bou Naâma' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Bordj Bou Naâma', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "38-eph-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.858 km away.",
+      "expect": {
+        "lat": 35.87111,
+        "lng": 2.016708,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3803",
+        "commune": "Theniet El Had"
+      },
+      "patch": {
+        "lat": 35.878407,
+        "lng": 2.019805,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/311169872",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPH Theniet El Had' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPH Theniet El Had', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "38-eph-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.08 km away.",
+      "expect": {
+        "lat": 35.60722,
+        "lng": 1.8108,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3801",
+        "commune": "Tissemsilt"
+      },
+      "patch": {
+        "lat": 35.602184,
+        "lng": 1.821008,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/308557382",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'l’Etablissement public hospitalier de Tissemsilt' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'l’Etablissement public hospitalier de Tissemsilt', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "40-eph-06",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.046 km away.",
+      "expect": {
+        "lat": 35.494639,
+        "lng": 6.924305,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4003",
+        "commune": "Kais"
+      },
+      "patch": {
+        "lat": 35.49066,
+        "lng": 6.934776,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/339556853",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Kaïs' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Kaïs', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "41-eph-04",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.523 km away.",
+      "expect": {
+        "lat": 36.17,
+        "lng": 8.04028,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4108",
+        "commune": "Taoura"
+      },
+      "patch": {
+        "lat": 36.169235,
+        "lng": 8.034533,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/473839238",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Taoura' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Taoura', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "42-eph-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.357 km away.",
+      "expect": {
+        "lat": 36.51257,
+        "lng": 2.414289,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4212",
+        "commune": "Hadjout"
+      },
+      "patch": {
+        "lat": 36.5098,
+        "lng": 2.412269,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/224810445",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Hadjout' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Hadjout', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "42-eph-05",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.822 km away.",
+      "expect": {
+        "lat": 36.591944,
+        "lng": 2.443,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4201",
+        "commune": "Tipaza"
+      },
+      "patch": {
+        "lat": 36.586548,
+        "lng": 2.462265,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/464200318",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Tipaza' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Tipaza', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "43-eph-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.209 km away.",
+      "expect": {
+        "lat": 36.160563,
+        "lng": 6.167329,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4303",
+        "commune": "Chelghoum Laid"
+      },
+      "patch": {
+        "lat": 36.170185,
+        "lng": 6.161062,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/4143356492",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital Chelghoum Laïd' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital Chelghoum Laïd', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "44-eph-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.203 km away.",
+      "expect": {
+        "lat": 36.261,
+        "lng": 2.220167,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4404",
+        "commune": "Khemis-Miliana"
+      },
+      "patch": {
+        "lat": 36.257736,
+        "lng": 2.232961,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/1231927460",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hopital de Khemis Miliana' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hopital de Khemis Miliana', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "44-eph-04",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.837 km away.",
+      "expect": {
+        "lat": 36.3055,
+        "lng": 2.232591,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4402",
+        "commune": "Miliana"
+      },
+      "patch": {
+        "lat": 36.301886,
+        "lng": 2.224395,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/relation/3387603",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital Fares Yahia' (Geofabrik Algeria extract of 2026-12-11), matched on its `name:ar` tag 'مستشفى مليانة', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "46-eph-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.558 km away.",
+      "expect": {
+        "lat": 35.300474,
+        "lng": -1.382036,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4623",
+        "commune": "Beni Saf"
+      },
+      "patch": {
+        "lat": 35.305321,
+        "lng": -1.383608,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/235460596",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Hôpital de Beni Saf' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Hôpital de Beni Saf', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "49-eph-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.865 km away.",
+      "expect": {
+        "lat": 29.25,
+        "lng": 0.228592,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4901",
+        "commune": "Timimoun"
+      },
+      "patch": {
+        "lat": 29.256035,
+        "lng": 0.234225,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/320728587",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPH Timimoun - Hachemi M'hamed;المؤسسة العمومية الاستشفائية تيميمون' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPH Timimoun - Hachemi M'hamed;المؤسسة العمومية الاستشفائية تيميمون', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "56-eph-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 8.774 km away.",
+      "expect": {
+        "lat": 24.552707,
+        "lng": 9.484194,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "5601",
+        "commune": "Djanet"
+      },
+      "patch": {
+        "lat": 24.477243,
+        "lng": 9.509547,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/355334829",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'المستشفى جانت العام EPH Djanet' (Geofabrik Algeria extract of 2026-12-11), matched on its `name:fr` tag 'EPH Djanet', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "05-epsp-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.86 km away.",
+      "expect": {
+        "lat": 35.375209,
+        "lng": 5.894213,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0545",
+        "commune": "Aïn Touta"
+      },
+      "patch": {
+        "lat": 35.367618,
+        "lng": 5.896017,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/4231482591",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'المؤسسة العمومية للصحة الجوارية عين التوتة' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'المؤسسة العمومية للصحة الجوارية عين التوتة', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "06-epsp-07",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.075 km away.",
+      "expect": {
+        "lat": 36.612944,
+        "lng": 4.688298,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0639",
+        "commune": "Sidi-Aich"
+      },
+      "patch": {
+        "lat": 36.613618,
+        "lng": 4.688291,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/342137734",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPSP Sidi Aich' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPSP Sidi Aich', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "08-epsp-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.785 km away.",
+      "expect": {
+        "lat": 31.61667,
+        "lng": -2.21667,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0801",
+        "commune": "Bechar"
+      },
+      "patch": {
+        "lat": 31.623615,
+        "lng": -2.21817,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/273852213",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'المؤسسة العمومية للصحة الجوارية بشار' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'المؤسسة العمومية للصحة الجوارية بشار', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "16-epsp-10",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 2.192 km away.",
+      "expect": {
+        "lat": 36.694615,
+        "lng": 2.827796,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1646",
+        "commune": "Zeralda"
+      },
+      "patch": {
+        "lat": 36.709202,
+        "lng": 2.844335,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/482709087",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPSP Zéralda' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPSP Zéralda', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "18-epsp-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 2.909 km away.",
+      "expect": {
+        "lat": 36.82055,
+        "lng": 5.7667,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1801",
+        "commune": "Jijel"
+      },
+      "patch": {
+        "lat": 36.801305,
+        "lng": 5.74456,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/2559131846",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'المؤسسة العمومية للصحة الجوارية جيجل' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'المؤسسة العمومية للصحة الجوارية جيجل', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "18-epsp-05",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 2.099 km away.",
+      "expect": {
+        "lat": 36.763,
+        "lng": 5.8979,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1805",
+        "commune": "Taher"
+      },
+      "patch": {
+        "lat": 36.781793,
+        "lng": 5.900124,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/180643072",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'المؤسسة العمومية للصحة الجوارية - الطاهير' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'المؤسسة العمومية للصحة الجوارية - الطاهير', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "24-epsp-04",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.195 km away.",
+      "expect": {
+        "lat": 36.15,
+        "lng": 7.14154,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "2405",
+        "commune": "Tamlouka"
+      },
+      "patch": {
+        "lat": 36.160577,
+        "lng": 7.139177,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/322978833",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPSP Tamlouka' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPSP Tamlouka', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "27-epsp-05",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.142 km away.",
+      "expect": {
+        "lat": 36.096779,
+        "lng": 0.414874,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "2712",
+        "commune": "Sidi Ali"
+      },
+      "patch": {
+        "lat": 36.097619,
+        "lng": 0.41369,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/4235356392",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPSP SIDI ALI' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPSP SIDI ALI', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "28-epsp-04",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.065 km away.",
+      "expect": {
+        "lat": 35.71,
+        "lng": 4.5472,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "2801",
+        "commune": "M'Sila"
+      },
+      "patch": {
+        "lat": 35.702985,
+        "lng": 4.539178,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/1000919167",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPSP M'Sila;المؤسسة العمومية للصحة الجوارية بالمسيلة' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPSP M'Sila;المؤسسة العمومية للصحة الجوارية بالمسيلة', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "33-epsp-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.177 km away.",
+      "expect": {
+        "lat": 29.967108,
+        "lng": 9.422727,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3303",
+        "commune": "Debdeb"
+      },
+      "patch": {
+        "lat": 29.966699,
+        "lng": 9.424503,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/2482469616",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'المؤسسة العمومية للصحة الجوارية دبداب' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'المؤسسة العمومية للصحة الجوارية دبداب', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "36-epsp-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.213 km away.",
+      "expect": {
+        "lat": 36.503417,
+        "lng": 8.110556,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3602",
+        "commune": "Bouhadjar"
+      },
+      "patch": {
+        "lat": 36.502795,
+        "lng": 8.108307,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/4380188090",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPSP Bouhadjar' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPSP Bouhadjar', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "38-epsp-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.194 km away.",
+      "expect": {
+        "lat": 35.87111,
+        "lng": 2.016708,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3803",
+        "commune": "Theniet El Had"
+      },
+      "patch": {
+        "lat": 35.869814,
+        "lng": 2.029857,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/4575963174",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPSP Theniet El Had' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPSP Theniet El Had', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "40-epsp-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.337 km away.",
+      "expect": {
+        "lat": 35.038331,
+        "lng": 7.004261,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4011",
+        "commune": "Chechar"
+      },
+      "patch": {
+        "lat": 35.03842,
+        "lng": 7.007964,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/393194021",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'المؤسسة العمومية للصحة الجوارية - ششار' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'المؤسسة العمومية للصحة الجوارية - ششار', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "40-epsp-05",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 1.3 km away.",
+      "expect": {
+        "lat": 35.4358,
+        "lng": 7.1433,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4001",
+        "commune": "Khenchela"
+      },
+      "patch": {
+        "lat": 35.42481,
+        "lng": 7.148203,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/1485514385",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'المؤسسة العمومية للصحة الجواية - خنشلة' (Geofabrik Algeria extract of 2026-12-11), matched on its `short_name` tag 'EPSP Khenchela', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "46-epsp-02",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.433 km away.",
+      "expect": {
+        "lat": 35.300474,
+        "lng": -1.382036,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4623",
+        "commune": "Beni Saf"
+      },
+      "patch": {
+        "lat": 35.298956,
+        "lng": -1.386429,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/5350226279",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'EPSP de Béni-Saf' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'EPSP de Béni-Saf', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "48-epsp-03",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.158 km away.",
+      "expect": {
+        "lat": 36.144722,
+        "lng": 0.843056,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4808",
+        "commune": "Sidi M'hamed Benali"
+      },
+      "patch": {
+        "lat": 36.145182,
+        "lng": 0.841395,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/8672415717",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Epsp de sidi M'hamed ben ali' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Epsp de sidi M'hamed ben ali', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "55-epsp-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.498 km away.",
+      "expect": {
+        "lat": 32.613046,
+        "lng": 5.51259,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "5507",
+        "commune": "El-Hadjira"
+      },
+      "patch": {
+        "lat": 32.617492,
+        "lng": 5.511968,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/430175692",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'المؤسسة العمومية للصحة الجوارية الحجيرة' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'المؤسسة العمومية للصحة الجوارية الحجيرة', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "01-epsp-02",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 26.96667,
+        "lng": 1.08333,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0112"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/relation/6419313",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique d'Aoulef', 0.576 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "03-epsp-02",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 33.7956,
+        "lng": 2.3052,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0307"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/4284692189",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'عيادة متعددة الخدمات عين ماضي', 0.058 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "09-epsp-03",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.4669,
+        "lng": 2.6899,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0916"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/456195785",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique de Mouzaïa', 0.357 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "09-epsp-04",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.50393,
+        "lng": 2.8619,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0907"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/168621973",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique de Ouled Yaïch', 1.002 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "13-epsp-04",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 34.90472,
+        "lng": -1.0347,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1313"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/783051248",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique d'Ouled Mimoun ;مستشفى أولاد ميمون', 0.174 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "15-epsp-02",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.74472,
+        "lng": 4.37222,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1518"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/472238855",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique Azazga', 1.27 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "15-epsp-03",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.54222,
+        "lng": 3.95306,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1540"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/307889649",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique de Boghni', 0.518 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "15-epsp-04",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.73096,
+        "lng": 3.965251,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1547"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/344335955",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique de Draa Ben Khedda', 0.322 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "15-epsp-07",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.5245,
+        "lng": 4.20556,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1548"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/966308014",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique Ouacif', 0.615 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "16-epsp-04",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.79,
+        "lng": 3.0177,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1611"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/262048933",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'مستوصف بوزريعة', 0.055 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "16-epsp-08",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.7359,
+        "lng": 3.3402,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1643"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/544201624",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique de Reghaïa', 0.663 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "34-epsp-01",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.15,
+        "lng": 5.033333,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3431"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/1538271074",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Centre De Sante Birkasdali', 1.116 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "46-epsp-04",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 35.37889,
+        "lng": -0.970488,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4604"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/212171810",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique de Hammam Bou Hadjar', 0.403 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "48-epsp-02",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 35.7333,
+        "lng": 0.558879,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "4801"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/783904004",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'العيادة المتعددة الخدمات غليزان', 0.204 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "53-epsp-01",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 27.1935,
+        "lng": 2.483333,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "5301"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/783081628",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'العيادة المتعددة الخدمات الجديدة عين صالح', 1.16 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "16-epsp-03",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.74871,
+        "lng": 3.19249,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1630"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/245174971",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique de Dergana', 6.297 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "16-epsp-05",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is a polyclinic, dispensary or health centre, one site of this EPSP, not the EPSP itself; an EPSP moves only onto an object named as that EPSP. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.7677,
+        "lng": 2.95924,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1650"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/296623556",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Polyclinique Bouchaoui', 4.66 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "31-chu-02",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The record is EHU Oran; the OpenStreetMap object is the CHU Oran, a different establishment. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 35.708333,
+        "lng": -0.6331,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "3101"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/relation/5484301",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Centre Hospitalier Universitaire d'Oran', 1.689 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "15-eph-07",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object is named only 'Urgences médicale', with no establishment identity. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 36.89623,
+        "lng": 4.12142,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1538"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1801881869",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Urgences médicale', 0.644 km from the published point."
+        }
+      ]
+    },
+    {
+      "file": "sante.json",
+      "record_id": "50-epsp-01",
+      "status": "verified",
+      "publish_action": "keep",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "Review candidate rejected; the published point is kept. The OpenStreetMap object's name carries no town, and its Wikidata link names a different hospital. Matched by name against the Geofabrik Algeria extract of 2026-12-11; the candidate is closed and does not return to the review queue.",
+      "expect": {
+        "lat": 21.329244,
+        "lng": 0.954167,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "5001"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/783037177",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'المؤسسة العمومية للصحة الجوارية', 0.719 km from the published point."
+        }
+      ]
     }
   ]
 }

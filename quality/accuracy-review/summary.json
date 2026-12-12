@@ -4,11 +4,11 @@
   "inputs": [
     {
       "path": "packages/agriculture/data/agriculture.json",
-      "sha256": "bb524e934e37d54b90c6a3b0de5ee85dc3e167c126f84f3bdcfc80b8dce62b1a"
+      "sha256": "6df84b4052c7357dc0d7551ca123f9b7bef16a303c3dccafa515a81f2530aa79"
     },
     {
       "path": "packages/agriculture/data/metadata.json",
-      "sha256": "9c957fd7a9db39376d4de287aeed80113c5916a0f088bc461a58323b696cfd1e"
+      "sha256": "6c5e0e23bf45eadc7dd48fcb302a7e5facd2cfd76b58c8ca8a5675193f0fa548"
     },
     {
       "path": "packages/aviation/data/airports.json",
@@ -168,11 +168,11 @@
     },
     {
       "path": "packages/industrie-pharmaceutique/data/industrie-pharmaceutique.json",
-      "sha256": "53842480f02a348928e963e0d525a717ade87290e922cda53586553a957e53ec"
+      "sha256": "55daabce4ae46c376b387e684a9c8d1b942f5532bb115df6829aa9b91febe128"
     },
     {
       "path": "packages/industrie-pharmaceutique/data/metadata.json",
-      "sha256": "b5560b531b2ae15e802f43d607c7ffa8175701cc177b35b75c8880a9f6647d43"
+      "sha256": "af855ff1c260f5d9669e30bed5ff3ec1632e534fd53c8566eca5d0a6ad489821"
     },
     {
       "path": "packages/jeunesse/data/institutions.json",
@@ -268,7 +268,7 @@
     },
     {
       "path": "packages/sante/data/metadata.json",
-      "sha256": "522221ee1a977328e85dd8cb4e8172ac382b4e4875c1c2145d388ae06baef66e"
+      "sha256": "e50ee24a16cf5a125d96eb3c3278a2882b8b5823d41c40036623171e17de1a30"
     },
     {
       "path": "packages/sante/data/retired-ids.json",
@@ -276,7 +276,7 @@
     },
     {
       "path": "packages/sante/data/sante.json",
-      "sha256": "8107156c1742d6b0848ba21796034865a42528a5b97503fe947f1e082c2d8588"
+      "sha256": "1e59ecd9230a3b4b64f545e98e17eb0e8db801d53ecaf2f4342d4ba70f7e8ebc"
     },
     {
       "path": "packages/sports/data/facilities.json",
@@ -334,23 +334,23 @@
   "total_datasets": 26,
   "total_entities": 34,
   "total_records": 71262,
-  "candidates": 17187,
+  "candidates": 17114,
   "reasons": {
-    "approximate_coordinate": 16491,
+    "approximate_coordinate": 16418,
     "inside_adjacent_wilaya": 149,
     "missing_coordinate": 491,
     "outside_all_wilaya_boundaries": 65,
     "outside_declared_wilaya": 214,
-    "shared_coordinate": 1034
+    "shared_coordinate": 955
   },
   "datasets": [
     {
       "dataset": "agriculture",
       "total_records": 196,
-      "candidates": 196,
+      "candidates": 190,
       "reasons": {
-        "approximate_coordinate": 196,
-        "shared_coordinate": 178
+        "approximate_coordinate": 190,
+        "shared_coordinate": 172
       },
       "metadata_path": "packages/agriculture/data/metadata.json",
       "metadata": {
@@ -363,12 +363,12 @@
         "geocoded_count": 196,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 0,
-          "approximate": 196
+          "exact": 6,
+          "approximate": 190
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "Agricultural institutions (training institutes, research, services) from the MADR; all positions are wilaya- or commune-centroid approximations (no surveyed points).",
+        "coverage_note": "Agricultural institutions (training institutes, research, services) from the MADR; positions are wilaya- or commune-centroid approximations, except institutions a reviewed correction placed on their OpenStreetMap object (geo_method osm_point).",
         "wilayas_covered": 58,
         "bbox": [
           -8.12724,
@@ -401,8 +401,9 @@
           "public": 196
         },
         "by_geo_method": {
-          "wilaya_centroid": 107,
-          "commune_centroid": 89
+          "wilaya_centroid": 103,
+          "commune_centroid": 87,
+          "osm_point": 6
         },
         "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
       }
@@ -1358,10 +1359,10 @@
     {
       "dataset": "industrie-pharmaceutique",
       "total_records": 171,
-      "candidates": 171,
+      "candidates": 170,
       "reasons": {
-        "approximate_coordinate": 171,
-        "shared_coordinate": 140
+        "approximate_coordinate": 170,
+        "shared_coordinate": 138
       },
       "metadata_path": "packages/industrie-pharmaceutique/data/metadata.json",
       "metadata": {
@@ -1374,12 +1375,12 @@
         "geocoded_count": 171,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 0,
-          "approximate": 171
+          "exact": 1,
+          "approximate": 170
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "Approved pharmaceutical & medical-device manufacturers from the MIP register, geocoded to commune/wilaya centroids (approximate).",
+        "coverage_note": "Approved pharmaceutical & medical-device manufacturers from the MIP register, geocoded to commune/wilaya centroids (approximate), except makers a reviewed correction placed on their OpenStreetMap object (geo_method osm_point).",
         "wilayas_covered": 25,
         "bbox": [
           -1.316667,
@@ -1408,8 +1409,9 @@
           "fabricant": 171
         },
         "by_geo_method": {
-          "commune_centroid": 126,
-          "wilaya_centroid": 45
+          "commune_centroid": 125,
+          "wilaya_centroid": 45,
+          "osm_point": 1
         },
         "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
       }
@@ -1958,11 +1960,11 @@
     {
       "dataset": "sante",
       "total_records": 659,
-      "candidates": 523,
+      "candidates": 457,
       "reasons": {
-        "approximate_coordinate": 453,
+        "approximate_coordinate": 387,
         "missing_coordinate": 70,
-        "shared_coordinate": 296
+        "shared_coordinate": 225
       },
       "metadata_path": "packages/sante/data/metadata.json",
       "metadata": {
@@ -1975,8 +1977,8 @@
         "geocoded_count": 589,
         "geocoded_pct": 89.4,
         "precision": {
-          "exact": 136,
-          "approximate": 453
+          "exact": 202,
+          "approximate": 387
         },
         "estimated_universe": null,
         "coverage_pct": null,
@@ -2027,8 +2029,8 @@
           "public": 659
         },
         "by_geo_method": {
-          "commune_centroid": 453,
-          "osm_point": 122,
+          "commune_centroid": 387,
+          "osm_point": 188,
           "wikidata_point": 3,
           "owner_verified": 11
         },
@@ -2362,10 +2364,10 @@
       "dataset": "agriculture",
       "entity": "agriculture.json",
       "total_records": 196,
-      "candidates": 196,
+      "candidates": 190,
       "reasons": {
-        "approximate_coordinate": 196,
-        "shared_coordinate": 178
+        "approximate_coordinate": 190,
+        "shared_coordinate": 172
       },
       "path": "packages/agriculture/data/agriculture.json"
     },
@@ -2520,10 +2522,10 @@
       "dataset": "industrie-pharmaceutique",
       "entity": "industrie-pharmaceutique.json",
       "total_records": 171,
-      "candidates": 171,
+      "candidates": 170,
       "reasons": {
-        "approximate_coordinate": 171,
-        "shared_coordinate": 140
+        "approximate_coordinate": 170,
+        "shared_coordinate": 138
       },
       "path": "packages/industrie-pharmaceutique/data/industrie-pharmaceutique.json"
     },
@@ -2629,11 +2631,11 @@
       "dataset": "sante",
       "entity": "sante.json",
       "total_records": 659,
-      "candidates": 523,
+      "candidates": 457,
       "reasons": {
-        "approximate_coordinate": 453,
+        "approximate_coordinate": 387,
         "missing_coordinate": 70,
-        "shared_coordinate": 296
+        "shared_coordinate": 225
       },
       "path": "packages/sante/data/sante.json"
     },

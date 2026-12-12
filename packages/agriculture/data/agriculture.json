@@ -579,10 +579,10 @@
     "commune": "Biskra",
     "commune_ar": "بسكرة",
     "commune_ar_source": "derived",
-    "lat": 34.850882,
-    "lng": 5.729074,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 34.8579,
+    "lng": 5.73303,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "madr",
     "type": "conservation_forets",
     "type_label_fr": "Conservation des Forêts",
@@ -595,7 +595,13 @@
     "address": "حارة الواد بسكرة",
     "phone": "033530454",
     "fax": "033530453",
-    "slug": "conservation-des-forets-de-biskra"
+    "slug": "conservation-des-forets-de-biskra",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/338344057"
+    ]
   },
   {
     "id": "07-dsa-01",
@@ -817,12 +823,14 @@
     "name_fr": "Direction des Services Agricoles de Blida",
     "name_ar": "مديرية المصالح الفلاحية لولاية البليدة",
     "wilaya_code": "09",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.47004,
-    "lng": 2.8319,
-    "geo_precision": "approximate",
-    "geo_method": "wilaya_centroid",
+    "commune_code": "0901",
+    "commune": "Blida",
+    "commune_ar": "البليدة",
+    "commune_ar_source": "derived",
+    "lat": 36.490664,
+    "lng": 2.815138,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "madr",
     "type": "dsa",
     "type_label_fr": "Direction des Services Agricoles",
@@ -835,7 +843,13 @@
     "address": "حي عزي علي سيدي عبد القادر",
     "phone": "025391347",
     "fax": "025246531",
-    "slug": "direction-des-services-agricoles-de-blida"
+    "slug": "direction-des-services-agricoles-de-blida",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/5430787321"
+    ]
   },
   {
     "id": "09-groupe_public-01",
@@ -1333,12 +1347,14 @@
     "name_fr": "Chambre d'Agriculture de Tizi Ouzou",
     "name_ar": "الغرفة الفلاحية لولاية تيزي وزو",
     "wilaya_code": "15",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.733333,
-    "lng": 4.05,
-    "geo_precision": "approximate",
-    "geo_method": "wilaya_centroid",
+    "commune_code": "1501",
+    "commune": "Tizi-Ouzou",
+    "commune_ar": "تيزي وزو",
+    "commune_ar_source": "derived",
+    "lat": 36.700954,
+    "lng": 4.061235,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "madr",
     "type": "chambre_agriculture",
     "type_label_fr": "Chambre d'Agriculture",
@@ -1351,7 +1367,13 @@
     "address": "حي 500 مسكن",
     "phone": "026200508",
     "fax": "026205469",
-    "slug": "chambre-d-agriculture-de-tizi-ouzou"
+    "slug": "chambre-d-agriculture-de-tizi-ouzou",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/4348076792"
+    ]
   },
   {
     "id": "15-conservation_forets-01",
@@ -2177,10 +2199,10 @@
     "commune": "Djelfa",
     "commune_ar": "الجلفة",
     "commune_ar_source": "derived",
-    "lat": 34.67279,
-    "lng": 3.25,
-    "geo_precision": "approximate",
-    "geo_method": "commune_centroid",
+    "lat": 34.648136,
+    "lng": 3.255767,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "madr",
     "type": "dsa",
     "type_label_fr": "Direction des Services Agricoles",
@@ -2193,7 +2215,13 @@
     "address": "حي راس العيون، طريق الأغواط الجلفة",
     "phone": "027921857",
     "fax": "027921859",
-    "slug": "direction-des-services-agricoles-de-djelfa"
+    "slug": "direction-des-services-agricoles-de-djelfa",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/node/2437410535"
+    ]
   },
   {
     "id": "17-institut_recherche-01",
@@ -2691,12 +2719,14 @@
     "name_fr": "Direction des Services Agricoles de Sidi Bel Abbès",
     "name_ar": "مديرية المصالح الفلاحية لولاية سيدي بلعباس",
     "wilaya_code": "22",
-    "commune_code": null,
-    "commune": null,
-    "lat": 35.2022249,
-    "lng": -0.6298922,
-    "geo_precision": "approximate",
-    "geo_method": "wilaya_centroid",
+    "commune_code": "2201",
+    "commune": "Sidi Bel-Abbes",
+    "commune_ar": "سيدي بلعباس",
+    "commune_ar_source": "derived",
+    "lat": 35.178225,
+    "lng": -0.650118,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "madr",
     "type": "dsa",
     "type_label_fr": "Direction des Services Agricoles",
@@ -2709,7 +2739,13 @@
     "address": "طريق بوخنافيس، المستشفى22000",
     "phone": "048769507",
     "fax": "048769512",
-    "slug": "direction-des-services-agricoles-de-sidi-bel-abbes"
+    "slug": "direction-des-services-agricoles-de-sidi-bel-abbes",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/219913973"
+    ]
   },
   {
     "id": "23-chambre_agriculture-01",
@@ -4607,12 +4643,14 @@
     "name_fr": "Conservation des Forêts de Aïn Defla",
     "name_ar": "محافظة الغابات عين الدفلى",
     "wilaya_code": "44",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.2652,
-    "lng": 1.9703,
-    "geo_precision": "approximate",
-    "geo_method": "wilaya_centroid",
+    "commune_code": "4401",
+    "commune": "Ain-Defla",
+    "commune_ar": "عين الدفلى",
+    "commune_ar_source": "derived",
+    "lat": 36.260975,
+    "lng": 1.950428,
+    "geo_precision": "exact",
+    "geo_method": "osm_point",
     "source": "madr",
     "type": "conservation_forets",
     "type_label_fr": "Conservation des Forêts",
@@ -4625,7 +4663,13 @@
     "address": "شارع 18 فيفري عين الدفلة",
     "phone": "027505338",
     "fax": "028505339",
-    "slug": "conservation-des-forets-de-ain-defla"
+    "slug": "conservation-des-forets-de-ain-defla",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-osm-review",
+    "review_evidence": [
+      "https://www.openstreetmap.org/way/346305829"
+    ]
   },
   {
     "id": "44-dsa-01",

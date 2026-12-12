@@ -14,8 +14,8 @@
 
 **657 public health establishments** across all **58 wilayas** with health
 directorates, public hospitals (EPH), proximity-health establishments (EPSP),
-specialized hospitals (EHS) and university hospitals (CHU) from the **Ministry of Health (MoH)**, bilingual French/Arabic, **587 geocoded** (123 to a precise
-OpenStreetMap/Wikidata point, 11 verified by hand, 453 to a commune centroid) with commune/wilaya
+specialized hospitals (EHS) and university hospitals (CHU) from the **Ministry of Health (MoH)**, bilingual French/Arabic, **587 geocoded** (189 to a precise
+OpenStreetMap/Wikidata point, 11 verified by hand, 387 to a commune centroid) with commune/wilaya
 linkage. One establishment, CHU Béjaïa, runs on three sites, so it ships **2 extra
 site records** (`site_of`) beside its own: 659 records in all. Shipped as JSON, CSV, GeoJSON, and
 TypeScript. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
@@ -78,17 +78,17 @@ const mappable = all.filter((e) => e.lat != null);
 
 | Value | Count | Meaning |
 | --- | --- | --- |
-| `exact` | 136 | precise point: an OSM or Wikidata facility in the commune, or a location verified by hand |
-| `approximate` | 453 | the establishment's commune centroid |
+| `exact` | 202 | precise point: an OSM or Wikidata facility in the commune, or a location verified by hand |
+| `approximate` | 387 | the establishment's commune centroid |
 | `null` | 70 | locality not resolved to a commune – no coordinates (`lat`/`lng` also `null`) |
 
 **By coordinate method** (`geo_method`)
 
 | Value | Count | Meaning |
 | --- | --- | --- |
-| `osm_point` | 122 | precise point from an OpenStreetMap facility in the commune |
+| `osm_point` | 188 | precise point from an OpenStreetMap facility in the commune |
 | `wikidata_point` | 3 | precise point from a Wikidata facility in the commune |
-| `commune_centroid` | 453 | the establishment's commune centroid (approximate) |
+| `commune_centroid` | 387 | the establishment's commune centroid (approximate) |
 | `owner_verified` | 11 | location read off the map by the project owner, through the reviewed-correction ledger |
 | `null` | 70 | no method – record has no coordinate |
 
