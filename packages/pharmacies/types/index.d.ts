@@ -13,7 +13,7 @@
 export type GeoPrecision = "exact" | "approximate";
 
 /** How the point was obtained: `osm_node` = a surveyed node (exact),
- *  `osm_centroid` = the centroid of a building/area (approximate). */
+ *  `osm_centroid` = the centre of the pharmacy's own outline (exact, ADR 0008). */
 export type GeoMethod = "osm_node" | "osm_centroid";
 
 /** A reviewed correction from the package's correction ledger. */

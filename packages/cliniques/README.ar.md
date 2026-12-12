@@ -203,7 +203,8 @@ data/
 تسميتين ثنائيتي اللغة. و`speciality` و`address` و`phone` و`opening_hours` تأتي
 مباشرةً من OSM (`null` عند غياب الوسوم). و`sector` يكون `"public"`/`"private"`
 فقط عند وجود إشارة، وإلّا `null`. و`geo_precision` يكون `"exact"` لنقطة مسحية أو
-`"approximate"` لمركز مُخطَّط مبنى (1,059 و821 على التوالي). ويُربَط `wilaya_code`
+لمركز مُخطَّط المرفق نفسه (ADR 0008)، أي 1,912 في المجموع؛ والسجلّان الباقيان `"approximate"`
+(مُخطَّط تعذّر قياسه، ونقطة مُقرَّبة). ويُربَط `wilaya_code`
 بِـ`wilaya_code` من GeoAlgeria.
 
 > **ربط البلدية/الولاية مُستنتَج، لا يأتي من المصدر.** لا يحمل OpenStreetMap

@@ -11,8 +11,8 @@ export type EcoleSource = "osm";
  *  `null` when the record has no coordinate at all. */
 export type GeoPrecision = "exact" | "approximate" | null;
 
-/** How the coordinate was obtained: a surveyed OSM node, or the centroid of
- *  the school's OSM building/area. */
+/** How the coordinate was obtained: a surveyed OSM node, or the centre of
+ *  the school's own OSM outline (ADR 0008). */
 export type GeoMethod = "osm_node" | "osm_centroid";
 
 /** Education cycle in the Algerian system. */
@@ -70,7 +70,7 @@ export interface Ecole {
   lat: number;
   /** Longitude. */
   lng: number;
-  /** "exact" for a surveyed OSM node, "approximate" for a building/area centroid. */
+  /** "exact" for a surveyed OSM node or the centre of the facility's own outline (ADR 0008); "approximate" when that centre sits off its outline or is rounded. */
   geo_precision: GeoPrecision;
   /** How `lat`/`lng` were obtained. */
   geo_method: GeoMethod;

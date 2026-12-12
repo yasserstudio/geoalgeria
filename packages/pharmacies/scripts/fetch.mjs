@@ -29,7 +29,7 @@ import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { buildMetadata, toCSV, toGeoJSON } from "@geoalgeria/schema";
-import { carryOverIds, colsFor, forwardRetiredId, readCommitted, readRetiredIds, readRetiredMigrations, reviewLedgerFor, writeRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
+import { EXACT_OSM_METHODS, carryOverIds, isOffOutline, colsFor, forwardRetiredId, readCommitted, readRetiredIds, readRetiredMigrations, reviewLedgerFor, writeRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
 import { RESOLVE_RULES, describeLinkage, resolveCommune } from "../../../scripts/lib/build-utils.mjs";
 import { TIFINAGH_LETTER, splitByScript, stripLeadingMarks } from "../../../scripts/lib/name-script.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
@@ -412,7 +412,8 @@ function toV2(rows) {
     commune: r.commune,
     lat: r.lat,
     lng: r.lng,
-    geo_precision: r.geo_precision === "osm_node" ? "exact" : "approximate",
+    // a node or the centre of the pharmacy's own outline: both exact (ADR 0008)
+    geo_precision: EXACT_OSM_METHODS.has(r.geo_precision) && !isOffOutline("pharmacies", r.osm_id) ? "exact" : "approximate",
     geo_method: r.geo_precision,
     source: "osm",
     refs: { osm: r.osm_id },

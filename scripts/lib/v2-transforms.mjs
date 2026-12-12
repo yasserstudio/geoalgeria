@@ -149,6 +149,19 @@ export const geoAt = (r, precision, method) => {
  *  private tracker #288. */
 export const geoAtMeasured = (r, precision, method) =>
   geoAt(r, precision === "exact" && onArcminuteGrid(r.lat, r.lng) ? "approximate" : precision, method);
+/** OpenStreetMap methods that place a point on the facility itself: a node, or the
+ *  centre of the facility's own outline (ADR 0008). Both are `exact`. */
+/** OSM methods whose point is the centre of the facility's own outline (a way or relation). */
+export const OUTLINE_METHODS = new Set(["osm_centroid", "osm_way", "osm_relation"]);
+export const EXACT_OSM_METHODS = new Set(["osm_node", ...OUTLINE_METHODS]);
+/** Points measured more than 20 m off their own OSM outline, or whose outline could not
+ *  be measured (ADR 0008): they stay `approximate` on every pull until re-measured with
+ *  research/_outline-precision/measure.py. Keyed `package:type/id`. */
+const OFF_OUTLINE = new Set(
+  JSON.parse(readFileSync(new URL("../../research/_outline-precision/off-outline.json", import.meta.url), "utf-8"))
+    .records.map((r) => `${r.package}:${r.osm}`),
+);
+export const isOffOutline = (pkg, osmId) => OFF_OUTLINE.has(`${pkg}:${osmId}`);
 /** the common case: a real per-facility point. */
 export const geoExact = (r, method) => geoAt(r, "exact", method);
 /** `geoExact` for a generator whose rounded placeholders have been swept: see
@@ -255,12 +268,14 @@ export const MIGRATIONS = {
   mosquees: {
     file: "mosquees.json",
     map: (r) => {
-      const isArea = typeof r.osm_id === "string" && /^(way|relation)\//.test(r.osm_id);
+      // A per-facility point: a node, the centre of the mosque's own outline or a
+      // Wikidata point on it. A merged Wikidata point keeps its coordinate and only
+      // borrows the OSM id, so the measured off-outline list decides (ADR 0008).
       const method = r.osm_id ? "osm_" + r.osm_id.split("/")[0] : "wikidata";
       return clean({
         id: r.id, name: r.name, name_fr: r.name_fr, name_ar: r.name_ar,
         wilaya_code: r.wilaya_code, commune_code: padC(r.commune_code), commune: r.commune,
-        ...geoAtMeasured(r, isArea ? "approximate" : "exact", method),
+        ...geoAtMeasured(r, isOffOutline("mosquees", r.osm_id) ? "approximate" : "exact", method),
         source: r.source,
         refs: refs({ wikidata: r.wikidata, osm: r.osm_id }),
         denomination: r.denomination,
@@ -285,7 +300,7 @@ export const MIGRATIONS = {
     map: (r) => clean({
       id: r.id, name: r.name, name_fr: r.name_fr, name_ar: r.name_ar,
       wilaya_code: r.wilaya_code, commune_code: padC(r.commune_code), commune: r.commune,
-      ...geoAt(r, r.geo_precision === "osm_node" ? "exact" : "approximate", r.geo_precision),
+      ...geoAtMeasured(r, EXACT_OSM_METHODS.has(r.geo_precision) && !isOffOutline("ecoles", r.osm_id) ? "exact" : "approximate", r.geo_precision),
       source: r.source, refs: refs({ osm: r.osm_id }),
       cycle: r.cycle, cycle_label_fr: r.cycle_label_fr, cycle_label_ar: r.cycle_label_ar,
       kind: r.kind, kind_label_fr: r.kind_label_fr, kind_label_ar: r.kind_label_ar,
@@ -407,7 +422,7 @@ export const MIGRATIONS = {
     map: (r) => clean({
       id: r.id, name: r.name, name_fr: r.name_fr, name_ar: r.name_ar,
       wilaya_code: r.wilaya_code, commune_code: padC(r.commune_code), commune: r.commune,
-      ...geoAt(r, r.geo_precision === "osm_node" ? "exact" : "approximate", r.geo_precision),
+      ...geoAtMeasured(r, EXACT_OSM_METHODS.has(r.geo_precision) && !isOffOutline("cliniques", r.osm_id) ? "exact" : "approximate", r.geo_precision),
       source: r.source, refs: refs({ osm: r.osm_id }),
       type: r.type, type_label_fr: r.type_label_fr, type_label_ar: r.type_label_ar,
       sector: r.sector, speciality: r.speciality, address: r.address,

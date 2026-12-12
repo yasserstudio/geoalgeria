@@ -62,7 +62,7 @@ export interface Clinique {
   lat: number;
   /** Longitude. */
   lng: number;
-  /** "exact" for a surveyed OSM node, "approximate" for a building/area centroid. */
+  /** "exact" for a surveyed OSM node or the centre of the facility's own outline (ADR 0008); "approximate" when that centre sits off its outline or is rounded. */
   geo_precision: GeoPrecision;
   /** How `lat`/`lng` were obtained. */
   geo_method: GeoMethod;

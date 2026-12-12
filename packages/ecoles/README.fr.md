@@ -143,7 +143,7 @@ data/
   "commune_ar_source": "derived",
   "lat": 36.729359,
   "lng": 2.939451,
-  "geo_precision": "approximate",
+  "geo_precision": "exact",
   "geo_method": "osm_centroid",
   "source": "osm",
   "refs": {
@@ -174,8 +174,9 @@ et `kind` le type d'établissement (voir ci-dessus), chacun avec des libellés
 bilingues. `isced_levels` et `address` proviennent directement d'OSM (`null` si
 les tags sont absents). `sector` vaut `"public"`/`"private"` uniquement en
 présence d'un signal explicite, sinon `null`. `geo_precision` vaut `"exact"`
-pour un point OSM relevé ou `"approximate"` pour un centre de contour de
-bâtiment – `geo_method` précise lequel (`osm_node`/`osm_centroid`).
+pour un point OSM relevé ou le centre du contour de l'école elle-même (ADR 0008),
+et `"approximate"` pour les rares centres hors de leur contour ou arrondis ;
+`geo_method` précise lequel (`osm_node`/`osm_centroid`).
 `wilaya_code` se joint au `wilaya_code` de GeoAlgeria.
 
 > **Le rattachement commune/wilaya est déduit, pas issu de la source.**

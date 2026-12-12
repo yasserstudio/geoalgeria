@@ -217,8 +217,9 @@ dans ce jeu de données ; l'élément OSM apparié est conservé dans `refs.osm
 non nommés. `type` porte des libellés bilingues. `speciality`, `address`, `phone`
 et `opening_hours` viennent directement d'OSM (`null` si les tags sont absents).
 `sector` ne vaut `"public"`/`"private"` que sur signal explicite, sinon `null`.
-`geo_precision` vaut `"exact"` pour un nœud OSM relevé ou `"approximate"` pour un
-centroïde de bâtiment (1 059 et 821 respectivement). `wilaya_code` se joint au
+`geo_precision` vaut `"exact"` pour un nœud OSM relevé ou le centre du contour de
+l'établissement lui-même (ADR 0008), 1 912 en tout ; les 2 autres valent
+`"approximate"` (un contour non mesurable, un point arrondi). `wilaya_code` se joint au
 `wilaya_code` de GeoAlgeria.
 
 > **Le rattachement commune/wilaya est dérivé, pas issu de la source.**

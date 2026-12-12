@@ -137,7 +137,7 @@ data/
   "commune_ar_source": "derived",
   "lat": 36.729359,
   "lng": 2.939451,
-  "geo_precision": "approximate",
+  "geo_precision": "exact",
   "geo_method": "osm_centroid",
   "source": "osm",
   "refs": {
@@ -168,8 +168,9 @@ education level and `kind` the establishment type (see above), each with
 bilingual labels. `isced_levels` and `address` come straight from OSM (`null`
 when the tags are absent). `sector` is `"public"`/`"private"` only when the map
 carries an explicit signal, else `null`. `geo_precision` is `"exact"` for a
-surveyed OSM node or `"approximate"` for a building/area centroid, `geo_method`
-records which (`osm_node`/`osm_centroid`). `wilaya_code` joins to GeoAlgeria's
+surveyed OSM node or the centre of the school's own outline (ADR 0008), and
+`"approximate"` for the few centres that sit off their outline or are rounded;
+`geo_method` records which (`osm_node`/`osm_centroid`). `wilaya_code` joins to GeoAlgeria's
 `wilaya_code`.
 
 > **Commune/wilaya linkage is derived, not from the source.** OpenStreetMap does

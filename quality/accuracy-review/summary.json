@@ -56,11 +56,11 @@
     },
     {
       "path": "packages/cliniques/data/cliniques.json",
-      "sha256": "15e3fa7d7ae579927e549a79869afb26c6efb587700ff38ff135804938befe28"
+      "sha256": "2061cfa83326df5fa7a3c6dffae4643c2b38b602e66a2ca214e6013c7f4b1483"
     },
     {
       "path": "packages/cliniques/data/metadata.json",
-      "sha256": "c60704e6fe403283264af94bfa18bb748660f5064de7582b9255b29d31516ad3"
+      "sha256": "be32727ba8be208c2ef5258df9a94eff9a9aea03347c7266e48a718ed1f79a12"
     },
     {
       "path": "packages/cliniques/data/retired-ids.json",
@@ -96,11 +96,11 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "e6107314938066a25cf26bc4ea026eff7dcefc8832149ab1665aa405edb8f1c2"
+      "sha256": "07cf9cc6197dd1302d153c256e05d10635c161cf3158a1fb97b30496635a4c35"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
-      "sha256": "fe041c62c87c39ac5a795177701c1f782d3b85111c0d58587f2e416f5ec296c8"
+      "sha256": "30da6c7c7985558fd684d4c4cad6f97e374a0bcf7614f1ff2d3daf54ff1737ac"
     },
     {
       "path": "packages/ecoles/data/retired-ids.json",
@@ -216,11 +216,11 @@
     },
     {
       "path": "packages/mosquees/data/metadata.json",
-      "sha256": "2e5d3921c0168f161ac6a1e904b16e1bafe9046df048c0022e4e8bdae6424bd5"
+      "sha256": "34e73479a5687483e4d7591974495cb1f084e514268d44a0938648939af38f86"
     },
     {
       "path": "packages/mosquees/data/mosquees.json",
-      "sha256": "ae40ae30f82a46f7418a7661ebc2e7cbc337609d4f83a54a4e70ee38e18e01b4"
+      "sha256": "a2bfc34575170c89a6478d88b36223372aa42f82545e53a26c3040521b1cb72f"
     },
     {
       "path": "packages/ooredoo/data/metadata.json",
@@ -232,11 +232,11 @@
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
-      "sha256": "72cb75608184f9b330bd99afa1bbb0831e7ce40155ff1c60bbae1f6adebd91d0"
+      "sha256": "cb36746e05298261a72d9ec162def9cffcdf9e4ad7cb6863beffa11a55b04a40"
     },
     {
       "path": "packages/pharmacies/data/pharmacies.json",
-      "sha256": "1334a36ff4ec699d3ceab33fc8f055812f77cebb18d7f2f9eb0b7e89dd74db9e"
+      "sha256": "df2aba43ff04df97481f01a38da3abf8142db96c24b208c7ba26e382f5791383"
     },
     {
       "path": "packages/pharmacies/data/retired-ids.json",
@@ -334,9 +334,9 @@
   "total_datasets": 26,
   "total_entities": 34,
   "total_records": 71262,
-  "candidates": 17114,
+  "candidates": 2592,
   "reasons": {
-    "approximate_coordinate": 16418,
+    "approximate_coordinate": 1896,
     "inside_adjacent_wilaya": 149,
     "missing_coordinate": 491,
     "outside_all_wilaya_boundaries": 65,
@@ -782,9 +782,9 @@
     {
       "dataset": "cliniques",
       "total_records": 1914,
-      "candidates": 831,
+      "candidates": 2,
       "reasons": {
-        "approximate_coordinate": 831
+        "approximate_coordinate": 2
       },
       "metadata_path": "packages/cliniques/data/metadata.json",
       "metadata": {
@@ -797,8 +797,8 @@
         "geocoded_count": 1914,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 1083,
-          "approximate": 831
+          "exact": 1912,
+          "approximate": 2
         },
         "estimated_universe": null,
         "coverage_pct": null,
@@ -957,9 +957,9 @@
     {
       "dataset": "ecoles",
       "total_records": 11849,
-      "candidates": 9011,
+      "candidates": 12,
       "reasons": {
-        "approximate_coordinate": 9011
+        "approximate_coordinate": 12
       },
       "metadata_path": "packages/ecoles/data/metadata.json",
       "metadata": {
@@ -972,8 +972,8 @@
         "geocoded_count": 11849,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 2838,
-          "approximate": 9011
+          "exact": 11837,
+          "approximate": 12
         },
         "estimated_universe": 29702,
         "coverage_pct": 39.9,
@@ -1667,9 +1667,9 @@
     {
       "dataset": "mosquees",
       "total_records": 20759,
-      "candidates": 4535,
+      "candidates": 144,
       "reasons": {
-        "approximate_coordinate": 4534,
+        "approximate_coordinate": 143,
         "inside_adjacent_wilaya": 2,
         "outside_declared_wilaya": 2
       },
@@ -1684,8 +1684,8 @@
         "geocoded_count": 20759,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 16225,
-          "approximate": 4534
+          "exact": 20616,
+          "approximate": 143
         },
         "estimated_universe": 18449,
         "coverage_pct": 112.5,
@@ -1780,10 +1780,8 @@
     {
       "dataset": "pharmacies",
       "total_records": 3810,
-      "candidates": 303,
-      "reasons": {
-        "approximate_coordinate": 303
-      },
+      "candidates": 0,
+      "reasons": {},
       "metadata_path": "packages/pharmacies/data/metadata.json",
       "metadata": {
         "package": "@geoalgeria/pharmacies",
@@ -1795,8 +1793,8 @@
         "geocoded_count": 3810,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 3507,
-          "approximate": 303
+          "exact": 3810,
+          "approximate": 0
         },
         "estimated_universe": 11000,
         "coverage_pct": 34.6,
@@ -2410,9 +2408,9 @@
       "dataset": "cliniques",
       "entity": "cliniques.json",
       "total_records": 1914,
-      "candidates": 831,
+      "candidates": 2,
       "reasons": {
-        "approximate_coordinate": 831
+        "approximate_coordinate": 2
       },
       "path": "packages/cliniques/data/cliniques.json"
     },
@@ -2442,9 +2440,9 @@
       "dataset": "ecoles",
       "entity": "ecoles.json",
       "total_records": 11849,
-      "candidates": 9011,
+      "candidates": 12,
       "reasons": {
-        "approximate_coordinate": 9011
+        "approximate_coordinate": 12
       },
       "path": "packages/ecoles/data/ecoles.json"
     },
@@ -2565,9 +2563,9 @@
       "dataset": "mosquees",
       "entity": "mosquees.json",
       "total_records": 20759,
-      "candidates": 4535,
+      "candidates": 144,
       "reasons": {
-        "approximate_coordinate": 4534,
+        "approximate_coordinate": 143,
         "inside_adjacent_wilaya": 2,
         "outside_declared_wilaya": 2
       },
@@ -2588,10 +2586,8 @@
       "dataset": "pharmacies",
       "entity": "pharmacies.json",
       "total_records": 3810,
-      "candidates": 303,
-      "reasons": {
-        "approximate_coordinate": 303
-      },
+      "candidates": 0,
+      "reasons": {},
       "path": "packages/pharmacies/data/pharmacies.json"
     },
     {

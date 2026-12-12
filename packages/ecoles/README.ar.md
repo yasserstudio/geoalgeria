@@ -133,7 +133,7 @@ data/
   "commune_ar_source": "derived",
   "lat": 36.729359,
   "lng": 2.939451,
-  "geo_precision": "approximate",
+  "geo_precision": "exact",
   "geo_method": "osm_centroid",
   "source": "osm",
   "refs": {
@@ -162,8 +162,8 @@ data/
 المُسمّاة. `cycle` هو الطور و`kind` نوع المؤسسة (انظر أعلاه)، ولكلٍّ منهما
 تسميتان ثنائيتا اللغة. `isced_levels` و`address` يأتيان مباشرةً من OSM (`null`
 عند غياب الوسوم). `sector` يكون `"public"`/`"private"` فقط عند وجود إشارةٍ
-صريحة، وإلّا `null`. `geo_precision` يكون `"exact"` لنقطة مسحية أو `"approximate"`
-لمركز مُخطَّط مبنى – ويُحدِّد `geo_method` أيّهما (`osm_node`/`osm_centroid`).
+صريحة، وإلّا `null`. `geo_precision` يكون `"exact"` لنقطة مسحية أو لمركز مُخطَّط المدرسة نفسها (ADR 0008)،
+و`"approximate"` للمراكز القليلة الواقعة خارج مُخطَّطها أو المُقرَّبة، ويُحدِّد `geo_method` أيّهما (`osm_node`/`osm_centroid`).
 ويُربَط `wilaya_code` بِـ`wilaya_code` من GeoAlgeria.
 
 > **ربط البلدية/الولاية مُستنتَج، لا يأتي من المصدر.** لا يحمل OpenStreetMap الرموز

@@ -106,7 +106,7 @@ data/
   "commune_ar_source": "derived",
   "lat": 36.779365,
   "lng": 3.05949,
-  "geo_precision": "approximate",
+  "geo_precision": "exact",
   "geo_method": "osm_relation",
   "source": "wikidata+osm",
   "refs": {

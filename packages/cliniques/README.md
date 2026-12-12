@@ -214,8 +214,9 @@ best available display name and is `null` for unnamed points, which the app
 titles by `type` instead. `type` carries bilingual labels. `speciality`,
 `address`, `phone` and `opening_hours` come straight from OSM (`null` when the
 tags are absent). `sector` is `"public"`/`"private"` only when signalled, else
-`null`. `geo_precision` is `"exact"` for a surveyed OSM node or `"approximate"`
-for a building/area centroid (1,059 and 821 respectively), `geo_method` records
+`null`. `geo_precision` is `"exact"` for a surveyed OSM node or the centre of the
+facility's own outline (ADR 0008), 1,912 in all; the other 2 are `"approximate"`
+(an outline that could not be measured, a rounded point). `geo_method` records
 which. `wilaya_code` joins to GeoAlgeria's `wilaya_code`.
 
 > **Commune/wilaya linkage is derived, not from the source.** OpenStreetMap does
