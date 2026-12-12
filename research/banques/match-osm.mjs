@@ -16,8 +16,11 @@ import { bankOf, NAME_KEYS } from "./bank-tags.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..", "..");
+// Candidate snapshot folder: osm (default) or overture. Both snapshots share one
+// shape; an Overture record keeps its GERS id in `osm_id` as "overture/<id>".
+const SRC = process.argv[2] === "overture" ? "overture" : "osm";
 const branches = JSON.parse(readFileSync(join(ROOT, "packages/banques/data/branches.json"), "utf8"));
-const osm = JSON.parse(readFileSync(join(HERE, "osm/candidates.json"), "utf8")).records;
+const snapshot = JSON.parse(readFileSync(join(HERE, SRC, "candidates.json"), "utf8")).records;
 
 
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
@@ -30,6 +33,7 @@ const padC = (c) => (c == null ? null : String(c).padStart(4, "0"));
 // Held by review: the rules pass but the record contradicts itself.
 const HELD = {
   "bdl-233": "named Zighoud Youcef (spelled Zighout) while its address says Skikda",
+  "sga-chlef": "already carries a reviewed OSM point; the Overture place lies 8 m from it",
 };
 const communes = loadCommunes();
 const byCode = new Map(communes.map((c) => [padC(c.code_commune), c]));
@@ -44,10 +48,10 @@ function names(text, c) {
   return ar.length >= 3 && ta.includes(` ${ar} `);
 }
 
-// OSM objects with bank, wilaya and commune.
+// Snapshot objects (OSM or Overture) with bank, wilaya and commune.
 // Regional directorates and other non-branch offices are not branch evidence.
 const OFFICE = /direction|\bdga\b|\bdr\b|si[eè]ge|head office|مديرية|المديرية|المقر/i;
-const objs = osm.map((o) => ({ ...o, bank: bankOf(o.tags || {}), commune: padC(containingCommuneCode(o.lat, o.lng)) }))
+const objs = snapshot.map((o) => ({ ...o, bank: bankOf(o.tags || {}), commune: padC(containingCommuneCode(o.lat, o.lng)) }))
   .filter((o) => o.bank && o.commune && !OFFICE.test(NAME_KEYS.map((k) => o.tags[k] || "").join(" ")));
 const inWilaya = (wl) => communes.filter((c) => String(c.wilaya_code).padStart(2, "0") === wl);
 
@@ -95,7 +99,7 @@ const dup = out.matched.filter((m) => seen.get(m.candidates[0].osm_id) > 1);
 out.matched = out.matched.filter((m) => seen.get(m.candidates[0].osm_id) === 1);
 out.ambiguous.push(...dup);
 
-writeFileSync(join(HERE, "osm/matches.json"), JSON.stringify(out, null, 1) + "\n");
+writeFileSync(join(HERE, SRC, "matches.json"), JSON.stringify(out, null, 1) + "\n");
 const by = (a) => Object.entries(a.reduce((m, x) => ((m[x.bank] = (m[x.bank] || 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
 console.log(`targets ${targets.length}: matched ${out.matched.length}, ambiguous ${out.ambiguous.length}, no named commune ${out.none}`);
 console.log("matched by bank", JSON.stringify(by(out.matched)));

@@ -49,10 +49,10 @@
       "schema_version": "2.0.0",
       "title": "Algeria banks & financial institutions",
       "record_count": 1733,
-      "geocoded_count": 1386,
-      "geocoded_pct": 80,
+      "geocoded_count": 1388,
+      "geocoded_pct": 80.1,
       "precision": {
-        "exact": 1224,
+        "exact": 1226,
         "approximate": 162
       },
       "wilayas_covered": 67,
@@ -62,7 +62,7 @@
         9.577856,
         37.008375
       ],
-      "license": "Compiled from public regulatory listings and official institution sites/locators; ninety-one reviewed branch coordinates use OpenStreetMap under ODbL 1.0 (© OpenStreetMap contributors). See README.",
+      "license": "Compiled from public regulatory listings and official institution sites/locators; ninety-one reviewed branch coordinates use OpenStreetMap under ODbL 1.0 (© OpenStreetMap contributors) and two use Overture Maps places under CDLA-Permissive-2.0. See README.",
       "updated": "2026-09-09"
     },
     {

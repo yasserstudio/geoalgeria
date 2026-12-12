@@ -31,6 +31,15 @@ branch whose own name names a different commune is rejected. Output:
 Youcef, address Skikda), and bdl-323, rejected by the wilaya rule (its Barika
 point lies in the new Barika wilaya, wilaya 60, while the record says 05).
 
+`node match-osm.mjs overture` runs the same rules against
+`overture/candidates.json`: Overture Maps places, release 2026-11-18.0
+(CDLA-Permissive-2.0; each record lists its upstream sources), pulled with DuckDB
+from the public S3 GeoParquet by `collect-overture.py`: financial-category places whose address country is
+DZ, 715 records. Owner decision 12 Dec 2026: Overture is a source for branches
+OSM cannot place. Yield is small because Overture maps few Algerian branches: 3
+matches, of which 2 are ledger decisions (hbtf-106, sga-cheraga). sga-chlef is
+held in `HELD`: it already carries a reviewed OSM point 8 m away.
+
 ## Pending address geocoding review
 
 As of 2026-09-10, the official BNH directory contributes 60 address-only

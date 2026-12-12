@@ -33093,6 +33093,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.0500202,
+          36.7465873
+        ]
+      },
+      "properties": {
+        "id": "hbtf-106",
+        "name": "Agence de Béjaïa",
+        "wilaya_code": "06",
+        "commune_code": null,
+        "commune": null,
+        "lat": 36.7465873,
+        "lng": 5.0500202,
+        "geo_precision": "exact",
+        "geo_method": "overture_place",
+        "source": "bank_locator",
+        "bank_id": "hbtf",
+        "address": "Boulevard Krim Belkacem ,Promotion Immobilière 45 Logements, Béjaia",
+        "phone": "034 11 33 51",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-evidence-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#18/36.7465873/5.0500202"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.2029311000919,
           36.713742016525
         ]
@@ -33991,6 +34022,37 @@
         "reviewed_by": "geoalgeria-evidence-review",
         "review_evidence": [
           "https://www.openstreetmap.org/way/1171810551"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9630384,
+          36.7594553
+        ]
+      },
+      "properties": {
+        "id": "sga-cheraga",
+        "name": "Cheraga",
+        "wilaya_code": "16",
+        "commune_code": null,
+        "commune": null,
+        "lat": 36.7594553,
+        "lng": 2.9630384,
+        "geo_precision": "exact",
+        "geo_method": "overture_place",
+        "source": "bank_locator",
+        "bank_id": "sga",
+        "address": "Lotissement Kaouche - Chéraga 16 800",
+        "phone": "(+213) 23 45 09 94",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-evidence-review",
+        "review_evidence": [
+          "https://explore.overturemaps.org/#18/36.7594553/2.9630384"
         ]
       }
     },

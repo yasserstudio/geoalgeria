@@ -1553,7 +1553,7 @@ hbtf-102,Agence de Blida,09,,,,,,,,,,bank_locator,hbtf,"N°61, Rue Larbi Tebessi
 hbtf-103,Agence d'Oran,31,,,,,,,,,,bank_locator,hbtf,"Coopérative El Bahia, Haï Essalem N°10 (Saint Hubert) - Oran",041 23 02 67,,,,
 hbtf-104,Agence de Sétif,19,,,,,,,,,,bank_locator,hbtf,60 Rue Bellil Abdellah (Cité Cheminots) Sétif,036 53 85 85,,,,
 hbtf-105,Agence de Dar El Beida,16,,,,,,,,,,bank_locator,hbtf,"07 rue Mohammed Khemisti, dar El Beida, Alger",028 31 01 43,,,,
-hbtf-106,Agence de Béjaïa,06,,,,,,,,,,bank_locator,hbtf,"Boulevard Krim Belkacem ,Promotion Immobilière 45 Logements, Béjaia",034 11 33 51,,,,
+hbtf-106,Agence de Béjaïa,06,,,,,,36.7465873,5.0500202,exact,overture_place,bank_locator,hbtf,"Boulevard Krim Belkacem ,Promotion Immobilière 45 Logements, Béjaia",034 11 33 51,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://explore.overturemaps.org/#18/36.7465873/5.0500202""]"
 hbtf-107,Agence de Constatine,25,,,,,,,,,,bank_locator,hbtf,"Boulevard Hamou Belhadj Mustapha N°06 Sidi Mabrouk ,Constantine",031 74 02 30,,,,
 hbtf-108,Agence de Rouiba,16,,,,,,,,,,bank_locator,hbtf,"174 lotissement Cadat, Ilot de propriété 206, Section 10. Rouïba - Alger",023 31 29 27,,,,
 hbtf-109,Agence de Batna,05,,,,,,,,,,bank_locator,hbtf,"ZI Al-Manshar, Groupe No 278 Ilot 273 bâtiment ‘L’ - Batna",033 81 54 52,,,,
@@ -1616,7 +1616,7 @@ sga-bordj-kiffane,Bordj El Kiffan,16,,,,,,36.7425133,3.1868839,approximate,osm_w
 sga-bouira,Bouira,10,,,,,,36.3787713,3.8861596,exact,osm_node,bank_locator,sga,Cité 1100 logements LSP - Promotion Banouh - Bouira,(+213) 26 73 44 04,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/node/3129474595""]"
 sga-boumerdes,Boumerdes,35,,,,,,,,,,bank_locator,sga,Résidence Badi - Bâtiment 02- Local N°1 et 3- RN 24 - Boumerdes,(+213) 24 79 42 44,,,,
 sga-bouzareah,Bouzareah,16,,,,,,36.7849933,3.0133545,approximate,osm_way,bank_locator,sga,101 rue Ali Remli - Deux Piliers - Bouzareah,(+213) 21 79 39 30,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://www.openstreetmap.org/way/1171810551""]"
-sga-cheraga,Cheraga,16,,,,,,,,,,bank_locator,sga,Lotissement Kaouche - Chéraga 16 800,(+213) 23 45 09 94,,,,
+sga-cheraga,Cheraga,16,,,,,,36.7594553,2.9630384,exact,overture_place,bank_locator,sga,Lotissement Kaouche - Chéraga 16 800,(+213) 23 45 09 94,corrected,2026-12-12,geoalgeria-evidence-review,"[""https://explore.overturemaps.org/#18/36.7594553/2.9630384""]"
 sga-chlef,Chlef,02,,,,,,36.1676259,1.3359694,approximate,osm_way,bank_locator,sga,"20, Rue des Martyrs - Chlef",(+213) 27 77 83 12,corrected,2026-09-09,geoalgeria-evidence-review,"[""https://particuliers.societegenerale.dz/fr/locations-details/agences/"",""https://www.openstreetmap.org/way/310443120""]"
 sga-constantine-ali-mendjli,Ali Mendjli,25,,,,,,,,,,bank_locator,sga,l’Unité Voisinage N°07 Nouvelle Ville - Constantine,(+213) 31 77 79 02,,,,
 sga-constantine-belle-vue,Belle Vue,25,,,,,,,,,,bank_locator,sga,"02, Bis rue Docteur Calmet - Belle Vue - Constantine",(+213) 31 93 70 00,,,,

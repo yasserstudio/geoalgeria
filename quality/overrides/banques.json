@@ -1317,6 +1317,34 @@
       "evidence": [
         { "url": "https://www.openstreetmap.org/node/4364640204", "checked_at": "2026-12-12", "note": "BDL point in Bou Saada: name 'بنك التنمية المحلية'." }
       ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "hbtf-106",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Béjaïa; the Overture Maps place (release 2026-11-18.0, Microsoft source, CDLA-Permissive-2.0) is the only Housing Bank object in that commune, named 'Agence de Béjaïa' on Boulevard Krim Belkacem, and no other HBTF branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs overture).",
+      "expect": { "name": "Agence de Béjaïa", "address": "Boulevard Krim Belkacem ,Promotion Immobilière 45 Logements, Béjaia", "bank_id": "hbtf", "wilaya_code": "06", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7465873, "lng": 5.0500202, "geo_precision": "exact", "geo_method": "overture_place" },
+      "evidence": [
+        { "url": "https://explore.overturemaps.org/#18/36.7465873/5.0500202", "checked_at": "2026-12-12", "note": "Overture place aaea1316-7baf-40b8-875b-0997cfbc36a5: 'Housing Bank Algeria - Agence de Béjaïa', Boulevard Krim Belkacem." }
+      ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "sga-cheraga",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "The official locator's address names Chéraga; the Overture Maps place (release 2026-11-18.0, Meta source, CDLA-Permissive-2.0) is the only Société Générale object in that commune, carries the same address and links the bank's own Chéraga branch page, and no other SGA branch names or sits in it. Matched on bank, wilaya and commune (research/banques/match-osm.mjs overture).",
+      "expect": { "name": "Cheraga", "address": "Lotissement Kaouche - Chéraga 16 800", "bank_id": "sga", "wilaya_code": "16", "lat": null, "lng": null, "geo_precision": null, "geo_method": null },
+      "patch": { "lat": 36.7594553, "lng": 2.9630384, "geo_precision": "exact", "geo_method": "overture_place" },
+      "evidence": [
+        { "url": "https://explore.overturemaps.org/#18/36.7594553/2.9630384", "checked_at": "2026-12-12", "note": "Overture place 15493ae6-b62f-4901-a007-56f694b07af7: 'Société Générale', Lotissement Kaouche - Chéraga 16 800, website particuliers.societegenerale.dz/.../office/cheraga/." }
+      ]
     }
   ]
 }

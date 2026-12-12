@@ -14,7 +14,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
 const read = (path) => JSON.parse(readFileSync(join(root, path), "utf8"));
 const ledger = read("quality/overrides/banques.json");
 const candidates = read("research/banques/osm/candidates.json").records;
+const overture = read("research/banques/overture/candidates.json").records;
 const byUrl = new Map(candidates.map((record) => [record.source_url, record]));
+// Overture map-view URLs can repeat at a shared coordinate; key on the GERS id the note cites.
+const overtureById = new Map(overture.map((record) => [record.osm_id.slice("overture/".length), record]));
 // Decisions made by research/banques/match-osm.mjs name it in their notes and have
 // their own test below; the BDL and SGA tests pin the earlier ref and street matches.
 const MATCHER = "research/banques/match-osm.mjs";
@@ -223,22 +226,27 @@ test("a fresh locator pull still satisfies every #285 decision", () => {
   }
 });
 
-// --- the commune OpenStreetMap matches (December 2026) ----------------------
-// Each patch must be re-derivable from the committed OSM snapshot: the object it
+// --- the commune OpenStreetMap and Overture matches (December 2026) ---------
+// Each patch must be re-derivable from the committed OSM or Overture snapshot: the object it
 // cites, read as the branch's own bank by the matcher's own table, inside the
 // branch's wilaya, carrying exactly the snapshot's coordinate and precision.
-test("commune matches reproduce their OSM snapshot object", () => {
+test("commune matches reproduce their snapshot object", () => {
   const decisions = ledger.decisions.filter(isCommuneMatch);
   assert.ok(decisions.length > 0);
   for (const decision of decisions) {
     const [evidence] = decision.evidence;
-    const candidate = byUrl.get(evidence.url);
-    assert.ok(candidate, `${decision.record_id}: missing OSM snapshot record`);
+    const fromOverture = decision.patch.geo_method === "overture_place";
+    const candidate = fromOverture
+      ? overtureById.get(/Overture place ([0-9a-f-]{36})/.exec(evidence.note)?.[1])
+      : byUrl.get(evidence.url);
+    if (fromOverture) assert.equal(candidate?.source_url, evidence.url, decision.record_id);
+    assert.ok(candidate, `${decision.record_id}: missing snapshot record`);
     assert.equal(bankOf(candidate.tags), decision.expect.bank_id, decision.record_id);
     assert.equal(candidate.wilaya_code, decision.expect.wilaya_code, decision.record_id);
     assert.equal(candidate.lat, decision.patch.lat);
     assert.equal(candidate.lng, decision.patch.lng);
     assert.equal(candidate.precision, decision.patch.geo_precision);
-    assert.equal(`osm_${candidate.osm_id.split("/")[0]}`, decision.patch.geo_method);
+    const method = fromOverture ? "overture_place" : `osm_${candidate.osm_id.split("/")[0]}`;
+    assert.equal(method, decision.patch.geo_method);
   }
 });

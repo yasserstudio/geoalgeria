@@ -23777,14 +23777,20 @@
     "wilaya_code": "06",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7465873,
+    "lng": 5.0500202,
+    "geo_precision": "exact",
+    "geo_method": "overture_place",
     "source": "bank_locator",
     "bank_id": "hbtf",
     "address": "Boulevard Krim Belkacem ,Promotion Immobilière 45 Logements, Béjaia",
-    "phone": "034 11 33 51"
+    "phone": "034 11 33 51",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://explore.overturemaps.org/#18/36.7465873/5.0500202"
+    ]
   },
   {
     "id": "hbtf-107",
@@ -24778,14 +24784,20 @@
     "wilaya_code": "16",
     "commune_code": null,
     "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
+    "lat": 36.7594553,
+    "lng": 2.9630384,
+    "geo_precision": "exact",
+    "geo_method": "overture_place",
     "source": "bank_locator",
     "bank_id": "sga",
     "address": "Lotissement Kaouche - Chéraga 16 800",
-    "phone": "(+213) 23 45 09 94"
+    "phone": "(+213) 23 45 09 94",
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-12",
+    "reviewed_by": "geoalgeria-evidence-review",
+    "review_evidence": [
+      "https://explore.overturemaps.org/#18/36.7594553/2.9630384"
+    ]
   },
   {
     "id": "sga-chlef",

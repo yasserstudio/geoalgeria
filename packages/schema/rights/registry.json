@@ -1523,10 +1523,10 @@
         "source_url": "https://docs.overturemaps.org/attribution/",
         "repo_path": "sources/enseignement-superieur/manifest.json",
         "retrieved_at": "2026-10-29",
-        "note": "Overture's attribution page states the Places theme is CDLA-Permissive-2.0 with attribution to the Overture Maps Foundation; rows whose sources list Foursquare also carry Foursquare's Apache-2.0 notice. The committed rows are all Meta-sourced."
+        "note": "Overture's attribution page states the Places theme is CDLA-Permissive-2.0 with attribution to the Overture Maps Foundation; rows whose sources list Foursquare also carry Foursquare's Apache-2.0 notice. The enseignement-superieur rows are all Meta-sourced; the two banques rows (12 Dec 2026) are one Meta-sourced and one Microsoft-sourced, both CDLA-Permissive-2.0."
       },
       "review_after": "2027-04-29",
-      "notes": "Used as a single open campus lead for 23 enseignement-superieur records (Owner decision of 2026-10-29). CDLA-Permissive-2.0 has no share-alike clause.",
+      "notes": "Used as a single open campus lead for 23 enseignement-superieur records (Owner decision of 2026-10-29) and as a source for bank branches OpenStreetMap cannot place (Owner decision of 2026-12-12). CDLA-Permissive-2.0 has no share-alike clause.",
       "refusal": null
     },
     {

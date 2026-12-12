@@ -14,11 +14,13 @@ export type GeoPrecision = "exact" | "approximate" | null;
  *  registry entries (banks/institutions) are never geocoded. `commune_centroid`
  *  is the honest fallback for a branch whose locator published only a
  *  degrees-and-minutes placeholder and which no open source can place: the
- *  record carries its commune's centre and is always `approximate`. */
+ *  record carries its commune's centre and is always `approximate`.
+ *  `overture_place` is a reviewed Overture Maps place (CDLA-Permissive-2.0). */
 export type GeoMethod =
   | "bank_locator"
   | "osm_node"
   | "osm_way"
+  | "overture_place"
   | "commune_centroid"
   | null;
 
