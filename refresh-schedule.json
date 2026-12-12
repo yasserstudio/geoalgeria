@@ -289,9 +289,9 @@
         "url": "https://baridimap.poste.dz"
       },
       "cadence": "quarterly",
-      "last_retrieved": "2026-10-25",
-      "next_due": "2027-01-25",
-      "note": "Refreshed live on 2026-10-25 over an Algerian connection the Owner supplied: baridimap-api.poste.dz answered an ordinary request. Geo-blocked again from outside Algeria as soon as that connection closed, so the next pass needs an Algerian vantage point again."
+      "last_retrieved": "2026-12-12",
+      "next_due": "2027-03-12",
+      "note": "Refreshed live on 2026-12-12 over an Algerian connection the Owner supplied (ProtonVPN, whole Mac); BaridiMap answered an ordinary request. Post offices came back unchanged; ATMs now publish a live status code each (\"OPEN\", \"CLOSED (COMMS PROBLEM)\" and others, no longer \"1\") and 22 were renamed. Geo-blocked from outside Algeria, so the next pass needs an Algerian vantage point again."
     },
     {
       "package": "@geoalgeria/protection-civile",
@@ -315,9 +315,9 @@
       },
       "sources_count": 3,
       "cadence": "quarterly",
-      "last_retrieved": "2026-10-25",
-      "next_due": "2027-01-25",
-      "note": "Refreshed 2026-10-25 over an Algerian connection the Owner supplied; sante.gov.dz is geo-blocked from outside Algeria (TCP dropped on every A record, port 443), so a pass from abroad will fail and no raw capture is committed under research/sante/, leaving --cache nothing to replay. The 2026-10-25 pull returned the registry unchanged record for record. 457 approximate coordinates are a #244 P3 debt. Still open: pairPosts runs step 2b before the twin-post step, and re-running it afterwards pairs 01-eph-01 with 01-eph-06 and 24-epsp-02 with 24-epsp-06, 661 records to 659; 14-eph-04/14-eph-07 and 19-epsp-08/19-epsp-10 are the same place but resolve to different communes, so 2b refuses them and the commune resolution is what needs fixing."
+      "last_retrieved": "2026-12-12",
+      "next_due": "2027-03-12",
+      "note": "Refreshed 2026-10-25 and again 2026-12-12 over an Algerian connection the Owner supplied; sante.gov.dz is geo-blocked from outside Algeria (TCP dropped on every A record, port 443), so a pass from abroad will fail and no raw capture is committed under research/sante/, leaving --cache nothing to replay. The 2026-10-25 and 2026-12-12 pulls returned the registry unchanged record for record. 457 approximate coordinates are a #244 P3 debt. Still open: pairPosts runs step 2b before the twin-post step, and re-running it afterwards pairs 01-eph-01 with 01-eph-06 and 24-epsp-02 with 24-epsp-06, 661 records to 659; 14-eph-04/14-eph-07 and 19-epsp-08/19-epsp-10 are the same place but resolve to different communes, so 2b refuses them and the commune resolution is what needs fixing."
     },
     {
       "package": "@geoalgeria/schema",

@@ -44,6 +44,7 @@ import {
 import { reconcileCurrentWilayaByCommune } from "../../../scripts/lib/current-wilaya-by-commune.mjs";
 import { caseLatin } from "../../../scripts/lib/build-utils.mjs";
 import { PACKAGE_CASE_KEEP, caseRecord } from "../../../scripts/lib/casing.mjs";
+import { repairMojibake } from "../../../scripts/lib/mojibake.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 // Canonical output for this package, plus the byte-identical mirror inside the
@@ -138,7 +139,9 @@ const num = (v) => {
 const clean = (v) => (v === undefined ? null : v);
 // Latin names and addresses in normal case (see CASING above); Arabic is untouched.
 // Poste's own acronyms (EP) are kept here: once lowered, the writer cannot raise them.
-const cased = (v) => (typeof v === "string" ? caseLatin(v, PACKAGE_CASE_KEEP.poste) : (v ?? null));
+// Garbled UTF-8 is repaired before casing (#524): cased, "NÂ°" becomes "Nâ°" and no
+// longer decodes.
+const cased = (v) => (typeof v === "string" ? caseLatin(repairMojibake(v), PACKAGE_CASE_KEEP.poste) : (v ?? null));
 const padWilayaCode = (value) =>
   value == null || value === "" ? null : String(value).padStart(2, "0");
 

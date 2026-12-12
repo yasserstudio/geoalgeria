@@ -20,7 +20,17 @@ export type OfficeClass = "CE" | "GA" | "HC" | "R1" | "R2" | "R3" | "R4";
 
 /** ATM operational status as published by Algérie Poste. `"1"` is an
  *  undocumented source value carried through verbatim rather than guessed at. */
-export type AtmStatus = "OPEN" | "CLOSED (OFFLINE)" | "1";
+export type AtmStatus =
+  | "OPEN"
+  | "CLOSED (OFFLINE)"
+  | "CLOSED (COMMS PROBLEM)"
+  | "CLOSED (IN SUPERVISOR MODE)"
+  | "CLOSED (BY ATNDNT)"
+  | "CLOSED (FATAL HARDWARE ERROR)"
+  | "CLOSED (IN SOFTWARE DISTRIBUTION)"
+  | "UNKNOWN"
+  | "1"
+  | (string & {});
 
 /** A post office (bureau de poste). */
 export interface PostOffice {

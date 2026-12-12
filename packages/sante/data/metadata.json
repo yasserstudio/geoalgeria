@@ -27,7 +27,7 @@
       "name": "Ministry of Health (sante.gov.dz): health-establishment registry",
       "url": "https://sante.gov.dz",
       "license": "Official public registry (Ministry of Health)",
-      "retrieved": "2026-10-25",
+      "retrieved": "2026-12-12",
       "evidence_type": "official"
     },
     {
@@ -35,7 +35,7 @@
       "name": "OpenStreetMap: geocoding",
       "url": "https://www.openstreetmap.org",
       "license": "ODbL 1.0 (© OpenStreetMap contributors)",
-      "retrieved": "2026-10-25",
+      "retrieved": "2026-12-12",
       "evidence_type": "crowdsourced"
     },
     {
@@ -43,12 +43,12 @@
       "name": "Wikidata: geocoding",
       "url": "https://www.wikidata.org",
       "license": "CC0-1.0",
-      "retrieved": "2026-10-25",
+      "retrieved": "2026-12-12",
       "evidence_type": "crowdsourced"
     }
   ],
   "license": "Official registry (Ministry of Health); geocoding ODbL/CC0",
-  "updated": "2026-10-25",
+  "updated": "2026-12-12",
   "by_type": {
     "ehs": 103,
     "eph": 252,

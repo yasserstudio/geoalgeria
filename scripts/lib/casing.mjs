@@ -5,6 +5,7 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { caseLatin, caseLatinChanges } from "../../packages/schema/index.js";
+import { repairMojibake } from "./mojibake.mjs";
 
 const REPO_ROOT = fileURLToPath(new URL("../..", import.meta.url));
 const PACKAGES = join(REPO_ROOT, "packages");
@@ -52,7 +53,10 @@ export function caseRecord(record, pkg) {
   if (!PACKAGE_NAMES.has(pkg)) throw new Error(`caseRecord: unknown package "${pkg}"`);
   const keep = PACKAGE_CASE_KEEP[pkg];
   const out = { ...record };
-  for (const field of CASING_FIELDS) if (typeof out[field] === "string") out[field] = caseLatin(out[field], keep);
+  // Garbled UTF-8 is repaired first (#524): casing "NÂ°" gives "Nâ°", which no longer
+  // decodes, so a live fetch would publish what a replay of repaired rows never sees.
+  for (const field of CASING_FIELDS)
+    if (typeof out[field] === "string") out[field] = caseLatin(repairMojibake(out[field]), keep);
   return out;
 }
 

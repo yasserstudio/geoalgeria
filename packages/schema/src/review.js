@@ -340,6 +340,10 @@ export function validateReviewLedger(ledger) {
  * correction created against an older upstream snapshot cannot drift onto a new
  * record. The input records are not mutated.
  */
+// The language-pass fields (scripts/lib/language-pass.mjs FIELDS) whose source a
+// live row has not been marked with yet.
+const LANGUAGE_PASS_SOURCES = new Set(["commune_ar_source", "name_ar_source"]);
+
 export function applyReviewedOverrides(records, ledger, { file } = {}) {
   const validation = validateReviewLedger(ledger);
   if (validation.errors.length) {
@@ -354,15 +358,41 @@ export function applyReviewedOverrides(records, ledger, { file } = {}) {
     throw new Error(`review overrides [${file}]: records must be an array`);
   }
 
+  // A live fetch maps the publisher's row before the language pass marks where
+  // each language value came from (ADR 0007); a replay reads the row already
+  // marked. For the fields that pass marks (scripts/lib/language-pass.mjs FIELDS)
+  // an unmarked value is the publisher's, so a decision that names their
+  // `<field>_source` reads the live row that way too, and holds on both paths.
+  // Other `_source` fields (a translation table's `ours` labels) are left alone.
+  const impliedSources = new Map();
+  for (const decision of ledger.decisions) {
+    if (decision.file !== file) continue;
+    for (const field of Object.keys({ ...decision.expect, ...decision.patch })) {
+      if (!LANGUAGE_PASS_SOURCES.has(field)) continue;
+      const fields = impliedSources.get(decision.record_id) ?? new Set();
+      impliedSources.set(decision.record_id, fields.add(field));
+    }
+  }
+  const marked = records.map((record) => {
+    const fields = impliedSources.get(record.id);
+    if (!fields) return record;
+    const out = { ...record };
+    for (const field of fields) {
+      const value = record[field.slice(0, -"_source".length)];
+      if (!(field in record) && value != null && value !== "") out[field] = "publisher";
+    }
+    return out;
+  });
+
   const byId = new Map();
-  records.forEach((record, index) => {
+  marked.forEach((record, index) => {
     if (byId.has(record.id)) {
       throw new Error(`review overrides [${file}]: duplicate record id ${record.id}`);
     }
     byId.set(record.id, { record, index });
   });
 
-  const output = records.map((record) => ({ ...record }));
+  const output = marked.map((record) => ({ ...record }));
   const excluded = new Set();
   const decisions = ledger.decisions.filter((decision) => decision.file === file);
   let patched = 0;

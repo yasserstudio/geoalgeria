@@ -478,3 +478,23 @@ test("published must be a boolean when present", () => {
   );
   assert.match(invalid.errors.join("\n"), /evidence\[0\]\.published must be a boolean when present/);
 });
+
+test("a decision naming a _source holds on a live row, where an unmarked value is the publisher's", () => {
+  const decision = {
+    file: "sante.json",
+    record_id: "sante:16-00001",
+    status: "corrected",
+    publish_action: "patch",
+    expect: { name: "Old name", commune_ar: "عين الرمانة", commune_ar_source: "publisher" },
+    patch: { commune_ar: "جبابرة", commune_ar_source: "derived" },
+    evidence,
+  };
+  const live = [{ ...rows[0], commune_ar: "عين الرمانة" }];
+  const replay = [{ ...live[0], commune_ar_source: "publisher" }];
+  const fromLive = applyReviewedOverrides(live, ledger([decision]), { file: "sante.json" });
+  const fromReplay = applyReviewedOverrides(replay, ledger([decision]), { file: "sante.json" });
+  assert.equal(fromLive.records[0].commune_ar, "جبابرة");
+  assert.equal(fromLive.records[0].commune_ar_source, "derived");
+  assert.deepEqual(fromLive, fromReplay);
+  assert.equal("commune_ar_source" in live[0], false);
+});

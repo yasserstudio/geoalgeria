@@ -134,10 +134,14 @@ figures nationales, et notre propre graphie sinon. Le texte mal encodé des adre
 BaridiMap (« CitÃ© ») est rétabli (« Cité »).
 
 **DAB** – même structure, identifié par `id`/`name`/`wilaya_code`/`postal_code`
-avec `lat`/`lng`, plus un champ `status` (`"OPEN"`, `"CLOSED (OFFLINE)"`, ou la
-valeur source non documentée `"1"`) ; `commune_code` est renseigné pour 90
+avec `lat`/`lng`, plus un champ `status` : le code d'état d'Algérie Poste au moment de la
+collecte, tel que publié (`"OPEN"`, `"CLOSED (OFFLINE)"`, `"CLOSED (COMMS PROBLEM)"`,
+`"UNKNOWN"`, d'autres codes `"CLOSED (...)"`, ou la valeur non documentée `"1"`) ; `commune_code` est renseigné pour 90
 enregistrements corroborés et vaut sinon `null` ; `address` vaut toujours `null`.
-Les DAB n'ont ni `name_ar` ni `address_ar`.
+Un DAB dont le nom est seulement une commune de sa wilaya, avec au plus un
+numéro (« Kouba 2 »), porte le nom arabe de cette commune dans `name_ar`
+(`name_ar_source` `"derived"`, 678 DAB) ; les autres DAB n'ont pas de `name_ar`,
+et aucun n'a d'`address_ar`.
 
 ## Besoin des divisions administratives ?
 

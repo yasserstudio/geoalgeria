@@ -133,10 +133,13 @@ form for national figures and our own spelling otherwise. Garbled text in
 BaridiMap addresses ("CitÃ©") is repaired to what was meant ("Cité").
 
 **ATM** – same shape, keyed by `id`/`name`/`wilaya_code`/`postal_code` with
-`lat`/`lng`, plus a `status` field (`"OPEN"`, `"CLOSED (OFFLINE)"`, or the
-undocumented source value `"1"`). `commune_code` is populated for 90
+`lat`/`lng`, plus a `status` field: Algérie Poste's own status code at the time of the
+fetch, as published (`"OPEN"`, `"CLOSED (OFFLINE)"`, `"CLOSED (COMMS PROBLEM)"`,
+`"UNKNOWN"`, other `"CLOSED (...)"` codes, or the undocumented value `"1"`). `commune_code` is populated for 90
 corroborated records and is otherwise `null`; `address` is always `null`.
-ATMs have no `name_ar` and no `address_ar`.
+An ATM whose name is only a Commune of its wilaya, with at most a number
+("Kouba 2"), has that Commune's Arabic as `name_ar` (`name_ar_source`
+`"derived"`, 678 ATMs); other ATMs have no `name_ar`, and none has `address_ar`.
 
 ## Need the administrative divisions too?
 

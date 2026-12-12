@@ -244,11 +244,11 @@
     },
     {
       "path": "packages/poste/data/atms.json",
-      "sha256": "2b8ce3309f0285f3a2f09ebd71d2bc2078c57411f338008484b8044dd985e913"
+      "sha256": "912aa8c944810a692ec831341ee01b281383a0d970bf989bcc5c48395445c0f1"
     },
     {
       "path": "packages/poste/data/metadata.json",
-      "sha256": "095c77414631356d94894125a816f454b1a5885ccad8715aa641b3dd5292781c"
+      "sha256": "bb728657e1572bec12ebcb2400b548379807928737ec869ef1936b0e41e45216"
     },
     {
       "path": "packages/poste/data/postoffices.json",
@@ -268,7 +268,7 @@
     },
     {
       "path": "packages/sante/data/metadata.json",
-      "sha256": "7c34471470ca8ad44dabbed75b69c62a83e44df6c7d6a1262c04ec2b061b73a5"
+      "sha256": "522221ee1a977328e85dd8cb4e8172ac382b4e4875c1c2145d388ae06baef66e"
     },
     {
       "path": "packages/sante/data/retired-ids.json",
@@ -1875,12 +1875,12 @@
             "name": "Algérie Poste: baridimap.poste.dz",
             "url": "https://baridimap.poste.dz",
             "license": "Data © Algérie Poste; redistributed for reference",
-            "retrieved": "2026-10-25",
+            "retrieved": "2026-12-12",
             "evidence_type": "official"
           }
         ],
         "license": "Data © Algérie Poste; redistributed for reference",
-        "updated": "2026-10-25",
+        "updated": "2026-12-12",
         "distinct_postal_codes": 3999
       }
     },
@@ -1994,7 +1994,7 @@
             "name": "Ministry of Health (sante.gov.dz): health-establishment registry",
             "url": "https://sante.gov.dz",
             "license": "Official public registry (Ministry of Health)",
-            "retrieved": "2026-10-25",
+            "retrieved": "2026-12-12",
             "evidence_type": "official"
           },
           {
@@ -2002,7 +2002,7 @@
             "name": "OpenStreetMap: geocoding",
             "url": "https://www.openstreetmap.org",
             "license": "ODbL 1.0 (© OpenStreetMap contributors)",
-            "retrieved": "2026-10-25",
+            "retrieved": "2026-12-12",
             "evidence_type": "crowdsourced"
           },
           {
@@ -2010,12 +2010,12 @@
             "name": "Wikidata: geocoding",
             "url": "https://www.wikidata.org",
             "license": "CC0-1.0",
-            "retrieved": "2026-10-25",
+            "retrieved": "2026-12-12",
             "evidence_type": "crowdsourced"
           }
         ],
         "license": "Official registry (Ministry of Health); geocoding ODbL/CC0",
-        "updated": "2026-10-25",
+        "updated": "2026-12-12",
         "by_type": {
           "ehs": 103,
           "eph": 252,

@@ -105,7 +105,21 @@ const CORRECTIONS = {
     // file, because post office ids repeat these ATM ids.
     "atms.json/1513": { lat: 36.6668571, lng: 3.0975315, geo_precision: "exact", geo_method: "baridimap_host_office" },
     "atms.json/1772": { lat: 36.4775567, lng: 2.5646019, geo_precision: "exact", geo_method: "baridimap_host_office" },
-    "atms.json/2335": { lat: 36.7927607, lng: 3.2909607, geo_precision: "exact", geo_method: "baridimap_host_office" },
+    "atms.json/2335": { lat: 36.7927607, lng: 3.2909607, geo_precision: "exact", geo_method: "baridimap_host_office", status: "CLOSED (COMMS PROBLEM)" },
+    // BaridiMap publishes each ATM's live status code since the 2026-12-12 refresh;
+    // the frozen rows still carry the "1" every ATM had before.
+    "atms.json/1165": { status: "CLOSED (IN SUPERVISOR MODE)" },
+    "atms.json/1666": { status: "OPEN" },
+    "atms.json/5640": { status: "OPEN" },
+    "atms.json/14617": { status: "OPEN" },
+    "atms.json/1048": { status: "CLOSED (IN SUPERVISOR MODE)" },
+    "atms.json/1472": { status: "OPEN" },
+    "atms.json/2194": { status: "CLOSED (COMMS PROBLEM)" },
+    "atms.json/1285": { status: "OPEN" },
+    "atms.json/13207": { status: "OPEN" },
+    "atms.json/2274": { status: "OPEN" },
+    "atms.json/13106": { status: "OPEN" },
+    "atms.json/15047": { status: "OPEN" },
     // Offices BaridiMap lists with no point, on their own OSM node (fetch.mjs
     // OFFICE_OSM_POINT, 2026-10-29).
     "postoffices.json/2905": { lat: 36.7692213, lng: 3.0267566, geo_precision: "exact", geo_method: "osm_node" },
