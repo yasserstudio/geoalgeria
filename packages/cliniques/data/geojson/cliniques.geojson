@@ -3942,47 +3942,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.111154,
-          35.878132
-        ]
-      },
-      "properties": {
-        "id": "04-00023",
-        "name": "مركز الطب اﻹجتماعي للشرطة",
-        "name_fr": null,
-        "name_ar": "مركز الطب اﻹجتماعي للشرطة",
-        "wilaya_code": "04",
-        "commune_code": "0401",
-        "commune": "Oum El Bouaghi",
-        "commune_ar": "أم البواقي",
-        "commune_ar_source": "derived",
-        "lat": 35.878132,
-        "lng": 7.111154,
-        "geo_precision": "exact",
-        "geo_method": "osm_centroid",
-        "source": "osm",
-        "refs": {
-          "osm": "way/428954277"
-        },
-        "type": "clinique",
-        "type_label_fr": "Clinique",
-        "type_label_ar": "عيادة / مصحة",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Clinic",
-        "type_label_en_source": "translation",
-        "sector": null,
-        "speciality": null,
-        "address": "نهج أول نوفمبر 1954, Oum El Bouaghi 04000",
-        "phone": null,
-        "opening_hours": null,
-        "emergency": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.09582,
           35.872977
         ]
@@ -10748,47 +10707,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.217911,
-          31.621342
-        ]
-      },
-      "properties": {
-        "id": "08-00008",
-        "name": "HMRB 3°RM",
-        "name_fr": "HMRB 3°RM",
-        "name_ar": null,
-        "wilaya_code": "08",
-        "commune_code": "0801",
-        "commune": "Bechar",
-        "commune_ar": "بشار",
-        "commune_ar_source": "derived",
-        "lat": 31.621342,
-        "lng": -2.217911,
-        "geo_precision": "exact",
-        "geo_method": "osm_centroid",
-        "source": "osm",
-        "refs": {
-          "osm": "way/272971869"
-        },
-        "type": "clinique",
-        "type_label_fr": "Clinique",
-        "type_label_ar": "عيادة / مصحة",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Clinic",
-        "type_label_en_source": "translation",
-        "sector": null,
-        "speciality": null,
-        "address": null,
-        "phone": null,
-        "opening_hours": null,
-        "emergency": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -2.215105,
           31.614733
         ]
@@ -10974,47 +10892,6 @@
         "source": "osm",
         "refs": {
           "osm": "way/422701223"
-        },
-        "type": "clinique",
-        "type_label_fr": "Clinique",
-        "type_label_ar": "عيادة / مصحة",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Clinic",
-        "type_label_en_source": "translation",
-        "sector": null,
-        "speciality": null,
-        "address": null,
-        "phone": null,
-        "opening_hours": null,
-        "emergency": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.232387,
-          31.599111
-        ]
-      },
-      "properties": {
-        "id": "08-00016",
-        "name": "Centre Medical 3eme RM",
-        "name_fr": "Centre Medical 3eme RM",
-        "name_ar": null,
-        "wilaya_code": "08",
-        "commune_code": "0801",
-        "commune": "Bechar",
-        "commune_ar": "بشار",
-        "commune_ar_source": "derived",
-        "lat": 31.599111,
-        "lng": -2.232387,
-        "geo_precision": "exact",
-        "geo_method": "osm_centroid",
-        "source": "osm",
-        "refs": {
-          "osm": "way/724673804"
         },
         "type": "clinique",
         "type_label_fr": "Clinique",
@@ -14500,47 +14377,6 @@
         "source": "osm",
         "refs": {
           "osm": "way/550243209"
-        },
-        "type": "clinique",
-        "type_label_fr": "Clinique",
-        "type_label_ar": "عيادة / مصحة",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Clinic",
-        "type_label_en_source": "translation",
-        "sector": null,
-        "speciality": null,
-        "address": null,
-        "phone": null,
-        "opening_hours": null,
-        "emergency": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.887511,
-          36.377057
-        ]
-      },
-      "properties": {
-        "id": "10-00034",
-        "name": "Centre médical de la police",
-        "name_fr": "Centre médical de la police",
-        "name_ar": null,
-        "wilaya_code": "10",
-        "commune_code": "1001",
-        "commune": "Bouira",
-        "commune_ar": "البويرة",
-        "commune_ar_source": "derived",
-        "lat": 36.377057,
-        "lng": 3.887511,
-        "geo_precision": "exact",
-        "geo_method": "osm_centroid",
-        "source": "osm",
-        "refs": {
-          "osm": "way/550314465"
         },
         "type": "clinique",
         "type_label_fr": "Clinique",
@@ -22679,47 +22515,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.281496,
-          36.797075
-        ]
-      },
-      "properties": {
-        "id": "16-00013",
-        "name": "Dispensaire de la police",
-        "name_fr": "Dispensaire de la police",
-        "name_ar": null,
-        "wilaya_code": "16",
-        "commune_code": "1638",
-        "commune": "Ain Taya",
-        "commune_ar": "عين طاية",
-        "commune_ar_source": "derived",
-        "lat": 36.797075,
-        "lng": 3.281496,
-        "geo_precision": "exact",
-        "geo_method": "osm_node",
-        "source": "osm",
-        "refs": {
-          "osm": "node/13338617305"
-        },
-        "type": "salle_de_soins",
-        "type_label_fr": "Salle de soins / dispensaire",
-        "type_label_ar": "قاعة علاج / مستوصف",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Treatment room / dispensary",
-        "type_label_en_source": "translation",
-        "sector": "public",
-        "speciality": null,
-        "address": null,
-        "phone": null,
-        "opening_hours": null,
-        "emergency": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.049273,
           36.671076
         ]
@@ -23971,47 +23766,6 @@
         "source": "osm",
         "refs": {
           "osm": "node/3303845978"
-        },
-        "type": "clinique",
-        "type_label_fr": "Clinique",
-        "type_label_ar": "عيادة / مصحة",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Clinic",
-        "type_label_en_source": "translation",
-        "sector": null,
-        "speciality": null,
-        "address": null,
-        "phone": null,
-        "opening_hours": null,
-        "emergency": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.067044,
-          36.752197
-        ]
-      },
-      "properties": {
-        "id": "16-00045",
-        "name": "Rouchai Boualem",
-        "name_fr": "Rouchai Boualem",
-        "name_ar": null,
-        "wilaya_code": "16",
-        "commune_code": "1604",
-        "commune": "Mohamed Belouzdad",
-        "commune_ar": "محمد بلوزداد",
-        "commune_ar_source": "derived",
-        "lat": 36.752197,
-        "lng": 3.067044,
-        "geo_precision": "exact",
-        "geo_method": "osm_node",
-        "source": "osm",
-        "refs": {
-          "osm": "node/3334397403"
         },
         "type": "clinique",
         "type_label_fr": "Clinique",
@@ -31904,88 +31658,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.066939,
-          36.752151
-        ]
-      },
-      "properties": {
-        "id": "16-00257",
-        "name": "Centre de santé de la Police المركز الصحي للشرطة",
-        "name_fr": "Centre de santé de la Police",
-        "name_ar": "المركز الصحي للشرطة",
-        "wilaya_code": "16",
-        "commune_code": "1604",
-        "commune": "Mohamed Belouzdad",
-        "commune_ar": "محمد بلوزداد",
-        "commune_ar_source": "derived",
-        "lat": 36.752151,
-        "lng": 3.066939,
-        "geo_precision": "exact",
-        "geo_method": "osm_centroid",
-        "source": "osm",
-        "refs": {
-          "osm": "way/264325095"
-        },
-        "type": "centre_sante",
-        "type_label_fr": "Centre de santé",
-        "type_label_ar": "مركز صحي",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Health centre",
-        "type_label_en_source": "translation",
-        "sector": null,
-        "speciality": null,
-        "address": null,
-        "phone": null,
-        "opening_hours": null,
-        "emergency": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.992989,
-          36.744131
-        ]
-      },
-      "properties": {
-        "id": "16-00258",
-        "name": "DGSN SCAS",
-        "name_fr": "DGSN SCAS",
-        "name_ar": null,
-        "wilaya_code": "16",
-        "commune_code": "1652",
-        "commune": "El Achour",
-        "commune_ar": "العاشور",
-        "commune_ar_source": "derived",
-        "lat": 36.744131,
-        "lng": 2.992989,
-        "geo_precision": "exact",
-        "geo_method": "osm_centroid",
-        "source": "osm",
-        "refs": {
-          "osm": "way/266335603"
-        },
-        "type": "clinique",
-        "type_label_fr": "Clinique",
-        "type_label_ar": "عيادة / مصحة",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Clinic",
-        "type_label_en_source": "translation",
-        "sector": null,
-        "speciality": null,
-        "address": null,
-        "phone": null,
-        "opening_hours": null,
-        "emergency": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.078791,
           36.747048
         ]
@@ -34272,47 +33944,6 @@
         "sector": "private",
         "speciality": null,
         "address": "Rue Boumazouza Ahmed",
-        "phone": null,
-        "opening_hours": null,
-        "emergency": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.046935,
-          36.761339
-        ]
-      },
-      "properties": {
-        "id": "16-00318",
-        "name": "مصحة مانيون للشرطة",
-        "name_fr": "Villa Magnan",
-        "name_ar": "مصحة فيلا مانيون للشرطة",
-        "wilaya_code": "16",
-        "commune_code": "1601",
-        "commune": "Alger Centre",
-        "commune_ar": "الجزائر الوسطى",
-        "commune_ar_source": "derived",
-        "lat": 36.761339,
-        "lng": 3.046935,
-        "geo_precision": "exact",
-        "geo_method": "osm_centroid",
-        "source": "osm",
-        "refs": {
-          "osm": "way/263638052"
-        },
-        "type": "clinique",
-        "type_label_fr": "Clinique",
-        "type_label_ar": "عيادة / مصحة",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Clinic",
-        "type_label_en_source": "translation",
-        "sector": "private",
-        "speciality": null,
-        "address": null,
         "phone": null,
         "opening_hours": null,
         "emergency": null
@@ -42851,47 +42482,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.904146,
-          36.884229
-        ]
-      },
-      "properties": {
-        "id": "21-00048",
-        "name": "Centre Medico-Social de Police",
-        "name_fr": "Centre Medico-Social de Police",
-        "name_ar": null,
-        "wilaya_code": "21",
-        "commune_code": "2101",
-        "commune": "Skikda",
-        "commune_ar": "سكيكدة",
-        "commune_ar_source": "derived",
-        "lat": 36.884229,
-        "lng": 6.904146,
-        "geo_precision": "exact",
-        "geo_method": "osm_centroid",
-        "source": "osm",
-        "refs": {
-          "osm": "way/354705492"
-        },
-        "type": "centre_sante",
-        "type_label_fr": "Centre de santé",
-        "type_label_ar": "مركز صحي",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Health centre",
-        "type_label_en_source": "translation",
-        "sector": null,
-        "speciality": null,
-        "address": null,
-        "phone": null,
-        "opening_hours": null,
-        "emergency": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.840064,
           36.65319
         ]
@@ -43579,47 +43169,6 @@
         "sector": null,
         "speciality": null,
         "address": "Benhamouda, 22000",
-        "phone": null,
-        "opening_hours": null,
-        "emergency": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.644402,
-          35.189878
-        ]
-      },
-      "properties": {
-        "id": "22-00014",
-        "name": "De police",
-        "name_fr": "De police",
-        "name_ar": null,
-        "wilaya_code": "22",
-        "commune_code": "2201",
-        "commune": "Sidi Bel-Abbes",
-        "commune_ar": "سيدي بلعباس",
-        "commune_ar_source": "derived",
-        "lat": 35.189878,
-        "lng": -0.644402,
-        "geo_precision": "exact",
-        "geo_method": "osm_node",
-        "source": "osm",
-        "refs": {
-          "osm": "node/7817989485"
-        },
-        "type": "clinique",
-        "type_label_fr": "Clinique",
-        "type_label_ar": "عيادة / مصحة",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Clinic",
-        "type_label_en_source": "translation",
-        "sector": null,
-        "speciality": null,
-        "address": null,
         "phone": null,
         "opening_hours": null,
         "emergency": null
@@ -57679,47 +57228,6 @@
         "type_label_ar": "عيادة / مصحة",
         "type_label_ar_source": "translation",
         "type_label_en": "Clinic",
-        "type_label_en_source": "translation",
-        "sector": null,
-        "speciality": null,
-        "address": null,
-        "phone": null,
-        "opening_hours": null,
-        "emergency": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.747775,
-          36.070007
-        ]
-      },
-      "properties": {
-        "id": "34-00023",
-        "name": "المركز الطبي الإجتماعي-الشرطة",
-        "name_fr": "Centre Médico-Social de la Police",
-        "name_ar": "المركز الطبي الإجتماعي-الشرطة",
-        "wilaya_code": "34",
-        "commune_code": "3401",
-        "commune": "Bordj Bou Arreridj",
-        "commune_ar": "برج بوعريريج",
-        "commune_ar_source": "derived",
-        "lat": 36.070007,
-        "lng": 4.747775,
-        "geo_precision": "exact",
-        "geo_method": "osm_node",
-        "source": "osm",
-        "refs": {
-          "osm": "node/4715920794"
-        },
-        "type": "centre_sante",
-        "type_label_fr": "Centre de santé",
-        "type_label_ar": "مركز صحي",
-        "type_label_ar_source": "translation",
-        "type_label_en": "Health centre",
         "type_label_en_source": "translation",
         "sector": null,
         "speciality": null,

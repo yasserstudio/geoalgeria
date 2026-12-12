@@ -27,7 +27,7 @@ This is a small monorepo:
 | `packages/djezzy/` | `@geoalgeria/djezzy` | Djezzy boutiques, geocoded retail stores (djezzy.dz) |
 | `packages/mosquees/` | `@geoalgeria/mosquees` | mosques, Wikidata + OpenStreetMap composite (all 69 wilayas) |
 | `packages/sante/` | `@geoalgeria/sante` | public health establishments, EPH/EPSP/EHS/CHU (Ministry of Health), bilingual, geocoded via OSM + Wikidata |
-| `packages/cliniques/` | `@geoalgeria/cliniques` | clinics & proximity-care facilities, 1,914 classified by type (OpenStreetMap), the community tier beside `sante` |
+| `packages/cliniques/` | `@geoalgeria/cliniques` | clinics & proximity-care facilities, 1,902 classified by type (OpenStreetMap), the community tier beside `sante` |
 | `packages/protection-civile/` | `@geoalgeria/protection-civile` | civil protection units, 880 DGPC fire & rescue units, all geocoded (dgpc.dz) |
 | `packages/culture/` | `@geoalgeria/culture` | cultural atlas, protected sites, museums, theatres, libraries + cultural establishments (Ministry of Culture), bilingual, fully geocoded |
 | `packages/agriculture/` | `@geoalgeria/agriculture` | agriculture-sector institutions, DSA, forest conservations, research/training institutes, chambers of agriculture, public offices & groups (Ministry of Agriculture), bilingual, geocoded |

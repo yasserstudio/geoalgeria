@@ -56,15 +56,15 @@
     },
     {
       "path": "packages/cliniques/data/cliniques.json",
-      "sha256": "2061cfa83326df5fa7a3c6dffae4643c2b38b602e66a2ca214e6013c7f4b1483"
+      "sha256": "fa345882db813153a93205de319f960d92cb6abaf647c57934928e7a6b427b53"
     },
     {
       "path": "packages/cliniques/data/metadata.json",
-      "sha256": "be32727ba8be208c2ef5258df9a94eff9a9aea03347c7266e48a718ed1f79a12"
+      "sha256": "f26625e84b55b9cd52fc73b1ab814eb050783fd26eac759e79dd21a11585bfa4"
     },
     {
       "path": "packages/cliniques/data/retired-ids.json",
-      "sha256": "632f08a251d8cff25dea159207fd7014c127737506bb4c498ccdc0cea554d3e4"
+      "sha256": "61e41b18a74ca0b4e7d4184757919b6bb862ba0f66f4ba5144dca70e776aa6cd"
     },
     {
       "path": "packages/culture/data/culture.json",
@@ -333,7 +333,7 @@
   ],
   "total_datasets": 26,
   "total_entities": 34,
-  "total_records": 71260,
+  "total_records": 71248,
   "candidates": 2592,
   "reasons": {
     "approximate_coordinate": 1896,
@@ -781,7 +781,7 @@
     },
     {
       "dataset": "cliniques",
-      "total_records": 1914,
+      "total_records": 1902,
       "candidates": 2,
       "reasons": {
         "approximate_coordinate": 2
@@ -793,11 +793,11 @@
         "title_fr": "Cliniques et structures de soins d'Algérie",
         "title_ar": "عيادات ومرافق الرعاية الصحية في الجزائر",
         "title_en": "Algeria clinics & care facilities",
-        "record_count": 1914,
-        "geocoded_count": 1914,
+        "record_count": 1902,
+        "geocoded_count": 1902,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 1912,
+          "exact": 1900,
           "approximate": 2
         },
         "estimated_universe": null,
@@ -822,20 +822,20 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-08-31",
-        "named": 1607,
+        "named": 1595,
         "by_type": {
           "polyclinique": 405,
-          "clinique": 1143,
-          "salle_de_soins": 199,
+          "clinique": 1135,
+          "salle_de_soins": 198,
           "maternite": 25,
-          "centre_sante": 142
+          "centre_sante": 139
         },
         "by_sector": {
-          "public": 615,
-          "private": 67
+          "public": 614,
+          "private": 66
         },
         "with_phone": 116,
-        "with_address": 652,
+        "with_address": 651,
         "linkage_note": "wilaya_code is derived by point-in-polygon against the 69 wilaya boundaries; commune is the nearest centroid WITHIN that wilaya, so the join never crosses a wilaya boundary. Wilaya is effectively exact, commune is best-effort."
       }
     },
@@ -2407,7 +2407,7 @@
     {
       "dataset": "cliniques",
       "entity": "cliniques.json",
-      "total_records": 1914,
+      "total_records": 1902,
       "candidates": 2,
       "reasons": {
         "approximate_coordinate": 2

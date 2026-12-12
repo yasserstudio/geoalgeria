@@ -12,7 +12,7 @@
 
 </div>
 
-**1,914 geocoded care facilities** across **66 wilayas** of Algeria, every one
+**1,902 geocoded care facilities** across **66 wilayas** of Algeria, every one
 with coordinates, classified by **type** (polyclinique · salle de soins ·
 centre de santé · maternité · clinique), most with Arabic and/or French names,
 and commune/wilaya linkage. Extracted from **OpenStreetMap**. This is the
@@ -29,7 +29,7 @@ npm install @geoalgeria/cliniques
 ```js
 import cliniques from "@geoalgeria/cliniques";
 
-const all = cliniques.cliniques();   // 1,914 geocoded care facilities
+const all = cliniques.cliniques();   // 1,902 geocoded care facilities
 
 // The public proximity tier of one wilaya
 const proximite = cliniques.cliniquesByWilaya("16")
@@ -41,7 +41,7 @@ const urgences = all.filter((c) => c.emergency);
 
 ## What you can build
 
-- **"Care near me" locators**, coordinates on all 1,914 records, ready for a map
+- **"Care near me" locators**, coordinates on all 1,902 records, ready for a map
   or nearest-facility distance sorting.
 - **Proximity-care coverage maps**, count polycliniques and salles de soins per
   commune or wilaya, the structures Algerians actually walk into first.
@@ -52,16 +52,16 @@ const urgences = all.filter((c) => c.emergency);
 
 | Dataset | Count | Coordinates | Notes |
 | --- | --- | --- | --- |
-| Care facilities | **1,914** | ✅ all | 1,607 named, 66 wilayas |
+| Care facilities | **1,902** | ✅ all | 1,595 named, 66 wilayas |
 
 **By type**
 
 | Type | Count | Meaning |
 | --- | --- | --- |
-| `clinique` | 1,143 | clinic (عيادة / مصحة), mostly private practice-level care |
+| `clinique` | 1,135 | clinic (عيادة / مصحة), mostly private practice-level care |
 | `polyclinique` | 405 | polyclinique (عيادة متعددة الخدمات), public proximity tier |
-| `salle_de_soins` | 199 | salle de soins / dispensaire (قاعة علاج / مستوصف) |
-| `centre_sante` | 142 | centre de santé / centre de soins (مركز صحي) |
+| `salle_de_soins` | 198 | salle de soins / dispensaire (قاعة علاج / مستوصف) |
+| `centre_sante` | 139 | centre de santé / centre de soins (مركز صحي) |
 | `maternite` | 25 | maternité / clinique d'accouchement (مصحة توليد) |
 
 > **This is an OpenStreetMap extract, not an official registry.** Coverage is
@@ -84,7 +84,7 @@ const urgences = all.filter((c) => c.emergency);
 > sante's other 535 records carry no OSM reference at all, so the same physical
 > establishment can still appear in both packages, under different coordinates
 > and different ids, with nothing mechanical to detect it. The two describe
-> different tiers of a health system, so adding 657 to 1,914 counts nothing real.
+> different tiers of a health system, so adding 657 to 1,902 counts nothing real.
 
 **Type is inferred from the name.** A polyclinique names itself
 polyclinique/عيادة متعددة الخدمات, a salle de soins قاعة علاج/مستوصف/dispensaire,
@@ -97,19 +97,20 @@ the three specific types. Everything left over is `clinique`, including the 307
 unnamed clinic-tagged points, which the tag alone already identifies as care
 facilities.
 
-**What was excluded, and why.** The pull returns 2,962 OSM elements; 981 are
+**What was excluded, and why.** The pull returns 2,962 OSM elements; 994 are
 dropped before anything is emitted:
 
 | Excluded | Count | Reason |
 | --- | --- | --- |
-| `hopital` | 363 | hôpital / مستشفى / المؤسسة الاستشفائية / EPH / EHS / EHU / centre anti-cancer, the registry tier (`@geoalgeria/sante`) |
+| `hopital` | 361 | hôpital / مستشفى / المؤسسة الاستشفائية / EPH / EHS / EHU / centre anti-cancer, the registry tier (`@geoalgeria/sante`) |
 | `unnamed_hospital` | 243 | no name at all *and* tagged as a hospital, so it cannot be told apart from the registry tier |
-| `sante_overlap` | 86 | the OSM element is one a `@geoalgeria/sante` **hospital-tier** record (CHU/EPH/EHS) already ships, whatever it is named here. Elements referenced by a sante *EPSP* record are not excluded: there the reference is a geocoding anchor on the entity's seat and the element is usually a facility this package should carry |
+| `sante_overlap` | 88 | the OSM element is one a `@geoalgeria/sante` **hospital-tier** record (CHU/EPH/EHS) already ships, whatever it is named here. Elements referenced by a sante *EPSP* record are not excluded: there the reference is a geocoding anchor on the entity's seat and the element is usually a facility this package should carry |
 | `sante_part` | 7 | another OSM element of a hospital `@geoalgeria/sante` already ships: tagged as a hospital, within 40 m of sante's own element, and carrying that element's street and city |
 | `sante_double_mapping` | 1 | a second OSM element for a place `@geoalgeria/sante` publishes, within 40 m of sante's element and sharing a Loose name key with it |
-| `military` | 1 | a military facility. No military location appears anywhere in the project (project decision, 2026-10-29), so the element is excluded by its OSM id, whatever a later edit renames it to |
+| `military` | 3 | a military facility. No military location appears anywhere in the project (project decision, 2026-10-29), so the element is excluded by its OSM id, whatever a later edit renames it to |
+| `police` | 10 | a police facility (Gendarmerie or DGSN). No police location appears in the project either (project decision, 2026-11-17); excluded by OSM id the same way |
 | `cabinet` | 96 | single-practitioner practice: the word cabinet, or a name that is just a practitioner (Dr X, الطبيب …) |
-| `epsp_entity` | 105 | the EPSP administrative entity itself (its facilities stay) |
+| `epsp_entity` | 106 | the EPSP administrative entity itself (its facilities stay) |
 | `hospital_subfeature` | 54 | part of a hospital mapped as its own point: an entrance, a ward, "Service de radiologie", a bare "urgences". When the name also says hospital the record is reported as `hopital` instead |
 | `pharmacie` | 6 | pharmacy, belongs to [`@geoalgeria/pharmacies`](https://www.npmjs.com/package/@geoalgeria/pharmacies) |
 | `chu` | 14 | centre hospitalo-universitaire |
@@ -131,8 +132,8 @@ EPH (public).
 structurally for `polyclinique` and `salle_de_soins` (both are public structures
 of the Algerian proximity-care system by definition); `private` on
 `operator:type=private` or a privé/خاصة name read across every name tag, since a
-record can carry its only ownership signal in `name:en`. 615 records are public,
-67 private, and the remaining 1,232 stay `null`. Most cliniques are private in
+record can carry its only ownership signal in `name:en`. 614 records are public,
+66 private, and the remaining 1,222 stay `null`. Most cliniques are private in
 practice, but the map does not say so, so the field does not pretend to know.
 
 **Also on each record:** `speciality` (from OSM `healthcare:speciality`, on 165
@@ -166,7 +167,7 @@ const all: Clinique[] = cliniques.cliniques();
 
 ```
 data/
-  cliniques.json              # 1,914 care facilities (array)
+  cliniques.json              # 1,902 care facilities (array)
   metadata.json               # sources, counts, coverage, updated
   csv/cliniques.csv           # repo + Release bundle (not in npm tarball)
   geojson/cliniques.geojson   # Point features
