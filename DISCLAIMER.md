@@ -20,7 +20,11 @@ imply any association or endorsement.
 The datasets are **compiled from publicly available sources**, official regulatory
 listings (e.g. the Banque d'Algérie's published list of licensed institutions in the
 *Journal Officiel*) and each organisation's own **public** website or locator, and
-are **redistributed for reference**. Factual information such as names, addresses,
+fall into three classes: open data under the ODbL (the packages built on
+OpenStreetMap), factual public listings from ministries and agencies (reuse with
+credit to the source; no open licence is granted), and operator-owned records
+(Algérie Poste, SOGRAL, telecom operators, banks, delivery companies, DGPC),
+**redistributed for reference**. Factual information such as names, addresses,
 postal codes, and identifiers is not, in itself, subject to copyright. Where a data
 point could not be confirmed against an official source, it is left empty rather than
 guessed.
@@ -57,6 +61,9 @@ requests are handled promptly.
 ## Licensing
 
 - **Code** (loaders, scripts, schema, TypeScript types): [MIT](LICENSE).
-- **Data** (the compiled facts): redistributed for reference under the MIT terms;
-  attribution to GeoAlgeria is appreciated. You remain responsible for complying with
-  the terms of the original/underlying sources for your particular use.
+- **Data**: each package's `LICENSE` names its class. Data derived from OpenStreetMap is
+  under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/); factual
+  public listings are reused with credit to the source and to GeoAlgeria; operator-owned
+  records are redistributed for reference under the operator's terms. You remain
+  responsible for complying with the terms of the original/underlying sources for
+  your particular use.

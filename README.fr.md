@@ -272,7 +272,7 @@ GeoAlgeria est gratuit. Le code est sous licence MIT et chaque paquet indique se
 
 ## Licence et avertissement
 
-**Code :** [MIT](LICENSE). **Données :** compilées à partir de sources officielles publiques (le *Journal Officiel*, Algérie Poste, ANEM, ANAC, le site public de chaque opérateur/institution) et redistribuées pour référence.
+**Code :** [MIT](LICENSE). **Données :** trois classes. Données ouvertes sous ODbL, pour les paquets construits sur OpenStreetMap. Listes publiques factuelles de ministères et d'organismes, que vous réutilisez en citant la source (aucune licence ouverte n'est accordée). Enregistrements appartenant aux opérateurs (Algérie Poste, SOGRAL, opérateurs télécoms, banques, sociétés de livraison, DGPC), redistribués pour référence selon les conditions de l'opérateur.
 
 Le `package.json` de chaque paquet déclare ses conditions exactes (une expression SPDX, ou `SEE LICENSE IN LICENSE`) et son propre fichier `LICENSE` porte les conditions de données en entier.
 
