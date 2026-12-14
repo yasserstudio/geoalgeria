@@ -52,11 +52,14 @@ const inBabEzzouar = pdv.filter((p) => p.commune === "BAB EZZOUAR");
 | Agences (*Agence Mobilis*) | **164** | ✅ les 164 | bilingue FR/AR, 65/69 wilayas |
 | Points de vente agréés | **12 180** | ❌ aucune | nom FR + adresse + commune |
 
-> Les points de vente constituent un **annuaire au niveau communal** : la source
-> ne fournit pas de coordonnées pour eux. Pour les cartographier, agrégez-les
-> aux centroïdes des communes (jointure de `commune_code` avec les communes de
-> [`geoalgeria`](https://www.npmjs.com/package/geoalgeria)) ou géocodez les
-> adresses vous-même.
+> Les points de vente constituent un **annuaire au niveau communal** : Mobilis
+> ne publie aucune coordonnée pour eux, ni sur son localisateur de magasins ni
+> dans les données qui l'alimentent. Pour les cartographier, agrégez-les aux
+> centroïdes des communes (jointure de `commune_code` avec les communes de
+> [`geoalgeria`](https://www.npmjs.com/package/geoalgeria)). Géocoder les
+> adresses ne les place pas : les cartes ouvertes ne contiennent presque aucune
+> de ces adresses de rue, et la recherche des noms de boutiques n'en retrouve
+> qu'une poignée sur les 12 180 (deux essais faits en 2026).
 
 ## Formats
 

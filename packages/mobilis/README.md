@@ -52,10 +52,13 @@ const inBabEzzouar = pdv.filter((p) => p.commune === "BAB EZZOUAR");
 | Agencies (*Agence Mobilis*) | **164** | ✅ all 164 | bilingual FR/AR, 65/69 wilayas |
 | Approved points of sale | **12,180** | ❌ none | FR name + address + commune |
 
-> The points of sale are a **commune-level directory**, the source carries no
-> coordinates for them. To map them, aggregate to commune centroids (join
-> `commune_code` to the [`geoalgeria`](https://www.npmjs.com/package/geoalgeria)
-> communes) or geocode the addresses yourself.
+> The points of sale are a **commune-level directory**: Mobilis publishes no
+> coordinates for them, neither on its store locator nor in the data behind it.
+> To map them, aggregate to commune centroids (join `commune_code` to the
+> [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) communes). Geocoding
+> the addresses does not place them: open maps hold almost none of these street
+> addresses, and searching the shop names finds only a handful of the 12,180
+> (both tested in 2026).
 
 ## Formats
 
