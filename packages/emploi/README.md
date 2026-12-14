@@ -37,9 +37,9 @@ const reggane = alem.filter((a) => a.name.includes("Reggane"));
 
 ## What you can build
 
-- **Agency locators** – coordinates on (almost) every record, ready for distance sorting or a map.
-- **Contact directories** – phone, fax, email, and manager per agency.
-- **Maps** – drop-in GeoJSON point layers for the whole employment network.
+- **Agency locators**: coordinates on (almost) every record, ready for distance sorting or a map.
+- **Contact directories**: phone, fax, email, and manager per agency.
+- **Maps**: drop-in GeoJSON point layers for the whole employment network.
 
 ## What's inside
 
@@ -50,7 +50,7 @@ const reggane = alem.filter((a) => a.name.includes("Reggane"));
 
 **Casing.** Latin agency names and addresses are written in normal case
 ("ALEM Reggane"); acronyms such as ALEM or AWEM stay in capitals, and manager
-names and served communes are kept exactly as ANEM writes them.
+names and served communes are kept exactly as ANEM writes them. A French ordinal is written joined to its number ("1er").
 
 ## Formats
 
@@ -116,12 +116,14 @@ data/
 `id` is a stable `{wilaya_code}-{seq}` key synthesized by GeoAlgeria, unique
 across the merged `agencies()` set (AWEM ids never contain a dash, ALEM ids
 always do), ANEM's own `code` is kept too but is missing on some records and
-not unique, so prefer `id`. `commune_code`/`commune` are currently `null` on
-every record, ANEM's source resolves to wilaya only, not commune. `wilaya_code`
+not unique, so prefer `id`. `commune` is `null` on every record: ANEM's source
+resolves to wilaya only, not commune. `commune_code` is `null` too, except on the 17 ALEM that a reviewed correction moved to a new wilaya (see Source). `wilaya_code`
 joins to GeoAlgeria's `wilaya_code`.
 
-**AWEM (wilaya agency)** – same shape, `id` = the 2-digit `wilaya_code`, keyed by
+**AWEM (wilaya agency)**: same shape, `id` = the 2-digit `wilaya_code`, keyed by
 `name` / `address` / `phone` / `manager` with `lat`/`lng`.
+
+**Address, Arabic commune and review fields.** `address` is `null` on 5 records (2 AWEM, 3 ALEM): it was either missing at ANEM or only named the agency's own commune. The 17 ALEM with a `commune_code` also carry `commune_ar`, the commune's Arabic name, with `commune_ar_source: "derived"`. The 19 ALEM that took a reviewed correction (17 moved to a new wilaya, 2 with a corrected point) carry `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence`. `geo_method` is `"anem"` for the 327 agencies placed by ANEM's own coordinate, `"osm_node"` or `"osm_way"` for the 2 corrected points, and `null` for the 2 ALEM with no coordinate. `geo_precision` is `"exact"` for 312 agencies and `"approximate"` for 17. In the CSV, read columns by name, not by position.
 
 ## Need the administrative divisions too?
 

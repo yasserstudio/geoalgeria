@@ -38,7 +38,7 @@ import { pharmacies } from "@geoalgeria/pharma";
 
 ## المصدر والترخيص
 
-كل عضو يحمل مصدره ونسبته الخاصة (انظر README الخاص به) – سجل الوزارة لـ `industrie`، وOpenStreetMap (ODbL) لـ `pharmacies`. شيفرة الحزمة تحت رخصة MIT (انظر [LICENSE](LICENSE)).
+كل عضو يحمل مصدره ونسبته الخاصة (انظر README الخاص به): سجل الوزارة لـ `industrie`، وOpenStreetMap (ODbL) لـ `pharmacies`. شيفرة الحزمة تحت رخصة MIT (انظر [LICENSE](LICENSE)).
 
 ## أسئلة؟
 

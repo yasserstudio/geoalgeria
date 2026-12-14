@@ -31,16 +31,16 @@ const springs = tourisme.thermalSprings();        // 282
 const inTipaza = tourisme.byWilaya(42);           // all tourism sites in wilaya 42
 const ruins = tourisme.byLayer("historic");       // 1,178 historic sites
 
-// Everything has lat/lng – distance-sort, map, or nearest-site in a few lines.
+// Everything has lat/lng, distance-sort, map, or nearest-site in a few lines.
 ```
 
 ## What you can build
 
-- **Tourism apps** – searchable directory of hotels, attractions and historic sites by wilaya.
-- **Nearest-site lookups** – coordinates on every record, ready for distance sorting.
-- **Maps** – drop-in GeoJSON point layers for the full tourism network.
-- **Thermal-spring guides** – temperature, flow rate, altitude and mineral composition data for 282 springs.
-- **Heritage & culture** – Wikipedia/Wikidata-linked historic sites, monuments and archaeological sites.
+- **Tourism apps**: searchable directory of hotels, attractions and historic sites by wilaya.
+- **Nearest-site lookups**: coordinates on every record, ready for distance sorting.
+- **Maps**: drop-in GeoJSON point layers for the full tourism network.
+- **Thermal-spring guides**: temperature, flow rate, altitude and mineral composition data for 282 springs.
+- **Heritage & culture**: Wikipedia/Wikidata-linked historic sites, monuments and archaeological sites.
 
 ## What's inside
 
@@ -65,7 +65,7 @@ hostels and rest centres and one police housing block on the lodging layer, and 
 police brigade the attractions layer had picked up. A 3rd Military Region facility in service,
 tagged as a theme park on the attractions layer, followed the same day, with the Mers el-Kébir fort,
 which stands inside the naval base in service. Their ids are reserved for good in
-[`data/retired-ids.json`](data/retired-ids.json). Colonial-era military heritage stays:
+[`data/retired-ids.json`](data/retired-ids.json), which holds 90 reserved ids in all. Colonial-era military heritage stays:
 old forts, city walls, barracks, former French army camps and the CIEES launch pads used from
 1952 to 1967 are published as heritage.
 
@@ -77,6 +77,11 @@ plots in Ouargla numbered "2-10" to "2-12", a hotel named "2015" and four housin
 tagged as artworks or attractions ("435 logts", "Cité 96 logts", "Cite 800 log chahmi",
 "logement lpp -chantier-"). Twenty-two more left the same day, named only by a block, plot
 or survey label such as "A1", "CS2", "D1", "HR001" or "Îlot 616".
+
+A Wikidata item id is not a name either. The Dahredj cave in Guelma (`attraction-847`) was named
+by its bare item id, "Q138820394"; it is now "Dahredj", from the item's only label. The memorial
+"1954-1962" (`historic-667`) keeps its name, because the years of the War of Independence are
+its name.
 
 ## Formats
 
@@ -114,7 +119,7 @@ data/
 
 ## Record shape
 
-**Lodging** – hotels, hostels, guest houses:
+**Lodging** (hotels, hostels, guest houses):
 
 ```json
 {
@@ -143,19 +148,36 @@ data/
 correction moved into the wilaya a reform gave their commune (quality/overrides/tourisme.json),
 which carry the `commune_code` the correction was derived from.
 
+Five records carry an Arabic commune name, `commune_ar`, with `commune_ar_source: "derived"`
+(taken from our communes, see ADR 0007): two lodging, two attractions and one thermal spring. A
+lodging or attraction can have a `commune_ar` while its `commune` is null. Every other record
+leaves both fields out.
+
 Optional contact and classification fields are present where the source publishes them, and
-absent otherwise, never null. On lodging: `address` (206 records), `phone` (204, several
+absent otherwise, never null. On lodging: `address` (206 records), `phone` (203, several
 numbers `;`-separated as OSM tags them), `website` (84), `stars` (60) and `rooms` (24). On
-attractions: `description` (26). On historic sites: `heritage_status` (17, e.g.
-`"part of UNESCO World Heritage Site"`) and `heritage` (12, the OSM protection level).
+attractions: `description` (23). On historic sites: `heritage_status` (17, e.g.
+`"part of UNESCO World Heritage Site"`) and `heritage` (12, the OSM protection level). `address` is left out when it only named a locality
+(one lodging, "Centre ville").
 
-Most records on these four layers come from OpenStreetMap, but 115 come from Wikidata instead
-(32 attractions, 75 historic sites, 8 parks). Those carry `source` and `geo_method` of
-`"wikidata"` and a `refs.wikidata` QID with no `refs.osm`, they are CC0, not ODbL, so filter
-on `source` if the distinction matters for your attribution. In all, 236 records carry a
-Wikidata QID and 100 a Wikipedia sitelink.
+Most records on these four layers come from OpenStreetMap, but 110 come from Wikidata instead
+(32 attractions, 75 historic sites, 3 parks). Those carry a `source` of `"wikidata"` and a
+`refs.wikidata` QID with no `refs.osm`. Their `geo_method` is `"wikidata"` too, except on
+`attraction-842`, whose point a review moved to an OpenStreetMap node. They are CC0, not ODbL,
+so filter on `source` if the distinction matters for your attribution. In all, 236 records carry
+a Wikidata QID and 100 a Wikipedia sitelink.
 
-**Thermal spring** – ASAL Geoportail sourced, with physical properties:
+**Reviewed corrections.** Nine records carry `review_status: "corrected"`, with `reviewed_at`,
+`reviewed_by` and `review_evidence` (a list of URLs). Five were moved into the wilaya a reform
+gave their commune: two lodging, two attractions and one thermal spring. Three had their point
+replaced by an OpenStreetMap node and now read `geo_method: "osm"`: `attraction-842` (a cave
+that keeps `source: "wikidata"`) and two thermal springs, `thermal-spring-61` and
+`thermal-spring-64`, which keep `source: "asal"`. One, `attraction-847`, was named from its
+Wikidata item. The decisions are in `quality/overrides/tourisme.json` in the repository, which
+also records two review candidates closed without a change. The CSV files carry `commune_ar`,
+`commune_ar_source` and the review columns, so read CSV columns by name, not position.
+
+**Thermal spring** (ASAL Geoportail sourced, with physical properties):
 
 ```json
 {
@@ -198,7 +220,7 @@ when you *only* need tourism data.
 ## Quality floor
 
 The repository test suite guards this snapshot against silent regressions:
-bilingual French + Arabic naming must stay at or above 28.8%, every geocoded
+bilingual French + Arabic naming must stay at or above 28.76%, every geocoded
 record must keep `geo_precision` and `geo_method`, the currently sourced lodging
 contact/detail fields cannot shrink, and cross-category OpenStreetMap references
 stay explicitly bounded. These are regression floors, not completeness claims;
@@ -208,11 +230,11 @@ a larger verified refresh may raise them.
 
 Data comes from three sources:
 
-- **ASAL Geoportail** – thermal springs (temperature, flow rate, altitude, mineral composition).
+- **ASAL Geoportail**: thermal springs (temperature, flow rate, altitude, mineral composition).
   Public government data.
-- **OpenStreetMap** – hotels, attractions, historic sites, and parks. Licensed under
+- **OpenStreetMap**: hotels, attractions, historic sites, and parks. Licensed under
   [ODbL](https://opendatacommons.org/licenses/odbl/).
-- **Wikidata** – heritage sites, museums, and park metadata. Licensed under
+- **Wikidata**: heritage sites, museums, and park metadata. Licensed under
   [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 ## Licence & attribution

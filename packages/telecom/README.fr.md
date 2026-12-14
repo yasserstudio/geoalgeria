@@ -43,9 +43,9 @@ const sites: CoverageSite[] = telecom.coverage("5G");
 
 ## Ce que vous pouvez construire
 
-- **Vérificateurs de couverture 5G** – « y a-t-il de la 5G près de chez moi / dans ma wilaya ? »
-- **Comparaison entre opérateurs** – empreinte Djezzy / Mobilis / Ooredoo par wilaya/commune.
-- **Cartes** – couches de points GeoJSON prêtes à l'emploi pour le déploiement 5G.
+- **Vérificateurs de couverture 5G** : « y a-t-il de la 5G près de chez moi / dans ma wilaya ? »
+- **Comparaison entre opérateurs** : empreinte Djezzy / Mobilis / Ooredoo par wilaya/commune.
+- **Cartes** : couches de points GeoJSON prêtes à l'emploi pour le déploiement 5G.
 
 ## Contenu
 
@@ -65,19 +65,23 @@ qui l'a tranchée.
 > emplacements de **sites cellulaires** ; Ooredoo publie des points au **niveau
 > communal** dans les communes couvertes (quelques communes en comportent
 > plusieurs). Les cercles affichés sur ces cartes ont un rayon fixe d'affichage,
-> **pas une mesure de couverture RF** – considérez-les comme des points de
+> **pas une mesure de couverture RF**. Considérez-les comme des points de
 > *présence* 5G, et non comme des polygones de couverture.
 
 Dix-huit enregistrements Djezzy et six enregistrements Mobilis restent sans
 coordonnées : la wilaya et la commune publiées par l'opérateur contredisent le
 point affiché. Les justificatifs
 de revue sont conservés, tandis que ces faux points sont retirés des champs
-cartographiques et du GeoJSON jusqu'à vérification de coordonnées de remplacement.
+cartographiques et du GeoJSON jusqu'à vérification de coordonnées de remplacement. Au total,
+33 enregistrements portent `review_status: "corrected"`, avec `reviewed_at`, `reviewed_by` et
+`review_evidence` : ces 24 points retirés, les huit corrections de wilaya, et un nom Djezzy,
+`djezzy-286cf94803`, rétabli en « Cité Houaoura » après la perte d'un octet en amont. Les
+corrections sont listées dans `quality/overrides/telecom.json` du dépôt.
 
 ## Organisation (évolutive)
 
 Les fichiers sont nommés par **technologie et opérateur**, de sorte que l'ajout
-d'une nouvelle génération est purement additif – rien n'est renommé :
+d'une nouvelle génération est purement additif, rien n'est renommé :
 
 ```
 data/
@@ -132,6 +136,16 @@ pas sont `null` (Djezzy ne publie aucune commune ; Mobilis et Ooredoo publient 
 nom de commune mais pas d'adresse). Pour Ooredoo, `name` est la commune couverte et les
 points sont `approximate` (`operator_commune_point`) : un point par commune
 couverte, pas un site cellulaire.
+`name_ar` et `name_ar_source` (toujours `"derived"`, tirés de nos communes) donnent le nom arabe
+d'un site dont le nom n'est qu'une commune de sa wilaya, avec au plus un numéro à la fin
+(« Dar El Beida_1 » donne « الدار البيضاء 1 ») : 2 679 points Mobilis, 154 Ooredoo et 59 Djezzy,
+soit 2 892 au total. Les autres enregistrements n'ont pas ces deux champs. `address` vaut `null`
+quand elle ne nommait qu'un lieu où l'enregistrement se trouve déjà (268 enregistrements Djezzy,
+par exemple « Oran » ou « Setif »). Neuf noms Djezzy que l'opérateur publie doublement encodés
+(« CitÃ© Mimouni ») sont décodés en vrais caractères (« Cité Mimouni »), et le validateur refuse
+toute chaîne publiée qui contient encore du texte corrompu. Les fichiers CSV portent les colonnes
+`name_ar`, `name_ar_source`, `commune_ar_source` et les colonnes de revue : lisez les colonnes du
+CSV par leur nom, pas par leur position.
 
 **Casse.** Les noms et adresses de sites en caractères latins sont écrits en
 casse normale (« Ain Benian ») ; les sigles comme AADL ou ZI restent en
@@ -140,7 +154,7 @@ majuscules, et les noms de commune restent tels que chaque opérateur les écrit
 ## Besoin des divisions administratives ?
 
 Pour les wilayas, dairas et communes, utilisez le paquet principal
-**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – c'est lui qui
+**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** : c'est lui qui
 vous permet de convertir un `wilaya_code` en polygone ou en nom.
 
 ## Source et régénération
@@ -157,14 +171,18 @@ GeoAlgeria. Les opérateurs utilisent le schéma à 58 wilayas ; un point Mobil
 n'est affecté à une nouvelle wilaya que si une correspondance française ou arabe exacte, actuelle ou issue du registre ONS 2021
 et le polygone concordent. Les écritures sont
 tout-ou-rien : un opérateur en échec n'écrase jamais des données valides
-commitées avec un jeu partiel.
+commitées avec un jeu partiel. Deux sites Djezzy sont retirés et réservés dans
+[`data/retired-ids.json`](data/retired-ids.json) : `djezzy-e5a11f8ee5` (un hôpital militaire) et
+`djezzy-978cf32ab9` (un commandement de gendarmerie, El Khroub). Le projet ne publie aucun lieu
+militaire ni de police : le script les écarte à chaque extraction. Un site dont le libellé ne nomme
+qu'un quartier (« Cite Police Sahraoui_1 ») reste.
 
 ## Licence et attribution
 
 Le code est sous [MIT](LICENSE). Les données sous-jacentes sont la propriété des
 opérateurs respectifs (**Djezzy**, **Mobilis**, **Ooredoo**), redistribuées à
 titre de référence et pour alimenter
-[GeoAlgeria](https://geoalgeria.com). Le déploiement 5G est en cours – chaque
+[GeoAlgeria](https://geoalgeria.com). Le déploiement 5G est en cours, chaque
 reconstruction reflète ce que les cartes des opérateurs montrent à ce moment ;
 vérifiez auprès des opérateurs pour des informations officielles et en temps
 réel.

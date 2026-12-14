@@ -24,29 +24,29 @@ npm install @geoalgeria/livraison
 ```js
 import livraison from "@geoalgeria/livraison";
 
-const all = livraison.carriers();                    // 16 carriers
+const all = livraison.carriers();                    // 18 carriers
 const yalidine = livraison.carrierById("yalidine");  // one carrier
 const inAlgiers = livraison.stopdesksByWilaya(16);    // stop-desks in wilaya 16
 const guepexDesks = livraison.stopdesksByCarrier("guepex");
 const reach = livraison.coverageByCarrier("yalidine"); // wilayas it serves
 
-// Every stop-desk has lat/lng – nearest-desk, map, or distance-sort in a few lines.
+// Every stop-desk has lat/lng: nearest-desk, map, or distance-sort in a few lines.
 ```
 
 ## What you can build
 
-- **Nearest stop-desk** – coordinates on every stop-desk, ready for distance sorting.
-- **Checkout drop-off pickers** – list a carrier's desks in the buyer's wilaya.
-- **Carrier comparison** – registry of who operates, their model (stop-desk vs home), and COD support.
-- **Maps** – drop-in GeoJSON point layer for the whole open stop-desk network.
+- **Nearest stop-desk**: coordinates on every stop-desk, ready for distance sorting.
+- **Checkout drop-off pickers**: list a carrier's desks in the buyer's wilaya.
+- **Carrier comparison**: registry of who operates, their model (stop-desk vs home), and COD support.
+- **Maps**: drop-in GeoJSON point layer for the whole open stop-desk network.
 
 ## What's inside
 
 | Dataset | Count | Geocoded | Notes |
 | --- | --- | --- | --- |
-| Carriers (`carriers.json`) | **18** | – | registry: name, website, model, COD, scope, data openness, API |
+| Carriers (`carriers.json`) | **18** | no | registry: name, website, model, COD, scope, data openness, API |
 | Stop-desks (`stopdesks.json`) | **650** | ✅ all | id, operator, name, `name_ar`, address, commune, `wilaya_code`, lat/lng |
-| Coverage (`coverage.json`) | **12** | – | per-carrier wilaya/commune stop-desk presence |
+| Coverage (`coverage.json`) | **12** | no | per-carrier wilaya/commune stop-desk presence |
 
 Stop-desks span **64 wilayas**, every one geocoded. `wilaya_code` links against the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) 69-wilaya model.
@@ -57,7 +57,7 @@ Algeria has 90+ delivery companies, but only a few publish their agency location
 openly. The **registry** covers the field (the major carriers and what each is); the
 **geocoded layer** covers the carriers that publish locations openly:
 
-- the **Yalidine + Guepex relay ecosystem** – Yalidine, Guepex, and the operators that
+- the **Yalidine + Guepex relay ecosystem**: Yalidine, Guepex, and the operators that
   ride their shared network (EasyAndSpeed, WeCanServices, SpeedMail, Zimou Express);
 - **Anderson**, **Noest**, **Maystro**, **ZR Express**, **Swift Express** and
   **HHD Express**, six independent networks, each geocoded from the Google Maps link on its
@@ -110,6 +110,7 @@ data/
 {
   "id": "160101",
   "name": "Agence Sacré-Cœur",
+  "name_ar": null,
   "wilaya_code": "16",
   "commune_code": null,
   "commune": "Alger Centre",
@@ -126,6 +127,8 @@ data/
 
 `geo_precision` is `"exact"` on 648 of the 650 stop-desks and `"approximate"` on two: ZR Express publishes its Constantine sorting centre and its Zouaghi office on one operator pin, and a coordinate two desks share is not a per-desk point, so both are published as approximate.
 
+`name_ar` is filled on the 77 ZR Express desks, which publish an Arabic name, and `null` on the other 573. `address` is `null` on 120 stop-desks: Maystro and ZR Express (115 desks) publish none, 3 more have none at the source, and 2 named only their own commune, which `commune` already says (#605).
+
 `metadata.json` also carries `carried_pins`: the desks shipping a coordinate the latest refresh did not read, each with its id, its name and the date of the run that did read it. `metadata.sources[].retrieved` dates the carrier's list, this dates the pin itself. The list is empty when every carrier link resolved, and joins `stopdesks.json` by id.
 
 ```json
@@ -141,8 +144,8 @@ data/
   "api": "documented",
   "notes": "Largest COD network; publishes an open geocoded stop-desk table that also lists partner operators (federated relay). Documented developer API (centers/communes/wilayas) is merchant-key gated.",
   "in_stopdesks": true,
-  "stopdesk_count": 93,
-  "stopdesk_wilaya_count": 54
+  "stopdesk_count": 105,
+  "stopdesk_wilaya_count": 55
 }
 ```
 
@@ -160,7 +163,7 @@ when you *only* need delivery data.
 
 **Casing.** Latin stop-desk names and addresses are written in normal case: "RUE
 BAHLOUL BRAHIM" becomes "Rue Bahloul Brahim". Acronyms such as APC, CNAS or ONA
-stay in capitals.
+stay in capitals. A French ordinal is written joined to its number ("1er", "1re", "4e").
 
 ## Source
 

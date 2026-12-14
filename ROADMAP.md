@@ -122,6 +122,16 @@ reads as further along than it is.
   service and no change. Routes are 179 nonstop and 9 planned, 80 endpoints.
   _(logged 2026-11-21, resolved 2026-11-28)_
 
+- [ ] **Four planned destinations to promote when they fly** (#411, sections 40
+  and 41). Bamako (`alg-bko`, `bko-alg`) is `verified` on Air Algérie's own
+  announcement, with bookings from 2 Jan 2027. Athens, Muscat and Warsaw are
+  `listed` on AeroRoutes schedule filings, on the Owner's decision of
+  11 Dec 2026. Promote each one to `routes()` only on a dated report that it
+  flew (section 36): Athens after 24 Dec 2026, Bamako after 2 Jan 2027, Warsaw
+  after 28 Mar 2027, Muscat after 17 Jun 2027. Routes are 178 nonstop and 21
+  planned, 83 endpoints.
+  _(logged 2026-12-14)_
+
 - [ ] **The Kuwait-Amman rotation has no tracker data at all, re-check after 3 Nov
   2026.** `AH 4064` and `AH 4065` were both looked up on Flightradar24 on 30 Oct
   and neither number carries any history or any schedule. `alg-kwi`, `kwi-amm` and
@@ -649,6 +659,16 @@ reads as further along than it is.
 ---
 
 ## Recently closed
+
+- **Release batch 2026-20** (to publish on 2026-12-15, Version PR #393; data
+  main `61cb49b5` after #411 and #412): seven major bumps to 3.0.0
+  (`geoalgeria`, `poste`, `mobilis`, `ooredoo`, `djezzy`, `emploi`,
+  `gares-routieres`), because an address that only named a locality is now
+  `null` (#605). Also: French and English names for 1,970 Arabic-only records
+  (#611), Arabic names for the transport packages (#497, #609, #493), 147
+  nameless records named (#604), road addresses (#606), military and police
+  places retired (#603), outline centres counted as exact (ADR 0008), and
+  aviation 2.12.0 with four planned destinations (#411).
 
 - **Release batch 2026-19** (2026-12-06, Version PR #385, merge `53b789f0`):
   `geoalgeria` 2.8.0 (wilaya outlines dissolved from the commune coverage,

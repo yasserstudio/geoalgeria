@@ -35,9 +35,9 @@ banques.byId("BNA");          // → Banque Nationale d'Algérie (by id or acron
 
 | Dataset | Count | Notes |
 | --- | --- | --- |
-| Banks | **21** | 7 public · 14 foreign-owned – RIB bank code, name FR/AR, ownership + parent, country, SWIFT/BIC, HQ |
+| Banks | **21** | 7 public · 14 foreign-owned: RIB bank code, name FR/AR, ownership + parent, country, SWIFT/BIC, HQ |
 | Financial institutions | **8** | leasing, refinancing & mutual-credit entities (non-deposit) |
-| Branch locations | **1,704** | **all 21 banks** – name, address, phone, wilaya, coordinates; 1,388 geocoded; **67/69 wilayas** |
+| Branch locations | **1,704** | **all 21 banks**: name, address, phone, wilaya, coordinates; 1,388 geocoded; **67/69 wilayas** |
 
 Every record carries `wilaya_code` (head office) linked to the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) 69-wilaya model.
@@ -100,6 +100,16 @@ Every record carries `wilaya_code` (head office) linked to the
   is kept exactly as each bank writes it. `node scripts/fetch.mjs --cache`
   re-emits the committed branches offline.
 
+**French and English names.** 133 branches named in Arabic only carry our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007). An unmarked name is the source's own.
+
+**Branch points.** `geo_method` is `bank_locator` (1,293 branches: 1,152 exact, 141 approximate), `osm_node` (72, exact), `osm_way` (19, approximate), `overture_place` (2, exact) or `commune_centroid` (2, approximate). The 316 address-only branches have `null` for `lat`, `lng`, `geo_precision` and `geo_method`. A branch whose point is a reviewed correction also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence`.
+
+**Branch addresses.** `address` is `null` (25 branches) when the source gives none, or gives only the commune the branch already sits in.
+
+**Communes in Arabic.** The 6 branches with a commune carry `commune_ar`, its Arabic name, and `commune_ar_source: "derived"` (the national commune registry).
+
+In the CSV, read columns by name, not by position.
+
 ## Roadmap (this package)
 
 The registry is layer one; **branch locations** now cover **all 21 banks /
@@ -112,7 +122,7 @@ address); where a source's coordinates disagree with the branch's stated wilaya,
 the coordinates are dropped rather than shipped wrong. Still to come behind the
 same `@geoalgeria/banques`:
 
-- **ATMs (DAB/GAB)** – where individual banks publish locators; honest about
+- **ATMs (DAB/GAB)**: where individual banks publish locators; honest about
   completeness, since Algeria has no single public ATM directory.
 
 ## Formats
@@ -135,8 +145,6 @@ financial or legal advice. To report an error or request a correction/removal,
 [open an issue](https://github.com/yasserstudio/geoalgeria/issues/new/choose).
 
 Full terms: see the project [**DISCLAIMER**](https://github.com/yasserstudio/geoalgeria/blob/main/DISCLAIMER.md).
-
-French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
 
 ## Licence
 

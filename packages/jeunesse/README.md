@@ -12,8 +12,8 @@
 
 </div>
 
-2,334 youth establishments across Algeria, **maisons de jeunes**, complexes sportifs de
-proximité, salles polyvalentes, auberges de jeunes, science & cultural centers, youth camps
+2,334 youth establishments across Algeria, **youth centres**, local sports
+complexes, multi-purpose halls, youth hostels, science and cultural centres, youth camps
 and more, each with its name, **type**, address, capacity, operational status, PMR
 accessibility, built/land area, commune / daïra / wilaya, and GPS coordinates. Sourced from
 the **Ministry of Youth and Sports GIS (sig.mjs.gov.dz)**, the same official
@@ -32,29 +32,29 @@ const all = jeunesse.institutions();                 // 2,334
 const inAlgiers = jeunesse.institutionsByWilaya(16);  // establishments in wilaya 16
 const houses = jeunesse.institutionsByType("MJ");     // every maison de jeunes
 
-// Everything has lat/lng – distance-sort, map, or nearest-establishment in a few lines.
+// Everything has lat/lng: distance-sort, map, or nearest-establishment in a few lines.
 ```
 
 ## What you can build
 
-- **"Nearest youth center" lookups** – coordinates on every record, ready for distance sorting.
-- **Civic & youth apps** – map maisons de jeunes, sports complexes and cultural centers per wilaya, filtered by capacity or operational status.
-- **Maps** – drop-in GeoJSON point layer for the whole youth-establishment network.
-- **Research & planning** – establishment density by type and wilaya, capacity analysis, PMR-accessibility and operational-status audits.
+- **"Nearest youth center" lookups**: coordinates on every record, ready for distance sorting.
+- **Civic & youth apps**: map youth centres, sports complexes and cultural centers per wilaya, filtered by capacity or operational status.
+- **Maps**: drop-in GeoJSON point layer for the whole youth-establishment network.
+- **Research & planning**: establishment density by type and wilaya, capacity analysis, PMR-accessibility and operational-status audits.
 
 ## What's inside
 
 | Type | Code | Count |
 | --- | --- | --- |
-| Maison de jeunes | `MJ` | 960 |
-| Complexe sportif de proximité | `CSP` | 694 |
-| Salle polyvalente | `SPA` | 295 |
-| Auberge de jeunes | `AJ` | 241 |
-| Camp de jeunes | `CJ` | 54 |
-| Centre de loisirs scientifiques | `CLS` | 46 |
-| Foyer de jeunes | `FJ` | 22 |
-| Centre culturel | `CC` | 19 |
-| Bloc d'accueil | `BA` | 3 |
+| Youth centre | `MJ` | 960 |
+| Local sports complex | `CSP` | 694 |
+| Multi-purpose hall | `SPA` | 295 |
+| Youth hostel | `AJ` | 241 |
+| Youth camp | `CJ` | 54 |
+| Science leisure centre | `CLS` | 46 |
+| Youth club | `FJ` | 22 |
+| Cultural centre | `CC` | 19 |
+| Reception block | `BA` | 3 |
 | **Total** | | **2,334** |
 
 Spanning **69 wilayas**, every establishment geocoded. `wilaya_code` is linked against the
@@ -130,8 +130,8 @@ data/
 parse it. The GIS publishes names in **French**; `name_ar` is the Arabic name **backfilled**
 from the ministry's legacy public map by nearest-neighbour geo-match (≤ 200 m, and
 type-checked so a different kind of facility's name is never grafted on), present on ~59% of
-records, `null` where no confident match exists (as above). `name` is `null` for the ~5% the
-source leaves blank; `commune` and `daira` are French (uppercase, as published), or `null` on the 21 and 3 records whose SIG referential is unset. `commune_code`
+records, `null` where no confident match exists (as above). `name` is `null` on 124 records
+(about 5%): the source leaves most blank, and a placeholder such as "/" is cleared to `null`. `commune` and `daira` are French (uppercase, as published), or `null` on the 21 and 3 records whose SIG referential is unset. `commune_code`
 is populated for 2,235 records: 129 whose exact current, former (JORA) or official 2021 ONS commune
 label and point agree, 14 reviewed corrections, and 2,092 more where the commune label names
 exactly one commune in the wilaya (allowing a small spelling difference) and the point is inside
@@ -150,6 +150,15 @@ pre-reform value, `source_wilaya_code` preserves the Source value. `geo_precisio
 for 90 (the GIS point is rounded too coarse, or shared with another establishment, to count as
 a per-facility point); every record is geocoded, so `null` doesn't occur here.
 
+`address` is `null` on 641 records. 596 of them named only the establishment's own
+commune, which `commune` already says, so the address is left out.
+`type_label_fr`, `type_label_ar` and `type_label_en` name the type in three languages;
+the Arabic and English labels are our reviewed translation, marked `"translation"` in
+`type_label_ar_source` and `type_label_en_source` (ADR 0007). 18 records carry the
+optional review fields `review_status` (`"corrected"`), `reviewed_at`, `reviewed_by` and
+`review_evidence` (a list of URLs): 14 commune or wilaya corrections and 4 placeholder
+names cleared. The CSV has the same four columns, empty elsewhere.
+
 ## Sports infrastructure too?
 
 For stadiums, pools, tracks, courts and the rest of Algeria's **sports** facilities (from the
@@ -164,7 +173,7 @@ If you also need wilayas, dairas, and communes to join against, use the main
 **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** package, it ships the full
 wilaya division dataset that `wilaya_code` here links to.
 
-French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+French and English names. 64 records named in Arabic only carry our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007). An unmarked `name` is the source's own. The CSV gains `name_fr`, `name_fr_source`, `name_en` and `name_en_source`, so read its columns by name, not position.
 
 ## Source
 

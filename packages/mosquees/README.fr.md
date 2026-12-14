@@ -12,7 +12,7 @@
 
 </div>
 
-**20 759 mosquées géolocalisées** dans les **69 wilayas** d'Algérie – chacune avec
+**20 759 mosquées géolocalisées** dans les **69 wilayas** d'Algérie, chacune avec
 ses coordonnées, la plupart avec un nom en arabe et/ou en français, et un
 rattachement commune/wilaya. Un **composite communautaire de Wikidata et
 d'OpenStreetMap**, présenté honnêtement face au décompte national du Ministère des
@@ -38,10 +38,10 @@ const named = all.filter((m) => m.name_fr);
 
 ## Ce que vous pouvez construire
 
-- **Cartes et localisateurs de mosquées** – des coordonnées sur les 20 759
+- **Cartes et localisateurs de mosquées** : des coordonnées sur les 20 759
   enregistrements, prêtes pour une carte ou un tri par distance.
-- **Annuaires bilingues** – plus de 15 000 noms en arabe et 7 000 en français.
-- **Analyse de couverture** – compter ou classer la densité de mosquées par
+- **Annuaires bilingues** : plus de 15 000 noms en arabe et 7 000 en français.
+- **Analyse de couverture** : compter ou classer la densité de mosquées par
   commune/wilaya sur tout le pays.
 
 ## Contenu
@@ -58,11 +58,13 @@ const named = all.filter((m) => m.name_fr);
 | `wikidata+osm` | 5 897 | dans les deux, apparié à ~150 m près (OSM apporte un nom français / une dénomination / un `refs.osm`) |
 | `osm` | 1 662 | cartographié dans OpenStreetMap, pas encore dans Wikidata |
 
+**Précision.** 20 616 points sont `"exact"` et 143 `"approximate"`. Un point au centre de son propre contour OpenStreetMap compte comme exact (ADR 0008) : 4 391 mosquées sont passées d'approximatif à exact ; `geo_method` (`wikidata`, `osm_node`, `osm_way`, `osm_relation`) indique toujours d'où vient chaque point.
+
 > **C'est un composite, pas un registre officiel.** Wikidata offre une couverture
 > quasi complète (~19 000 mosquées géolocalisées, proche du chiffre MARW d'environ
 > 18 449) ; OpenStreetMap ajoute des coordonnées précises, des noms français, la
 > dénomination, et des mosquées absentes de Wikidata. Les totaux évoluent au gré
-> des deux projets – chaque reconstruction reflète l'état actuel des sources.
+> des deux projets : chaque reconstruction reflète l'état actuel des sources.
 
 ## Formats
 
@@ -74,7 +76,7 @@ import mosquees from "@geoalgeria/mosquees/data/mosquees.json" with { type: "jso
 // https://cdn.jsdelivr.net/npm/@geoalgeria/mosquees/data/mosquees.json
 ```
 
-Les chargeurs et les enregistrements sont entièrement **typés** – les définitions TypeScript sont incluses :
+Les chargeurs et les enregistrements sont entièrement **typés** ; les définitions TypeScript sont incluses :
 
 ```ts
 import mosquees, { type Mosquee } from "@geoalgeria/mosquees";
@@ -136,12 +138,12 @@ préférence, sinon arabe) et vaut `null` pour les points OSM sans nom.
 normale (« Mosquée de Beni-Haoua ») ; les sigles comme AADL ou USTHB restent en
 majuscules.
 
-**Corrections revues.** Un enregistrement peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/mosquees.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction ou, faute de nom dans OpenStreetMap, le nom du lieu correspondant dans Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0 ; 3 enregistrements en décembre 2026). Un enregistrement corrigé porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
+**Corrections revues.** Un enregistrement peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/mosquees.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction ou, faute de nom dans OpenStreetMap, le nom du lieu correspondant dans Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0 ; 4 enregistrements en décembre 2026 : 1 nom d'OpenStreetMap et 3 d'Overture Maps). Un enregistrement corrigé porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
 
 ## Besoin des divisions administratives ?
 
 Pour les wilayas, dairas et communes, utilisez le paquet principal
-**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – c'est ce qui
+**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** : c'est ce qui
 transforme le `commune_code` d'une mosquée en polygone ou centroïde. Utilisez
 `@geoalgeria/mosquees` quand vous n'avez besoin *que* des mosquées.
 
@@ -150,11 +152,11 @@ transforme le `commune_code` d'une mosquée en polygone ou centroïde. Utilisez
 Lancez `npm run fetch` pour régénérer les sorties. Le script :
 
 1. interroge **Wikidata** (SPARQL) pour tout élément instance d'une sous-classe de
-   *mosquée* (Q32815) située en Algérie (P17 = Q262) avec une coordonnée (P625) –
+   *mosquée* (Q32815) située en Algérie (P17 = Q262) avec une coordonnée (P625),
    la base exhaustive ;
 2. interroge **OpenStreetMap** (Overpass) pour `amenity=place_of_worship` +
    `religion=muslim` en Algérie ;
-3. les **fusionne** – une mosquée OSM à ~150 m d'une mosquée Wikidata est intégrée
+3. les **fusionne** : une mosquée OSM à ~150 m d'une mosquée Wikidata est intégrée
    à cet enregistrement (apportant son nom français, sa dénomination et son
    `refs.osm`) ; les mosquées OSM sans correspondance deviennent leurs propres
    enregistrements ;
@@ -168,6 +170,8 @@ Les extractions brutes sont mises en cache sous
 Le **code** du paquet est sous [MIT](LICENSE). Les **données** sont un composite :
 
 - Le contenu **Wikidata** est sous **CC0** (domaine public).
+- Les noms d'**Overture Maps** (3 mosquées, version 2026-11-18.0) sont sous licence
+  **CDLA-Permissive-2.0**. Overture Maps est cité ici et dans [LICENSE](LICENSE).
 - Le contenu **OpenStreetMap** est **© les contributeurs d'OpenStreetMap**, sous
   licence **[ODbL 1.0](https://www.openstreetmap.org/copyright)**. Si vous
   utilisez ou redistribuez ce jeu de données, vous devez **attribuer aux

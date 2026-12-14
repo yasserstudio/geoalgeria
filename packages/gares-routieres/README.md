@@ -28,18 +28,18 @@ npm install @geoalgeria/gares-routieres
 import gares from "@geoalgeria/gares-routieres";
 
 const all = gares.stations();                 // 74
-const alger = gares.stationById("16-01");      // Alger – Grands Invalides
+const alger = gares.stationById("16-01");      // Alger, Grands Invalides
 const inSetif = gares.stationsByWilaya(19);    // stations in wilaya 19
 
-// Every station has lat/lng – distance-sort, map, or nearest-station in a few lines.
+// Every station has lat/lng: distance-sort, map, or nearest-station in a few lines.
 ```
 
 ## What you can build
 
-- **Nearest-station lookups** – coordinates on every record, ready for distance sorting.
-- **Travel & logistics** – match a wilaya or a point to its serving coach station.
-- **Maps** – drop-in GeoJSON point layer for the national gare-routière network.
-- **Capacity views** – total/built surface areas per station.
+- **Nearest-station lookups**: coordinates on every record, ready for distance sorting.
+- **Travel & logistics**: match a wilaya or a point to its serving coach station.
+- **Maps**: drop-in GeoJSON point layer for the national gare-routière network.
+- **Capacity views**: total/built surface areas per station.
 
 ## What's inside
 
@@ -84,6 +84,8 @@ data/
 {
   "id": "16-01",
   "name": "Alger",
+  "name_ar": "الجزائر",
+  "name_ar_source": "translation",
   "wilaya_code": "16",
   "commune_code": "1617",
   "commune": "Hussein Dey",
@@ -99,7 +101,9 @@ data/
     "mahatati_agency": "1"
   },
   "official_name": "La gare routière des Grands Invalides de la guerre de libération nationale",
-  "address": "Avenue de l’ALN B.P n°412 – 16040 – Hussein Dey (Alger)",
+  "address": "Avenue de l’ALN B.P n°412 - 16040 - Hussein Dey (Alger)",
+  "address_ar": "شارع جيش التحرير الوطني صندوق بريد رقم 412 - 16040 - حسين داي (الجزائر)",
+  "address_ar_source": "translation",
   "surface_total_m2": 13000,
   "surface_built_m2": 8000
 }
@@ -121,13 +125,13 @@ so far, all from source longitudes that placed a station in the wrong wilaya:
 
 | Retired | Station | Now |
 | --- | --- | --- |
-| `33-01` | TINDOUF | `37-01` |
-| `14-01` | SEBDOU | `13-02` |
-| `14-03` | MAGHENIA | `13-03` |
-| `31-01` | RELIZANE | `48-01` |
-| `32-02` | EL OUED | `39-01` |
-| `69-01` | AIN SEFRA | `45-02` |
-| `69-02` | NAAMA | `45-03` |
+| `33-01` | Tindouf | `37-01` |
+| `14-01` | Sebdou | `13-02` |
+| `14-03` | Maghenia | `13-03` |
+| `31-01` | Relizane | `48-01` |
+| `32-02` | El Oued | `39-01` |
+| `69-01` | Ain Sefra | `45-02` |
+| `69-02` | Naama | `45-03` |
 
 ## Need the administrative divisions too?
 
@@ -139,11 +143,13 @@ For wilayas, dairas, and communes to join against, use the main
 "CONSTANTINE - POLE D'ECHANGE" becomes "Constantine - Pole d'Echange". Acronyms
 such as BBA or ALN stay in capitals.
 
-Arabic names and addresses. SOGRAL publishes in French only, so `name_ar` and `address_ar` are our reviewed translation, marked `"translation"` in `name_ar_source` and `address_ar_source` (ADR 0007).
+**Addresses.** An `address` that names only the station's own commune is `null` (2 stations: Bouhadjar and Djanet), because it says nothing `commune` does not. The other 72 keep SOGRAL's address as written, street or quarter included.
+
+**Arabic names and addresses.** SOGRAL publishes in French only, so `name_ar` (74 stations) and `address_ar` (72, present wherever `address` is) are our reviewed translation, marked `"translation"` in `name_ar_source` and `address_ar_source` (ADR 0007).
 
 ## Source
 
-Data comes from **SOGRAL – EPE SOGRAL Spa** (Société de Gestion des Gares Routières
+Data comes from **SOGRAL (EPE SOGRAL Spa)** (Société de Gestion des Gares Routières
 d'Algérie). Station attributes come from the SOGRAL registry snapshot retrieved
 from `live.sogral.com` on 2026-07-01; that host is now retired. The 73 populated
 `refs.mahatati_agency` values were rechecked against the current public

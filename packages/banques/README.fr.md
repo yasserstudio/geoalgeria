@@ -12,7 +12,7 @@
 </div>
 
 Les **21 banques** et **8 établissements financiers** agréés par la Banque
-d'Algérie – avec noms FR/AR, le **`bank_code`** RIB à 3 chiffres, le type de
+d'Algérie, avec noms FR/AR, le **`bank_code`** RIB à 3 chiffres, le type de
 propriété (publique / étrangère / privée nationale) + **groupe de contrôle**,
 **SWIFT/BIC**, site web, adresse du siège social et rattachement à la wilaya.
 Compilé à partir de la liste officielle de la Banque d'Algérie (Journal Officiel
@@ -36,9 +36,9 @@ banques.byId("BNA");          // → Banque Nationale d'Algérie (par id ou acro
 
 | Jeu de données | Nombre | Notes |
 | --- | --- | --- |
-| Banques | **21** | 7 publiques · 14 à capitaux étrangers – code banque RIB, nom FR/AR, propriété + groupe, pays, SWIFT/BIC, siège |
+| Banques | **21** | 7 publiques · 14 à capitaux étrangers : code banque RIB, nom FR/AR, propriété + groupe, pays, SWIFT/BIC, siège |
 | Établissements financiers | **8** | crédit-bail, refinancement et crédit mutuel (non-dépôt) |
-| Agences | **1 704** | **les 21 banques** – nom, adresse, téléphone, wilaya, coordonnées ; 1 388 géocodées ; **67/69 wilayas** |
+| Agences | **1 704** | **les 21 banques** : nom, adresse, téléphone, wilaya, coordonnées ; 1 388 géocodées ; **67/69 wilayas** |
 
 Chaque enregistrement porte un `wilaya_code` (siège social) rattaché au modèle
 69 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
@@ -49,14 +49,14 @@ Chaque enregistrement porte un `wilaya_code` (siège social) rattaché au modèl
   21 banques + 8 établissements (Ziraat Bankası, agréée en janvier 2025, est la
   banque la plus récente).
 - Les champs non confirmables par une source officielle sont **`null`**, jamais
-  devinés – la plupart des banques étrangères ne publient pas de nom arabe ; les
+  devinés. La plupart des banques étrangères ne publient pas de nom arabe ; les
   établissements financiers n'ont pas de SWIFT/BIC ; quelques adresses de siège
   sont approximatives et pourront être affinées.
 - Les valeurs SWIFT/BIC correspondent aux variantes siège (`…XXX`).
 - Les **coordonnées des agences** ne sont conservées que si elles se situent en
   Algérie (et, pour les banques dont le localisateur se contente de géocoder les
   adresses, concordent avec la wilaya déclarée de l'agence) ; sinon le point est
-  supprimé et la wilaya conservée – jamais de coordonnée devinée. Les pages de
+  supprimé et la wilaya conservée, jamais de coordonnée devinée. Les pages de
   localisation sont récupérées avec la vérification TLS désactivée (`curl -k`)
   car plusieurs hôtes bancaires `.dz` servent des certificats invalides.
 - **Banques sans coordonnées publiées** : BNH (60 agences), HBTF (10) et
@@ -101,7 +101,7 @@ Chaque enregistrement porte un `wilaya_code` (siège social) rattaché au modèl
   situé sur la grille des minutes d'arc ne peut plus entrer dans le jeu de
   données comme `exact`.
 - **`bank_code`** est le _code banque_ RIB à 3 chiffres (positions 5–7 de
-  l'IBAN), vérifié contre des tables de codes banque indépendantes – il n'existe
+  l'IBAN), vérifié contre des tables de codes banque indépendantes ; il n'existe
   pas de registre officiel public unique. BNH et Ziraat (toutes deux nouvellement
   agréées) n'ont pas encore de code publié → `null`. Les établissements
   financiers, n'étant pas des établissements de dépôt, ne portent pas de
@@ -111,20 +111,30 @@ Chaque enregistrement porte un `wilaya_code` (siège social) rattaché au modèl
   majuscules, et l'arabe reste tel que chaque banque l'écrit.
   `node scripts/fetch.mjs --cache` réémet hors ligne les agences versionnées.
 
+**Noms en français et en anglais.** 133 agences nommées en arabe seulement portent notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007). Un nom sans marque est celui de la source.
+
+**Points des agences.** `geo_method` vaut `bank_locator` (1 293 agences : 1 152 exactes, 141 approximatives), `osm_node` (72, exactes), `osm_way` (19, approximatives), `overture_place` (2, exactes) ou `commune_centroid` (2, approximatives). Les 316 agences limitées à l'adresse ont `null` pour `lat`, `lng`, `geo_precision` et `geo_method`. Une agence dont le point est une correction relue porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence`.
+
+**Adresses des agences.** `address` vaut `null` (25 agences) quand la source n'en donne aucune, ou donne seulement la commune où se trouve déjà l'agence.
+
+**Communes en arabe.** Les 6 agences qui ont une commune portent `commune_ar`, son nom arabe, et `commune_ar_source: "derived"` (le registre national des communes).
+
+Dans le CSV, lisez les colonnes par leur nom, pas par leur position.
+
 ## Feuille de route (ce paquet)
 
 Le registre est la première couche ; les **agences** couvrent désormais
 **les 21 banques / 1 704 agences** (67/69 wilayas). Chaque banque publie son
-réseau via un localisateur différent – Joomla `com_mymaplocations`,
+réseau via un localisateur différent : Joomla `com_mymaplocations`,
 WordPress store-locator / extensions cartographiques, bundle Vite SPA, pages
-ASP.NET/TYPO3, JSON intégré, Google My Maps KML – les banques sont donc ajoutées
+ASP.NET/TYPO3, JSON intégré, Google My Maps KML, les banques sont donc ajoutées
 un extracteur à la fois (voir `scripts/fetch.mjs`). Les localisateurs sans
 coordonnées livrent `lat`/`lng` `null` (wilaya déduite de l'adresse) ; lorsque
 les coordonnées d'une source ne concordent pas avec la wilaya déclarée de
 l'agence, elles sont supprimées plutôt que livrées erronées. Encore à venir sous
 le même `@geoalgeria/banques` :
 
-- **DAB/GAB** – là où les banques publient des localisateurs ; honnêteté assumée
+- **DAB/GAB**: là où les banques publient des localisateurs ; honnêteté assumée
   sur la complétude, l'Algérie n'ayant pas de répertoire public unique de DAB.
 
 ## Formats
@@ -141,7 +151,7 @@ chargeurs et les formes d'enregistrement sont entièrement **typés**.
 banque ou établissement listé ; leurs noms, acronymes et codes **SWIFT/BIC**
 appartiennent à leurs propriétaires respectifs et ne sont utilisés qu'à des fins
 d'identification. Les données sont compilées à partir de sources publiques et
-fournies **« en l'état », sans garantie** – elles peuvent être incomplètes ou
+fournies **« en l'état », sans garantie** : elles peuvent être incomplètes ou
 obsolètes. **Vérifiez le `bank_code` / SWIFT-BIC et les détails des agences
 auprès de la source officielle avant tout usage financier, de paiement, KYC ou
 de conformité.** Rien ici ne constitue un conseil financier ou juridique. Pour
@@ -149,8 +159,6 @@ signaler une erreur ou demander une correction/suppression,
 [ouvrez un ticket](https://github.com/yasserstudio/geoalgeria/issues/new/choose).
 
 Conditions complètes : voir le [**DISCLAIMER**](https://github.com/yasserstudio/geoalgeria/blob/main/DISCLAIMER.md) du projet.
-
-Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
 
 ## Licence
 

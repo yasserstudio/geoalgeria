@@ -24,29 +24,29 @@ npm install @geoalgeria/livraison
 ```js
 import livraison from "@geoalgeria/livraison";
 
-const all = livraison.carriers();                    // 16 ناقل
+const all = livraison.carriers();                    // 18 ناقلًا
 const yalidine = livraison.carrierById("yalidine");  // ناقل واحد
 const inAlgiers = livraison.stopdesksByWilaya(16);    // مكاتب التوقف في الولاية 16
 const guepexDesks = livraison.stopdesksByCarrier("guepex");
 const reach = livraison.coverageByCarrier("yalidine"); // الولايات المخدومة
 
-// كل مكتب توقف يحتوي على إحداثيات lat/lng – أقرب مكتب أو خريطة أو ترتيب بالمسافة في بضعة أسطر.
+// كل مكتب توقف يحتوي على إحداثيات lat/lng: أقرب مكتب أو خريطة أو ترتيب بالمسافة في بضعة أسطر.
 ```
 
 ## ما يمكنك بناؤه
 
-- **أقرب مكتب توقف** – إحداثيات على كل مكتب توقف، جاهزة للترتيب حسب المسافة.
-- **منتقي نقاط الاستلام عند الدفع** – عرض مكاتب ناقل معين في ولاية المشتري.
-- **مقارنة الناقلين** – سجل يوضح من يعمل، ونموذج عمله (مكتب توقف مقابل توصيل للمنزل)، ودعم الدفع عند الاستلام.
-- **خرائط** – طبقة نقاط GeoJSON جاهزة للاستخدام لشبكة مكاتب التوقف المفتوحة بالكامل.
+- **أقرب مكتب توقف**: إحداثيات على كل مكتب توقف، جاهزة للترتيب حسب المسافة.
+- **منتقي نقاط الاستلام عند الدفع**: عرض مكاتب ناقل معين في ولاية المشتري.
+- **مقارنة الناقلين**: سجل يوضح من يعمل، ونموذج عمله (مكتب توقف مقابل توصيل للمنزل)، ودعم الدفع عند الاستلام.
+- **خرائط**: طبقة نقاط GeoJSON جاهزة للاستخدام لشبكة مكاتب التوقف المفتوحة بالكامل.
 
 ## المحتوى
 
 | مجموعة البيانات | العدد | مُحدد الإحداثيات | ملاحظات |
 | --- | --- | --- | --- |
-| الناقلون (`carriers.json`) | **18** | – | سجل: الاسم، الموقع، النموذج، الدفع عند الاستلام، النطاق، انفتاح البيانات، API |
+| الناقلون (`carriers.json`) | **18** | لا | سجل: الاسم، الموقع، النموذج، الدفع عند الاستلام، النطاق، انفتاح البيانات، API |
 | مكاتب التوقف (`stopdesks.json`) | **650** | ✅ الكل | id، المشغّل، الاسم، `name_ar`، العنوان، البلدية، `wilaya_code`، lat/lng |
-| التغطية (`coverage.json`) | **12** | – | حضور مكاتب التوقف لكل ناقل (ولاية/بلدية) |
+| التغطية (`coverage.json`) | **12** | لا | حضور مكاتب التوقف لكل ناقل (ولاية/بلدية) |
 
 تمتد مكاتب التوقف عبر **64 ولاية**، جميعها محددة الإحداثيات. `wilaya_code` يرتبط بنموذج
 الـ 69 ولاية في [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
@@ -57,7 +57,7 @@ const reach = livraison.coverageByCarrier("yalidine"); // الولايات ال�
 بشكل مفتوح. **السجل** يغطي المشهد (الناقلون الرئيسيون وما يقدمه كل منهم)؛ أما
 **الطبقة المحددة الإحداثيات** فتغطي الناقلين الذين ينشرون مواقعهم بشكل مفتوح:
 
-- **منظومة Yalidine + Guepex** – Yalidine وGuepex والمشغّلون الذين يستخدمون
+- **منظومة Yalidine + Guepex**: Yalidine وGuepex والمشغّلون الذين يستخدمون
   شبكتهم المشتركة (EasyAndSpeed، WeCanServices، SpeedMail، Zimou Express)؛
 - **Anderson** و**Noest** و**Maystro** و**ZR Express** و**Swift Express**
   و**HHD Express**، ست شبكات مستقلة، كل منها محدد الإحداثيات من رابط Google Maps الموجود
@@ -80,7 +80,7 @@ import carriers from "@geoalgeria/livraison/data/carriers.json" with { type: "js
 // https://cdn.jsdelivr.net/npm/@geoalgeria/livraison/data/stopdesks.json
 ```
 
-المُحمّلات وأشكال السجلات **مُنمَّطة** بالكامل – تعريفات TypeScript مضمّنة في الحزمة:
+المُحمّلات وأشكال السجلات **مُنمَّطة** بالكامل، وتعريفات TypeScript مضمّنة في الحزمة:
 
 ```ts
 import livraison, { type StopDesk } from "@geoalgeria/livraison";
@@ -110,6 +110,7 @@ data/
 {
   "id": "160101",
   "name": "Agence Sacré-Cœur",
+  "name_ar": null,
   "wilaya_code": "16",
   "commune_code": null,
   "commune": "Alger Centre",
@@ -126,6 +127,8 @@ data/
 
 قيمة `geo_precision` هي `"exact"` في 648 من أصل 650 مكتب توقف و`"approximate"` في مكتبين: تنشر ZR Express مركز الفرز في قسنطينة ومكتب زواغي على دبوس واحد، والإحداثية التي يتقاسمها مكتبان ليست نقطة خاصة بكل منهما، لذلك يُنشر المكتبان على أنهما تقريبيان.
 
+حقل `name_ar` مملوء في 77 مكتب توقف لـ ZR Express التي تنشر اسمًا عربيًا، وقيمته `null` في المكاتب الـ 573 الأخرى. و`address` هو `null` في 120 مكتب توقف: لا تنشر Maystro وZR Express (115 مكتبًا) أي عنوان، و3 مكاتب أخرى بلا عنوان في المصدر، ومكتبان لم يذكرا سوى بلديتهما، وهذا ما يقوله `commune` أصلًا (#605).
+
 يحمل `metadata.json` أيضًا `carried_pins`: المكاتب التي تنشر إحداثية لم يقرأها التحديث الأخير، مع معرّف كل مكتب واسمه وتاريخ التشغيل الذي قرأ الإحداثية فعلًا. حقل `metadata.sources[].retrieved` يؤرخ قائمة الناقل، وهذا يؤرخ الدبوس نفسه. القائمة فارغة عندما تُحَل كل روابط الناقلين، وترتبط بملف `stopdesks.json` عبر المعرّف.
 
 ```json
@@ -141,27 +144,27 @@ data/
   "api": "documented",
   "notes": "Largest COD network; publishes an open geocoded stop-desk table that also lists partner operators (federated relay). Documented developer API (centers/communes/wilayas) is merchant-key gated.",
   "in_stopdesks": true,
-  "stopdesk_count": 93,
-  "stopdesk_wilaya_count": 54
+  "stopdesk_count": 105,
+  "stopdesk_wilaya_count": 55
 }
 ```
 
-`operator` في مكتب التوقف يرتبط بـ `carriers[].id`. `commune_code` دائمًا `null` –
+`operator` في مكتب التوقف يرتبط بـ `carriers[].id`. `commune_code` دائمًا `null`:
 تغذيات ترحيل الناقلين تنشر اسم البلدية فقط، لا رمز ONS أبدًا. `wilaya_code` يرتبط
-بولايات GeoAlgeria. `sources` يسرد التغذيات المفتوحة التي تتضمن المكتب –
+بولايات GeoAlgeria. `sources` يسرد التغذيات المفتوحة التي تتضمن المكتب:
 `["yalidine","guepex"]` عندما تتطابق خرائط الشبكة، أو `["anderson"]` لوكالة Anderson.
 
 ## هل تحتاج أيضًا إلى التقسيمات الإدارية؟
 
 إذا كنت تحتاج أيضًا إلى الولايات والدوائر والبلديات لإجراء عمليات الربط، استخدم
 الحزمة الرئيسية
-**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – فهي توفر مجموعة بيانات
+**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)**: فهي توفر مجموعة بيانات
 الـ 69 ولاية الكاملة التي يرتبط بها `wilaya_code` هنا. استخدم `@geoalgeria/livraison`
 عندما تحتاج *فقط* إلى بيانات التوصيل.
 
 **حالة الأحرف.** تُكتب أسماء مكاتب التوقف وعناوينها بالحروف اللاتينية بحالة أحرف
 عادية: "RUE BAHLOUL BRAHIM" يصبح "Rue Bahloul Brahim". وتبقى المختصرات مثل APC
-أو CNAS أو ONA بأحرف كبيرة.
+أو CNAS أو ONA بأحرف كبيرة. ويُكتب الترتيبي الفرنسي ملتصقًا برقمه ("1er" و"1re" و"4e").
 
 ## المصادر
 

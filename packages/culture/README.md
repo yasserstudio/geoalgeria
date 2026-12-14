@@ -41,11 +41,11 @@ const tours = all.filter((p) => p.has_virtual_tour);
 
 ## What you can build
 
-- **Cultural maps & nearest-place search** – every one of the 1,081 places has
+- **Cultural maps & nearest-place search**: every one of the 1,081 places has
   coordinates, ready for a map or a "what's near me" feature.
-- **Bilingual cultural directories** – French and Arabic names, official type and
+- **Bilingual cultural directories**: French and Arabic names, official type and
   wilaya for every place; filter heritage vs. operating establishments.
-- **Heritage & tourism apps** – protected sites, museums and 360° virtual tours,
+- **Heritage & tourism apps**: protected sites, museums and 360° virtual tours,
   linked to commune/wilaya for routing and coverage analysis.
 
 ## What's inside
@@ -65,16 +65,16 @@ const tours = all.filter((p) => p.has_virtual_tour);
 
 | Type | Count | Meaning |
 | --- | --- | --- |
-| `protected-cultural-property` | 578 | Bien culturel protégé – protected monument/site |
-| `library` | 257 | Bibliothèque – public reading library |
-| `museum` | 48 | Musée – museum |
-| `theatre` | 45 | Théâtre – theatre |
-| `museum-moudjahid` | 13 | Musée du Moudjahid – museum of the war of independence |
+| `protected-cultural-property` | 578 | Bien culturel protégé: protected monument/site |
+| `library` | 257 | Bibliothèque: public reading library |
+| `museum` | 48 | Musée: museum |
+| `theatre` | 45 | Théâtre: theatre |
+| `museum-moudjahid` | 13 | Musée du Moudjahid: museum of the war of independence |
 | `cultural-house` | 51 | Maison de la culture |
-| `cultural-directorate` | 33 | Direction de la culture – wilaya culture directorate/office |
-| `cinema` | 20 | Salle de cinéma – cinema / cinematheque |
-| `cultural-center` | 15 | Centre culturel – cultural / research centre |
-| `arts-school` | 15 | École d'art – fine-arts school / conservatory |
+| `cultural-directorate` | 33 | Direction de la culture: wilaya culture directorate/office |
+| `cinema` | 20 | Salle de cinéma: cinema / cinematheque |
+| `cultural-center` | 15 | Centre culturel: cultural / research centre |
+| `arts-school` | 15 | École d'art: fine-arts school / conservatory |
 | `cultural-palace` | 6 | Palais de la culture |
 
 > **The atlas is official; treat the coordinates as best-effort.** Names, type,
@@ -163,6 +163,10 @@ centroid. `refs.patrimoine` is the place's node id on the portal.
 
 **Casing.** Latin cultural place names are written in normal case ("Station Ain
 Mlila, CNRPAH"); acronyms such as CNRPAH, CNCA or CAREX stay in capitals.
+
+**Labels in three languages.** Every record carries `type_label_fr`, `type_label_ar` and `type_label_en`. The Arabic and English labels are our translation, marked `"translation"` in `type_label_ar_source` and `type_label_en_source` (ADR 0007). The 1,077 records with a commune also carry `commune_ar`, the commune's Arabic name, with `commune_ar_source: "derived"`. In the CSV, read columns by name, not by position.
+
+**Retired ids.** `data/retired-ids.json` reserves 2 ids (`10-bcp-05`, `21-bcp-01`) of military barracks records removed from the package. No record can take them again. The project publishes no military location; named heritage barracks and army museums stay.
 
 ## Need the administrative divisions too?
 

@@ -15,7 +15,7 @@
 171 établissements d'enseignement supérieur à travers l'Algérie, **universités**, grandes
 écoles, écoles normales supérieures, centres universitaires, les **institutions privées
 agréées**, et les établissements **relevant d'autres ministères** (Santé, Culture…)
-que le MESRS supervise – chacun avec son nom (français et/ou arabe), son **type**
+que le MESRS supervise, chacun avec son nom (français et/ou arabe), son **type**
 d'établissement, son **secteur**, le ministère de tutelle, **son propre site web**, son
 rattachement wilaya / commune et ses coordonnées. Source : le **Ministère de l'Enseignement
 Supérieur et de la Recherche Scientifique (MESRS)**, livré en JSON, CSV et GeoJSON. Fait
@@ -33,15 +33,15 @@ const inAlgiers = es.institutionsByWilaya(16);   // établissements de la wilaya
 const universities = es.institutionsByType("universite"); // toutes les universités
 const privates = es.institutionsBySector("private");      // les 19 établissements privés
 
-// Chaque enregistrement a lat/lng – tri par distance, carte ou campus le plus proche en quelques lignes.
+// Chaque enregistrement a lat/lng : tri par distance, carte ou campus le plus proche en quelques lignes.
 ```
 
 ## Ce que vous pouvez construire
 
-- **Recherche de l'université la plus proche** – coordonnées sur chaque enregistrement, prêtes pour le tri par distance.
-- **Applications étudiantes et citoyennes** – cartographier le réseau d'enseignement supérieur par wilaya, scinder public vs privé, lien direct vers le site de chaque établissement.
-- **Cartes** – couche de points GeoJSON prête à l'emploi pour tout le réseau d'enseignement supérieur.
-- **Recherche et planification** – nombre d'établissements par type, secteur, ministère de tutelle et wilaya à travers le pays.
+- **Recherche de l'université la plus proche** : coordonnées sur chaque enregistrement, prêtes pour le tri par distance.
+- **Applications étudiantes et citoyennes** : cartographier le réseau d'enseignement supérieur par wilaya, scinder public vs privé, lien direct vers le site de chaque établissement.
+- **Cartes** : couche de points GeoJSON prête à l'emploi pour tout le réseau d'enseignement supérieur.
+- **Recherche et planification** : nombre d'établissements par type, secteur, ministère de tutelle et wilaya à travers le pays.
 
 ## Contenu
 
@@ -54,20 +54,19 @@ const privates = es.institutionsBySector("private");      // les 19 établisseme
 | **Total** | | **171** |
 
 Par **secteur** : 152 publiques · 19 privées agréées. Parmi les établissements publics, 34 relèvent
-**d'autres ministères** que le MESRS qu'il supervise pédagogiquement – lisez `supervisory_ministry`
+**d'autres ministères** que le MESRS qu'il supervise pédagogiquement : lisez `supervisory_ministry`
 (ex. `"Ministère de la Santé"` pour les 25 instituts paramédicaux), qui est `null` pour le réseau MESRS lui-même.
 Les écoles militaires ne sont pas publiées (décision du propriétaire, 2026-10-29).
 
 Couvrant **51 wilayas**. `wilaya_code` est relié au modèle de wilayas de
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) (schéma à 69 wilayas).
 
-## Noms et coordonnées – provenance
+## Noms et coordonnées : provenance
 
-L'**identité** de chaque enregistrement est à 100 % MESRS. Le réseau public's `name` (français)
-et `website` proviennent de la liste du ministère ; les établissements privés et relevant d'autres
-ministères sont publiés uniquement en arabe, donc ils portent `name_ar` avec `name: null`. `name_ar`
-est également **rétroempli** pour le réseau public (jointure sur site web) – présent sur ~93% de tous
-les enregistrements.
+L'**identité** de chaque enregistrement est à 100 % MESRS. Le `name` (français)
+et le `website` du réseau public proviennent de la liste du ministère ; les établissements privés et relevant d'autres
+ministères sont publiés uniquement en arabe, donc ils portent `name_ar` avec `name: null` ; 51 d'entre eux portent aussi nos noms français et anglais dans `name_fr` et `name_en` (voir **Structure d'un enregistrement**). `name_ar`
+est également **rétroempli** pour le réseau public (jointure sur site web) : présent sur 157 enregistrements sur 171 (~92 %).
 
 La page du ministère ne contient **ni coordonnées ni adresse**, donc la **géographie est
 fournie ici** et étiquetée honnêtement sur chaque enregistrement via `geo_method` (le détail) et
@@ -81,8 +80,8 @@ fournie ici** et étiquetée honnêtement sur chaque enregistrement via `geo_met
 
 `wilaya_code` et `commune` sont toujours réconciliés avec le jeu de données principal
 `geoalgeria`, ils font donc autorité et suivent le schéma à 69 wilayas (`commune_code` vaut
-actuellement `null` sur tous les enregistrements – MESRS ne fournit aucun code commune). Les
-coordonnées sont une couche d'enrichissement – précises au niveau indiqué, pas une position
+actuellement `null` sur tous les enregistrements, MESRS ne fournit aucun code commune). Les
+coordonnées sont une couche d'enrichissement, précises au niveau indiqué, pas une position
 de campus relevée. Régénérez-les avec `npm run geocode` (OpenStreetMap Nominatim), puis
 `npm run fetch`.
 
@@ -96,7 +95,7 @@ import institutions from "@geoalgeria/enseignement-superieur/data/institutions.j
 // https://cdn.jsdelivr.net/npm/@geoalgeria/enseignement-superieur/data/institutions.json
 ```
 
-Les chargeurs et les structures d'enregistrement sont entièrement **typés** – les définitions TypeScript sont incluses dans le package :
+Les chargeurs et les structures d'enregistrement sont entièrement **typés** : les définitions TypeScript sont incluses dans le package :
 
 ```ts
 import es, { type Institution } from "@geoalgeria/enseignement-superieur";
@@ -144,13 +143,13 @@ data/
 
 `id` est une chaîne stable à zéros non significatifs assignée par GeoAlgeria (la source MESRS
 n'en publie pas), unique dans ce jeu de données. `name` est français (le réseau MESRS) ou `null`
-pour les établissements privés/relevant d'autres ministères publiés uniquement en arabe –
-utilisez `name ?? name_ar` pour un label d'affichage. Pour les noms de wilaya et de commune en
+pour les établissements privés/relevant d'autres ministères publiés uniquement en arabe,
+utilisez `name ?? name_fr ?? name_ar` pour un label d'affichage. Pour les noms de wilaya et de commune en
 arabe, joignez `wilaya_code` au jeu de données
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria). `wilaya_code` est complété à deux
 chiffres avec un zéro ; `commune_code` vaut actuellement `null` sur tous les enregistrements.
 `geo_precision` vaut `"exact"` pour un vrai point de campus ou `"approximate"` pour un centroïde
-de commune/wilaya – `geo_method` précise lequel. `source` est une clé de source dans
+de commune/wilaya ; `geo_method` précise lequel. `source` est une clé de source dans
 `metadata.sources[]`, pas une URL : `"mesrs"` pour un enregistrement issu de la liste du réseau
 universitaire, `"bac-2026"` pour un enregistrement fourni par le fichier des affectations BAC 2026,
 et `"mesrs+bac-2026"` lorsque la liste fournit l'enregistrement et le fichier des affectations son
@@ -190,6 +189,8 @@ en JSON, vide pour la plupart des lignes. Les points de campus viennent de
 `scripts/seeds/campuses.json`, et le build refuse un campus hors de la wilaya de l'établissement,
 à moins de 100 m de son point principal, ou sans seconde vérification.
 
+**Libellés de type.** Chaque enregistrement porte son type en trois langues : `type_label_fr`, `type_label_ar` et `type_label_en`. Les libellés arabe et anglais sont les nôtres, marqués `"translation"` dans `type_label_ar_source` et `type_label_en_source` ; chaque type a une seule formulation pour tous les enregistrements.
+
 **Casse.** Les noms des établissements en caractères latins sont écrits en casse
 normale ; les sigles comme EPSECG, et « EP » (école préparatoire) dans les
 anciens noms comme « ex EP SNV Mostaganem », restent en majuscules.
@@ -198,24 +199,24 @@ anciens noms comme « ex EP SNV Mostaganem », restent en majuscules.
 
 Si vous avez aussi besoin des wilayas, daïras et communes pour effectuer des jointures, utilisez
 le package principal
-**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – il contient le jeu de données
+**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** : il contient le jeu de données
 complet des divisions de wilayas auquel `wilaya_code` fait référence ici. Utilisez
 `@geoalgeria/enseignement-superieur` quand vous avez *uniquement* besoin des données
 d'établissements d'enseignement supérieur.
 
-Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+**Noms en français et en anglais.** Les 51 enregistrements nommés en arabe seulement portent notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007). Un nom sans marqueur est celui de la source. Le CSV a ces quatre colonnes : lisez les colonnes par nom, pas par position.
 
 ## Source
 
 L'identité des établissements provient du **MESRS**, via la page publique du réseau
-universitaire – la [liste en anglais](https://www.mesrs.dz/en/university-network/) pour les noms
+universitaire : la [liste en anglais](https://www.mesrs.dz/en/university-network/) pour les noms
 français du réseau et la [liste en arabe](https://www.mesrs.dz/reseau-universitaire-ar/) pour les
 noms arabes et les établissements privés + relevant d'autres ministères que la page anglaise
 omet. Exécutez `npm run fetch` pour régénérer toutes les sorties à partir des listes en ligne ;
 la commande réconcilie la wilaya/commune de chaque enregistrement avec le jeu de données principal
 et attache les coordonnées de référence (`scripts/seeds/coordinates.json`, actualisées avec
 `npm run geocode`). Elle échoue bruyamment si le nombre d'établissements s'effondre. Les
-coordonnées sont dérivées d'OpenStreetMap – voir **Noms et coordonnées** ci-dessus.
+coordonnées sont dérivées d'OpenStreetMap, voir **Noms et coordonnées** ci-dessus.
 
 **Le fichier des affectations BAC 2026** : *Moyennes minimales BAC 2026 (suite à la première
 phase)*, [publié en PDF de 350 pages](https://www.esi.dz/wp-content/uploads/2026/07/BAC-2026-Fichier-des-moyennes-minimales-apres-phase-1.pdf),

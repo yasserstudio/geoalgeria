@@ -52,9 +52,9 @@ const mappable = all.filter((e) => e.lat != null);
 
 - **Hospital & clinic locators**: coordinates on 589 of 659 records, ready for a
   map or nearest-facility search.
-- **Bilingual health directories** – French and Arabic names, official type and
-  wilaya for every establishment.
-- **Coverage & planning analysis** – count establishments by type per
+- **Bilingual health directories**: French and Arabic names, official type
+  (labelled in French, Arabic and English) and wilaya for every establishment.
+- **Coverage & planning analysis**: count establishments by type per
   commune/wilaya across the whole country.
 
 ## What's inside
@@ -68,9 +68,9 @@ const mappable = all.filter((e) => e.lat != null);
 
 | Type | Count | Meaning |
 | --- | --- | --- |
-| `eph` | 252 | Établissement Public Hospitalier – public hospital |
-| `epsp` | 280 | Établissement Public de Santé de Proximité – proximity health |
-| `ehs` | 103 | Établissement Hospitalier Spécialisé – specialized hospital |
+| `eph` | 252 | Établissement Public Hospitalier: public hospital |
+| `epsp` | 280 | Établissement Public de Santé de Proximité: proximity health |
+| `ehs` | 103 | Établissement Hospitalier Spécialisé: specialized hospital |
 | `chu` | 19 | Centre Hospitalo-Universitaire: university hospital (17 establishments + 2 site records) |
 | `hopital` | 5 | other public hospital |
 
@@ -80,17 +80,17 @@ const mappable = all.filter((e) => e.lat != null);
 | --- | --- | --- |
 | `exact` | 202 | precise point: an OSM or Wikidata facility in the commune, or a location verified by hand |
 | `approximate` | 387 | the establishment's commune centroid |
-| `null` | 70 | locality not resolved to a commune – no coordinates (`lat`/`lng` also `null`) |
+| `null` | 70 | locality not resolved to a commune, so no coordinates (`lat`/`lng` also `null`) |
 
 **By coordinate method** (`geo_method`)
 
 | Value | Count | Meaning |
 | --- | --- | --- |
-| `osm_point` | 188 | precise point from an OpenStreetMap facility in the commune |
+| `osm_point` | 188 | precise point from an OpenStreetMap facility in the commune (66 hospitals moved there by a reviewed correction) |
 | `wikidata_point` | 3 | precise point from a Wikidata facility in the commune |
 | `commune_centroid` | 387 | the establishment's commune centroid (approximate) |
 | `owner_verified` | 11 | location read off the map by the project owner, through the reviewed-correction ledger |
-| `null` | 70 | no method – record has no coordinate |
+| `null` | 70 | no method, the record has no coordinate |
 
 > **The registry is official; the coordinates are best-effort.** Names, type and
 > wilaya come from the Ministry of Health. The MoH publishes no coordinates,
@@ -176,7 +176,23 @@ was upgraded to a precise point. `geo_precision` is `"exact"`, `"approximate"`, 
 names how the coordinate was obtained (`osm_point`, `wikidata_point`,
 `commune_centroid`, `owner_verified`, or `null`). `lat`/`lng`/`geo_precision`/`geo_method` are all
 `null` together for the 70 records whose locality could not be matched to a
-commune.
+commune. `commune_ar` is the Arabic name of the matched commune, on the 589 records
+with a `commune_code`, and `commune_ar_source` is `"derived"` on each of them. Every
+record carries its type label in French (`type_label_fr`), Arabic (`type_label_ar`)
+and English (`type_label_en`). The Arabic and English labels are our reviewed
+translations, marked `"translation"` in `type_label_ar_source` and
+`type_label_en_source` on all 659 records.
+
+**Reviewed corrections.** 77 records carry `review_status: "corrected"`, with
+`reviewed_at`, `reviewed_by` and `review_evidence` (the public evidence URL). 66
+are public hospitals and health establishments (EPH, CHU, EPSP) that moved from a
+commune centroid onto their own OpenStreetMap object (`geo_precision` `"exact"`,
+`geo_method` `"osm_point"`); 11 are placed by hand
+(`geo_method` `"owner_verified"`). Each rests on one open object with a clear
+identity and counts as one source, not two (ADR 0001). An EPSP moves only when
+the OpenStreetMap object is named as that EPSP, never onto one of its
+polyclinics. The ledger is
+[`quality/overrides/sante.json`](https://github.com/yasserstudio/geoalgeria/blob/main/quality/overrides/sante.json).
 
 **Sites.** The registry lists an establishment once, but some run on several
 premises. Where a reviewed seed names them, the establishment's own record sits
@@ -233,7 +249,7 @@ For wilayas, dairas, and communes, use the main
 you turn an establishment's `commune_code` into a polygon or centroid. Use
 `@geoalgeria/sante` when you *only* need the health establishments.
 
-French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+**French and English names.** 30 establishments the registry names in Arabic only carry our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007). A name without a marker is the registry's own. The CSV has the columns `name_fr_source`, `name_en` and `name_en_source`, so read CSV columns by name, not position.
 
 ## Source & method
 

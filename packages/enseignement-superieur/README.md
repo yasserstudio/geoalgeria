@@ -32,15 +32,15 @@ const inAlgiers = es.institutionsByWilaya(16);   // institutions in wilaya 16
 const universities = es.institutionsByType("universite"); // every university
 const privates = es.institutionsBySector("private");      // the 19 private institutions
 
-// Everything has lat/lng – distance-sort, map, or nearest-campus in a few lines.
+// Everything has lat/lng: distance-sort, map, or nearest-campus in a few lines.
 ```
 
 ## What you can build
 
-- **"Nearest university" lookups** – coordinates on every record, ready for distance sorting.
-- **Student & civic apps** – map the higher-education network per wilaya, split public vs private, link straight to each institution's site.
-- **Maps** – drop-in GeoJSON point layer for the whole higher-education network.
-- **Research & planning** – institution counts by type, sector, supervising ministry and wilaya across the country.
+- **"Nearest university" lookups**: coordinates on every record, ready for distance sorting.
+- **Student & civic apps**: map the higher-education network per wilaya, split public vs private, link straight to each institution's site.
+- **Maps**: drop-in GeoJSON point layer for the whole higher-education network.
+- **Research & planning**: institution counts by type, sector, supervising ministry and wilaya across the country.
 
 ## What's inside
 
@@ -64,8 +64,8 @@ Spanning **51 wilayas**. `wilaya_code` is linked against the
 
 The **identity** of every record is 100% MESRS. The public network's `name` (French) and
 `website` come from the ministry's listing; the private and other-ministry institutions are
-published in Arabic only, so they carry `name_ar` with `name: null`. `name_ar` is also
-**backfilled** for the public network (joined on website), present on ~93% of all records.
+published in Arabic only, so they carry `name_ar` with `name: null`; 51 of them also carry our French and English names in `name_fr` and `name_en` (see **Record shape**). `name_ar` is also
+**backfilled** for the public network (joined on website), present on 157 of 171 records (~92%).
 
 The ministry's page carries **no coordinates and no address**, so the **geography is supplied
 here** and labelled honestly on every record via `geo_method` (detail) and `geo_precision`
@@ -141,7 +141,7 @@ data/
 
 `id` is a stable zero-padded string assigned by GeoAlgeria (the MESRS source publishes none),
 unique within this dataset. `name` is French (the MESRS network) or `null` for the Arabic-only
-private/other-ministry institutions, use `name ?? name_ar` for a display label. For Arabic
+private/other-ministry institutions, use `name ?? name_fr ?? name_ar` for a display label. For Arabic
 wilaya and commune names, join `wilaya_code` against the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) dataset. `wilaya_code` is zero-padded
 to two digits; `commune_code` is currently `null` on every record. `geo_precision` is `"exact"`
@@ -183,6 +183,8 @@ the **CSV** the array is one JSON-encoded `campuses` column, empty for most rows
 points come from `scripts/seeds/campuses.json`, and the build refuses one outside the
 institution's wilaya, closer than 100 m to its main point, or without a second check.
 
+**Type labels.** Every record carries its type in three languages: `type_label_fr`, `type_label_ar` and `type_label_en`. The Arabic and English labels are ours, marked `"translation"` in `type_label_ar_source` and `type_label_en_source`; each type has one wording across all records.
+
 **Casing.** Latin institution names are written in normal case; acronyms such as
 EPSECG, and "EP" (école préparatoire) in former names such as "ex EP SNV
 Mostaganem", stay in capitals.
@@ -194,7 +196,7 @@ If you also need wilayas, dairas, and communes to join against, use the main
 division dataset that `wilaya_code` here links to. Use `@geoalgeria/enseignement-superieur` when
 you *only* need higher-education institution data.
 
-French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+**French and English names.** The 51 records named in Arabic only carry our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007). A name without a marker is the source's own. The CSV has these four columns, so read columns by name, not by position.
 
 ## Source
 

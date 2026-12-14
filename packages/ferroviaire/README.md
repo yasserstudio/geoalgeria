@@ -35,10 +35,10 @@ const inAlger = ferroviaire.stationsByWilaya(16);  // rail + metro + tram in Alg
 
 ## What you can build
 
-- **Multimodal maps** – one GeoJSON layer with train, tram, metro, and cable-transit nodes.
-- **Nearest-station lookups** – coordinates on every record.
-- **Network views** – filter by `type`, `operator`, or `network` (tram cities, Métro d'Alger).
-- **Bilingual UIs** – French and Arabic names on most records.
+- **Multimodal maps**: one GeoJSON layer with train, tram, metro, and cable-transit nodes.
+- **Nearest-station lookups**: coordinates on every record.
+- **Network views**: filter by `type`, `operator`, or `network` (tram cities, Métro d'Alger).
+- **Bilingual UIs**: French and Arabic names on most records.
 
 ## What's inside
 
@@ -47,10 +47,10 @@ const inAlger = ferroviaire.stationsByWilaya(16);  // rail + metro + tram in Alg
 | Rail (train) | **427** | SNTF |
 | Tram | **190** | SETRAM (7 city networks) |
 | Metro | **40** | SEMA, Métro d'Alger |
-| Aerial tramway | **24** | – |
-| Gondola | **10** | – |
+| Aerial tramway | **24** | none |
+| Gondola | **10** | none |
 
-Spanning **50 wilayas**, every node geocoded. `wilaya_code` is linked against the
+Spanning **52 wilayas**, every node geocoded. `wilaya_code` is linked against the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) 69-wilaya model.
 
 > Coverage note: this is the **node universe** from Wikidata + OSM. SETRAM operates
@@ -89,6 +89,7 @@ data/
   "name": "Place des Martyrs",
   "name_fr": "Place des Martyrs",
   "name_ar": "محطة مترو ساحة الشهداء",
+  "name_ar_source": "publisher",
   "wilaya_code": "16",
   "commune_code": "1607",
   "commune": "Casbah",
@@ -117,6 +118,7 @@ nearest-centroid join against `geoalgeria`. `id` is an opaque string, unique wit
 `stations.json`, don't parse it. `geo_precision` is `exact` or `approximate` (all 691
 records are geocoded, so `null` doesn't occur here); `geo_method` records how the
 coordinate was sourced (e.g. `osm_node`, `wikidata`). External ids live under `refs`.
+`operator` is `null` on the 34 aerial tramway and gondola stations, and `line` and `network` are `null` where unknown.
 
 **Casing.** Latin station names are written in normal case: "Cité Universitaire
 CUBE 1" becomes "Cité Universitaire Cube 1". Acronyms such as SNTF, IGMO or USTO
@@ -124,9 +126,9 @@ stay in capitals.
 
 **Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/ferroviaire.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull. A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
 
-Arabic names. A station with a Latin name and no Arabic on Wikidata or OpenStreetMap carries our reviewed translation in `name_ar`, marked `"translation"` in `name_ar_source` (ADR 0007).
+**Arabic names.** An Arabic name from Wikidata or OpenStreetMap is marked `"publisher"` in `name_ar_source` (556 records). A station with a Latin name and no Arabic there carries our reviewed translation in `name_ar`, marked `"translation"` (109 records, ADR 0007). Where `name` itself is Arabic, `name_ar_source` is absent and the value is the source's own (4 records).
 
-French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+**French and English names.** A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (4 records, ADR 0007). An unmarked name is the source's own.
 
 ## Source & licence
 

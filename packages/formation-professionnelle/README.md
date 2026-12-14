@@ -32,31 +32,31 @@ const byWilaya = fp.establishmentsByWilaya(16);     // establishments in wilaya 
 const cfpas = fp.establishmentsByType("cfpa");      // every CFPA
 const one = fp.establishmentById("00001");          // single record by id
 
-// 1,961 records have lat/lng – distance-sort, map, or nearest center in a few lines.
+// 1,961 records have lat/lng: distance-sort, map, or nearest center in a few lines.
 ```
 
 ## What you can build
 
-- **"Nearest training center" lookups** – 1,961 geocoded records, ready for distance sorting.
-- **Vocational training directories** – bilingual names, type, capacity and full contact info on every record.
-- **Maps** – drop-in GeoJSON point layer for the vocational training network (99.9% geocoded).
-- **Capacity planning** – theoretical and realized capacities, boarding availability and surface area.
-- **Sector analysis** – 1,209 public vs 754 private establishments across all 69 current wilayas.
+- **"Nearest training center" lookups**: 1,961 geocoded records, ready for distance sorting.
+- **Vocational training directories**: bilingual names, type, capacity and full contact info on every record.
+- **Maps**: drop-in GeoJSON point layer for the vocational training network (99.9% geocoded).
+- **Capacity planning**: theoretical and realized capacities, boarding availability and surface area.
+- **Sector analysis**: 1,209 public vs 754 private establishments across all 69 current wilayas.
 
 ## What's inside
 
 | Type | Code | Count |
 | --- | --- | --- |
-| Centre de Formation Professionnelle et de l'Apprentissage | `cfpa` | 857 |
-| Centre privé accrédité | `prive` | 754 |
-| Institut National Spécialisé de Formation Professionnelle | `insfp` | 182 |
-| Annexe CFPA | `annexe_cfpa` | 69 |
-| Direction de la Formation et de l'Enseignement Professionnels | `dfep` | 58 |
-| Institut d'Enseignement Professionnel | `iep` | 18 |
-| Annexe CNFEPD | `annexe_cnfepd` | 9 |
-| Annexe INSFP | `annexe_insfp` | 9 |
-| Institut de Formation et d'Enseignement Professionnel | `ifep` | 6 |
-| Institut National de la Formation et de l'Enseignement Professionnels | `infep` | 1 |
+| Vocational Training and Apprenticeship Centre | `cfpa` | 857 |
+| Approved private establishment | `prive` | 754 |
+| National Specialised Vocational Training Institute | `insfp` | 182 |
+| Annex of a Vocational Training and Apprenticeship Centre | `annexe_cfpa` | 69 |
+| Directorate of Vocational Training and Education | `dfep` | 58 |
+| Vocational Education Institute | `iep` | 18 |
+| Annex of the National Centre for Distance Vocational Training and Education | `annexe_cnfepd` | 9 |
+| Annex of a National Specialised Vocational Training Institute | `annexe_insfp` | 9 |
+| Vocational Training and Education Institute | `ifep` | 6 |
+| National Institute of Vocational Training and Education | `infep` | 1 |
 | **Total** | | **1,963** |
 
 Spanning **all 69 current wilayas**. The source is keyed by the pre-reform 58-wilaya
@@ -74,7 +74,8 @@ their wilaya's, both `"approximate"` and labelled in `geo_method`.
 
 **Casing.** Latin establishment names and addresses are written in normal case
 ("DFEP Adrar"); acronyms such as DFEP or INSFP stay in capitals, and Arabic
-is kept exactly as the ministry writes it.
+is kept exactly as the ministry writes it. A French ordinal in capitals takes its
+French abbreviation ("1er", "1re", "4e").
 
 ## Formats
 
@@ -146,11 +147,11 @@ data/
 
 `id` is an opaque, zero-padded sequence string (e.g. `"00001"`), unique within
 `establishments.json`, don't parse it. Names are bilingual, `name` is Arabic (always present),
-`name_fr` is French (may be `null`). `type` is a slug matching one of the ten establishment
+`name_fr` is French (`null` on 2 records). `type` is a slug matching one of the ten establishment
 types listed above. `secteur` is `"public"` or `"prive"`. `wilaya_code` is zero-padded to two
 digits in the current 69-wilaya scheme, derived by matching the source commune; `commune_code`
 is currently always `null` for this source (no ONS code published by takwin.dz). `lat`/`lng`, and `geo_precision`/`geo_method` with them, are
-`null` for the 12 records that are not yet geocoded; where present, `geo_precision` is
+`null` for the 2 records that are not geocoded; where present, `geo_precision` is
 `"exact"` or `"approximate"` and `geo_method` records how the coordinate was sourced:
 `takwin` for a published point, `commune` or `wilaya` for a centroid standing in for one the
 portal never filled in. `capacite` (theoretical) and `capacite_reelle` (realized) are seat counts; `internat`
@@ -164,11 +165,13 @@ If you also need wilayas, dairas, and communes to join against, use the main
 69-wilaya division dataset. Use `@geoalgeria/formation-professionnelle` when you *only*
 need vocational training data.
 
-French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+**French and English names.** The 8 records named in Arabic only carry our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007). A name without a marker is the source's own.
+
+**Type labels.** `type_label` is the Arabic label as MFEP publishes it. We add `type_label_fr` and `type_label_en`, marked `"translation"` in `type_label_fr_source` and `type_label_en_source`; each type has one wording across all records. The CSV has the new columns, so read columns by name, not by position.
 
 ## Source
 
-Data comes from the **MFEP – Ministere de la Formation et de l'Enseignement Professionnels**,
+Data comes from the **MFEP (Ministere de la Formation et de l'Enseignement Professionnels)**,
 via [takwin.dz](https://takwin.dz). The source uses the pre-reform **58-wilaya scheme**.
 The generator maps its commune names to GeoAlgeria's current 69-wilaya division. Run
 `npm run fetch` to replay the committed source capture. Names, types, contacts, capacities
