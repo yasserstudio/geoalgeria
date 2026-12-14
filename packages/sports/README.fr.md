@@ -194,9 +194,13 @@ La couche du ministère laisse beaucoup d'infrastructures sans nom. Trois d'entr
 
 ## Licence et attribution
 
-Le code est [MIT](LICENSE). Les données sont © **Ministère de la Jeunesse et des Sports**,
-redistribuées à titre de référence pour [GeoAlgeria](https://geoalgeria.com). Vérifiez
-auprès du ministère pour les informations officielles en temps réel.
+Le code est [MIT](LICENSE). Les données sous-jacentes sont un listing public factuel, tel que
+le **Ministère de la Jeunesse et des Sports** le publie. GeoAlgeria ne revendique aucun droit
+sur ces faits. Réutilisez-les en citant le Ministère de la Jeunesse et des Sports comme source
+et [GeoAlgeria](https://geoalgeria.com) pour la compilation. Le ministère n'indique aucune
+licence ouverte, donc aucune n'est accordée ici. Certains noms d'infrastructures viennent
+d'Overture Maps (version 2026-11-18.0) sous CDLA-Permissive-2.0 (attribution : Overture Maps
+Foundation). Vérifiez auprès du ministère pour les informations officielles en temps réel.
 
 [Documentation API →](https://geoalgeria.com/data/docs/sports) · [Tous les packages →](https://geoalgeria.com/data)
 

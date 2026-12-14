@@ -186,8 +186,11 @@ si le nombre d'institutions s'effondre ou si un type inconnu apparaît.
 
 ## Licence et attribution
 
-Le code est sous licence [MIT](LICENSE). Les données sous-jacentes sont © **Ministère de la Jeunesse et des Sports**,
-redistribuées à titre de référence et pour alimenter [GeoAlgeria](https://geoalgeria.com). Vérifiez auprès du
+Le code est sous licence [MIT](LICENSE). Les données sous-jacentes sont un listing public
+factuel, tel que le **Ministère de la Jeunesse et des Sports** le publie. GeoAlgeria ne
+revendique aucun droit sur ces faits. Réutilisez-les en citant le Ministère de la Jeunesse et
+des Sports comme source et [GeoAlgeria](https://geoalgeria.com) pour la compilation. Le
+ministère n'indique aucune licence ouverte, donc aucune n'est accordée ici. Vérifiez auprès du
 ministère pour des informations officielles et en temps réel.
 
 [Documentation API et référence des champs →](https://geoalgeria.com/data/docs/jeunesse) · [Parcourir tous les paquets →](https://geoalgeria.com/data)

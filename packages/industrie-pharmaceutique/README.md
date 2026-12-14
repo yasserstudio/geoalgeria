@@ -120,7 +120,7 @@ The operator names and PP/DM nature come from the current MIP fabrication regist
 
 ## Source & licence
 
-Data from the **Ministry of Pharmaceutical Industry (MIP)** fabrication register, a factual public-sector listing, redistributed for reference. Wilaya/commune linkage uses the geoalgeria base dataset. Package code under MIT (see [LICENSE](LICENSE)).
+Data from the **Ministry of Pharmaceutical Industry (MIP)** fabrication register, a factual public register as the ministry publishes it. GeoAlgeria claims no rights over these facts. Reuse them with credit to MIP as the source and to [GeoAlgeria](https://geoalgeria.com) for the compilation. MIP states no open licence, so none is granted here. Wilaya/commune linkage uses the geoalgeria base dataset. Package code under MIT (see [LICENSE](LICENSE)).
 
 ## Questions?
 

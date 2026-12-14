@@ -308,18 +308,19 @@ Raw source pulls are cached under
 
 ## Licence & attribution
 
-Package **code** is [MIT](LICENSE). The **data** is a composite:
+Package **code** is [MIT](LICENSE). The **data** is licensed under the
+**[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)** as a whole, because the database
+is a derivative of OpenStreetMap. Its parts:
 
-- The **Ministry of Health** registry (names, type, wilaya) is a factual
-  public-sector listing.
-- **Coordinates** are derived from **Wikidata** (**CC0**, public domain) and
-  **OpenStreetMap** (**© OpenStreetMap contributors**, licensed under the
-  **[ODbL 1.0](https://www.openstreetmap.org/copyright)**). If you use or
-  redistribute this dataset, you must **attribute OpenStreetMap contributors**
-  and keep derived databases under a compatible licence.
+- The **Ministry of Health** registry (names, type, wilaya) is a factual public listing as the
+  ministry publishes it. The ministry states no open licence, so the ODbL covers this
+  compilation, not the ministry's own records. Credit the Ministry of Health as the source.
+- **Coordinates** are derived from **OpenStreetMap** (**© OpenStreetMap contributors**,
+  **[ODbL 1.0](https://www.openstreetmap.org/copyright)**) and **Wikidata** (**CC0**, public
+  domain). If you use or redistribute this dataset, you must **attribute OpenStreetMap
+  contributors** and keep derived databases under a compatible licence.
 
-Verify against official sources for authoritative information. This dataset is
-provided for reference and to power [GeoAlgeria](https://geoalgeria.com).
+Verify against official sources for authoritative information.
 
 [API docs & field reference →](https://geoalgeria.com/data/docs/sante) · [Browse all packages →](https://geoalgeria.com/data)
 

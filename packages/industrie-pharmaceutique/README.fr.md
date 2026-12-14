@@ -82,7 +82,7 @@ sauf un fabricant placé par une correction vérifiée sur son propre objet Open
 
 ## Source & licence
 
-Données du registre de fabrication du **Ministère de l'Industrie Pharmaceutique (MIP)**, un listing factuel du secteur public, redistribué à titre de référence. Rattachement wilaya/commune via le jeu de données de base geoalgeria. Code du paquet sous licence MIT (voir [LICENSE](LICENSE)).
+Données du registre de fabrication du **Ministère de l'Industrie Pharmaceutique (MIP)** : un registre public factuel, tel que le ministère le publie. GeoAlgeria ne revendique aucun droit sur ces faits. Réutilisez-les en citant le MIP comme source et [GeoAlgeria](https://geoalgeria.com) pour la compilation. Le MIP n'indique aucune licence ouverte, donc aucune n'est accordée ici. Rattachement wilaya/commune via le jeu de données de base geoalgeria. Code du paquet sous licence MIT (voir [LICENSE](LICENSE)).
 
 ## Questions ?
 

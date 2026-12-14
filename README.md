@@ -277,7 +277,7 @@ GeoAlgeria is free. The code is MIT and each package states its own data terms. 
 
 ## Licence & disclaimer
 
-**Code:** [MIT](LICENSE). **Data:** compiled from public official sources (the *Journal Officiel*, Algérie Poste, ANEM, ANAC, each operator's/institution's public site) and redistributed for reference.
+**Code:** [MIT](LICENSE). **Data:** three classes. Open data under the ODbL, for the packages built on OpenStreetMap. Factual public listings from ministries and agencies, which you reuse with credit to the source (no open licence is granted). Operator-owned records (Algérie Poste, SOGRAL, telecom operators, banks, delivery companies, DGPC), redistributed for reference under the operator's terms.
 
 Each package manifest declares its exact terms (an SPDX expression, or `SEE LICENSE IN LICENSE`) and its own `LICENSE` file carries the data terms in full.
 

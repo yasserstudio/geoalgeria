@@ -307,19 +307,21 @@ Les extractions brutes sont mises en cache sous
 
 ## Licence & attribution
 
-Le **code** du paquet est sous [MIT](LICENSE). Les **données** sont un composite :
+Le **code** du paquet est sous [MIT](LICENSE). Les **données** sont sous licence
+**[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)** dans leur ensemble, car la base
+est dérivée d'OpenStreetMap. Ses parties :
 
-- Le registre du **Ministère de la Santé** (noms, type, wilaya) est une liste
-  factuelle du secteur public.
-- Les **coordonnées** sont dérivées de **Wikidata** (**CC0**, domaine public) et
-  d'**OpenStreetMap** (**© les contributeurs d'OpenStreetMap**, sous licence
-  **[ODbL 1.0](https://www.openstreetmap.org/copyright)**). Si vous utilisez ou
-  redistribuez ce jeu de données, vous devez **attribuer aux contributeurs
-  d'OpenStreetMap** et conserver les bases dérivées sous une licence compatible.
+- Le registre du **Ministère de la Santé** (noms, type, wilaya) est un listing public factuel,
+  tel que le ministère le publie. Le ministère n'indique aucune licence ouverte : l'ODbL couvre
+  donc cette compilation, pas les enregistrements du ministère. Citez le Ministère de la Santé
+  comme source.
+- Les **coordonnées** sont dérivées d'**OpenStreetMap** (**© les contributeurs
+  d'OpenStreetMap**, **[ODbL 1.0](https://www.openstreetmap.org/copyright)**) et de
+  **Wikidata** (**CC0**, domaine public). Si vous utilisez ou redistribuez ce jeu de données,
+  vous devez **attribuer aux contributeurs d'OpenStreetMap** et conserver les bases dérivées
+  sous une licence compatible.
 
-Vérifiez auprès des sources officielles pour toute information faisant foi. Ce jeu
-de données est fourni à titre de référence et pour alimenter
-[GeoAlgeria](https://geoalgeria.com).
+Vérifiez auprès des sources officielles pour toute information faisant foi.
 
 [Docs API & champs →](https://geoalgeria.com/data/docs/sante) · [Tous les paquets →](https://geoalgeria.com/data)
 

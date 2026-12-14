@@ -192,10 +192,12 @@ modifiée ne fait jamais échouer le build.
 
 ## Licence et attribution
 
-Le code est sous licence [MIT](LICENSE). Les enregistrements ANAC sont © **ANAC**, redistribués
-à titre de référence et pour alimenter [GeoAlgeria](https://geoalgeria.com) ; les codes IATA et
-les trois aéroports supplémentaires viennent d'OurAirports, qui place ses données dans le
-domaine public. Vérifiez auprès de l'ANAC pour des informations officielles et en temps réel.
+Le code est sous licence [MIT](LICENSE). Les enregistrements ANAC sont un listing public
+factuel, tel que l'**ANAC** le publie. GeoAlgeria ne revendique aucun droit sur ces faits.
+Réutilisez-les en citant l'ANAC comme source et [GeoAlgeria](https://geoalgeria.com) pour la
+compilation. L'ANAC n'indique aucune licence ouverte, donc aucune n'est accordée ici. Les codes
+IATA et les trois aéroports supplémentaires viennent d'OurAirports, qui place ses données dans
+le domaine public. Vérifiez auprès de l'ANAC pour des informations officielles et en temps réel.
 
 [Documentation API et référence des champs →](https://geoalgeria.com/data/docs/aviation) · [Parcourir tous les paquets →](https://geoalgeria.com/data)
 

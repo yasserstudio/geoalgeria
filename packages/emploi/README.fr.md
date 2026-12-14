@@ -149,8 +149,10 @@ encore sous leur wilaya mère.
 
 ## Licence et attribution
 
-Le code est sous licence [MIT](LICENSE). Les données sous-jacentes sont © **ANEM**,
-redistribuées à titre de référence et pour alimenter [GeoAlgeria](https://geoalgeria.com).
+Le code est sous licence [MIT](LICENSE). Les données sous-jacentes sont un listing public
+factuel, tel que l'**ANEM** le publie. GeoAlgeria ne revendique aucun droit sur ces faits.
+Réutilisez-les en citant l'ANEM comme source et [GeoAlgeria](https://geoalgeria.com) pour la
+compilation. L'ANEM n'indique aucune licence ouverte, donc aucune n'est accordée ici.
 Vérifiez auprès de l'ANEM pour des informations officielles et à jour.
 
 Le champ `manager` contient le nom du responsable de l'agence tel que publié, textuellement,

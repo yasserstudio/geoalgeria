@@ -236,14 +236,16 @@ Wikidata و100 سجلّ تحمل رابط Wikipedia.
 
 ## الترخيص والإسناد
 
-الكود مرخّص بموجب [MIT](LICENSE). البيانات الأساسية:
+الكود مرخّص بموجب [MIT](LICENSE). البيانات مرخّصة بموجب
+[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) في مجملها، لأن قاعدة البيانات
+مشتقّة من OpenStreetMap. أجزاؤها:
 
-- الينابيع الحرارية: بيانات حكومية عامة (ASAL).
-- الطبقات من OSM: © مساهمو OpenStreetMap، [ODbL](https://opendatacommons.org/licenses/odbl/).
+- الطبقات من OSM (المعالم والمواقع التاريخية والإقامة والمتنزهات): © مساهمو OpenStreetMap، [ODbL](https://opendatacommons.org/licenses/odbl/).
 - السجلات من Wikidata: [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+- الينابيع الحرارية: قائمة عمومية واقعية كما تنشرها ASAL. لا تذكر ASAL أي رخصة مفتوحة،
+  ولذلك تشمل ODbL هذا التجميع لا سجلات ASAL نفسها. اذكر ASAL كمصدر.
 
-معاد توزيعها كمرجع ولتشغيل [GeoAlgeria](https://geoalgeria.com). تحقق من المصادر الأصلية
-للحصول على معلومات رسمية ومحدّثة.
+تحقق من المصادر الأصلية للحصول على معلومات رسمية ومحدّثة.
 
 [توثيق API ومرجع الحقول →](https://geoalgeria.com/data/docs/tourisme) · [تصفح جميع الحزم →](https://geoalgeria.com/data)
 
