@@ -112,7 +112,7 @@ data/
 
 `type` is one of `rail | tram | metro | aerial_tram | gondola`. `source`
 is `wikidata`, `osm`, or `wikidata+osm` (matched within ~150 m). `name` may be `null`
-for a few OSM-only stops (23 records). `wilaya_code`/`commune` come from a
+for a few OSM-only stops (22 records). `wilaya_code`/`commune` come from a
 nearest-centroid join against `geoalgeria`. `id` is an opaque string, unique within
 `stations.json`, don't parse it. `geo_precision` is `exact` or `approximate` (all 691
 records are geocoded, so `null` doesn't occur here); `geo_method` records how the
@@ -121,6 +121,12 @@ coordinate was sourced (e.g. `osm_node`, `wikidata`). External ids live under `r
 **Casing.** Latin station names are written in normal case: "Cité Universitaire
 CUBE 1" becomes "Cité Universitaire Cube 1". Acronyms such as SNTF, IGMO or USTO
 stay in capitals.
+
+**Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/ferroviaire.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull. A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
+
+Arabic names. A station with a Latin name and no Arabic on Wikidata or OpenStreetMap carries our reviewed translation in `name_ar`, marked `"translation"` in `name_ar_source` (ADR 0007).
+
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
 
 ## Source & licence
 

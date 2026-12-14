@@ -2922,8 +2922,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.3402,
-          36.7359
+          3.330894,
+          36.733989
         ]
       },
       "properties": {
@@ -2934,10 +2934,10 @@
         "commune": "Reghaia",
         "commune_ar": "رغاية",
         "commune_ar_source": "derived",
-        "lat": 36.7359,
-        "lng": 3.3402,
-        "geo_precision": "approximate",
-        "geo_method": "commune_centroid",
+        "lat": 36.733989,
+        "lng": 3.330894,
+        "geo_precision": "exact",
+        "geo_method": "osm_point",
         "source": "mip",
         "operateur": "SPA LINDE GAS ALGERIE REGHAIA",
         "role": "fabricant",
@@ -2947,7 +2947,13 @@
         "nature_label_ar_source": "translation",
         "nature_label_en": "Pharmaceutical manufacturer",
         "nature_label_en_source": "translation",
-        "slug": "spa-linde-gas-algerie-reghaia"
+        "slug": "spa-linde-gas-algerie-reghaia",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-12",
+        "reviewed_by": "geoalgeria-osm-review",
+        "review_evidence": [
+          "https://www.openstreetmap.org/node/8941969828"
+        ]
       }
     },
     {

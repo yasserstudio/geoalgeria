@@ -11,9 +11,12 @@ export type EcoleSource = "osm";
  *  `null` when the record has no coordinate at all. */
 export type GeoPrecision = "exact" | "approximate" | null;
 
-/** How the coordinate was obtained: a surveyed OSM node, or the centroid of
- *  the school's OSM building/area. */
+/** How the coordinate was obtained: a surveyed OSM node, or the centre of
+ *  the school's own OSM outline (ADR 0008). */
 export type GeoMethod = "osm_node" | "osm_centroid";
+
+/** A reviewed correction from the package's correction ledger. */
+export type ReviewStatus = "corrected";
 
 /** Education cycle in the Algerian system. */
 export type EcoleCycle =
@@ -54,6 +57,14 @@ export interface Ecole {
   name_fr: string | null;
   /** Arabic name, or null. */
   name_ar: string | null;
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
   wilaya_code: string;
   /** Commune (ONS) code, nearest-centroid best-effort. Null when unresolved. */
@@ -70,7 +81,7 @@ export interface Ecole {
   lat: number;
   /** Longitude. */
   lng: number;
-  /** "exact" for a surveyed OSM node, "approximate" for a building/area centroid. */
+  /** "exact" for a surveyed OSM node or the centre of the facility's own outline (ADR 0008); "approximate" when that centre sits off its outline or is rounded. */
   geo_precision: GeoPrecision;
   /** How `lat`/`lng` were obtained. */
   geo_method: GeoMethod;
@@ -112,8 +123,21 @@ export interface Ecole {
   isced_levels: IscedLevels | null;
   /** Ownership sector when asserted (operator:type or a privé/خاص name), else null. */
   sector: EcoleSector | null;
-  /** Single-line address from OSM addr:* tags, or null when none are present. */
+  /** Single-line address from OSM addr:* tags, or null when none are present; or a road address (see `address_source`). */
   address: string | null;
+  /**
+   * `"derived_osm_road"` when `address` is the nearest named OSM street within 25 m
+   * and its commune, derived by GeoAlgeria rather than given by a mapper. Absent otherwise.
+   */
+  address_source?: "derived_osm_road";
+  /** Present only when a reviewed correction was applied to this record. */
+  review_status?: ReviewStatus;
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction rests on. */
+  review_evidence?: string[];
 }
 
 /** One provenance entry in `metadata.sources[]`. */

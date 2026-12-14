@@ -147,6 +147,8 @@ OurAirports.
 عادية: "Aéroport de JIJEL/FERHAT ABBAS" يصبح "Aéroport de Jijel/Ferhat Abbas"،
 وتتبعها أسماء طرفي كل خط. وتبقى المختصرات مثل ENNA أو AVA بأحرف كبيرة.
 
+أسماء المطارات بالعربية والإنجليزية. تنشر ANAC مطاراتها الـ33 بالفرنسية فقط، وتحمل السجلات الثلاثة من OurAirports هنا اسما فرنسيا أيضا، لذا فإن `name_ar` و`name_en` و`address_ar` ترجمتنا المراجَعة (`"translation"` في `name_ar_source` و`name_en_source` و`address_ar_source`، ADR 0007).
+
 ## المصدر
 
 البيانات من **ANAC – السلطة الوطنية للطيران المدني**، عبر خريطة المطارات العامة

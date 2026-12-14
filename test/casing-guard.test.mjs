@@ -94,3 +94,9 @@ test("records keyed by a code and nested record arrays are read too", () => {
   const campuses = shippedCasingValues(["enseignement-superieur"]).filter((v) => /^\d+\.campuses\[\d+\]$/.test(v.id));
   assert.ok(campuses.some((v) => v.value === "Campus Targa Ouzemour"));
 });
+
+test("caseRecord repairs garbled UTF-8 before casing, so a live fetch matches a replay", async () => {
+  const { caseRecord } = await import("../scripts/lib/casing.mjs");
+  const out = caseRecord({ address: "ROUTE NATIONALE NÂ° 11" }, "poste");
+  assert.equal(out.address, "Route Nationale N° 11");
+});

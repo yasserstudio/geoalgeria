@@ -29,13 +29,15 @@ import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { buildMetadata, toCSV, toGeoJSON } from "@geoalgeria/schema";
-import { carryOverIds, colsFor, forwardRetiredId, readCommitted, readRetiredIds, readRetiredMigrations, reviewLedgerFor, writeRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
+import { EXACT_OSM_METHODS, carryOverIds, isOffOutline, colsFor, forwardRetiredId, readCommitted, readRetiredIds, readRetiredMigrations, reviewLedgerFor, writeRetiredIds, resolveDates } from "../../../scripts/lib/v2-transforms.mjs";
 import { RESOLVE_RULES, describeLinkage, resolveCommune } from "../../../scripts/lib/build-utils.mjs";
 import { TIFINAGH_LETTER, splitByScript, stripLeadingMarks } from "../../../scripts/lib/name-script.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
 import { looseKey } from "../../../packages/normalize/index.js";
 import { caseRecord } from "../../../scripts/lib/casing.mjs";
-import { communeTable, languageFields } from "../../../scripts/lib/language-pass.mjs";
+import { communeTable, languageFields, translationTable } from "../../../scripts/lib/language-pass.mjs";
+import { dropLocalityAddress } from "../../../scripts/lib/locality-address.mjs";
+import { withRoadAddresses } from "../../../scripts/lib/road-address.mjs";
 import { mergeDoubleMappings } from "../../../scripts/lib/merge-double-mappings.mjs";
 import https from "node:https";
 
@@ -204,8 +206,9 @@ function parseAddress(t) {
   return parts.length ? parts.join(", ") : null;
 }
 
-// Military facilities, by OpenStreetMap element id. Owner decision of 2026-10-29:
-// no military location anywhere in the project, so these never enter the package,
+// Military and police facilities, by OpenStreetMap element id. Owner decisions of
+// 2026-10-29 (military) and 2026-11-17 (police): no such location anywhere in the
+// project, so these never enter the package,
 // whatever a later refresh renames them to. Keyed on the element id rather than a
 // name pattern because the id is the stable source key and a name test would also
 // drop civilian officines that merely mention the army: node/5556240132 (published
@@ -215,14 +218,19 @@ function parseAddress(t) {
 //   - node/6954436786 "Pharmacie militaire", Sidi Bel-Abbes (published as 22-00057)
 //   - node/4788831451 "Pharmacie Centrale", Aïn Ouessara, whose name_ar names a National
 //     Gendarmerie mobile brigade (published as 65-00023)
-const MILITARY_OSM_IDS = new Set(["node/6954436786", "node/4788831451"]);
+//   - node/3280641444 "MDN" (Ministère de la Défense nationale), Bordj El Kiffan
+//     (published as 16-00271)
+// Police places follow the same rule (Owner, 2026-11-17: Gendarmerie and DGSN alike):
+//   - node/3923265565 "Pharmacie DGSN", El Achour (published as 16-00322)
+// A --reemit drops and retires them too, so the guard holds without a fresh pull.
+const SECURITY_OSM_IDS = new Set(["node/6954436786", "node/4788831451", "node/3280641444", "node/3923265565"]);
 
 function normOSM(elements, publishedOsmIds = new Set()) {
   const rows = [];
-  let military = 0;
+  let excludedSecurity = 0;
   for (const el of elements) {
-    // Before anything else, so a military element is never even a merge target.
-    if (MILITARY_OSM_IDS.has(`${el.type}/${el.id}`)) { military++; continue; }
+    // Before anything else, so an excluded element is never even a merge target.
+    if (SECURITY_OSM_IDS.has(`${el.type}/${el.id}`)) { excludedSecurity++; continue; }
     const lat = el.lat ?? el.center?.lat;
     const lng = el.lon ?? el.center?.lon;
     if (!inAlgeria(lat, lng)) continue;
@@ -270,7 +278,7 @@ function normOSM(elements, publishedOsmIds = new Set()) {
   // value wins wherever both state one, and the disagreement is reported rather
   // than resolved. Each merge becomes a forward in retired-ids.json, so a consumer
   // holding the retired id still reaches the pharmacy in one hop.
-  if (military) console.log(`  military exclusion: ${military} element(s) left out (Owner decision 2026-10-29)`);
+  if (excludedSecurity) console.log(`  security exclusion: ${excludedSecurity} element(s) left out (Owner decisions 2026-10-29, 2026-11-17)`);
   const { rows: mergedRows, merged, conflicts } = mergeDoubleMappings(rows, {
     radiusM: 40,
     ignoredWords: PHARMACY_WORDS,
@@ -412,7 +420,8 @@ function toV2(rows) {
     commune: r.commune,
     lat: r.lat,
     lng: r.lng,
-    geo_precision: r.geo_precision === "osm_node" ? "exact" : "approximate",
+    // a node or the centre of the pharmacy's own outline: both exact (ADR 0008)
+    geo_precision: EXACT_OSM_METHODS.has(r.geo_precision) && !isOffOutline("pharmacies", r.osm_id) ? "exact" : "approximate",
     geo_method: r.geo_precision,
     source: "osm",
     refs: { osm: r.osm_id },
@@ -516,6 +525,14 @@ async function main() {
   const retiredIds = readRetiredIds(OUT_DIR);
   const migrations = readRetiredMigrations(OUT_DIR);
   let rows = REEMIT ? committed : await build(OFFLINE, committed, retiredIds, migrations);
+  // A pull drops excluded elements in normOSM; a re-emit has no pull, so it applies
+  // the same guard to the committed records and reserves each dropped id here.
+  if (REEMIT) {
+    const excluded = rows.filter((r) => SECURITY_OSM_IDS.has(r.refs?.osm));
+    for (const r of excluded) retiredIds.add(r.id);
+    rows = rows.filter((r) => !SECURITY_OSM_IDS.has(r.refs?.osm));
+    if (excluded.length) console.log(`  security exclusion: ${excluded.map((r) => r.id).join(", ")} retired`);
+  }
   // Latin names and addresses are cased once the ids are pinned (the build keys on
   // source text) and before the ledger, whose expect values are in cased form.
   rows = rows.map((r) => caseRecord(r, "pharmacies"));
@@ -527,9 +544,17 @@ async function main() {
   const reviewed = reviewLedgerFor("pharmacies", ["pharmacies.json"]).apply("pharmacies.json", rows);
   rows = reviewed.records;
   console.log(`  review ledger: ${reviewed.stats.patched} patched, ${reviewed.stats.excluded} excluded`);
-  // Each missing language field from the first rung that has it (ADR 0007).
+  // Each missing language field from the first rung that has it (ADR 0007), names
+  // and addresses from translations/pharmacies.json (#496): this writer is not
+  // writePackageV2, so it passes the table itself.
   const table = communeTable();
-  rows = rows.map((r) => languageFields(r, table));
+  const translations = translationTable("pharmacies");
+  // The shared writer publishes a locality-only address (CONTEXT.md) as
+  // null (#605); this writer does not go through it, so it applies the same rule.
+  rows = rows.map((r) => dropLocalityAddress(languageFields(r, table, translations, "pharmacies.json"), "pharmacies"));
+  // A record still without an address takes its road address (CONTEXT.md, #606),
+  // last, as writePackageV2 does.
+  rows = withRoadAddresses(rows, "pharmacies", "pharmacies.json");
 
   const cols = [
     "id", "name", "name_fr", "name_ar", "wilaya_code", "commune_code", "commune",

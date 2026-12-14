@@ -33,9 +33,10 @@ const hasArabic = (text, term) => bare(text).includes(bare(term));
 
 /** The entry's text in each language: its source text in the field's source language. */
 function languagesOf(table, entry) {
-  const spec = table.fields.find((f) => f.field === entry.field);
-  return { fr: entry.fr, ar: entry.ar, en: entry.en, [spec?.lang ?? "fr"]: entry.text };
+  return { fr: entry.fr, ar: entry.ar, en: entry.en, [sourceLang(table, entry)]: entry.text };
 }
+
+const sourceLang = (table, entry) => table.fields.find((f) => f.field === entry.field)?.lang ?? "fr";
 
 /** Every way one table deviates from the glossary, as messages. */
 export function glossaryProblems(table, glossary) {
@@ -43,8 +44,10 @@ export function glossaryProblems(table, glossary) {
   for (const entry of table.entries) {
     const text = languagesOf(table, entry);
     const where = `${table.package} ${entry.field} ${JSON.stringify(entry.text)}`;
+    // The source text is the publisher's own words: the glossary binds what we write (#611).
+    const ours = (lang) => lang !== sourceLang(table, entry);
     // CONTRIBUTING.md, Naming: standard script, no tashkeel.
-    if (text.ar && bare(text.ar) !== text.ar) problems.push(`${where}: ar has tashkeel; write it without`);
+    if (ours("ar") && text.ar && bare(text.ar) !== text.ar) problems.push(`${where}: ar has tashkeel; write it without`);
     // Forbidden everywhere, plus each matched term's own forbidden renderings (ساخنة
     // is banned for a fire hotspot, not for a hot spring).
     const forbidden = { fr: [...(glossary.avoid?.fr ?? [])], ar: [...(glossary.avoid?.ar ?? [])], en: [...(glossary.avoid?.en ?? [])] };
@@ -54,13 +57,13 @@ export function glossaryProblems(table, glossary) {
       if (!text.fr || !hasWords(text.fr, term.fr)) continue;
       // A phrase where the word means something else ("jeunes talents": young, not youth).
       if ((term.except_fr ?? []).some((phrase) => hasWords(text.fr, phrase))) continue;
-      if (term.ar && text.ar && !hasArabic(text.ar, term.ar)) problems.push(`${where}: ar lacks "${term.ar}" (${term.fr})`);
-      if (term.en && text.en && !hasWords(text.en, term.en)) problems.push(`${where}: en lacks "${term.en}" (${term.fr})`);
+      if (term.ar && ours("ar") && text.ar && !hasArabic(text.ar, term.ar)) problems.push(`${where}: ar lacks "${term.ar}" (${term.fr})`);
+      if (term.en && ours("en") && text.en && !hasWords(text.en, term.en)) problems.push(`${where}: en lacks "${term.en}" (${term.fr})`);
       for (const lang of ["fr", "ar", "en"]) forbidden[lang].push(...(term[`avoid_${lang}`] ?? []));
     }
     for (const lang of ["fr", "ar", "en"])
       for (const word of forbidden[lang])
-        if (text[lang] && (lang === "ar" ? hasArabic(text[lang], word) : hasWords(text[lang], word)))
+        if (ours(lang) && text[lang] && (lang === "ar" ? hasArabic(text[lang], word) : hasWords(text[lang], word)))
           problems.push(`${where}: ${lang} uses "${word}", which the glossary forbids`);
   }
   return problems;

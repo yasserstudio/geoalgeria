@@ -14,11 +14,13 @@ export type GeoPrecision = "exact" | "approximate" | null;
  *  registry entries (banks/institutions) are never geocoded. `commune_centroid`
  *  is the honest fallback for a branch whose locator published only a
  *  degrees-and-minutes placeholder and which no open source can place: the
- *  record carries its commune's centre and is always `approximate`. */
+ *  record carries its commune's centre and is always `approximate`.
+ *  `overture_place` is a reviewed Overture Maps place (CDLA-Permissive-2.0). */
 export type GeoMethod =
   | "bank_locator"
   | "osm_node"
   | "osm_way"
+  | "overture_place"
   | "commune_centroid"
   | null;
 
@@ -79,6 +81,17 @@ export interface Branch {
   id: string;
   /** Branch name (e.g. "Head Office"). */
   name: string;
+  /** Name in French: ours, translated from the Arabic-only `name` (#611).
+   *  Present only on records that carry such a translation. */
+  name_fr?: string;
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
   wilaya_code: string;
   /** Provider wilaya code retained when reconciled to a current code. */

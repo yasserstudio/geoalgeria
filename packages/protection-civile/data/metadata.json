@@ -55,7 +55,7 @@
   },
   "with_tel": 817,
   "with_fax": 773,
-  "with_address": 880,
+  "with_address": 854,
   "with_commune": 880,
   "linkage_note": "wilaya_code is derived by point-in-polygon against the 69 post-reform wilaya boundaries and reconciled with the DGPC's own code: reform remaps into the new 59..69 wilayas keep the geometry code, but where geometry and DGPC disagree among pre-reform codes (a border unit misfiled by a simplified outline) the DGPC's official cod_wilaya wins. The DGPC code is kept in refs.dgpc_wilaya; commune is best-effort: an Arabic commune-name match against the geoalgeria commune set, exact or within two edits of exactly one commune of the wilaya, then the commune whose OpenStreetMap outline contains the point, then the nearest commune centre."
 }

@@ -12,7 +12,7 @@
 
 </div>
 
-4 299 sites touristiques géocodés à travers les 69 wilayas d'Algérie, **hôtels**, attractions,
+4 258 sites touristiques géocodés à travers les 69 wilayas d'Algérie, **hôtels**, attractions,
 sites historiques, sources thermales et espaces protégés – chacun avec coordonnées, rattachement
 à la wilaya et attribution de la source. Sources : **ASAL Geoportail** (sources thermales),
 **OpenStreetMap** (hôtels, attractions, sites historiques, parcs) et **Wikidata** (sites
@@ -26,11 +26,11 @@ npm install @geoalgeria/tourisme
 ```js
 import tourisme from "@geoalgeria/tourisme";
 
-const everything = tourisme.all();               // 4 299
-const hotels = tourisme.lodging();               // 1 586
+const everything = tourisme.all();               // 4 258
+const hotels = tourisme.lodging();               // 1 571
 const springs = tourisme.thermalSprings();        // 282
 const inTipaza = tourisme.byWilaya(42);           // tous les sites touristiques de la wilaya 42
-const ruins = tourisme.byLayer("historic");       // 1 180 sites historiques
+const ruins = tourisme.byLayer("historic");       // 1 178 sites historiques
 
 // Chaque enregistrement a lat/lng – tri par distance, carte ou site le plus proche en quelques lignes.
 ```
@@ -47,12 +47,12 @@ const ruins = tourisme.byLayer("historic");       // 1 180 sites historiques
 
 | Couche | Fonction | Nombre | Notes |
 | --- | --- | --- | --- |
-| Hébergement | `lodging()` | **1 586** | hôtels, auberges, maisons d'hôtes, chalets, refuges |
-| Attractions | `attractions()` | **1 224** | musées, points de vue, grottes, cascades, zoos |
-| Historique | `historic()` | **1 180** | sites archéologiques, ruines, monuments, forts, châteaux |
+| Hébergement | `lodging()` | **1 571** | hôtels, auberges, maisons d'hôtes, chalets, refuges |
+| Attractions | `attractions()` | **1 200** | musées, points de vue, grottes, cascades, zoos |
+| Historique | `historic()` | **1 178** | sites archéologiques, ruines, monuments, forts, châteaux |
 | Sources thermales | `thermalSprings()` | **282** | température, débit, altitude, minéralité |
 | Parcs | `parks()` | **27** | parcs nationaux, réserves naturelles, espaces protégés |
-| **Total** | `all()` | **4 299** | |
+| **Total** | `all()` | **4 258** | |
 
 Couvrant **69 wilayas**. `wilaya_code` est lié au modèle 69 wilayas de
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
@@ -62,15 +62,25 @@ gendarmerie en service ont été retirées le 2026-10-29 : 15 sur la couche héb
 (hôtels militaires, un centre de repos de l'armée, le cercle national de l'armée, des
 logements militaires), quatre sur la couche historique (une cité militaire, un
 commandement naval, une brigade de gendarmerie, une base de l'armée nommée) et trois
-unités de gendarmerie que la couche attractions avait reprises. Leurs identifiants sont
-réservés définitivement dans [`data/retired-ids.json`](data/retired-ids.json). Le
-patrimoine militaire de l'époque coloniale reste publié : vieux forts, remparts, casernes
-et anciens camps de l'armée française figurent au titre du patrimoine.
+unités de gendarmerie que la couche attractions avait reprises. Les lieux de police ont
+suivi le 2026-12-12 : sept hôtels, auberges et centres de repos de la police et une cité de
+logements de la police sur la couche hébergement, et une brigade de police judiciaire que
+la couche attractions avait reprise. Une installation de la 3e Région militaire en service,
+balisée comme parc à thème sur la couche attractions, a suivi le même jour, avec le fort de Mers el-Kébir,
+situé dans la base navale en service. Leurs identifiants sont réservés définitivement dans [`data/retired-ids.json`](data/retired-ids.json). Le
+patrimoine militaire de l'époque coloniale reste publié : vieux forts, remparts, casernes,
+anciens camps de l'armée française et pas de tir du CIEES (1952 à 1967) figurent au titre du patrimoine.
 
 **Les points sans vrai nom sont retirés aussi.** 22 points OpenStreetMap, 20 à Alger et 2 à Boumerdès,
 21 œuvres d'art et un appartement, ont été retirés le 2026-12-10 : leur seul nom était un
 code d'inventaire (« 112PA123456,87,IN,INV ») ou un simple nombre (« 213406 »), et aucune
 autre balise ne nommait le lieu. Leurs identifiants sont réservés dans le même fichier.
+Huit autres ont suivi le 2026-12-12 : trois parcelles de palmiers à Ouargla numérotées
+« 2-10 » à « 2-12 », un hôtel nommé « 2015 » et quatre cités étiquetées comme œuvres d'art
+ou attractions (« 435 logts », « Cité 96 logts », « Cite 800 log chahmi »,
+« logement lpp -chantier- »). Vingt-deux autres sont partis le même jour, nommés seulement
+par une étiquette de bloc, de parcelle ou de relevé comme « A1 », « CS2 », « D1 », « HR001 »
+ou « Îlot 616 ».
 
 ## Formats
 
@@ -95,9 +105,9 @@ Les formats **CSV et GeoJSON** sont dans le dépôt sous [`data/`](data) et incl
 
 ```
 data/
-  lodging.json            # 1 586 hébergements
-  attractions.json        # 1 224 attractions
-  historic.json           # 1 180 sites historiques
+  lodging.json            # 1 571 hébergements
+  attractions.json        # 1 200 attractions
+  historic.json           # 1 178 sites historiques
   thermal-springs.json    # 282 sources thermales
   parks.json              # 27 parcs
   metadata.json           # sources, comptages, couverture
@@ -139,7 +149,7 @@ donnée à leur commune (quality/overrides/tourisme.json), qui portent le `commu
 la correction est tirée.
 
 Les champs de contact et de classification optionnels sont présents lorsque la source les
-publie, et absents sinon, jamais nuls. Sur l'hébergement : `address` (208 enregistrements),
+publie, et absents sinon, jamais nuls. Sur l'hébergement : `address` (206 enregistrements),
 `phone` (204, plusieurs numéros séparés par `;` comme OSM les balise), `website` (84), `stars`
 (60) et `rooms` (24). Sur les attractions : `description` (26). Sur les sites historiques :
 `heritage_status` (17, par exemple `"part of UNESCO World Heritage Site"`) et `heritage`

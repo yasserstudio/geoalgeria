@@ -139,6 +139,8 @@ For wilayas, dairas, and communes to join against, use the main
 "CONSTANTINE - POLE D'ECHANGE" becomes "Constantine - Pole d'Echange". Acronyms
 such as BBA or ALN stay in capitals.
 
+Arabic names and addresses. SOGRAL publishes in French only, so `name_ar` and `address_ar` are our reviewed translation, marked `"translation"` in `name_ar_source` and `address_ar_source` (ADR 0007).
+
 ## Source
 
 Data comes from **SOGRAL – EPE SOGRAL Spa** (Société de Gestion des Gares Routières

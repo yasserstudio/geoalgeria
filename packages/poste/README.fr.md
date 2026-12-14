@@ -12,7 +12,7 @@
 
 </div>
 
-3 907 bureaux de poste et 2 023 distributeurs automatiques (DAB) à travers l'Algérie, avec de **vrais codes postaux**, des noms bilingues (français / arabe), des coordonnées GPS et un rattachement commune/wilaya. Données issues d'Algérie Poste, distribuées en JSON, CSV et GeoJSON. Fait partie de [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
+3 907 bureaux de poste et 2 022 distributeurs automatiques (DAB) à travers l'Algérie, avec de **vrais codes postaux**, des noms bilingues (français / arabe), des coordonnées GPS et un rattachement commune/wilaya. Données issues d'Algérie Poste, distribuées en JSON, CSV et GeoJSON. Fait partie de [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash
 npm install @geoalgeria/poste
@@ -22,7 +22,7 @@ npm install @geoalgeria/poste
 import poste from "@geoalgeria/poste";
 
 const offices = poste.postOffices();   // 3 907
-const atms = poste.atms();             // 2 023
+const atms = poste.atms();             // 2 022
 
 // Bureaux de poste dans une commune (jointure sur code_commune de GeoAlgeria)
 const inAdrar = offices.filter((o) => o.commune_code === "0101");
@@ -42,7 +42,7 @@ const inAdrar = offices.filter((o) => o.commune_code === "0101");
 | Jeu de données | Nombre | Notes |
 | --- | --- | --- |
 | Bureaux de poste | **3 907** | chacun avec son propre code postal (`postal_code`) |
-| DAB | **2 023** | Réseau GAB d'Algérie Poste |
+| DAB | **2 022** | Réseau GAB d'Algérie Poste |
 
 ## Formats
 
@@ -67,7 +67,7 @@ Les fichiers **CSV et GeoJSON** sont dans le dépôt sous [`data/`](data) et inc
 ```
 data/
   postoffices.json            # 3 907 bureaux (tableau)
-  atms.json                   # 2 023 DAB (tableau)
+  atms.json                   # 2 022 DAB (tableau)
   metadata.json               # comptages, sources, licence, updated
   csv/postoffices.csv         # dépôt + bundle Release (pas dans le tarball npm)
   csv/atms.csv
@@ -126,18 +126,24 @@ arabe (ADR 0007). `name_ar` est
 celui d'Algérie Poste (`"publisher"`, 3 890 bureaux), ou le nom arabe de la
 commune quand le nom du bureau répète seulement celui de la commune (`"derived"`,
 4). `address_ar` vaut `name_ar` ou `commune_ar` quand `address` répète seulement
-le nom du bureau ou celui de sa commune (`"derived"`, 740 bureaux). Notre
+le nom du bureau ou celui de sa commune (`"derived"`, 458 bureaux). Notre
 traduction relue (`"translation"`) complète tous les autres bureaux (13 noms,
-3 167 adresses) : aucun bureau n'a de `name_ar` ni d'`address_ar` à `null`. Les
+2 896 adresses) : aucun bureau n'a de `name_ar` à `null`. Une adresse qui donne
+seulement la commune du bureau vaut `null` (`address` et `address_ar`,
+553 bureaux). Les
 rues qui portent le nom d'une personne suivent la graphie arabe publiée pour les
 figures nationales, et notre propre graphie sinon. Le texte mal encodé des adresses
 BaridiMap (« CitÃ© ») est rétabli (« Cité »).
 
 **DAB** – même structure, identifié par `id`/`name`/`wilaya_code`/`postal_code`
-avec `lat`/`lng`, plus un champ `status` (`"OPEN"`, `"CLOSED (OFFLINE)"`, ou la
-valeur source non documentée `"1"`) ; `commune_code` est renseigné pour 90
+avec `lat`/`lng`, plus un champ `status` : le code d'état d'Algérie Poste au moment de la
+collecte, tel que publié (`"OPEN"`, `"CLOSED (OFFLINE)"`, `"CLOSED (COMMS PROBLEM)"`,
+`"UNKNOWN"`, d'autres codes `"CLOSED (...)"`, ou la valeur non documentée `"1"`) ; `commune_code` est renseigné pour 90
 enregistrements corroborés et vaut sinon `null` ; `address` vaut toujours `null`.
-Les DAB n'ont ni `name_ar` ni `address_ar`.
+Un DAB dont le nom est seulement une commune de sa wilaya, avec au plus un
+numéro (« Kouba 2 »), porte le nom arabe de cette commune dans `name_ar`
+(`name_ar_source` `"derived"`, 678 DAB) ; les autres DAB n'ont pas de `name_ar`,
+et aucun n'a d'`address_ar`.
 
 ## Besoin des divisions administratives ?
 

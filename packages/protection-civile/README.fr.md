@@ -54,7 +54,7 @@ metadata().wilayas_covered; // 69
 
 **Par palier de statut (`statut`) :** UNITE SECONDAIRE 444 · POSTE AVANCE 146 · UNITE DE SECTEUR 132 · UNITE PRINCIPALE 62 · SIEGE DE DIRECTION WILAYA 58 · POSTE DE SECOURS ROUTIER 20 · UNITE MARINE 15 · U.N D'INSTRUCTION ET D'INTERVENTION 1 · DIRECTION GENERALE 1 · CELLULE DE SECURITE 1
 
-Chaque unité porte `tel`, `fax` et `address` ; **867** communes rattachées par le nom publié par la DGPC (**782** exactement, **85** à une différence d'orthographe de deux éditions au plus) et **13** par le contour communal qui contient le point ; l'une d'elles, `23-017`, est ensuite replacée par une décision de révision.
+Chaque unité porte `tel` et `fax`, et toutes sauf **26** portent une `address` (ces 26 ne donnaient que le nom de leur propre commune, publié à null) ; **867** communes rattachées par le nom publié par la DGPC (**782** exactement, **85** à une différence d'orthographe de deux éditions au plus) et **13** par le contour communal qui contient le point ; l'une d'elles, `23-017`, est ensuite replacée par une décision de révision.
 
 **Casse.** Les adresses en caractères latins sont écrites en casse normale
 (« Zone Industrielle, Oued Smar ») ; les numéros de route comme RN06 restent en majuscules,
@@ -78,6 +78,8 @@ Téléchargé depuis le GeoJSON de la DGPC (`dgpc.dz/dgpc2/unite.geojson`). Les 
 > **C'est le réseau complet publié par la DGPC, 880 unités.** Six points DGPC grossiers disposent désormais de coordonnées d'unité étayées ; 21 points coïncidents, issus d'un centroïde de polygone ou encore grossiers restent honnêtement `approximate`, et 859 sont `exact`. Il n'y a pas de nom français dans la source, donc `name_fr` n'est pas dérivé, rien n'est traduit automatiquement. La commune est un rapprochement par nom (exact, puis à deux éditions près) puis par contour (au mieux) ; **la wilaya est dérivée de la géométrie puis recoupée avec le code propre à la DGPC**: les conflits entre codes pré-réforme (une unité frontalière mal classée par un contour simplifié) se résolvent au code officiel de la DGPC.
 >
 > Le `cod_wilaya` d'origine de la DGPC est pré-réforme 2026 et n'est conservé que dans `refs.dgpc_wilaya`. Utilisez `wilaya_code` (le code post-réforme dérivé de la géométrie) pour tout rattachement wilaya.
+
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
 
 ## Source & licence
 

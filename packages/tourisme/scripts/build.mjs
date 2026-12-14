@@ -35,17 +35,20 @@ const DATA = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
 const read = (file) => JSON.parse(readFileSync(join(DATA, file), "utf-8"));
 
 /**
- * Military places this package does not publish, keyed by the OpenStreetMap element
- * each record was read from, per layer file.
+ * Military and police places this package does not publish, keyed by the OpenStreetMap
+ * element each record was read from, per layer file.
  *
- * Owner decision of 2026-10-29: no military location anywhere in the project. Current
+ * Owner decision of 2026-10-29: no military location anywhere in the project, extended
+ * on 2026-11-17 to every police place, Gendarmerie and DGSN alike (private tracker #603). Current
  * military and gendarmerie facilities (hotels, messes, clubs, housing, commands, bases,
  * barracks and brigades in use) leave the data and their ids retire; a record that only
  * MENTIONS a military place stays, and colonial-era military heritage stays as heritage.
  * Kept for that reason: `historic-4` (the former French army camp at Ténès),
  * `historic-707` (Bastion 18), `historic-252` (Caserne Bab Lakouas), `historic-818`
  * (الثكنة القديمة, the old barracks), `historic-1015` and `historic-1016` (two French
- * colonial watchtowers, ruins) and `attraction-906` (the Army Museum, a museum).
+ * colonial watchtowers, ruins), `historic-737` and `historic-738` (the CIEES launch
+ * pads of the French test range used from 1952 to 1967) and `attraction-906` (the
+ * Army Museum, a museum).
  * `lodging-1528` (قاعدة الحياة) stays too: a "base de vie" is a worker camp, not a
  * military base.
  *
@@ -54,8 +57,9 @@ const read = (file) => JSON.parse(readFileSync(join(DATA, file), "utf-8"));
  * key keeps the place out of a rebuild.
  */
 const EXCLUDED_OSM = {
-  // 11 military hotels, an army rest centre, the national army club, one military
-  // housing block and one military residential quarter, all still in service.
+  // Military (2026-10-29): 11 military hotels, an army rest centre, the national army
+  // club, one military housing block and one military residential quarter, all still
+  // in service. Police places follow under their own comment.
   "lodging.json": new Set([
     "5548912955", // lodging-1028  السكن العسكري (Mascara)
     "5053631921", // lodging-1097  hotel militaire (Ouargla)
@@ -72,6 +76,16 @@ const EXCLUDED_OSM = {
     "3183735023", // lodging-973   Hotel militaire (Constantine)
     "353023053", // lodging-1236  Centre de repos de l'armee nationale (Boumerdes)
     "354061670", // lodging-532   Cercle National de l'Armee (Alger)
+    // Police (2026-11-17, #603): seven police hotels, hostels and rest centres and
+    // one police housing block.
+    "268611588", // lodging-137   CRF Police Nationale (Bejaia)
+    "5593343523", // lodging-775   نزل الشرطة (Setif)
+    "1211969680", // lodging-859   Hôtel de la Mutuelle Générale de Police (Skikda)
+    "6073008898", // lodging-893   Cité police (Annaba), police housing
+    "5787060240", // lodging-1163  Hôtel de police Denoun (Oran)
+    "7620733385", // lodging-1197  فندق ومحطة الشرطة (Oran)
+    "368243973", // lodging-1237  Centre de repos de la DGSN Boumerdès
+    "1443679111", // lodging-1328  مرقد الشرطة (El Oued)
   ]),
   // A naval command, a gendarmerie brigade and a named army base, none of them
   // historic, that the historic layer had picked up from upstream tagging.
@@ -80,6 +94,8 @@ const EXCLUDED_OSM = {
     "155362197", // historic-251  Commandement des Forces Navales (Alger)
     "1329600495", // historic-267  Gendarmerie de Oued Athmania (Mila)
     "10136173319", // historic-385  قاعدة الشهيد هداد (Tindouf)
+    // Military (2026-12-12, #603 audit): a fort inside the naval base in service.
+    "9248254171", // historic-376  قلعة المرسى الكبير (Oran)
   ]),
   // Three gendarmerie nationale units upstream had tagged as an artwork and two
   // viewpoints.
@@ -87,6 +103,11 @@ const EXCLUDED_OSM = {
     "5321704521", // attraction-136   groupement gendarmerie nationale (Annaba)
     "4695836089", // attraction-1193  brigade de gendarmerie (El Oued)
     "4574486989", // attraction-1212  gendarmerie nationale (Touggourt)
+    // Police (2026-11-17, #603): a judicial police brigade tagged as an artwork.
+    "13943030202", // attraction-124   Bmpj (Skikda)
+    // Military (2026-12-12, #603 audit): a 3rd Military Region facility in service,
+    // tagged as a theme park.
+    "272972080", // attraction-1032  CLF 3°RM (Bechar)
   ]),
 };
 
@@ -98,10 +119,31 @@ const EXCLUDED_OSM = {
  * (wilaya 16) and two in Boumerdès (35). Decided 2026-12-10: they leave and their ids
  * retire, as a removal, not a merge. test/tourisme-quality.test.mjs keeps any such name
  * out after a refresh.
+ *
+ * Eight more left on 2026-12-12 (private tracker #589), each with no other tag to name it
+ * from: three palm plots in Ouargla (30) numbered "2-10" to "2-12" and described only as
+ * "palms", a hotel in Mostaganem (27) named "2015", and four housing estates tagged as
+ * sights: "435 logts" and "Cité 96 logts" in Algiers (16), "Cite 800 log chahmi" in
+ * Annaba (23), and a "logement lpp" building site in Ouargla (30).
+ *
+ * Nineteen more left the same day (private tracker #600), named only by a block, plot or
+ * survey label with no other tag: seven artworks "A1" to "B2" in Annaba (23), five points
+ * "CS1" to "Cs8" in Illizi (33), apartments "D1" to "D3", a chalet "F29" and a guest house
+ * "A13" in Algiers (16), a chalet "C5" in Oran (31) and a monument "HR001" in Laghouat (03).
+ * Eight of them were already deleted or stripped of tags upstream. Three artworks in
+ * Algiers (16) named only by a housing block followed (private tracker #602): "ilot 661",
+ * "Îlot 661" and "Îlot 616".
  */
 const EXCLUDED_UNNAMED_OSM = {
   "lodging.json": new Set([
     "6544598490", // lodging-465     113PA223569,848,EX,INV
+    "4470352991", // lodging-994     2015
+    "8618828617", // lodging-471     D1
+    "8618828518", // lodging-472     D2
+    "8618828517", // lodging-473     D3
+    "6517191885", // lodging-490     F29
+    "5993215086", // lodging-492     A13
+    "1177511831", // lodging-1107    C5
   ]),
   "attractions.json": new Set([
     "6722818451", // attraction-39   112PA123456,87,IN,INV
@@ -125,6 +167,31 @@ const EXCLUDED_UNNAMED_OSM = {
     "5024147321", // attraction-56   937605
     "5024236722", // attraction-57   937606
     "6241211685", // attraction-58   971310
+    "6069128686", // attraction-48   435 logts
+    "6062724103", // attraction-72   Cité 96 logts
+    "5720117522", // attraction-509  2-10
+    "5720151322", // attraction-510  2-11
+    "5722419223", // attraction-511  2-12
+    "5619253722", // attraction-152  logement lpp -chantier-
+    "4602427597", // attraction-475  Cite 800 log chahmi
+    "9716395717", // attraction-128  A1
+    "9716607717", // attraction-129  A1
+    "9716607917", // attraction-130  A2
+    "9716608017", // attraction-131  A3
+    "9716608117", // attraction-132  A4
+    "9716608317", // attraction-133  B1
+    "9716608417", // attraction-134  B2
+    "6313089287", // attraction-563  CS1
+    "6313089585", // attraction-164  CS2
+    "6313089587", // attraction-165  CS5
+    "6313089288", // attraction-166  CS7
+    "6313089686", // attraction-167  Cs8
+    "6127222785", // attraction-99   ilot 661
+    "6062724102", // attraction-100  Îlot 661
+    "6874188286", // attraction-101  Îlot 616
+  ]),
+  "historic.json": new Set([
+    "1145621674", // historic-715    HR001
   ]),
 };
 

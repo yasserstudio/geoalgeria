@@ -13,7 +13,7 @@
 export type GeoPrecision = "exact" | "approximate";
 
 /** How the point was obtained: `osm_node` = a surveyed node (exact),
- *  `osm_centroid` = the centroid of a building/area (approximate). */
+ *  `osm_centroid` = the centre of the pharmacy's own outline (exact, ADR 0008). */
 export type GeoMethod = "osm_node" | "osm_centroid";
 
 /** A reviewed correction from the package's correction ledger. */
@@ -86,8 +86,13 @@ export interface Pharmacy {
   opening_hours: string | null;
   /** Whether it dispenses prescription medicine (`dispensing`), or null if untagged. */
   dispensing: boolean | null;
-  /** Street address from OSM addr:* tags, or null. */
+  /** Street address from OSM addr:* tags, or null; or a road address (see `address_source`). */
   address: string | null;
+  /**
+   * `"derived_osm_road"` when `address` is the nearest named OSM street within 25 m
+   * and its commune, derived by GeoAlgeria rather than given by a mapper. Absent otherwise.
+   */
+  address_source?: "derived_osm_road";
   /** Present only when a reviewed correction was applied to this record. */
   review_status?: ReviewStatus;
   /** ISO date of the reviewed correction. */

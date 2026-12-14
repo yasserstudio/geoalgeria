@@ -11,6 +11,7 @@
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { publisherValue } from "../scripts/lib/language-pass.mjs";
 import { readFileSync } from "node:fs";
 import { MSP_POST_KEYS, mspPosts } from "../packages/sante/scripts/fetch.mjs";
 
@@ -83,7 +84,9 @@ test("sante twins: one registry post belongs to exactly one record", () => {
     }
   // msp_twin only ever means "the other-language post of this facility"
   for (const r of records)
-    if (r.refs?.msp_twin) assert.ok(r.name_fr && r.name_ar, `${r.id} cites two posts but one language`);
+    if (r.refs?.msp_twin)
+      // a French name we translated (#611) is not the French post
+      assert.ok(publisherValue(r, "name_fr") && r.name_ar, `${r.id} cites two posts but one language`);
 });
 
 // Two Wikidata hospitals that sat on the wrong establishment and were removed
@@ -118,7 +121,7 @@ test("sante twins: merging the Algiers EHS pair restores exact precision", () =>
     assert.ok(r, `${id} is not in the shipped data`);
     assert.equal(r.geo_method, "owner_verified");
     assert.equal(r.geo_precision, "exact", `${id} still publishes as approximate`);
-    assert.ok(r.name_fr && r.name_ar, `${id} is not bilingual after the merge`);
+    assert.ok(publisherValue(r, "name_fr") && r.name_ar, `${id} is not bilingual after the merge`);
   }
   // Owner decision of 2026-10-02: the Kabyle given name محند, not the registry's
   // محمد, which stays documented in quality/overrides/sante.json.

@@ -178,6 +178,10 @@ A named service on a **ground** transport network (bus, rail, tram), running ove
 _Avoid_: route, service
 _Note_: "route" is reserved for aviation, below. A Line is a service with many stops; a Route is one nonstop leg between two airports. The `_Avoid_` above is scoped to ground transport and does not apply to `@geoalgeria/aviation`.
 
+**Shape**:
+The drawn path of one bus Line, one MultiLineString from OSM, carrying a copy of its Line's name and termini so a map feature can label itself (`shapes.json`). A Line has at most one Shape; a Line without one stays in the directory.
+_Avoid_: route, geometry, trace
+
 **Line identity**:
 What makes two sources describe the same Line: its Operator plus its line number, compared without leading zeros ("02" is "2"). A lettered variant ("106B") is a different Line from its bare number.
 _Avoid_: ref match
@@ -242,7 +246,7 @@ Carrying both a French (`Fr`) and an Arabic (`Ar`) name for a record. ADR 0007 e
 _Avoid_: multilingual, translated, i18n
 
 **Language source**:
-Where one language of a field comes from, published as `<field>_source` right after the field (`commune_ar_source`). The **language pass** fills a missing language from the first rung that has it: `publisher` (the record's own source wrote it, kept as written), a key of `metadata.sources` (a named source with a compatible licence), `derived` (our own data, such as the Commune's Arabic name looked up by `commune_code`), then `translation` (written by us, from a **Translation table**). A higher rung replaces a lower one on the next emit (ADR 0007). An unmarked value is the publisher's, except in a language a Translation table declares `ours`: there our own fetch script wrote it, and the table replaces it. Not **Evidence type**, whose `derived` describes a whole Source.
+Where one language of a field comes from, published as `<field>_source` right after the field (`commune_ar_source`). The **language pass** fills a missing language from the first rung that has it: `publisher` (the record's own source wrote it, kept as written), a key of `metadata.sources` (a named source with a compatible licence), `derived` (our own data, such as the Commune's Arabic name looked up by `commune_code`), then `translation` (written by us, from a **Translation table**). A higher rung replaces a lower one on the next emit (ADR 0007). An unmarked value is the publisher's, except in a language a Translation table declares `ours` (our own fetch script wrote it, and the table replaces it) or `ours_if_entry` (the same, but only on a record the table has a checked entry for, as for the Wikidata English label our fetch misfiled in a mosque's `name_fr`). A table field declared `script: "latin"` covers only Latin source text, so an Arabic name in the same field is left to its publisher; `script: "arabic"` is the mirror, filling French and English for a name published in Arabic only. Not **Evidence type**, whose `derived` describes a whole Source.
 _Avoid_: provenance (for a language), origin, translated flag
 
 **Translation table**:
@@ -359,6 +363,14 @@ _Avoid_: QID, wikidata id, concept id
 The one rule (`caseLatin` in `@geoalgeria/schema`) the shared writer (`writePackageV2`) applies to a record's Latin `name`, `name_fr`, `address` and `adresse_fr` as it emits data, and the few builders that emit outside it apply themselves: words written entirely in capitals get a leading capital and the rest in lower case, the keep-list acronyms (plus a package's own, for a word that is an acronym in one package and a word in another, such as EP), roman numerals, dotted initials, vowel-less tokens and tokens with a digit stay as written, and non-Latin script is never touched. The casing guard fails the build when a word the rule would still change reaches a shipped name or address. Commune and daira labels, people's names, codes and Arabic fields are outside it.
 _Avoid_: title case, display case, normalization (that is the Search key fold)
 
+**Locality-only address**:
+An `address` or `address_ar` that, once filler such as "Centre ville", "Chef lieu", "Commune de" or "مركز" is folded away, names only the record's own Commune, in any of its three languages (its Daira or Wilaya only when the record has no commune). It says nothing the record's `commune` field does not, so the shared writer (`dropLocalityAddress` in `scripts/lib/locality-address.mjs`) publishes it as null, before the review ledger and again after the language pass (#605). An Arabic address the language pass translated from the Latin one takes the Latin value with it; a `"derived"` Arabic stand-in beside a Latin address that stays is kept. A street, a quarter, a building or another commune's name is kept, the Daira or Wilaya seat included. Tourisme omits the field instead of publishing null.
+_Avoid_: town-only address, empty address
+
+**Road address**:
+The nearest named OpenStreetMap street to a record with no `address`, with its Commune ("Rue Didouche Mourad, Alger Centre"; Arabic street names take the Arabic commune), published as `address` with `address_source: "derived_osm_road"` (#606). Only `exact` points within 25 m of a residential-to-primary street qualify, never a trunk road, motorway or pedestrian way, and a placeholder name ("Rue H") is refused. It is our inference, never presented as the operator's or a mapper's address. `scripts/derive-road-addresses.mjs` builds the committed table `quality/road-addresses/<pkg>.json` from a road extract; both writers apply it last, after the shared-point demotions (`withRoadAddresses` in `scripts/lib/road-address.mjs`), so it never replaces another address, and an entry whose point has moved is refused. Today: ecoles, cliniques, pharmacies.
+_Avoid_: street address, derived address, geocoded address
+
 ### Search and normalization
 
 **Search key**:
@@ -405,7 +417,7 @@ For hash-only scheduled checks that deliberately avoid date-only commits, `retri
 _Avoid_: fetched, scraped, synced
 
 **Geometry confidence**:
-How honest a coordinate is: `exact` (a real per-facility point → a Pin) vs `approximate` (a commune/wilaya centroid → a Dot) vs `null` (there is no coordinate at all → neither). Coarse-grained in `geo_precision`, which is null if and only if `lat`/`lng` are null; method detail (`osm_node`, `commune_centroid`) lives in `geo_method`, null on those same records because no method produced a point.
+How honest a coordinate is: `exact` (a real per-facility point → a Pin, including the centre of the facility's own mapped outline, ADR 0008) vs `approximate` (a commune/wilaya centroid, a shared point, a rounded placeholder, or an outline centre that sits off its outline or could not be measured → a Dot) vs `null` (there is no coordinate at all → neither). Coarse-grained in `geo_precision`, which is null if and only if `lat`/`lng` are null; method detail (`osm_node`, `commune_centroid`) lives in `geo_method`, null on those same records because no method produced a point.
 _Avoid_: accuracy, precision score
 
 **Rounded placeholder**:

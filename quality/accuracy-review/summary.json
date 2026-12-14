@@ -4,15 +4,15 @@
   "inputs": [
     {
       "path": "packages/agriculture/data/agriculture.json",
-      "sha256": "bb524e934e37d54b90c6a3b0de5ee85dc3e167c126f84f3bdcfc80b8dce62b1a"
+      "sha256": "ca6a1e0e7705d3a85b6b01d35d2590e03f61f8c7133509dd67c768a4d5ae65ec"
     },
     {
       "path": "packages/agriculture/data/metadata.json",
-      "sha256": "9c957fd7a9db39376d4de287aeed80113c5916a0f088bc461a58323b696cfd1e"
+      "sha256": "6c5e0e23bf45eadc7dd48fcb302a7e5facd2cfd76b58c8ca8a5675193f0fa548"
     },
     {
       "path": "packages/aviation/data/airports.json",
-      "sha256": "058d43b5e4ce640b20e7ac7809b2c1669dedf1e64b97b7753e7a8d2022bb794c"
+      "sha256": "67c8097584c1c119fad35a7640926734cdebefc91fb12c8ae53f5d24f147345b"
     },
     {
       "path": "packages/aviation/data/metadata.json",
@@ -32,7 +32,7 @@
     },
     {
       "path": "packages/banques/data/branches.json",
-      "sha256": "4cfba58adcc4a6b02332c77937cfe5ff709ef9d29f44120d5ea2e067d3a77082"
+      "sha256": "d8f1c5bf0c99b4906ad7f059658533ad9ea607a64e894ee167d5245d7c25d36c"
     },
     {
       "path": "packages/banques/data/institutions.json",
@@ -40,11 +40,11 @@
     },
     {
       "path": "packages/banques/data/metadata.json",
-      "sha256": "f2774139d852289bf892aad7af912fd444617f1ea9970de36d31bc0b40dd5da1"
+      "sha256": "489af83331e48de5ba5839d7d0d82fdb633684964ceac6b7ab3e696d9df9ffc7"
     },
     {
       "path": "packages/buses/data/lines.json",
-      "sha256": "acbfad5ad7dfa78a940b9d55c9e4bcb48f343eab97a6ac027cae1c314944510d"
+      "sha256": "9aa1725b31e14b55cd95c682e52d75ac3db9374342d343ad415c3b969110ef97"
     },
     {
       "path": "packages/buses/data/metadata.json",
@@ -52,19 +52,19 @@
     },
     {
       "path": "packages/buses/data/stations.json",
-      "sha256": "62d7b9281063a0b125e0c29b292d3bedd815317a7d036c557e4c8ced8c2a676d"
+      "sha256": "fe2a2dfda5e0533000658a8ab1db81327121bcaee0d0052750f2b1e9234a095d"
     },
     {
       "path": "packages/cliniques/data/cliniques.json",
-      "sha256": "15e3fa7d7ae579927e549a79869afb26c6efb587700ff38ff135804938befe28"
+      "sha256": "b51ebb0ef4588059f58d5ec7ae89a549ed66f788011693148a2260e273fc5769"
     },
     {
       "path": "packages/cliniques/data/metadata.json",
-      "sha256": "c60704e6fe403283264af94bfa18bb748660f5064de7582b9255b29d31516ad3"
+      "sha256": "92be386141b4a4ce8b9d34c515200505bb60c0e58efb6a70f9be28bfd6a96d86"
     },
     {
       "path": "packages/cliniques/data/retired-ids.json",
-      "sha256": "632f08a251d8cff25dea159207fd7014c127737506bb4c498ccdc0cea554d3e4"
+      "sha256": "61e41b18a74ca0b4e7d4184757919b6bb862ba0f66f4ba5144dca70e776aa6cd"
     },
     {
       "path": "packages/culture/data/culture.json",
@@ -88,7 +88,7 @@
     },
     {
       "path": "packages/djezzy/data/boutiques.json",
-      "sha256": "7dccc17f0bd69e12c771414f30174ad9d62056665228ca87b646fee72d76bf9b"
+      "sha256": "f6d230c9fb6cee9c952b4f0e7df4d90aae9707d85618883dff335543b9dc197b"
     },
     {
       "path": "packages/djezzy/data/metadata.json",
@@ -96,23 +96,23 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "e6107314938066a25cf26bc4ea026eff7dcefc8832149ab1665aa405edb8f1c2"
+      "sha256": "aedb683193af98dd27ddf5c3eb47e790f6d5beac3030cb5969b43d59a92d2411"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
-      "sha256": "fe041c62c87c39ac5a795177701c1f782d3b85111c0d58587f2e416f5ec296c8"
+      "sha256": "b973656c00847851597fb85e52c423431ce90e7ad95913566088b89e3608618e"
     },
     {
       "path": "packages/ecoles/data/retired-ids.json",
-      "sha256": "3dedad7822322339b1286b30f7c44dea3fb714a82ccb37ed22992c0b05f3edf5"
+      "sha256": "c3bf908cebdc5be789949d08310e1cdb839f0a7cdcb458e089111e7022358ab0"
     },
     {
       "path": "packages/emploi/data/alem.json",
-      "sha256": "e0d69a537a33e4c24ab27d63cc4a1974568ae6c9179586ebba89325d5053678d"
+      "sha256": "e21dd52b4cfc5a03a8e224d1cf313c4ebbb59906aac66917b626075737fc53af"
     },
     {
       "path": "packages/emploi/data/awem.json",
-      "sha256": "52158d9deb75d3b3b6fc13e385e9f18a397a56724e3ac6288775ca1c28e047d7"
+      "sha256": "8347735b1f5c588b241d1cf096f465dd7fb9fc278cf4b01c9d568a70697b44e3"
     },
     {
       "path": "packages/emploi/data/metadata.json",
@@ -120,7 +120,7 @@
     },
     {
       "path": "packages/enseignement-superieur/data/institutions.json",
-      "sha256": "ff7107cd058d750558f107689982dd5afeeaade599785fe4dc601f2a4a12d39d"
+      "sha256": "e7cab37d1a55f6d889fff35ef88d368af518eeb3b652c498a037fb46ae92bcd2"
     },
     {
       "path": "packages/enseignement-superieur/data/metadata.json",
@@ -140,11 +140,11 @@
     },
     {
       "path": "packages/ferroviaire/data/stations.json",
-      "sha256": "cb9342fdb5ecd1fce9b79ba59d04c42eed89f92a19f5e747dd913aea2c8b1d83"
+      "sha256": "738d9487a2e043f0f54eac3007ae29233a0953fe65895b2e9f3477c8dee1730a"
     },
     {
       "path": "packages/formation-professionnelle/data/establishments.json",
-      "sha256": "4cac254f4bb24807d40692f283b7a3eb9c835ca91f9ed53053414b1660a1741c"
+      "sha256": "795aa0587789a89670353ed488e5bea514b87f8f22c0f764fcc809249bebeaed"
     },
     {
       "path": "packages/formation-professionnelle/data/metadata.json",
@@ -164,23 +164,23 @@
     },
     {
       "path": "packages/gares-routieres/data/stations.json",
-      "sha256": "5f927067978f398a8a957e56d4b8b44d21e6cfd494dfc51267f826c0181a140a"
+      "sha256": "eacc25d4764204ebf1c2488b52d5314b1bfd8028a650f3857a71b1f3a6d7db3b"
     },
     {
       "path": "packages/industrie-pharmaceutique/data/industrie-pharmaceutique.json",
-      "sha256": "53842480f02a348928e963e0d525a717ade87290e922cda53586553a957e53ec"
+      "sha256": "55daabce4ae46c376b387e684a9c8d1b942f5532bb115df6829aa9b91febe128"
     },
     {
       "path": "packages/industrie-pharmaceutique/data/metadata.json",
-      "sha256": "b5560b531b2ae15e802f43d607c7ffa8175701cc177b35b75c8880a9f6647d43"
+      "sha256": "af855ff1c260f5d9669e30bed5ff3ec1632e534fd53c8566eca5d0a6ad489821"
     },
     {
       "path": "packages/jeunesse/data/institutions.json",
-      "sha256": "efe17d02e8776468ce34f12b9cc5e6406b6d8d81897fac1027a7920401643d84"
+      "sha256": "67ea8546ea7f6988c7708f093b25be2eb34e9a598b6c0b8382986e8d5da894f9"
     },
     {
       "path": "packages/jeunesse/data/metadata.json",
-      "sha256": "4e1d4902bb4f5183343eb24c2d1bb3161408eacae04bef71da306089f366391d"
+      "sha256": "e4f76de5b73bafe49a7261d79cc032865a151d5071ea715fcd2fd9c616c03693"
     },
     {
       "path": "packages/livraison/data/carriers.json",
@@ -200,11 +200,11 @@
     },
     {
       "path": "packages/livraison/data/stopdesks.json",
-      "sha256": "dc0fe8ee2e3d3482cda615caf17b2877709b5ecc1fc98271300f4e2febb0fbd9"
+      "sha256": "88ddae82e108f4236f3421623ec5612a562f5e3428e844ede5f53fbaa8a2738b"
     },
     {
       "path": "packages/mobilis/data/agences.json",
-      "sha256": "95c0a122063e71d4020483902defb0e95f91344b219d3d7f21d2be2bd6dac22f"
+      "sha256": "0f5d54e932cf9f86a9c9b22cfe0d611b5c86f97779ff8061a7ba1eee4322b1d6"
     },
     {
       "path": "packages/mobilis/data/metadata.json",
@@ -212,15 +212,15 @@
     },
     {
       "path": "packages/mobilis/data/pdv.json",
-      "sha256": "ed1e9453b33128d44c4241a5b6358af0809f375868d77124a891ee94a518afd8"
+      "sha256": "6ef1d2205fc4e61ff377a4ebe23a96c955e2a66a4287a392670230dd107e471b"
     },
     {
       "path": "packages/mosquees/data/metadata.json",
-      "sha256": "2e5d3921c0168f161ac6a1e904b16e1bafe9046df048c0022e4e8bdae6424bd5"
+      "sha256": "f4252a64d735ee6aa7653f236d7a1cdb8f39ee73bc52658a2f5461d0cc21a834"
     },
     {
       "path": "packages/mosquees/data/mosquees.json",
-      "sha256": "ae40ae30f82a46f7418a7661ebc2e7cbc337609d4f83a54a4e70ee38e18e01b4"
+      "sha256": "120c43d0e8a62bd26eed618edb32bdf5bf10d162a51d0eb2e38bd51ddbc8bf54"
     },
     {
       "path": "packages/ooredoo/data/metadata.json",
@@ -228,39 +228,39 @@
     },
     {
       "path": "packages/ooredoo/data/stores.json",
-      "sha256": "7b2954478332a22924a87e55f126c49a41e630a1c34947aefb290177e49dd3e6"
+      "sha256": "cb0ae1a65b41ddb258f0a2db0e8a5a94ec18db5d19987e68e9c46b1dd629059e"
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
-      "sha256": "72cb75608184f9b330bd99afa1bbb0831e7ce40155ff1c60bbae1f6adebd91d0"
+      "sha256": "cb9af8fcf9f94cf760e0c48b032c47ec067c4ad5c703d9a6bd48bb42e8f54f7e"
     },
     {
       "path": "packages/pharmacies/data/pharmacies.json",
-      "sha256": "1334a36ff4ec699d3ceab33fc8f055812f77cebb18d7f2f9eb0b7e89dd74db9e"
+      "sha256": "23a75d4a5cfa2beeaccacfc778b614bbb013691c9e92197710f035f0df8dd4ed"
     },
     {
       "path": "packages/pharmacies/data/retired-ids.json",
-      "sha256": "d99f147f9a73a6a0ad9dd48fa906cf374c30b550f722b77d1217864497155c54"
+      "sha256": "f518faf017c483381682f6f3402a7f4f965612f84e0b44c0e37c505f4e18e63e"
     },
     {
       "path": "packages/poste/data/atms.json",
-      "sha256": "01a7c861704107d5238a15fee90a38c68d27b05bcdaa2d69312d89fb49a98fa7"
+      "sha256": "af3242cc251f687dafbfa01e1de01e85507fa7941cc2866efc5e03251c74461e"
     },
     {
       "path": "packages/poste/data/metadata.json",
-      "sha256": "095c77414631356d94894125a816f454b1a5885ccad8715aa641b3dd5292781c"
+      "sha256": "a2dc027985bb6b9faec08e2d8abd884eb7d894c1705b83093d5f7a9211a6f4ae"
     },
     {
       "path": "packages/poste/data/postoffices.json",
-      "sha256": "039f885cc31c0b37635bded500575f3986abd1f6e284e51ff02bda3420fa372f"
+      "sha256": "07892699ecc57ef9de6a1200af75688fa69e5ad710fad24631fbb4d4d1c6f27a"
     },
     {
       "path": "packages/protection-civile/data/metadata.json",
-      "sha256": "cfc7ffdadf1e85ea26af64c54a993160300cd1cd5767344d276a742836b0e6c9"
+      "sha256": "f40b99b2d9416ea15816789b6ff2c52293a20b92a4d6354ca74140652ef71764"
     },
     {
       "path": "packages/protection-civile/data/protection-civile.json",
-      "sha256": "7f0aa43856c8a9d7ddc561ff0ade0dbe2173738412272a09b88b215621d83f55"
+      "sha256": "771fb05218fbd38dea8cc8da4eb1fd70b0c29da273211adc10a69658434ef9b7"
     },
     {
       "path": "packages/protection-civile/data/retired-ids.json",
@@ -268,7 +268,7 @@
     },
     {
       "path": "packages/sante/data/metadata.json",
-      "sha256": "7c34471470ca8ad44dabbed75b69c62a83e44df6c7d6a1262c04ec2b061b73a5"
+      "sha256": "e50ee24a16cf5a125d96eb3c3278a2882b8b5823d41c40036623171e17de1a30"
     },
     {
       "path": "packages/sante/data/retired-ids.json",
@@ -276,51 +276,51 @@
     },
     {
       "path": "packages/sante/data/sante.json",
-      "sha256": "8107156c1742d6b0848ba21796034865a42528a5b97503fe947f1e082c2d8588"
+      "sha256": "c9c13342e551ebeefbce747b36f90fd2e06746bc7b6b1784f414fcc16373ad2e"
     },
     {
       "path": "packages/sports/data/facilities.json",
-      "sha256": "af39f63ee3a3cd514b44f8fef9dc051bc114136d7b902db72c4045c47048a390"
+      "sha256": "3088e6b31e59d4b31bc2f0c00d067e7ed86f857a84c378800c85f1a6b8347f9e"
     },
     {
       "path": "packages/sports/data/metadata.json",
-      "sha256": "2a40552a6a1222ee7238cb18735c868a182aeaebf9201d536ba4e3351ae692f7"
+      "sha256": "a78b645809d712fedf9384d8df42ef664af5c9f670980fe2db2220b8ed083d2a"
     },
     {
       "path": "packages/sports/data/retired-ids.json",
-      "sha256": "bf9ba0096467d0a7c6be9238b3b0ec60b7e0f50dd4942454680c9ac39aa4caff"
+      "sha256": "445f840f55c763a1e0b68f627e13bd4ca747f0f58ebd3c4ed8c4e37f4397d90c"
     },
     {
       "path": "packages/telecom/data/5g-djezzy.json",
-      "sha256": "0dc2f191f261e3b042f6c2bce1a6d798fde1e7ce8a320cc262c0d40df809787f"
+      "sha256": "c56672aeb837c57755a064775a9f70486c3ab62f6a78ed3eac6d5fb1468db846"
     },
     {
       "path": "packages/telecom/data/5g-mobilis.json",
-      "sha256": "494948c56cb62070db0f105d2006b308d0112316b034f4b9ecd48ca24d72e258"
+      "sha256": "d3e6c998f73763d3a4d3f33cc2c30647be55de25febb126966cc528543a2a36b"
     },
     {
       "path": "packages/telecom/data/5g-ooredoo.json",
-      "sha256": "a6e2a445a3fd4762655466f090d0f7b697af4f7b607718060282454f803805b2"
+      "sha256": "f84732f2cfa185ccc74d6f10e384959f486cb39f16eb766bba4b53655e42a2f3"
     },
     {
       "path": "packages/telecom/data/metadata.json",
-      "sha256": "85d30678978a7670bf994b54aa17429d174fb621bc51413acfb84327e8945033"
+      "sha256": "192dbdb472b2084f7edf081f624cd67351148a16d706a63c11ef149d475a01a5"
     },
     {
       "path": "packages/tourisme/data/attractions.json",
-      "sha256": "10a83dd6745553f73ffed96c0f6eb047cc115cebbaf5ff73178c6c740c846c09"
+      "sha256": "b8f9f90936daf914c60e5a039f8875bffa4add78640100385c5e8ddc6775b9f8"
     },
     {
       "path": "packages/tourisme/data/historic.json",
-      "sha256": "4bee41be03108b4f2fe08fd130207b0fe9db33e345258631dbde71b7074fa444"
+      "sha256": "b49221a4379731e4a548723bbf493c2247d00f0a92b123c8341bea0b35e7bebd"
     },
     {
       "path": "packages/tourisme/data/lodging.json",
-      "sha256": "be87cc68ae107afc9c1cfbee94460eb7098199ec177d0345f07b9be7908a0762"
+      "sha256": "5b2fff59e59ac943c132829480b6706e41c379ef9261508fd78eb8f431e9f254"
     },
     {
       "path": "packages/tourisme/data/metadata.json",
-      "sha256": "6cb685edf39309d015c0c6a0f83c286c2e9d308feabf5531043b8a702747d8f5"
+      "sha256": "ebf51779977a15ba78398c23287ef2e8f0dad03a4deed6afa2e489eea49bd157"
     },
     {
       "path": "packages/tourisme/data/parks.json",
@@ -333,24 +333,24 @@
   ],
   "total_datasets": 26,
   "total_entities": 34,
-  "total_records": 71292,
-  "candidates": 17187,
+  "total_records": 71228,
+  "candidates": 2526,
   "reasons": {
-    "approximate_coordinate": 16491,
+    "approximate_coordinate": 1893,
     "inside_adjacent_wilaya": 149,
-    "missing_coordinate": 491,
+    "missing_coordinate": 428,
     "outside_all_wilaya_boundaries": 65,
     "outside_declared_wilaya": 214,
-    "shared_coordinate": 1034
+    "shared_coordinate": 953
   },
   "datasets": [
     {
       "dataset": "agriculture",
       "total_records": 196,
-      "candidates": 196,
+      "candidates": 190,
       "reasons": {
-        "approximate_coordinate": 196,
-        "shared_coordinate": 178
+        "approximate_coordinate": 190,
+        "shared_coordinate": 172
       },
       "metadata_path": "packages/agriculture/data/metadata.json",
       "metadata": {
@@ -363,12 +363,12 @@
         "geocoded_count": 196,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 0,
-          "approximate": 196
+          "exact": 6,
+          "approximate": 190
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "Agricultural institutions (training institutes, research, services) from the MADR; all positions are wilaya- or commune-centroid approximations (no surveyed points).",
+        "coverage_note": "Agricultural institutions (training institutes, research, services) from the MADR; positions are wilaya- or commune-centroid approximations, except institutions a reviewed correction placed on their OpenStreetMap object (geo_method osm_point).",
         "wilayas_covered": 58,
         "bbox": [
           -8.12724,
@@ -401,8 +401,9 @@
           "public": 196
         },
         "by_geo_method": {
-          "wilaya_centroid": 107,
-          "commune_centroid": 89
+          "wilaya_centroid": 103,
+          "commune_centroid": 87,
+          "osm_point": 6
         },
         "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
       }
@@ -480,14 +481,14 @@
     {
       "dataset": "banques",
       "total_records": 1704,
-      "candidates": 551,
+      "candidates": 485,
       "reasons": {
-        "approximate_coordinate": 165,
+        "approximate_coordinate": 162,
         "inside_adjacent_wilaya": 4,
-        "missing_coordinate": 379,
+        "missing_coordinate": 316,
         "outside_all_wilaya_boundaries": 3,
         "outside_declared_wilaya": 7,
-        "shared_coordinate": 60
+        "shared_coordinate": 58
       },
       "metadata_path": "packages/banques/data/metadata.json",
       "metadata": {
@@ -497,15 +498,15 @@
         "title_ar": "البنوك والمؤسسات المالية الجزائرية",
         "title_en": "Algeria banks & financial institutions",
         "record_count": 1733,
-        "geocoded_count": 1325,
-        "geocoded_pct": 76.5,
+        "geocoded_count": 1388,
+        "geocoded_pct": 80.1,
         "precision": {
-          "exact": 1160,
-          "approximate": 165
+          "exact": 1226,
+          "approximate": 162
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "The Banque d'Algérie agréé roster (21 banks + 8 financial institutions) is complete. Branch locations cover all 21 banks' own locators (1,704 branches); 1,325 carry a geocoded point. Twelve of those are reviewed OpenStreetMap matches on BDL, SGA, AGB and BADR branches, each agreeing on bank, wilaya and locality, and nine of the twelve on an agency number or street address as well; the other three (BADR Aïn Témouchent, BADR Kenadsa and AGB Constantine) rest on bank and locality alone, the source carrying no street to match. Two further branches sat on a rounded placeholder their locator published as degrees and minutes, and carry their commune's centre as approximate because OpenStreetMap maps no object of their bank there. The rest remain address-only (see README).",
+        "coverage_note": "The Banque d'Algérie agréé roster (21 banks + 8 financial institutions) is complete. Branch locations cover all 21 banks' own locators (1,704 branches); 1,388 carry a geocoded point. Ninety-one of those are reviewed OpenStreetMap matches. The first twelve (BDL, SGA, AGB and BADR) agree on bank, wilaya and locality, nine of them on an agency number or street address as well. The other 79 (December 2026) come from a strict pass: the official address names a commune, the OpenStreetMap object is the only one of that bank in that commune, and no other branch of the bank names or sits in it. Two more (December 2026) pass the same rule against Overture Maps places (release 2026-11-18.0, CDLA-Permissive-2.0). Two further branches sat on a rounded placeholder their locator published as degrees and minutes, and carry their commune's centre as approximate because OpenStreetMap maps no object of their bank there. The rest remain address-only (see README).",
         "wilayas_covered": 67,
         "bbox": [
           -8.149472,
@@ -550,14 +551,22 @@
             "license": "ODbL 1.0 (© OpenStreetMap contributors)",
             "retrieved": "2026-09-09",
             "evidence_type": "crowdsourced"
+          },
+          {
+            "key": "overture",
+            "name": "Overture Maps Foundation, Places (release 2026-11-18.0): two reviewed branch coordinates",
+            "url": "https://overturemaps.org",
+            "license": "CDLA-Permissive-2.0 (attribution: Overture Maps Foundation)",
+            "retrieved": "2026-12-12",
+            "evidence_type": "crowdsourced"
           }
         ],
-        "license": "Compiled from public regulatory listings and official institution sites/locators; twelve reviewed branch coordinates use OpenStreetMap under ODbL 1.0 (© OpenStreetMap contributors). See README.",
+        "license": "Compiled from public regulatory listings and official institution sites/locators; ninety-one reviewed branch coordinates use OpenStreetMap under ODbL 1.0 (© OpenStreetMap contributors) and two use Overture Maps places under CDLA-Permissive-2.0. See README.",
         "updated": "2026-09-09",
         "banks": 21,
         "institutions": 8,
         "branches": 1704,
-        "branches_geocoded": 1325,
+        "branches_geocoded": 1388,
         "banks_with_branches": 21
       }
     },
@@ -780,10 +789,10 @@
     },
     {
       "dataset": "cliniques",
-      "total_records": 1914,
-      "candidates": 831,
+      "total_records": 1902,
+      "candidates": 2,
       "reasons": {
-        "approximate_coordinate": 831
+        "approximate_coordinate": 2
       },
       "metadata_path": "packages/cliniques/data/metadata.json",
       "metadata": {
@@ -792,12 +801,12 @@
         "title_fr": "Cliniques et structures de soins d'Algérie",
         "title_ar": "عيادات ومرافق الرعاية الصحية في الجزائر",
         "title_en": "Algeria clinics & care facilities",
-        "record_count": 1914,
-        "geocoded_count": 1914,
+        "record_count": 1902,
+        "geocoded_count": 1902,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 1083,
-          "approximate": 831
+          "exact": 1900,
+          "approximate": 2
         },
         "estimated_universe": null,
         "coverage_pct": null,
@@ -821,20 +830,20 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-08-31",
-        "named": 1607,
+        "named": 1601,
         "by_type": {
           "polyclinique": 405,
-          "clinique": 1143,
-          "salle_de_soins": 199,
+          "clinique": 1135,
+          "salle_de_soins": 198,
           "maternite": 25,
-          "centre_sante": 142
+          "centre_sante": 139
         },
         "by_sector": {
-          "public": 615,
-          "private": 67
+          "public": 614,
+          "private": 66
         },
         "with_phone": 116,
-        "with_address": 652,
+        "with_address": 706,
         "linkage_note": "wilaya_code is derived by point-in-polygon against the 69 wilaya boundaries; commune is the nearest centroid WITHIN that wilaya, so the join never crosses a wilaya boundary. Wilaya is effectively exact, commune is best-effort."
       }
     },
@@ -955,10 +964,10 @@
     },
     {
       "dataset": "ecoles",
-      "total_records": 11849,
-      "candidates": 9011,
+      "total_records": 11847,
+      "candidates": 12,
       "reasons": {
-        "approximate_coordinate": 9011
+        "approximate_coordinate": 12
       },
       "metadata_path": "packages/ecoles/data/metadata.json",
       "metadata": {
@@ -967,12 +976,12 @@
         "title_fr": "Écoles d'Algérie",
         "title_ar": "مدارس الجزائر",
         "title_en": "Algeria schools",
-        "record_count": 11849,
-        "geocoded_count": 11849,
+        "record_count": 11847,
+        "geocoded_count": 11847,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 2838,
-          "approximate": 9011
+          "exact": 11835,
+          "approximate": 12
         },
         "estimated_universe": 29702,
         "coverage_pct": 39.9,
@@ -996,16 +1005,16 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-08-31",
-        "named": 8204,
+        "named": 8256,
         "by_cycle": {
-          "primaire": 3776,
-          "moyen": 2359,
-          "secondaire": 1496,
-          "autre": 3951,
-          "prescolaire": 267
+          "primaire": 3782,
+          "moyen": 2370,
+          "secondaire": 1502,
+          "autre": 3927,
+          "prescolaire": 266
         },
         "by_kind": {
-          "regular": 11671,
+          "regular": 11669,
           "formation": 88,
           "coranique": 36,
           "special": 30,
@@ -1016,7 +1025,7 @@
           "private": 44,
           "public": 316
         },
-        "with_address": 2620,
+        "with_address": 2185,
         "cycle_note": "Cycle is inferred from isced:level and the French/Arabic name (CEM→moyen, lycée→secondaire, maternelle/روضة→préscolaire); a bare \"école\"/\"مدرسة\" with no cycle word is classified primaire per Algerian convention, and anything unresolved is \"autre\".",
         "kind_note": "Kind is the establishment type, orthogonal to cycle: most are \"regular\"; \"langues\"/\"coranique\"/\"conduite\"/\"formation\" are special-purpose places OSM files under amenity=school but that sit outside the K-12 ladder (they carry cycle \"autre\"); \"special\" are adapted/special-needs schools (which keep a cycle)."
       }
@@ -1358,10 +1367,10 @@
     {
       "dataset": "industrie-pharmaceutique",
       "total_records": 171,
-      "candidates": 171,
+      "candidates": 170,
       "reasons": {
-        "approximate_coordinate": 171,
-        "shared_coordinate": 140
+        "approximate_coordinate": 170,
+        "shared_coordinate": 138
       },
       "metadata_path": "packages/industrie-pharmaceutique/data/metadata.json",
       "metadata": {
@@ -1374,12 +1383,12 @@
         "geocoded_count": 171,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 0,
-          "approximate": 171
+          "exact": 1,
+          "approximate": 170
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "Approved pharmaceutical & medical-device manufacturers from the MIP register, geocoded to commune/wilaya centroids (approximate).",
+        "coverage_note": "Approved pharmaceutical & medical-device manufacturers from the MIP register, geocoded to commune/wilaya centroids (approximate), except makers a reviewed correction placed on their OpenStreetMap object (geo_method osm_point).",
         "wilayas_covered": 25,
         "bbox": [
           -1.316667,
@@ -1408,8 +1417,9 @@
           "fabricant": 171
         },
         "by_geo_method": {
-          "commune_centroid": 126,
-          "wilaya_centroid": 45
+          "commune_centroid": 125,
+          "wilaya_centroid": 45,
+          "osm_point": 1
         },
         "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
       }
@@ -1469,7 +1479,7 @@
           "BA": 3,
           "FJ": 22
         },
-        "named_ar": 1381
+        "named_ar": 1380
       }
     },
     {
@@ -1665,9 +1675,9 @@
     {
       "dataset": "mosquees",
       "total_records": 20759,
-      "candidates": 4535,
+      "candidates": 144,
       "reasons": {
-        "approximate_coordinate": 4534,
+        "approximate_coordinate": 143,
         "inside_adjacent_wilaya": 2,
         "outside_declared_wilaya": 2
       },
@@ -1682,8 +1692,8 @@
         "geocoded_count": 20759,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 16225,
-          "approximate": 4534
+          "exact": 20616,
+          "approximate": 143
         },
         "estimated_universe": 18449,
         "coverage_pct": 112.5,
@@ -1715,7 +1725,7 @@
         ],
         "license": "MIT AND ODbL-1.0",
         "updated": "2026-06-25",
-        "named": 19783,
+        "named": 19787,
         "by_source": {
           "osm": 1662,
           "wikidata": 13200,
@@ -1777,11 +1787,9 @@
     },
     {
       "dataset": "pharmacies",
-      "total_records": 3810,
-      "candidates": 303,
-      "reasons": {
-        "approximate_coordinate": 303
-      },
+      "total_records": 3808,
+      "candidates": 0,
+      "reasons": {},
       "metadata_path": "packages/pharmacies/data/metadata.json",
       "metadata": {
         "package": "@geoalgeria/pharmacies",
@@ -1789,16 +1797,16 @@
         "title_fr": "Pharmacies d'Algérie",
         "title_ar": "صيدليات الجزائر",
         "title_en": "Algeria pharmacies (officines)",
-        "record_count": 3810,
-        "geocoded_count": 3810,
+        "record_count": 3808,
+        "geocoded_count": 3808,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 3507,
-          "approximate": 303
+          "exact": 3808,
+          "approximate": 0
         },
         "estimated_universe": 11000,
         "coverage_pct": 34.6,
-        "coverage_note": "3810 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north.",
+        "coverage_note": "3808 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north.",
         "wilayas_covered": 67,
         "bbox": [
           -8.139568,
@@ -1818,17 +1826,17 @@
         ],
         "license": "ODbL-1.0",
         "updated": "2026-10-22",
-        "named": 2473,
+        "named": 2540,
         "with_phone": 146,
-        "with_hours": 259,
-        "with_address": 1162,
+        "with_hours": 258,
+        "with_address": 1779,
         "with_dispensing": 536,
         "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
       }
     },
     {
       "dataset": "poste",
-      "total_records": 5930,
+      "total_records": 5929,
       "candidates": 18,
       "reasons": {
         "inside_adjacent_wilaya": 4,
@@ -1842,11 +1850,11 @@
         "title_fr": "Bureaux de poste et GAB d'Algérie",
         "title_ar": "مكاتب البريد والصرافات الآلية الجزائرية",
         "title_en": "Algeria post offices & ATMs",
-        "record_count": 5930,
-        "geocoded_count": 5916,
+        "record_count": 5929,
+        "geocoded_count": 5915,
         "geocoded_pct": 99.8,
         "precision": {
-          "exact": 5916,
+          "exact": 5915,
           "approximate": 0
         },
         "estimated_universe": null,
@@ -1866,7 +1874,7 @@
           },
           {
             "file": "atms.json",
-            "count": 2023
+            "count": 2022
           }
         ],
         "sources": [
@@ -1875,12 +1883,12 @@
             "name": "Algérie Poste: baridimap.poste.dz",
             "url": "https://baridimap.poste.dz",
             "license": "Data © Algérie Poste; redistributed for reference",
-            "retrieved": "2026-10-25",
+            "retrieved": "2026-12-12",
             "evidence_type": "official"
           }
         ],
         "license": "Data © Algérie Poste; redistributed for reference",
-        "updated": "2026-10-25",
+        "updated": "2026-12-12",
         "distinct_postal_codes": 3999
       }
     },
@@ -1950,7 +1958,7 @@
         },
         "with_tel": 817,
         "with_fax": 773,
-        "with_address": 880,
+        "with_address": 854,
         "with_commune": 880,
         "linkage_note": "wilaya_code is derived by point-in-polygon against the 69 post-reform wilaya boundaries and reconciled with the DGPC's own code: reform remaps into the new 59..69 wilayas keep the geometry code, but where geometry and DGPC disagree among pre-reform codes (a border unit misfiled by a simplified outline) the DGPC's official cod_wilaya wins. The DGPC code is kept in refs.dgpc_wilaya; commune is best-effort: an Arabic commune-name match against the geoalgeria commune set, exact or within two edits of exactly one commune of the wilaya, then the commune whose OpenStreetMap outline contains the point, then the nearest commune centre."
       }
@@ -1958,11 +1966,11 @@
     {
       "dataset": "sante",
       "total_records": 659,
-      "candidates": 523,
+      "candidates": 457,
       "reasons": {
-        "approximate_coordinate": 453,
+        "approximate_coordinate": 387,
         "missing_coordinate": 70,
-        "shared_coordinate": 296
+        "shared_coordinate": 225
       },
       "metadata_path": "packages/sante/data/metadata.json",
       "metadata": {
@@ -1975,8 +1983,8 @@
         "geocoded_count": 589,
         "geocoded_pct": 89.4,
         "precision": {
-          "exact": 136,
-          "approximate": 453
+          "exact": 202,
+          "approximate": 387
         },
         "estimated_universe": null,
         "coverage_pct": null,
@@ -1994,7 +2002,7 @@
             "name": "Ministry of Health (sante.gov.dz): health-establishment registry",
             "url": "https://sante.gov.dz",
             "license": "Official public registry (Ministry of Health)",
-            "retrieved": "2026-10-25",
+            "retrieved": "2026-12-12",
             "evidence_type": "official"
           },
           {
@@ -2002,7 +2010,7 @@
             "name": "OpenStreetMap: geocoding",
             "url": "https://www.openstreetmap.org",
             "license": "ODbL 1.0 (© OpenStreetMap contributors)",
-            "retrieved": "2026-10-25",
+            "retrieved": "2026-12-12",
             "evidence_type": "crowdsourced"
           },
           {
@@ -2010,12 +2018,12 @@
             "name": "Wikidata: geocoding",
             "url": "https://www.wikidata.org",
             "license": "CC0-1.0",
-            "retrieved": "2026-10-25",
+            "retrieved": "2026-12-12",
             "evidence_type": "crowdsourced"
           }
         ],
         "license": "Official registry (Ministry of Health); geocoding ODbL/CC0",
-        "updated": "2026-10-25",
+        "updated": "2026-12-12",
         "by_type": {
           "ehs": 103,
           "eph": 252,
@@ -2027,8 +2035,8 @@
           "public": 659
         },
         "by_geo_method": {
-          "commune_centroid": 453,
-          "osm_point": 122,
+          "commune_centroid": 387,
+          "osm_point": 188,
           "wikidata_point": 3,
           "owner_verified": 11
         },
@@ -2039,7 +2047,7 @@
     },
     {
       "dataset": "sports",
-      "total_records": 5234,
+      "total_records": 5229,
       "candidates": 135,
       "reasons": {
         "approximate_coordinate": 128,
@@ -2054,11 +2062,11 @@
         "title_fr": "Infrastructures sportives d'Algérie",
         "title_ar": "المنشآت الرياضية الجزائرية",
         "title_en": "Algeria sports facilities",
-        "record_count": 5234,
-        "geocoded_count": 5234,
+        "record_count": 5229,
+        "geocoded_count": 5229,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 5106,
+          "exact": 5101,
           "approximate": 128
         },
         "estimated_universe": null,
@@ -2086,13 +2094,13 @@
         "by_type": {
           "AJF": 436,
           "BN": 157,
-          "P25": 160,
+          "P25": 159,
           "PA": 56,
           "PP": 117,
           "SF": 81,
           "SOMS": 340,
           "STOMS": 77,
-          "TSP": 3295,
+          "TSP": 3291,
           "BNA": 8,
           "CRP": 4,
           "CT": 33,
@@ -2113,12 +2121,12 @@
           "AJL": 34,
           "PCA": 1
         },
-        "named": 3575
+        "named": 3580
       }
     },
     {
       "dataset": "telecom",
-      "total_records": 4093,
+      "total_records": 4092,
       "candidates": 222,
       "reasons": {
         "approximate_coordinate": 185,
@@ -2134,16 +2142,16 @@
         "title_fr": "Points de couverture 5G en Algérie",
         "title_ar": "نقاط تغطية الجيل الخامس في الجزائر",
         "title_en": "Algeria 5G coverage points",
-        "record_count": 4093,
-        "geocoded_count": 4069,
+        "record_count": 4092,
+        "geocoded_count": 4068,
         "geocoded_pct": 99.4,
         "precision": {
-          "exact": 3884,
+          "exact": 3883,
           "approximate": 185
         },
         "estimated_universe": null,
         "coverage_pct": null,
-        "coverage_note": "5G presence records from each operator's published coverage map, as claimed by the operators (not measured RF coverage). Djezzy and Mobilis publish cell-site level points; 18 Djezzy records and 6 Mobilis records have their coordinates withheld because the operator's own wilaya and commune labels contradict the published point. Ooredoo publishes covered communes, so its points are commune-level and marked approximate. Mobilis still labels some communes under their pre-2026 mother wilaya; 40 records are reconciled to the current wilaya only where an exact current or official ONS 2021 French or Arabic commune match and polygon containment agree, with source_wilaya_code preserving the operator value, and 8 more carry a reviewed wilaya correction with the evidence that settled it. `commune_ar` is the official Arabic name from the national commune registry wherever a record resolves to a canonical commune, 3,013 of 4,093; the operator's own Arabic label publishes only where nothing resolves, because the operators rewrite that column between pulls and the 2026-10 Mobilis capture moved 46 records off the registry name. Other commune names remain unlinked free text.",
+        "coverage_note": "5G presence records from each operator's published coverage map, as claimed by the operators (not measured RF coverage). Djezzy and Mobilis publish cell-site level points; 18 Djezzy records and 6 Mobilis records have their coordinates withheld because the operator's own wilaya and commune labels contradict the published point. Ooredoo publishes covered communes, so its points are commune-level and marked approximate. Mobilis still labels some communes under their pre-2026 mother wilaya; 40 records are reconciled to the current wilaya only where an exact current or official ONS 2021 French or Arabic commune match and polygon containment agree, with source_wilaya_code preserving the operator value, and 8 more carry a reviewed wilaya correction with the evidence that settled it. `commune_ar` is the official Arabic name from the national commune registry wherever a record resolves to a canonical commune, 3,013 of 4,092; the operator's own Arabic label publishes only where nothing resolves, because the operators rewrite that column between pulls and the 2026-10 Mobilis capture moved 46 records off the registry name. Other commune names remain unlinked free text.",
         "wilayas_covered": 67,
         "bbox": [
           -8.16521,
@@ -2154,7 +2162,7 @@
         "entities": [
           {
             "file": "5g-djezzy.json",
-            "count": 1000
+            "count": 999
           },
           {
             "file": "5g-mobilis.json",
@@ -2197,10 +2205,10 @@
           "5G"
         ],
         "by_technology": {
-          "5G": 4093
+          "5G": 4092
         },
         "by_operator": {
-          "djezzy": 1000,
+          "djezzy": 999,
           "mobilis": 2917,
           "ooredoo": 176
         }
@@ -2208,7 +2216,7 @@
     },
     {
       "dataset": "tourisme",
-      "total_records": 4299,
+      "total_records": 4258,
       "candidates": 200,
       "reasons": {
         "approximate_coordinate": 35,
@@ -2224,11 +2232,11 @@
         "title_fr": "Tourisme en Algérie",
         "title_ar": "السياحة في الجزائر",
         "title_en": "Algeria tourism",
-        "record_count": 4299,
-        "geocoded_count": 4299,
+        "record_count": 4258,
+        "geocoded_count": 4258,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 4264,
+          "exact": 4223,
           "approximate": 35
         },
         "estimated_universe": null,
@@ -2244,15 +2252,15 @@
         "entities": [
           {
             "file": "attractions.json",
-            "count": 1224
+            "count": 1200
           },
           {
             "file": "historic.json",
-            "count": 1180
+            "count": 1178
           },
           {
             "file": "lodging.json",
-            "count": 1586
+            "count": 1571
           },
           {
             "file": "parks.json",
@@ -2292,14 +2300,14 @@
         "license": "Attractions, historic sites, lodging and parks from OpenStreetMap (ODbL 1.0, © OpenStreetMap contributors) and Wikidata (CC0); thermal springs are a factual public listing (ASAL). Per-source terms in citation.",
         "updated": "2026-06-21",
         "by_type": {
-          "artwork": 222,
+          "artwork": 204,
           "museum": 174,
-          "theme_park": 78,
+          "theme_park": 77,
           "tourist_attraction": 3,
           "viewpoint": 113,
           "waterfall": 3,
           "zoo": 24,
-          "attraction": 591,
+          "attraction": 586,
           "cave": 16,
           "aircraft": 1,
           "archaeological_site": 249,
@@ -2320,7 +2328,7 @@
           "boundary_stone": 2,
           "bridge": 2,
           "building": 5,
-          "castle": 136,
+          "castle": 135,
           "church": 1,
           "church_building": 5,
           "château": 1,
@@ -2338,17 +2346,17 @@
           "milestone": 1,
           "military": 1,
           "mine": 1,
-          "monument": 197,
+          "monument": 196,
           "mosque": 6,
           "palace": 10,
           "powder_magazine": 1,
           "alpine_hut": 32,
-          "hostel": 216,
-          "hotel": 983,
-          "guest_house": 137,
+          "hostel": 214,
+          "hotel": 978,
+          "guest_house": 136,
           "motel": 66,
-          "apartment": 75,
-          "chalet": 77,
+          "apartment": 70,
+          "chalet": 75,
           "forage": 6,
           "source": 117,
           "hammam": 111,
@@ -2362,10 +2370,10 @@
       "dataset": "agriculture",
       "entity": "agriculture.json",
       "total_records": 196,
-      "candidates": 196,
+      "candidates": 190,
       "reasons": {
-        "approximate_coordinate": 196,
-        "shared_coordinate": 178
+        "approximate_coordinate": 190,
+        "shared_coordinate": 172
       },
       "path": "packages/agriculture/data/agriculture.json"
     },
@@ -2381,14 +2389,14 @@
       "dataset": "banques",
       "entity": "branches.json",
       "total_records": 1704,
-      "candidates": 551,
+      "candidates": 485,
       "reasons": {
-        "approximate_coordinate": 165,
+        "approximate_coordinate": 162,
         "inside_adjacent_wilaya": 4,
-        "missing_coordinate": 379,
+        "missing_coordinate": 316,
         "outside_all_wilaya_boundaries": 3,
         "outside_declared_wilaya": 7,
-        "shared_coordinate": 60
+        "shared_coordinate": 58
       },
       "path": "packages/banques/data/branches.json"
     },
@@ -2407,10 +2415,10 @@
     {
       "dataset": "cliniques",
       "entity": "cliniques.json",
-      "total_records": 1914,
-      "candidates": 831,
+      "total_records": 1902,
+      "candidates": 2,
       "reasons": {
-        "approximate_coordinate": 831
+        "approximate_coordinate": 2
       },
       "path": "packages/cliniques/data/cliniques.json"
     },
@@ -2439,10 +2447,10 @@
     {
       "dataset": "ecoles",
       "entity": "ecoles.json",
-      "total_records": 11849,
-      "candidates": 9011,
+      "total_records": 11847,
+      "candidates": 12,
       "reasons": {
-        "approximate_coordinate": 9011
+        "approximate_coordinate": 12
       },
       "path": "packages/ecoles/data/ecoles.json"
     },
@@ -2520,10 +2528,10 @@
       "dataset": "industrie-pharmaceutique",
       "entity": "industrie-pharmaceutique.json",
       "total_records": 171,
-      "candidates": 171,
+      "candidates": 170,
       "reasons": {
-        "approximate_coordinate": 171,
-        "shared_coordinate": 140
+        "approximate_coordinate": 170,
+        "shared_coordinate": 138
       },
       "path": "packages/industrie-pharmaceutique/data/industrie-pharmaceutique.json"
     },
@@ -2563,9 +2571,9 @@
       "dataset": "mosquees",
       "entity": "mosquees.json",
       "total_records": 20759,
-      "candidates": 4535,
+      "candidates": 144,
       "reasons": {
-        "approximate_coordinate": 4534,
+        "approximate_coordinate": 143,
         "inside_adjacent_wilaya": 2,
         "outside_declared_wilaya": 2
       },
@@ -2585,17 +2593,15 @@
     {
       "dataset": "pharmacies",
       "entity": "pharmacies.json",
-      "total_records": 3810,
-      "candidates": 303,
-      "reasons": {
-        "approximate_coordinate": 303
-      },
+      "total_records": 3808,
+      "candidates": 0,
+      "reasons": {},
       "path": "packages/pharmacies/data/pharmacies.json"
     },
     {
       "dataset": "poste",
       "entity": "atms.json",
-      "total_records": 2023,
+      "total_records": 2022,
       "candidates": 1,
       "reasons": {
         "missing_coordinate": 1
@@ -2629,18 +2635,18 @@
       "dataset": "sante",
       "entity": "sante.json",
       "total_records": 659,
-      "candidates": 523,
+      "candidates": 457,
       "reasons": {
-        "approximate_coordinate": 453,
+        "approximate_coordinate": 387,
         "missing_coordinate": 70,
-        "shared_coordinate": 296
+        "shared_coordinate": 225
       },
       "path": "packages/sante/data/sante.json"
     },
     {
       "dataset": "sports",
       "entity": "facilities.json",
-      "total_records": 5234,
+      "total_records": 5229,
       "candidates": 135,
       "reasons": {
         "approximate_coordinate": 128,
@@ -2653,7 +2659,7 @@
     {
       "dataset": "telecom",
       "entity": "5g-djezzy.json",
-      "total_records": 1000,
+      "total_records": 999,
       "candidates": 39,
       "reasons": {
         "approximate_coordinate": 9,
@@ -2689,7 +2695,7 @@
     {
       "dataset": "tourisme",
       "entity": "attractions.json",
-      "total_records": 1224,
+      "total_records": 1200,
       "candidates": 79,
       "reasons": {
         "approximate_coordinate": 4,
@@ -2702,7 +2708,7 @@
     {
       "dataset": "tourisme",
       "entity": "historic.json",
-      "total_records": 1180,
+      "total_records": 1178,
       "candidates": 62,
       "reasons": {
         "approximate_coordinate": 13,
@@ -2715,7 +2721,7 @@
     {
       "dataset": "tourisme",
       "entity": "lodging.json",
-      "total_records": 1586,
+      "total_records": 1571,
       "candidates": 16,
       "reasons": {
         "inside_adjacent_wilaya": 14,

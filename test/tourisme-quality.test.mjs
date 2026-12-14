@@ -46,8 +46,11 @@ describe("tourisme data quality floor", () => {
     const lodging = rows.filter((row) => row.layer === "lodging");
     // `address` was 209 until the military exclusion of 2026-10-29 removed the one
     // military hotel that carried a street (lodging-1561, Barika). A floor only ever
-    // moves down with the records that left it named.
-    const floors = { address: 208, phone: 204, website: 84, stars: 60, rooms: 24 };
+    // moves down with the records that left it named. The police exclusion of 2026-12-12
+    // (#603) took `address` to 207 (lodging-1328, a police rest house with a street) and
+    // `phone` to 203 (lodging-1197, a police hotel with a phone).
+    // #605 then published lodging's one town-only address as null, so 206.
+    const floors = { address: 206, phone: 203, website: 84, stars: 60, rooms: 24 };
     for (const [field, minimum] of Object.entries(floors)) {
       const count = lodging.filter((row) => present(row, field)).length;
       assert.ok(count >= minimum, `${field}: ${count} fell below ${minimum}`);
@@ -62,6 +65,42 @@ describe("tourisme data quality floor", () => {
     const codes = rows.filter((row) => {
       const name = String(row.name ?? "");
       return /^\d{3}PA\d{6}\b/i.test(name) || (row.type === "artwork" && /^\d+$/.test(name));
+    });
+    assert.deepEqual(
+      codes.map((row) => `${row.id} ${row.name}`),
+      [],
+    );
+  });
+
+  it("publishes no placeholder in place of a name", () => {
+    // Left or renamed on 2026-12-12 (private tracker #589): palm plots numbered "2-10" to "2-12",
+    // a hotel named "2015", housing estates ("435 logts", "Cité 800 log chahmi", a
+    // "logement lpp" building site) tagged as artworks or attractions, and a cave named
+    // by its bare Wikidata item. Lodging may be named after its estate, so it is exempt. A memorial may carry the
+    // years it remembers ("1954-1962"), so memorials keep a digits-and-dashes name.
+    const placeholders = rows.filter((row) => {
+      const name = String(row.name ?? "");
+      if (/^Q\d+$/.test(name)) return true;
+      const sight = row.type === "artwork" || row.type === "attraction";
+      if (sight && /\b(?:logts?|log|logements?|lpp)\b/i.test(name)) return true;
+      return row.type !== "memorial" && /^[\d\s-]+$/.test(name);
+    });
+    assert.deepEqual(
+      placeholders.map((row) => `${row.id} ${row.name}`),
+      [],
+    );
+  });
+
+  it("publishes no short label code as a name", () => {
+    // Left on 2026-12-12 (private tracker #600): 19 OpenStreetMap points named only by a
+    // block, plot or survey label ("A1" to "B2" in Annaba, "CS1" to "Cs8" in Illizi, "D1" to
+    // "D3", "F29", "A13", "C5", "HR001"), with no other tag to name them from. Letters run
+    // straight into digits; a spaced name such as "Les 400" is a real name and stays.
+    // Three artworks in Algiers named only by a housing block ("ilot 661", "Îlot 616") left the
+    // same day (private tracker #602); an islet such as "3 Ilots" keeps its name.
+    const codes = rows.filter((row) => {
+      const name = String(row.name ?? "");
+      return /^[A-Za-z]{1,3}\d{1,4}$/.test(name) || /^(?:[iî]lots?|blocs?)\s+\d+$/i.test(name);
     });
     assert.deepEqual(
       codes.map((row) => `${row.id} ${row.name}`),

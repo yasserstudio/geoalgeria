@@ -8,12 +8,12 @@
   "geocoded_count": 171,
   "geocoded_pct": 100,
   "precision": {
-    "exact": 0,
-    "approximate": 171
+    "exact": 1,
+    "approximate": 170
   },
   "estimated_universe": null,
   "coverage_pct": null,
-  "coverage_note": "Approved pharmaceutical & medical-device manufacturers from the MIP register, geocoded to commune/wilaya centroids (approximate).",
+  "coverage_note": "Approved pharmaceutical & medical-device manufacturers from the MIP register, geocoded to commune/wilaya centroids (approximate), except makers a reviewed correction placed on their OpenStreetMap object (geo_method osm_point).",
   "wilayas_covered": 25,
   "bbox": [
     -1.316667,
@@ -42,8 +42,9 @@
     "fabricant": 171
   },
   "by_geo_method": {
-    "commune_centroid": 126,
-    "wilaya_centroid": 45
+    "commune_centroid": 125,
+    "wilaya_centroid": 45,
+    "osm_point": 1
   },
   "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
 }

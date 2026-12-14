@@ -12,6 +12,16 @@
       "ours": [
         "ar"
       ]
+    },
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "ar",
+      "script": "arabic",
+      "fill": {
+        "fr": "name_fr",
+        "en": "name_en"
+      }
     }
   ],
   "entries": [
@@ -48,6 +58,1119 @@
       "text": "Maternité / clinique d'accouchement",
       "ar": "مصحة توليد",
       "en": "Maternity clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات",
+      "fr": "Polyclinique",
+      "en": "Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة القديمة",
+      "fr": "Ancienne clinique",
+      "en": "Old Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة بني راشد",
+      "fr": "Clinique Beni Rached",
+      "en": "Beni Rached Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة العلاج خلوفة",
+      "fr": "Salle de soins Khelloufa",
+      "en": "Khelloufa Treatment Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة حمزة للشفاء",
+      "fr": "Clinique Hamza pour la guérison",
+      "en": "Hamza Healing Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة العلاج الشهيد جودي عبد القادر",
+      "fr": "Salle de soins Chahid Djoudi Abdelkader",
+      "en": "Chahid Djoudi Abdelkader Treatment Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات عين ماضي",
+      "fr": "Polyclinique Aïn Madhi",
+      "en": "Aïn Madhi Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة نعوم مريق",
+      "fr": "Clinique Naoum Merik",
+      "en": "Naoum Merik Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عميرة عكوش",
+      "fr": "Amira Akkouche",
+      "en": "Amira Akkouche",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مستوصف الواحات قلومة",
+      "fr": "Dispensaire El Wahat Kalouma",
+      "en": "El Wahat Kalouma Dispensary",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مستوصف العسافية",
+      "fr": "Dispensaire El Assafia",
+      "en": "El Assafia Dispensary",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مستوصف الوئام",
+      "fr": "Dispensaire El Wiam",
+      "en": "El Wiam Dispensary",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "طب عام محلعين شيبة",
+      "fr": "Médecine générale, local Aïn Chiba",
+      "en": "General Medicine, Aïn Chiba Premises",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة الأمير",
+      "fr": "Clinique El Emir",
+      "en": "El Emir Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "راديو بوقادي",
+      "fr": "Radiologie Boukadi",
+      "en": "Boukadi Radiology",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة الطبية الكفاءة",
+      "fr": "Clinique médicale El Kafaa",
+      "en": "El Kafaa Medical Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة متعددة الخدمات بلخرشوش ساعد",
+      "fr": "Polyclinique Belkharchouche Saad",
+      "en": "Belkharchouche Saad Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيــادة",
+      "fr": "Clinique",
+      "en": "Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مؤسسة الصحة الجوارية",
+      "fr": "Établissement de santé de proximité",
+      "en": "Local Health Establishment",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة المتعددة الخدمات",
+      "fr": "Polyclinique",
+      "en": "Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مخبر التحاليل الطبية",
+      "fr": "Laboratoire d'analyses médicales",
+      "en": "Medical Analysis Laboratory",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الدكتور مراد:مختص في أمراض القلب",
+      "fr": "Docteur Mourad:spécialiste des maladies cardiaques",
+      "en": "Doctor Mourad:specialist in heart diseases",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مخبر التحاليل الطبية،سعد العود",
+      "fr": "Laboratoire d'analyses médicales, Saad El Oud",
+      "en": "Medical Analysis Laboratory, Saad El Oud",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز علاج",
+      "fr": "Centre de soins",
+      "en": "Treatment Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الإحسانيات",
+      "fr": "El Ihsaniyat",
+      "en": "El Ihsaniyat",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مستوصف طبي",
+      "fr": "Dispensaire médical",
+      "en": "Medical Dispensary",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "محمد الصادق بن يحي",
+      "fr": "Mohamed Sadek Ben Yahia",
+      "en": "Mohamed Sadek Ben Yahia",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة حميزي",
+      "fr": "Clinique Hamizi",
+      "en": "Hamizi Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز الاصيل الاكاديمي العالمي",
+      "fr": "Centre El Assil Académique International",
+      "en": "El Assil International Academic Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة العلاج الشهيد غشام أحمد",
+      "fr": "Salle de soins Chahid Ghecham Ahmed",
+      "en": "Chahid Ghecham Ahmed Treatment Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مستوصف سيدي معنصر",
+      "fr": "Dispensaire Sidi Maanser",
+      "en": "Sidi Maanser Dispensary",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات تيمقاد",
+      "fr": "Polyclinique Timgad",
+      "en": "Timgad Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة الاستعجالات",
+      "fr": "Salle des urgences",
+      "en": "Emergency Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة المتعددة الخدمات رزيق يونس",
+      "fr": "Polyclinique Rezig Younes",
+      "en": "Rezig Younes Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة متعددة الخدمات الشهيد نور خرخاش معمر",
+      "fr": "Polyclinique Chahid Nour Kherkhach Maamar",
+      "en": "Chahid Nour Kherkhach Maamar Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة علاج",
+      "fr": "Salle de soins",
+      "en": "Treatment Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حوش فرسان.يافوفي",
+      "fr": "Haouch Fersane.Yafoufi",
+      "en": "Haouch Fersane.Yafoufi",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مصحة جوارية",
+      "fr": "Clinique de proximité",
+      "en": "Local Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة صحية",
+      "fr": "Clinique de santé",
+      "en": "Health Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة الطبية الزهور (مستور العربي)",
+      "fr": "Clinique médicale Ezzouhour (Mestour Larbi)",
+      "en": "Ezzouhour Medical Clinic (Mestour Larbi)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز صحي",
+      "fr": "Centre de santé",
+      "en": "Health Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز النفسي البيداغوجي للموعاقين ذهنيا",
+      "fr": "Centre psychopédagogique pour handicapés mentaux",
+      "en": "Psychopedagogical Centre for the Intellectually Disabled",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "ابن خلدون",
+      "fr": "Ibn Khaldoun",
+      "en": "Ibn Khaldoun",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات بوبكر",
+      "fr": "Polyclinique Boubekeur",
+      "en": "Boubekeur Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مختبر سمار",
+      "fr": "Laboratoire Semmar",
+      "en": "Semmar Laboratory",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مخبر التحاليل الطبية علي معاشي",
+      "fr": "Laboratoire d'analyses médicales Ali Maachi",
+      "en": "Ali Maachi Medical Analysis Laboratory",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة طبية",
+      "fr": "Clinique médicale",
+      "en": "Medical Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة متعددة الخدمات مدريسة - الشهيد بوحفص محمود",
+      "fr": "Polyclinique Médrissa - Chahid Bouhafs Mahmoud",
+      "en": "Médrissa Polyclinic - Chahid Bouhafs Mahmoud",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بلفرحات",
+      "fr": "Belferhat",
+      "en": "Belferhat",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة مشرع الصفاء",
+      "fr": "Clinique Mechraa Sfa",
+      "en": "Mechraa Sfa Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الصحة العمومية بويش فريد",
+      "fr": "Santé publique Bouich Farid",
+      "en": "Public Health Bouich Farid",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "اسحاق",
+      "fr": "Ishak",
+      "en": "Ishak",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة دار الشفاء",
+      "fr": "Clinique Dar Echifa",
+      "en": "Dar Echifa Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عرابي مخبر التحاليل الطبية",
+      "fr": "Laboratoire d'analyses médicales Arabi",
+      "en": "Arabi Medical Analysis Laboratory",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز ابن الهيثم",
+      "fr": "Centre Ibn El Haytham",
+      "en": "Ibn El Haytham Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بناني مخبر التحاليل الطبية",
+      "fr": "Laboratoire d'analyses médicales Benani",
+      "en": "Benani Medical Analysis Laboratory",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مصحة عيادية جراحية البهجة",
+      "fr": "Clinique chirurgicale El Bahdja",
+      "en": "El Bahdja Surgical Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة متعددة الخدمات - الشهيد ياهوني البشير",
+      "fr": "Polyclinique - Chahid Yahouni Bachir",
+      "en": "Polyclinic - Chahid Yahouni Bachir",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مستشقى بلدية الشارف",
+      "fr": "Hôpital de la commune de Charef",
+      "en": "Charef Commune Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة المتعددة الخدمات الشهيد طيبي الصغير",
+      "fr": "Polyclinique Chahid Taibi Seghir",
+      "en": "Chahid Taibi Seghir Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة تصفية الدم",
+      "fr": "Clinique d'hémodialyse",
+      "en": "Haemodialysis Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة",
+      "fr": "Polyclinique",
+      "en": "Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متخصصة في طب وجراحة الأنف والأذن والحنجرة",
+      "fr": "Clinique spécialisée en médecine et chirurgie ORL",
+      "en": "Specialist Clinic for ENT Medicine and Surgery",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة واستعجالات القدس",
+      "fr": "Clinique et urgences El Qods",
+      "en": "El Qods Clinic and Emergency Department",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المشتة",
+      "fr": "El Mechta",
+      "en": "El Mechta",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مستوصف عوير الطاهر",
+      "fr": "Dispensaire Aouir Tahar",
+      "en": "Aouir Tahar Dispensary",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز الصحي ملول",
+      "fr": "Centre de santé Mellol",
+      "en": "Mellol Health Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بيت الحكمة للاعشاب الطبية",
+      "fr": "Bayt El Hikma pour les plantes médicinales",
+      "en": "Bayt El Hikma Medicinal Herbs",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز الصحي عكال الحسين",
+      "fr": "Centre de santé Akkal Hocine",
+      "en": "Akkal Hocine Health Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة العلاج الشهيد فرّاح علاوة",
+      "fr": "Salle de soins Chahid Ferrah Allaoua",
+      "en": "Chahid Ferrah Allaoua Treatment Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات أحميدة عمورة",
+      "fr": "Polyclinique Ahmida Amoura",
+      "en": "Ahmida Amoura Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مستوصف",
+      "fr": "Dispensaire",
+      "en": "Dispensary",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات أحمد ساسي",
+      "fr": "Polyclinique Ahmed Sassi",
+      "en": "Ahmed Sassi Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشيخ الراقي شويخي عبد العالي",
+      "fr": "Cheikh Raqi Chouikhi Abdelali",
+      "en": "Cheikh Raqi Chouikhi Abdelali",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "د. فنوش - أخصائية تصوير بالأشعة",
+      "fr": "Dr Fennouche - spécialiste en imagerie radiologique",
+      "en": "Dr Fennouche - Radiology Imaging Specialist",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "د. مصيبح - عيادة التصوير بالأشعة",
+      "fr": "Dr Messibah - clinique d'imagerie radiologique",
+      "en": "Dr Messibah - Radiology Imaging Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة علاج برج القائد",
+      "fr": "Salle de soins Bordj El Kaid",
+      "en": "Bordj El Kaid Treatment Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مستوصف سحقي احمد",
+      "fr": "Dispensaire Sahki Ahmed",
+      "en": "Sahki Ahmed Dispensary",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة علاج الطاحونة",
+      "fr": "Salle de soins Ettahouna",
+      "en": "Ettahouna Treatment Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة علاج عين رويبح",
+      "fr": "Salle de soins Ain Rouibah",
+      "en": "Ain Rouibah Treatment Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز طبي",
+      "fr": "Centre médical",
+      "en": "Medical Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة شيالي",
+      "fr": "Clinique Chiali",
+      "en": "Chiali Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات الكاليتوسة",
+      "fr": "Polyclinique Les Eucalyptus",
+      "en": "Les Eucalyptus Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة المتعددة الخدمات المجاهد بوزيد الشريف",
+      "fr": "Polyclinique Moudjahid Bouzid Cherif",
+      "en": "Moudjahid Bouzid Cherif Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المستوصف",
+      "fr": "Dispensaire",
+      "en": "Dispensary",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة عمومية لدوار اولاد الحاج علي",
+      "fr": "Clinique publique du douar Ouled Hadj Ali",
+      "en": "Public Clinic of Douar Ouled Hadj Ali",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "صحة جوارية",
+      "fr": "Santé de proximité",
+      "en": "Local Health",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة الأمراض الصدرية و الحساسية بن أحمد بلقاسم",
+      "fr": "Clinique des maladies respiratoires et des allergies Ben Ahmed Belkacem",
+      "en": "Ben Ahmed Belkacem Respiratory Diseases and Allergy Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز تصفية الدم",
+      "fr": "Centre d'hémodialyse",
+      "en": "Haemodialysis Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة طبيةمختصة في الأمراض الصدرية و الحساسية قادري عبد الحكيم",
+      "fr": "Clinique médicale spécialisée en maladies respiratoires et allergies Kadri Abdelhakim",
+      "en": "Kadri Abdelhakim Specialist Medical Clinic for Respiratory Diseases and Allergies",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز حجامة",
+      "fr": "Centre de hijama",
+      "en": "Cupping Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة جراحة الأسنان كريم فاتح",
+      "fr": "Clinique de chirurgie dentaire Karim Fateh",
+      "en": "Karim Fateh Dental Surgery Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة القدس للاستعجالات 24/7",
+      "fr": "Clinique El Qods pour les urgences 24/7",
+      "en": "El Qods Emergency Clinic 24/7",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة استعجالات",
+      "fr": "Clinique d'urgences",
+      "en": "Emergency Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة بوالصلصال لطب الأطفال والموالد الحديثي",
+      "fr": "Clinique Boussalsal de pédiatrie et de néonatalogie",
+      "en": "Boussalsal Paediatrics and Newborn Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مصحة العيون",
+      "fr": "Clinique ophtalmologique",
+      "en": "Eye Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات بلدية الدهاهنة",
+      "fr": "Polyclinique de la commune de Dehahna",
+      "en": "Dehahna Commune Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة 500 مسكن",
+      "fr": "Clinique 500 logements",
+      "en": "500 Housing Units Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مصحة الحضنة",
+      "fr": "Clinique El Hodna",
+      "en": "El Hodna Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مصحة الفرابي",
+      "fr": "Clinique El Farabi",
+      "en": "El Farabi Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة لاروكاد",
+      "fr": "Clinique La Rocade",
+      "en": "La Rocade Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة متعددة الخدمات",
+      "fr": "Polyclinique",
+      "en": "Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة خمدات",
+      "fr": "Clinique Khemdat",
+      "en": "Khemdat Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "النقطة الخامسة",
+      "fr": "Cinquième point",
+      "en": "Fifth Point",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة الدكتور مهني نبيل",
+      "fr": "Clinique Docteur Mehni Nabil",
+      "en": "Doctor Mehni Nabil Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بوصيدة كسال",
+      "fr": "Bouseida Kessal",
+      "en": "Bouseida Kessal",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة المتعدد الخدمات الماين",
+      "fr": "Polyclinique El Main",
+      "en": "El Main Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة الدكتور مالك",
+      "fr": "Clinique Docteur Malek",
+      "en": "Doctor Malek Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة علاج 40 مسكن",
+      "fr": "Salle de soins 40 logements",
+      "en": "40 Housing Units Treatment Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عياد الدكتور زوغام",
+      "fr": "Clinique Docteur Zoughame",
+      "en": "Doctor Zoughame Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة علاج الشواثرة",
+      "fr": "Salle de soins Chouathra",
+      "en": "Chouathra Treatment Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة متعددة الخدمات برج الغدير",
+      "fr": "Polyclinique Bordj Ghedir",
+      "en": "Bordj Ghedir Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة الدكتور بلال وشن",
+      "fr": "Clinique Docteur Bilal Ouchen",
+      "en": "Doctor Bilal Ouchen Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة الطيب الشفاء",
+      "fr": "Clinique Tayeb Echifa",
+      "en": "Tayeb Echifa Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة الدكتورة كرميش",
+      "fr": "Clinique Docteur Kermiche",
+      "en": "Doctor Kermiche Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الدكتورة بونشادة لـ زوجة غربي (طب عام)",
+      "fr": "Docteur Bounechada, épouse Gherbi (médecine générale)",
+      "en": "Doctor Bounechada, wife of Gherbi (General Medicine)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز الصحي الجديد عوين زريقة",
+      "fr": "Nouveau centre de santé Aouine Zerika",
+      "en": "Aouine Zerika New Health Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "معهد العناية الجسدية لكل الأمراض المزمنة",
+      "fr": "Institut de soins corporels pour toutes les maladies chroniques",
+      "en": "Institute of Body Care for All Chronic Diseases",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز ابو الحارث",
+      "fr": "Centre Abou El Harith",
+      "en": "Abou El Harith Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة العلاج - حي الصمايدية",
+      "fr": "Salle de soins - cité Es Smaidia",
+      "en": "Treatment Room - Cité Es Smaidia",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز دعوة الحق للطب البديل والرقية الشرعية",
+      "fr": "Centre Daawat El Haq de médecine alternative et de roqya légale",
+      "en": "Daawat El Haq Centre for Alternative Medicine and Sharia-compliant Ruqya",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "جناح العلاج الطبيعي",
+      "fr": "Pavillon de physiothérapie",
+      "en": "Physiotherapy Wing",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "جناح التحاليل",
+      "fr": "Pavillon des analyses",
+      "en": "Analysis Wing",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "جناح الاستعجالات",
+      "fr": "Pavillon des urgences",
+      "en": "Emergency Wing",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "ذوي الاحتياجات الخاصة \"كاسترو\"",
+      "fr": "Personnes à besoins spécifiques \"Castro\"",
+      "en": "People with Special Needs \"Castro\"",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عياة موسسة الشفاء",
+      "fr": "Clinique de l'établissement Echifa",
+      "en": "Echifa Establishment Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عياة الشفاء",
+      "fr": "Clinique Echifa",
+      "en": "Echifa Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة خارجية مستشفى الرابوني",
+      "fr": "Consultations externes de l'hôpital de Rabouni",
+      "en": "Rabouni Hospital Outpatient Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات العيون",
+      "fr": "Polyclinique Layoune",
+      "en": "Layoune Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة علاج الشهيد علالي الطاهر",
+      "fr": "Unité de soins Chahid Allali Tahar",
+      "en": "Chahid Allali Tahar Treatment Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة علاج",
+      "fr": "Unité de soins",
+      "en": "Treatment Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية للصحية الجوارية الشهيد عون الله لمين",
+      "fr": "EPSP Chahid Aounallah Lamine",
+      "en": "Chahid Aounallah Lamine Local Public Health Facility",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "إستعجالات طبية",
+      "fr": "Urgences médicales",
+      "en": "Medical Emergencies",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "احمد بن بلة",
+      "fr": "Ahmed Ben Bella",
+      "en": "Ahmed Ben Bella",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بوفلغط رمضان",
+      "fr": "Boufelghat Ramdane",
+      "en": "Boufelghat Ramdane",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متـعددة الخدمات العامرة",
+      "fr": "Polyclinique El-Amra",
+      "en": "El-Amra Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "رلاينس الجزائر مندس",
+      "fr": "Reliance Algérie Mendes",
+      "en": "Reliance Algeria Mendes",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات الجيلالي اليابس",
+      "fr": "Polyclinique Djillali Liabès",
+      "en": "Djillali Liabès Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة طب وجراحة الأسنان",
+      "fr": "Clinique de médecine et chirurgie dentaires",
+      "en": "Dental Medicine and Surgery Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة الحكيم فراجي",
+      "fr": "Clinique El Hakim Fradji",
+      "en": "El Hakim Fradji Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "طب الأطفال عيادة النفيس (الدكتور عبد الحكيم بوراس)",
+      "fr": "Pédiatrie Clinique En Nafis (Docteur Abdelhakim Bouras)",
+      "en": "Paediatrics En Nafis Clinic (Doctor Abdelhakim Bouras)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة غربي الطبية",
+      "fr": "Clinique médicale Gherbi",
+      "en": "Gherbi Medical Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة الشهيد عزي مختار وهاس",
+      "fr": "Clinique Chahid Azzi Mokhtar Ouahas",
+      "en": "Chahid Azzi Mokhtar Ouahas Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مخبر تحاليل طبية",
+      "fr": "Laboratoire d'analyses médicales",
+      "en": "Medical Analysis Laboratory",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات الشهيد رفاس الدراجي",
+      "fr": "Polyclinique Chahid Refas Derradji",
+      "en": "Chahid Refas Derradji Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "ارض مشروع مسجد+مدرسة قرآنية",
+      "fr": "Terrain du projet de mosquée et d'école coranique",
+      "en": "Planned mosque and Quranic school site",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة حفرة بلعباس",
+      "fr": "Clinique Hofra Belabbas",
+      "en": "Hofra Belabbas Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة حي الزيتون",
+      "fr": "Clinique cité Ezzitoun",
+      "en": "Cité Ezzitoun Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قاعة العلاج",
+      "fr": "Salle de soins",
+      "en": "Treatment Room",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة المتعددة الخدمات المجاهد الخير الطاهر",
+      "fr": "Polyclinique Moudjahid El Khir Tahar",
+      "en": "Moudjahid El Khir Tahar Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات عين افقة",
+      "fr": "Polyclinique Aïn Fekka",
+      "en": "Aïn Fekka Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العيادة المتعددة الخدمات بام العظام",
+      "fr": "Polyclinique Oum Laadham",
+      "en": "Oum Laadham Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات خنيش قويدر",
+      "fr": "Polyclinique Khenniche Kouider",
+      "en": "Khenniche Kouider Polyclinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشهيد بن اعمر محمد",
+      "fr": "Chahid Ben Amar Mohamed",
+      "en": "Chahid Ben Amar Mohamed",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عياط بالقاسم",
+      "fr": "Aiat Belkacem",
+      "en": "Aiat Belkacem",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة العين الكحلة",
+      "fr": "Clinique Ain El Kahla",
+      "en": "Ain El Kahla Clinic",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عيادة متعددة الخدمات سيدي عامر المجاهد:جفال علي مزوز",
+      "fr": "Polyclinique Sidi Ameur Moudjahid:Djeffal Ali Mezouz",
+      "en": "Sidi Ameur Polyclinic Moudjahid:Djeffal Ali Mezouz",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الدكتور عبد اللطيف توفيق الامراض الباطنية وأمراض النساء",
+      "fr": "Docteur Abdellatif Toufik, médecine interne et gynécologie",
+      "en": "Doctor Abdellatif Toufik, Internal Medicine and Gynaecology",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الاستعجلات",
+      "fr": "Urgences",
+      "en": "Emergencies",
       "review": "checked"
     }
   ]

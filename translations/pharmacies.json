@@ -1,0 +1,28 @@
+{
+  "package": "pharmacies",
+  "draft": true,
+  "note": "OpenStreetMap pharmacy names and addresses written only in Latin script (#496): our Arabic, marked translation. A pharmacist's name gets our own Arabic spelling (Owner, 3 Dec 2026, as for post office streets); each such entry's note says so. Arabic and mixed-script names are the publisher's.",
+  "fields": [
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "fr",
+      "script": "latin",
+      "file": "pharmacies.json",
+      "fill": {
+        "ar": "name_ar"
+      }
+    },
+    {
+      "field": "address",
+      "source": "address",
+      "lang": "fr",
+      "script": "latin",
+      "file": "pharmacies.json",
+      "fill": {
+        "ar": "address_ar"
+      }
+    }
+  ],
+  "entries": []
+}

@@ -12,7 +12,7 @@
 
 </div>
 
-3,907 مكتب بريد و2,023 جهاز صراف آلي عبر الجزائر، مع **أكواد بريدية حقيقية**، وأسماء ثنائية اللغة (فرنسية / عربية)، وإحداثيات GPS، وربط بالبلدية/الولاية. مصدرها بريد الجزائر، متوفرة بصيغ JSON وCSV وGeoJSON. جزء من [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
+3,907 مكتب بريد و2,022 جهاز صراف آلي عبر الجزائر، مع **أكواد بريدية حقيقية**، وأسماء ثنائية اللغة (فرنسية / عربية)، وإحداثيات GPS، وربط بالبلدية/الولاية. مصدرها بريد الجزائر، متوفرة بصيغ JSON وCSV وGeoJSON. جزء من [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash
 npm install @geoalgeria/poste
@@ -22,7 +22,7 @@ npm install @geoalgeria/poste
 import poste from "@geoalgeria/poste";
 
 const offices = poste.postOffices();   // 3,907
-const atms = poste.atms();             // 2,023
+const atms = poste.atms();             // 2,022
 
 // مكاتب البريد في بلدية (ربط عبر code_commune الخاص بـ GeoAlgeria)
 const inAdrar = offices.filter((o) => o.commune_code === "0101");
@@ -42,7 +42,7 @@ const inAdrar = offices.filter((o) => o.commune_code === "0101");
 | مجموعة البيانات | العدد | ملاحظات |
 | --- | --- | --- |
 | مكاتب البريد | **3,907** | كل مكتب بكوده البريدي الخاص (`postal_code`) |
-| أجهزة الصراف الآلي | **2,023** | شبكة GAB لبريد الجزائر |
+| أجهزة الصراف الآلي | **2,022** | شبكة GAB لبريد الجزائر |
 
 ## الصيغ
 
@@ -67,7 +67,7 @@ const offices: PostOffice[] = poste.postOffices();
 ```
 data/
   postoffices.json            # 3,907 مكتب (مصفوفة)
-  atms.json                   # 2,023 صراف آلي (مصفوفة)
+  atms.json                   # 2,022 صراف آلي (مصفوفة)
   metadata.json               # الأعداد، المصادر، الترخيص، updated
   csv/postoffices.csv         # المستودع + حزمة الإصدار (غير مضمن في حزمة npm)
   csv/atms.csv
@@ -124,18 +124,22 @@ GeoAlgeria. عندما ينشر بريد الجزائر قيمة أصلية مخ
 يبيّن `name_ar_source` و`address_ar_source` مصدر كل قيمة عربية (ADR 0007). الاسم `name_ar` هو اسم بريد الجزائر نفسه
 (`"publisher"`، 3890 مكتبًا)، أو اسم البلدية بالعربية حين يكرر اسم المكتب اسم
 بلديته فقط (`"derived"`، 4 مكاتب). ويكون `address_ar` هو `name_ar` أو `commune_ar`
-حين يكرر `address` اسم المكتب أو اسم بلديته فقط (`"derived"`، 740 مكتبًا).
-وتملأ ترجمتنا المراجَعة (`"translation"`) كل المكاتب الأخرى (13 اسما و3167
-عنوانا)، فلا يبقى مكتب بقيمة `null` في `name_ar` أو `address_ar`. والشوارع
+حين يكرر `address` اسم المكتب أو اسم بلديته فقط (`"derived"`، 458 مكتبًا).
+وتملأ ترجمتنا المراجَعة (`"translation"`) كل المكاتب الأخرى (13 اسما و2896
+عنوانا)، فلا يبقى مكتب بقيمة `null` في `name_ar`. والعنوان الذي لا يذكر إلا
+بلدية المكتب قيمته `null` (`address` و`address_ar`، 553 مكتبًا). والشوارع
 التي تحمل اسم شخص تكتب بالصيغة العربية المنشورة للشخصيات الوطنية، وبكتابتنا
 في غير ذلك. ويُصحَّح النص المشوَّه في عناوين BaridiMap («CitÃ©») إلى
 ما قُصد به («Cité»).
 
 **جهاز صراف آلي** – نفس الشكل، مُعرّف بـ `id`/`name`/`wilaya_code`/`postal_code`
-مع `lat`/`lng`، بالإضافة إلى حقل `status` (‏`"OPEN"`، ‏`"CLOSED (OFFLINE)"`، أو
-قيمة المصدر غير الموثقة `"1"`)؛ يُملأ `commune_code` في 90 سجلًا مؤكّدًا ويبقى
+مع `lat`/`lng`، بالإضافة إلى حقل `status`: رمز حالة الجهاز كما نشره بريد الجزائر وقت الجمع
+(‏`"OPEN"`، ‏`"CLOSED (OFFLINE)"`، ‏`"CLOSED (COMMS PROBLEM)"`، ‏`"UNKNOWN"`،
+ورموز `"CLOSED (...)"` أخرى، أو القيمة غير الموثقة `"1"`)؛ يُملأ `commune_code` في 90 سجلًا مؤكّدًا ويبقى
 `null` في غيرها، بينما يبقى `address` دائمًا `null`.
-لا يحمل جهاز الصراف الآلي `name_ar` ولا `address_ar`.
+إذا كان اسم الجهاز اسم بلدية من ولايته فقط، مع رقم على الأكثر ("Kouba 2")،
+يحمل `name_ar` الاسم العربي لتلك البلدية (‏`name_ar_source` ‏`"derived"`، 678 جهازا)؛
+ولا تحمل الأجهزة الأخرى `name_ar`، ولا يحمل أي جهاز `address_ar`.
 
 ## هل تحتاج التقسيمات الإدارية أيضًا؟
 

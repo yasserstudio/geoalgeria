@@ -36,7 +36,9 @@ import { afterReviewFor } from "../scripts/lib/v2-transforms.mjs";
 import { sharedPoints } from "../packages/schema/index.js";
 import { foldNameDashes } from "../scripts/lib/no-em-dash.mjs";
 import { communeTable, languageFields, translationTable } from "../scripts/lib/language-pass.mjs";
+import { dropLocalityAddress } from "../scripts/lib/locality-address.mjs";
 import { caseRecord } from "../scripts/lib/casing.mjs";
+import { loadRoadAddresses, withRoadAddresses } from "../scripts/lib/road-address.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf-8"));
@@ -105,7 +107,21 @@ const CORRECTIONS = {
     // file, because post office ids repeat these ATM ids.
     "atms.json/1513": { lat: 36.6668571, lng: 3.0975315, geo_precision: "exact", geo_method: "baridimap_host_office" },
     "atms.json/1772": { lat: 36.4775567, lng: 2.5646019, geo_precision: "exact", geo_method: "baridimap_host_office" },
-    "atms.json/2335": { lat: 36.7927607, lng: 3.2909607, geo_precision: "exact", geo_method: "baridimap_host_office" },
+    "atms.json/2335": { lat: 36.7927607, lng: 3.2909607, geo_precision: "exact", geo_method: "baridimap_host_office", status: "CLOSED (COMMS PROBLEM)" },
+    // BaridiMap publishes each ATM's live status code since the 2026-12-12 refresh;
+    // the frozen rows still carry the "1" every ATM had before.
+    "atms.json/1165": { status: "CLOSED (IN SUPERVISOR MODE)" },
+    "atms.json/1666": { status: "OPEN" },
+    "atms.json/5640": { status: "OPEN" },
+    "atms.json/14617": { status: "OPEN" },
+    "atms.json/1048": { status: "CLOSED (IN SUPERVISOR MODE)" },
+    "atms.json/1472": { status: "OPEN" },
+    "atms.json/2194": { status: "CLOSED (COMMS PROBLEM)" },
+    "atms.json/1285": { status: "OPEN" },
+    "atms.json/13207": { status: "OPEN" },
+    "atms.json/2274": { status: "OPEN" },
+    "atms.json/13106": { status: "OPEN" },
+    "atms.json/15047": { status: "OPEN" },
     // Offices BaridiMap lists with no point, on their own OSM node (fetch.mjs
     // OFFICE_OSM_POINT, 2026-10-29).
     "postoffices.json/2905": { lat: 36.7692213, lng: 3.0267566, geo_precision: "exact", geo_method: "osm_node" },
@@ -290,6 +306,10 @@ const CORRECTIONS = {
   // wilaya whose shipped polygon holds the point, and only falls back to distance
   // (scripts/lib/build-utils.mjs resolveCommune). Several of the rows below now agree
   // with the source's own address where the nearest centre never did.
+  //
+  // A fourth class: a review-ledger correction (quality/overrides) on a record in the
+  // frozen sample. The row carries the ledger's whole patch and review fields, so
+  // the replay matches what the ledger writer committed.
   mosquees: {
     "16-0914": { commune: "Alger Centre" }, // re-join: Alger Centre's centre left the sea
     // Was a label-only fix until 2026-09-29; Sedraïa's own centre moved 33 km, and
@@ -312,6 +332,7 @@ const CORRECTIONS = {
     "28-00005": { commune: "M'Sila" }, // label
     "40-00009": { commune: "Taouzianat" }, // re-join: Kais' centre moved
     "31-00107": { commune: "Oran" }, // re-join by containment, out of Es Senia
+    "15-00064": { name: "Clinique Nord Africa", name_fr: "Clinique Nord Africa", review_status: "corrected", reviewed_at: "2026-12-12", reviewed_by: "geoalgeria-overture-name-review", review_evidence: ["https://explore.overturemaps.org/#19/36.541252/3.958500"] }, // Overture name, #604 step 2
   },
   ecoles: {
     "16-00039": { commune: "Bir Touta" }, // re-join: Maalma's centre moved
@@ -512,6 +533,8 @@ for (const [pkg, file, map] of SPECS) {
     // file are exactly the clusters the runner saw.
     const shared = new Set([...sharedPoints(rows)].map((i) => `${rows[i].lat},${rows[i].lng}`));
 
+    // The writer gives a record still without an address its road address last (#606).
+    const roadTable = loadRoadAddresses(pkg, file);
     for (const v1 of sample) {
       // The runner folds the dash separators out of every published name on its
       // way through writePackageV2 (#294), after the per-record transform this
@@ -520,7 +543,8 @@ for (const [pkg, file, map] of SPECS) {
       // touched 486 names.
       // writePackageV2 cases every Latin name and address it emits (#536, #546);
       // the frozen v1 rows predate that, so replay it here too. test/casing-guard keeps the shipped files cased.
-      const produced = foldNameDashes(caseRecord(map(v1), pkg));
+      // It also publishes a locality-only address as null (#605).
+      const produced = foldNameDashes(dropLocalityAddress(caseRecord(map(v1), pkg), pkg));
       if (produced.geo_precision === "exact" && shared.has(`${produced.lat},${produced.lng}`))
         produced.geo_precision = "approximate";
       // A key may name the file ("atms.json/1513") where ids repeat across files.
@@ -552,9 +576,16 @@ for (const [pkg, file, map] of SPECS) {
       }
       // The writer's language pass (ADR 0007, #489) fills each missing language field
       // last, so replay it last: an enriched commune_code above is what it derives from.
-      // The package's translation table (#491) fills its labels, as in the writer.
+      // The package's translation table (#491) fills its labels, as in the writer,
+      // which then judges the address again with its Arabic in hand (#605).
+      // A road address (#606) comes after both, from the package's committed table.
       assert.deepEqual(
-        languageFields(produced, COMMUNES_AR, translationTable(pkg), file),
+        withRoadAddresses(
+          [dropLocalityAddress(languageFields(produced, COMMUNES_AR, translationTable(pkg), file), pkg)],
+          pkg,
+          file,
+          roadTable,
+        )[0],
         shipped,
         `${pkg}/${file}: transform output differs from the committed record ${produced.id}`,
       );

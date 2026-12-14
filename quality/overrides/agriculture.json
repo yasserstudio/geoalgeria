@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "dataset": "agriculture",
+  "reviewer": "geoalgeria-osm-review",
+  "reviewed_at": "2026-12-12",
+  "decisions": [
+    {
+      "file": "agriculture.json",
+      "record_id": "07-conservation_forets-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 0.86 km away.",
+      "expect": {
+        "lat": 34.850882,
+        "lng": 5.729074,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "0701",
+        "commune": "Biskra"
+      },
+      "patch": {
+        "lat": 34.8579,
+        "lng": 5.73303,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/338344057",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Conservation des Forêts - Biskra' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Conservation des Forêts - Biskra', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "agriculture.json",
+      "record_id": "17-dsa-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a commune centroid, 2.792 km away.",
+      "expect": {
+        "lat": 34.67279,
+        "lng": 3.25,
+        "geo_precision": "approximate",
+        "geo_method": "commune_centroid",
+        "commune_code": "1701",
+        "commune": "Djelfa"
+      },
+      "patch": {
+        "lat": 34.648136,
+        "lng": 3.255767,
+        "geo_precision": "exact",
+        "geo_method": "osm_point"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/2437410535",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'مديرية الفلاحة لولاية الجلفة' (Geofabrik Algeria extract of 2026-12-11), matched on its `name:en` tag 'Direction des services agricoles Djelfa', inside the commune outline."
+        }
+      ]
+    },
+    {
+      "file": "agriculture.json",
+      "record_id": "09-dsa-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a wilaya centroid, 2.74 km away. The record had no commune; the point lies in the wilaya seat, which its name implies.",
+      "expect": {
+        "lat": 36.47004,
+        "lng": 2.8319,
+        "geo_precision": "approximate",
+        "geo_method": "wilaya_centroid",
+        "commune_code": null,
+        "commune": null
+      },
+      "patch": {
+        "lat": 36.490664,
+        "lng": 2.815138,
+        "geo_precision": "exact",
+        "geo_method": "osm_point",
+        "commune_code": "0901",
+        "commune": "Blida"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/5430787321",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Direction des services agricoles de la Wilaya de Blida' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Direction des services agricoles de la Wilaya de Blida', inside the outline of the commune the record now names."
+        }
+      ]
+    },
+    {
+      "file": "agriculture.json",
+      "record_id": "15-chambre_agriculture-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a wilaya centroid, 3.737 km away. The record had no commune; the point lies in the wilaya seat, which its name implies.",
+      "expect": {
+        "lat": 36.733333,
+        "lng": 4.05,
+        "geo_precision": "approximate",
+        "geo_method": "wilaya_centroid",
+        "commune_code": null,
+        "commune": null
+      },
+      "patch": {
+        "lat": 36.700954,
+        "lng": 4.061235,
+        "geo_precision": "exact",
+        "geo_method": "osm_point",
+        "commune_code": "1501",
+        "commune": "Tizi-Ouzou"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/4348076792",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'la chambre de l'agriculture de Tizi ouzou' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'la chambre de l'agriculture de Tizi ouzou', inside the outline of the commune the record now names."
+        }
+      ]
+    },
+    {
+      "file": "agriculture.json",
+      "record_id": "22-dsa-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a wilaya centroid, 3.24 km away. The record had no commune; the point lies in the wilaya seat, which its name implies.",
+      "expect": {
+        "lat": 35.2022249,
+        "lng": -0.6298922,
+        "geo_precision": "approximate",
+        "geo_method": "wilaya_centroid",
+        "commune_code": null,
+        "commune": null
+      },
+      "patch": {
+        "lat": 35.178225,
+        "lng": -0.650118,
+        "geo_precision": "exact",
+        "geo_method": "osm_point",
+        "commune_code": "2201",
+        "commune": "Sidi Bel-Abbes"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/219913973",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Direction Des Services Agricoles Sidi Bel Abbes' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Direction Des Services Agricoles Sidi Bel Abbes', inside the outline of the commune the record now names."
+        }
+      ]
+    },
+    {
+      "file": "agriculture.json",
+      "record_id": "44-conservation_forets-01",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "single_open_source (ADR 0001, Owner decision of 2026-10-29): one open OpenStreetMap object with an exact-name tie to this establishment and no rival of its kind in the commune. One Vote, not two. The record stood on a wilaya centroid, 1.843 km away. The record had no commune; the point lies in the wilaya seat, which its name implies.",
+      "expect": {
+        "lat": 36.2652,
+        "lng": 1.9703,
+        "geo_precision": "approximate",
+        "geo_method": "wilaya_centroid",
+        "commune_code": null,
+        "commune": null
+      },
+      "patch": {
+        "lat": 36.260975,
+        "lng": 1.950428,
+        "geo_precision": "exact",
+        "geo_method": "osm_point",
+        "commune_code": "4401",
+        "commune": "Ain-Defla"
+      },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/346305829",
+          "checked_at": "2026-12-12",
+          "note": "OpenStreetMap object 'Conservation des Forêts de la Wilaya de Aïn Defla' (Geofabrik Algeria extract of 2026-12-11), matched on its `name` tag 'Conservation des Forêts de la Wilaya de Aïn Defla', inside the outline of the commune the record now names."
+        }
+      ]
+    }
+  ]
+}

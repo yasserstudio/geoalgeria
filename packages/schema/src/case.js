@@ -8,11 +8,15 @@
 // one-letter elision other than French d'/l' cases the word after it ("E'Chahid",
 // "M'Sila"), a word glued to a number is cased ("119Logements"), "CH-" reads
 // "Ch-", and a French ordinal is written joined to its number ("1 ER" to "1er").
+// The ordinal takes the French abbreviation (Académie française, Imprimerie
+// nationale): "1ER" reads "1er", "1ERE" "1re", "4EME" "4e". Before a month it is a
+// date, always "1er" ("01 ERE NOVEMBRE" reads "1er Novembre").
 //
 // Conservative on purpose: only words written entirely in capitals change, so a
 // name the source already cased by hand ("MoKhtri", "cité Djamel") is kept, and
 // Arabic or any other non-Latin script is never matched, let alone changed. The
-// ordinal join is the one change beyond case: it drops the space in "1 ER".
+// ordinal is the one change beyond case: it drops the space in "1 ER" and writes
+// the suffix as its abbreviation.
 //
 // Internal: exported for the GeoAlgeria builders, with no semver promise.
 
@@ -39,7 +43,7 @@ export const LATIN_CASE_KEEP = Object.freeze([
   "CTA", "CTRI", "DAT", "DFEP", "DPA", "DPE", "DRE", "DSA", "DUPW", "EAK",
   "EBRC", "ECTI", "EFAG", "EFC", "EFCO", "EFED", "EFP", "EFPP", "EFR", "EFTPA",
   "EGAOGEP", "EGIC", "EHDEC", "EHP", "EHS", "EHU", "EIFCM", "EJAS", "EMEB",
-  "ENGCB", "ENGTP", "ENNA", "ENP", "ENPI", "ENSA", "ENSET", "ENSP", "ENTP",
+  "ENGCB", "ENGTP", "ENIEM", "ENNA", "ENP", "ENPI", "ENSA", "ENSET", "ENSP", "ENTP",
   "ENTV", "EO", "EPA", "EPDM", "EPE", "EPFEP", "EPFP", "EPH", "EPI", "EPIC",
   "EPITA", "EPLF", "EPRS", "EPSECG", "EPSIMA", "EPSP", "EPW", "EREPEV", "ESG",
   "ESGI", "ESMRE", "ESO", "ESP", "ESRS", "ETFP", "ETHT", "ETO", "ETRAVIA",
@@ -79,11 +83,28 @@ export function capitalize(word) {
 
 /** The Arabic article: a keep-list word right after it is a name ("Hai El BADR" is حي البدر), not an acronym. */
 const ARTICLE = /^(el|al)$/i;
-/** A French ordinal suffix written right after its number ("1ER", "4EME"). */
 // French ordinal suffixes, joined ("1ER") or spaced ("1 ER") after their number.
 const ORDINAL_SUFFIX = "ERE|ER|EME|EM|ÈRE|ÈME";
 const ORDINAL = new RegExp(`^(\\d+)(${ORDINAL_SUFFIX})$`);
 const SPACED_ORDINAL = new RegExp(`^(${ORDINAL_SUFFIX})$`);
+/**
+ * An ordinal as its French abbreviation. Only 1 takes "er" or "re" ("1ERE" is "1re",
+ * "1EME" the masculine default "1er"); every other number takes "e" ("4EME", "2ER").
+ */
+function ordinalAbbreviation(number, suffix) {
+  if (Number(number) !== 1) return `${number}e`;
+  return `${number}${/^[EÈ]RE$/.test(suffix) ? "re" : "er"}`;
+}
+/** French month names, unaccented and lower case, with the misspellings sources use ("Novambre", "Nouvembre"). */
+const MONTH = /^(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre|novambre|nouvembre)$/;
+/** Whether the word after `end` in `value` is a month: "1ERE NOVEMBRE" is a date, not a first place. */
+function beforeMonth(value, end) {
+  const next = /^\s+(\p{L}+)/u.exec(value.slice(end));
+  return next !== null && MONTH.test(next[1].normalize("NFD").replace(/\p{M}/gu, "").toLowerCase());
+}
+/** An ordinal as it should read: the first of a month is always "1er", its leading zero dropped ("01 ERE NOVEMBRE"). */
+const ordinalAt = (value, end, number, suffix) =>
+  Number(number) === 1 && beforeMonth(value, end) ? "1er" : ordinalAbbreviation(number, suffix);
 /** A letter run glued to a number is cased only from this length: shorter runs are codes ("SEC48", "ESO001016"). */
 const GLUED_MIN = 4;
 
@@ -109,10 +130,10 @@ function casePart(part, first, afterArticle, keep) {
   return capitalize(part);
 }
 
-/** A word glued to a number: an ordinal suffix is lowered ("1er"), a long enough letter run is cased ("119Logements"). */
+/** A word glued to a number: an ordinal suffix is abbreviated ("1er", "4e"), a long enough letter run is cased ("119Logements"). */
 function caseGlued(part, keep) {
   const ordinal = ORDINAL.exec(part);
-  if (ordinal) return ordinal[1] + ordinal[2].toLocaleLowerCase("fr");
+  if (ordinal) return ordinalAbbreviation(ordinal[1], ordinal[2]);
   return part.replace(/\p{Lu}+/gu, (run) => (run.length >= GLUED_MIN ? casePart(run, true, false, keep) : run));
 }
 
@@ -140,11 +161,17 @@ function words(value, extraKeep) {
     const word = match[0];
     const prev = out.at(-1);
     const spaced = prev !== undefined && /^\s+$/.test(value.slice(prev.index + prev.from.length, match.index));
-    // "1 ER NOVEMBRE": the ordinal joins its number, "1er".
+    // "1 ER NOVEMBRE": the ordinal joins its number, "1er"; "4 EME" reads "4e".
     if (spaced && /^\d+$/.test(prev.from) && SPACED_ORDINAL.test(word)) {
       out.pop();
       const from = value.slice(prev.index, match.index + word.length);
-      out.push({ index: prev.index, from, to: prev.from + word.toLocaleLowerCase("fr") });
+      out.push({ index: prev.index, from, to: ordinalAt(value, match.index + word.length, prev.from, word) });
+      continue;
+    }
+    const glued = ORDINAL.exec(word);
+    if (glued) {
+      out.push({ index: match.index, from: word, to: ordinalAt(value, match.index + word.length, glued[1], glued[2]) });
+      first = false;
       continue;
     }
     const afterArticle = spaced && ARTICLE.test(prev.from);

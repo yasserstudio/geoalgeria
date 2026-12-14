@@ -48,7 +48,7 @@ const named = all.filter((m) => m.name_fr);
 
 | Jeu de données | Nombre | Coordonnées | Notes |
 | --- | --- | --- | --- |
-| Mosquées | **20 759** | ✅ toutes | 19 783 nommées, 69 wilayas |
+| Mosquées | **20 759** | ✅ toutes | 19 787 nommées, 69 wilayas |
 
 **Par source**
 
@@ -107,7 +107,7 @@ data/
   "commune_ar_source": "derived",
   "lat": 36.779365,
   "lng": 3.05949,
-  "geo_precision": "approximate",
+  "geo_precision": "exact",
   "geo_method": "osm_relation",
   "source": "wikidata+osm",
   "refs": {
@@ -135,6 +135,8 @@ préférence, sinon arabe) et vaut `null` pour les points OSM sans nom.
 **Casse.** Les noms des mosquées en caractères latins sont écrits en casse
 normale (« Mosquée de Beni-Haoua ») ; les sigles comme AADL ou USTHB restent en
 majuscules.
+
+**Corrections revues.** Un enregistrement peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/mosquees.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction ou, faute de nom dans OpenStreetMap, le nom du lieu correspondant dans Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0 ; 3 enregistrements en décembre 2026). Un enregistrement corrigé porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
 
 ## Besoin des divisions administratives ?
 

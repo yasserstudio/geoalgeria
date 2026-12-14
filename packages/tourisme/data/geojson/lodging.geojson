@@ -3215,32 +3215,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.5882741,
-          35.7123148
-        ]
-      },
-      "properties": {
-        "id": "lodging-1107",
-        "name": "C5",
-        "wilaya_code": "31",
-        "commune_code": null,
-        "commune": null,
-        "lat": 35.7123148,
-        "lng": -0.5882741,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "1177511831"
-        },
-        "type": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.3060775,
           35.8137111
         ]
@@ -4827,32 +4801,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.6401406,
-          35.7050581
-        ]
-      },
-      "properties": {
-        "id": "lodging-1163",
-        "name": "Hôtel de police Denoun",
-        "wilaya_code": "31",
-        "commune_code": null,
-        "commune": null,
-        "lat": 35.7050581,
-        "lng": -0.6401406,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5787060240"
-        },
-        "type": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.6072715,
           35.7159411
         ]
@@ -5844,35 +5792,6 @@
         "address": "Rue de Tlemcen شارع تلمسان",
         "phone": "041219725",
         "website": "http://hotelmedina.net/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.6410595,
-          35.7050502
-        ]
-      },
-      "properties": {
-        "id": "lodging-1197",
-        "name": "فندق ومحطة الشرطة",
-        "name_fr": "Police nationale",
-        "name_ar": "فندق ومحطة الشرطة",
-        "wilaya_code": "31",
-        "commune_code": null,
-        "commune": null,
-        "lat": 35.7050502,
-        "lng": -0.6410595,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "7620733385"
-        },
-        "type": "hotel",
-        "phone": "+213 17"
       }
     },
     {
@@ -7035,33 +6954,6 @@
           "osm": "412935901"
         },
         "type": "motel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.4833426,
-          36.7657214
-        ]
-      },
-      "properties": {
-        "id": "lodging-1237",
-        "name": "Centre de repos de la DGSN Boumerdès",
-        "name_ar": "مركز راحة للامن وطني بومرداس",
-        "wilaya_code": "35",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7657214,
-        "lng": 3.4833426,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "368243973"
-        },
-        "type": "apartment"
       }
     },
     {
@@ -9778,34 +9670,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.9249338,
-          33.5601352
-        ]
-      },
-      "properties": {
-        "id": "lodging-1328",
-        "name": "مرقد الشرطة",
-        "name_ar": "مرقد الشرطة",
-        "wilaya_code": "39",
-        "commune_code": null,
-        "commune": null,
-        "lat": 33.5601352,
-        "lng": 6.9249338,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "1443679111"
-        },
-        "type": "hotel",
-        "address": "شارع المجاهد شكيمة علي"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.8640255,
           33.3679593
         ]
@@ -11010,32 +10874,6 @@
           "osm": "4382559392"
         },
         "type": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.2566283,
-          36.6392973
-        ]
-      },
-      "properties": {
-        "id": "lodging-137",
-        "name": "CRF Police Nationale",
-        "wilaya_code": "06",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.6392973,
-        "lng": 5.2566283,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "268611588"
-        },
-        "type": "hostel"
       }
     },
     {
@@ -17796,7 +17634,6 @@
           "osm": "8873445617"
         },
         "type": "hotel",
-        "address": "Centre ville",
         "phone": "21335428555"
       }
     },
@@ -27336,84 +27173,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.9507125,
-          36.7424659
-        ]
-      },
-      "properties": {
-        "id": "lodging-471",
-        "name": "D1",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7424659,
-        "lng": 2.9507125,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "8618828617"
-        },
-        "type": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.9506199,
-          36.7421664
-        ]
-      },
-      "properties": {
-        "id": "lodging-472",
-        "name": "D2",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7421664,
-        "lng": 2.9506199,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "8618828518"
-        },
-        "type": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.9505388,
-          36.7418975
-        ]
-      },
-      "properties": {
-        "id": "lodging-473",
-        "name": "D3",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7418975,
-        "lng": 2.9505388,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "8618828517"
-        },
-        "type": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.9941056,
           36.7176196
         ]
@@ -27864,32 +27623,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.2416723,
-          36.7925256
-        ]
-      },
-      "properties": {
-        "id": "lodging-490",
-        "name": "F29",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7925256,
-        "lng": 3.2416723,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6517191885"
-        },
-        "type": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.2379177,
           36.776735
         ]
@@ -27910,32 +27643,6 @@
           "osm": "6795541391"
         },
         "type": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.0810845,
-          36.7053961
-        ]
-      },
-      "properties": {
-        "id": "lodging-492",
-        "name": "A13",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7053961,
-        "lng": 3.0810845,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5993215086"
-        },
-        "type": "guest_house"
       }
     },
     {
@@ -36377,33 +36084,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.610793,
-          36.2839032
-        ]
-      },
-      "properties": {
-        "id": "lodging-775",
-        "name": "نزل الشرطة",
-        "name_ar": "نزل الشرطة",
-        "wilaya_code": "19",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.2839032,
-        "lng": 5.610793,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5593343523"
-        },
-        "type": "hostel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.2955604,
           35.9086513
         ]
@@ -38900,32 +38580,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.0543211,
-          36.9027637
-        ]
-      },
-      "properties": {
-        "id": "lodging-859",
-        "name": "Hôtel de la Mutuelle Générale de Police",
-        "wilaya_code": "21",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.9027637,
-        "lng": 7.0543211,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "1211969680"
-        },
-        "type": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.4206806,
           35.1584629
         ]
@@ -39901,32 +39555,6 @@
         "source": "osm",
         "refs": {
           "osm": "6073010190"
-        },
-        "type": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.7295297,
-          36.8639574
-        ]
-      },
-      "properties": {
-        "id": "lodging-893",
-        "name": "Cité police",
-        "wilaya_code": "23",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.8639574,
-        "lng": 7.7295297,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6073008898"
         },
         "type": "apartment"
       }
@@ -42906,33 +42534,6 @@
           "osm": "4709394591"
         },
         "type": "hostel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0739713,
-          35.8665444
-        ]
-      },
-      "properties": {
-        "id": "lodging-994",
-        "name": "2015",
-        "name_ar": "2015",
-        "wilaya_code": "27",
-        "commune_code": null,
-        "commune": null,
-        "lat": 35.8665444,
-        "lng": 0.0739713,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "4470352991"
-        },
-        "type": "hotel"
       }
     },
     {

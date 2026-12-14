@@ -4,7 +4,7 @@
   "name": "Algeria pharmaceutical manufacturers",
   "alternateName": "Industrie pharmaceutique d'Algérie",
   "identifier": "@geoalgeria/industrie-pharmaceutique",
-  "description": "Approved pharmaceutical & medical-device manufacturers from the MIP register, geocoded to commune/wilaya centroids (approximate).",
+  "description": "Approved pharmaceutical & medical-device manufacturers from the MIP register, geocoded to commune/wilaya centroids (approximate), except makers a reviewed correction placed on their OpenStreetMap object (geo_method osm_point).",
   "conditionsOfAccess": "Factual public register (MIP)",
   "isAccessibleForFree": true,
   "creator": {

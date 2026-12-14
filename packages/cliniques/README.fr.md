@@ -12,7 +12,7 @@
 
 </div>
 
-**1 914 structures de soins géolocalisées** sur **66 wilayas**, toutes avec
+**1 902 structures de soins géolocalisées** sur **66 wilayas**, toutes avec
 coordonnées, classées par **type** (polyclinique · salle de soins · centre de
 santé · maternité · clinique), la plupart avec des noms arabes et/ou français, et
 un rattachement commune/wilaya. Extraites d'**OpenStreetMap**. C'est le **volet
@@ -29,7 +29,7 @@ npm install @geoalgeria/cliniques
 ```js
 import cliniques from "@geoalgeria/cliniques";
 
-const all = cliniques.cliniques();   // 1 914 structures géolocalisées
+const all = cliniques.cliniques();   // 1 902 structures géolocalisées
 
 // Le volet public de proximité d'une wilaya
 const proximite = cliniques.cliniquesByWilaya("16")
@@ -41,7 +41,7 @@ const urgences = all.filter((c) => c.emergency);
 
 ## Ce que vous pouvez construire
 
-- **Des localisateurs « soins près de chez moi »**, coordonnées sur les 1 914
+- **Des localisateurs « soins près de chez moi »**, coordonnées sur les 1 902
   enregistrements, prêts pour une carte ou un tri par distance.
 - **Des cartes de couverture de proximité**, comptez polycliniques et salles de
   soins par commune ou wilaya, les structures que les Algériens poussent en premier.
@@ -52,16 +52,16 @@ const urgences = all.filter((c) => c.emergency);
 
 | Jeu de données | Nombre | Coordonnées | Notes |
 | --- | --- | --- | --- |
-| Structures de soins | **1 914** | ✅ toutes | 1 607 nommées, 66 wilayas |
+| Structures de soins | **1 902** | ✅ toutes | 1 601 nommées, 66 wilayas |
 
 **Par type**
 
 | Type | Nombre | Signification |
 | --- | --- | --- |
-| `clinique` | 1 143 | clinique (عيادة / مصحة), majoritairement privée |
+| `clinique` | 1 135 | clinique (عيادة / مصحة), majoritairement privée |
 | `polyclinique` | 405 | polyclinique (عيادة متعددة الخدمات), volet public de proximité |
-| `salle_de_soins` | 199 | salle de soins / dispensaire (قاعة علاج / مستوصف) |
-| `centre_sante` | 142 | centre de santé / centre de soins (مركز صحي) |
+| `salle_de_soins` | 198 | salle de soins / dispensaire (قاعة علاج / مستوصف) |
+| `centre_sante` | 139 | centre de santé / centre de soins (مركز صحي) |
 | `maternite` | 25 | maternité / clinique d'accouchement (مصحة توليد) |
 
 > **C'est un extrait OpenStreetMap, pas un registre officiel.** La couverture est
@@ -86,7 +86,7 @@ const urgences = all.filter((c) => c.emergency);
 > référence OSM, donc un même établissement physique peut malgré tout figurer
 > dans les deux paquets, sous des coordonnées et des identifiants différents,
 > sans qu'aucun mécanisme ne puisse le détecter. Les deux décrivent des volets
-> différents : additionner 657 et 1 914 ne compte rien de réel.
+> différents : additionner 657 et 1 902 ne compte rien de réel.
 
 **Le type est déduit du nom.** Une polyclinique se nomme
 polyclinique/عيادة متعددة الخدمات, une salle de soins قاعة علاج/مستوصف/dispensaire,
@@ -96,22 +96,23 @@ algériens emploient aussi pour des structures de proximité (10 enregistrements
 portent les deux, par ex. « Polyclinique des consultations spécialisées » avec
 `name:ar=مستشفى بودغن`). Le mot simple « clinique »/عيادة/مصحة compte aussi comme
 mot de structure, un rang sous les trois types précis. Le reste est `clinique`,
-y compris les 307 points non nommés tagués `clinic`, que le tag suffit à
+y compris les 304 points non nommés tagués `clinic`, que le tag suffit à
 identifier comme structures de soins.
 
 **Ce qui a été exclu, et pourquoi.** L'extraction ramène 2 962 éléments OSM ;
-981 sont écartés avant toute émission :
+994 sont écartés avant toute émission :
 
 | Exclu | Nombre | Raison |
 | --- | --- | --- |
-| `hopital` | 363 | hôpital / مستشفى / المؤسسة الاستشفائية / EPH / EHS / EHU / centre anti-cancer, le volet registre (`@geoalgeria/sante`) |
+| `hopital` | 361 | hôpital / مستشفى / المؤسسة الاستشفائية / EPH / EHS / EHU / centre anti-cancer, le volet registre (`@geoalgeria/sante`) |
 | `unnamed_hospital` | 243 | aucun nom *et* tagué hôpital, donc indistinguable du volet registre |
-| `sante_overlap` | 86 | l'élément OSM est déjà publié par un enregistrement **hospitalier** (CHU/EPH/EHS) de `@geoalgeria/sante`, quel que soit son nom ici. Les éléments référencés par un enregistrement *EPSP* de sante ne sont pas exclus : la référence y sert d'ancrage de géocodage sur le siège de l'entité, et l'élément visé est en général une structure que ce paquet doit porter |
+| `sante_overlap` | 88 | l'élément OSM est déjà publié par un enregistrement **hospitalier** (CHU/EPH/EHS) de `@geoalgeria/sante`, quel que soit son nom ici. Les éléments référencés par un enregistrement *EPSP* de sante ne sont pas exclus : la référence y sert d'ancrage de géocodage sur le siège de l'entité, et l'élément visé est en général une structure que ce paquet doit porter |
 | `sante_part` | 7 | un autre élément OSM d'un hôpital déjà publié par `@geoalgeria/sante` : tagué hôpital, à moins de 40 m de l'élément de sante, et portant la rue et la ville de cet élément |
 | `sante_double_mapping` | 1 | un second élément OSM pour un lieu publié par `@geoalgeria/sante`, à moins de 40 m de l'élément de sante et partageant avec lui une clé de nom Loose |
-| `military` | 1 | une structure militaire. Aucun emplacement militaire ne figure dans le projet (décision du projet, 2026-10-29) : l'élément est exclu par son identifiant OSM, quel que soit le nom qu'une modification ultérieure lui donne |
+| `military` | 3 | une structure militaire. Aucun emplacement militaire ne figure dans le projet (décision du projet, 2026-10-29) : l'élément est exclu par son identifiant OSM, quel que soit le nom qu'une modification ultérieure lui donne |
+| `police` | 10 | une structure de police (Gendarmerie ou DGSN). Aucun emplacement de police ne figure non plus dans le projet (décision du projet, 2026-11-17) ; exclue de la même façon par son identifiant OSM |
 | `cabinet` | 96 | cabinet individuel : le mot cabinet, ou un nom qui n'est qu'un praticien (Dr X, الطبيب …) |
-| `epsp_entity` | 105 | l'entité administrative EPSP elle-même (ses structures restent) |
+| `epsp_entity` | 106 | l'entité administrative EPSP elle-même (ses structures restent) |
 | `hospital_subfeature` | 54 | partie d'un hôpital cartographiée à part : une entrée, un service, « Service de radiologie », un simple « urgences » |
 | `pharmacie` | 6 | pharmacie, relève de [`@geoalgeria/pharmacies`](https://www.npmjs.com/package/@geoalgeria/pharmacies) |
 | `chu` | 14 | centre hospitalo-universitaire |
@@ -133,12 +134,12 @@ doit jamais être lu comme EPH (public).
 d'enseignement), ou structurellement pour `polyclinique` et `salle_de_soins`
 (deux structures publiques par définition dans le système algérien) ; `private`
 sur `operator:type=private` ou un nom en privé/خاصة lu sur toutes les balises de
-nom, un enregistrement pouvant ne porter son signal que dans `name:en`. 615
-enregistrements sont publics, 67 privés, et les 1 232 restants demeurent `null`.
+nom, un enregistrement pouvant ne porter son signal que dans `name:en`. 614
+enregistrements sont publics, 66 privés, et les 1 222 restants demeurent `null`.
 La plupart des cliniques sont privées en pratique, mais la carte ne le dit pas.
 
 **Aussi sur chaque enregistrement :** `speciality` (depuis
-`healthcare:speciality`, sur 165), `address` (depuis les tags `addr:*`, sur 652),
+`healthcare:speciality`, sur 165), `address` (depuis les tags `addr:*`, sur 407, et une adresse de rue sur 299 autres),
 `phone` (sur 116), `opening_hours` (sur 168) et `emergency` (`true` sur les 69
 enregistrements tagués `emergency=yes`, jamais `false` : un silence de la carte
 n'est pas une affirmation d'absence d'urgences).
@@ -146,6 +147,8 @@ n'est pas une affirmation d'absence d'urgences).
 **Casse.** Les noms et adresses des structures de soins en caractères latins sont
 écrits en casse normale (« Clinique ORL ») ; les sigles comme EPH, EHS, CHU ou
 SEMEP restent en majuscules.
+
+**Adresses de rue.** Un enregistrement sans adresse dont le point exact se trouve à 25 m au plus d'une rue nommée d'OpenStreetMap (de la desserte à la route principale, jamais une voie express ni une autoroute) porte cette rue et sa commune dans `address`, par exemple « Rue Didouche Mourad, Alger Centre », avec `address_source: "derived_osm_road"`. C'est notre déduction à partir de la carte, pas une adresse donnée par l'exploitant ou un contributeur, et 299 enregistrements en portent une. Toute autre `address` n'a pas d'`address_source`. La table correspondante est `quality/road-addresses/` dans le dépôt.
 
 ## Formats
 
@@ -169,7 +172,7 @@ const all: Clinique[] = cliniques.cliniques();
 
 ```
 data/
-  cliniques.json              # 1 914 structures (tableau)
+  cliniques.json              # 1 902 structures (tableau)
   metadata.json               # sources, comptes, couverture, mise à jour
   csv/cliniques.csv           # dépôt + bundle Release (pas dans le tarball npm)
   geojson/cliniques.geojson   # entités Point
@@ -215,10 +218,11 @@ data/
 dans ce jeu de données ; l'élément OSM apparié est conservé dans `refs.osm`.
 `name` est le meilleur nom d'affichage disponible et vaut `null` pour les points
 non nommés. `type` porte des libellés bilingues. `speciality`, `address`, `phone`
-et `opening_hours` viennent directement d'OSM (`null` si les tags sont absents).
+et `opening_hours` viennent directement d'OSM (`null` si les tags sont absents, sauf adresse de rue).
 `sector` ne vaut `"public"`/`"private"` que sur signal explicite, sinon `null`.
-`geo_precision` vaut `"exact"` pour un nœud OSM relevé ou `"approximate"` pour un
-centroïde de bâtiment (1 059 et 821 respectivement). `wilaya_code` se joint au
+`geo_precision` vaut `"exact"` pour un nœud OSM relevé ou le centre du contour de
+l'établissement lui-même (ADR 0008), 1 900 en tout ; les 2 autres valent
+`"approximate"` (un contour non mesurable, un point arrondi). `wilaya_code` se joint au
 `wilaya_code` de GeoAlgeria.
 
 > **Le rattachement commune/wilaya est dérivé, pas issu de la source.**
@@ -229,12 +233,16 @@ centroïde de bâtiment (1 059 et 821 respectivement). `wilaya_code` se joint au
 > une limite de wilaya. La wilaya est de fait exacte ; la commune reste
 > approchée (proximité de centroïde, pas inclusion dans un polygone).
 
+**Corrections revues.** Un enregistrement peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/cliniques.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction ou, faute de nom dans OpenStreetMap, le nom du lieu correspondant dans Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0 ; 3 enregistrements en décembre 2026). Un enregistrement corrigé porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
+
 ## Besoin aussi des divisions administratives ?
 
 Pour les wilayas, daïras et communes, utilisez le paquet principal
 **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** : c'est ainsi que
 vous transformez un `commune_code` en polygone ou centroïde. Utilisez
 `@geoalgeria/cliniques` quand vous ne voulez *que* les structures de soins.
+
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
 
 ## Source & méthode
 

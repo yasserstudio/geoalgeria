@@ -421,6 +421,1248 @@
           "note": "The point is the pharmacy's OpenStreetMap location, checked against the listing."
         }
       ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "09-00079",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604: the record shipped nameless; its OpenStreetMap object has since been named (name:en=Pharmacie MAOUCH). The writers do not read name:en, so the name lands through this ledger.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Maouch", "name_fr": "Pharmacie Maouch" },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/8505025317",
+          "checked_at": "2026-12-12",
+          "note": "Live OSM tags read 12 Dec: name:en=Pharmacie MAOUCH."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "04-00040",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 20 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"صيدلية فراح أمال\".",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "صيدلية فراح أمال", "name_ar": "صيدلية فراح أمال" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.872949/7.109934",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id a830971f-a743-43fb-ae89-04a2c70e2f7a, category pharmacy, confidence 0.52, upstream source Meta, raw names.primary=صيدلية فراح امال."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "06-00071",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 15 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Ait Idir\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Ait Idir", "name_fr": "Pharmacie Ait Idir" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.463247/4.534090",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id d67fc2ce-53ec-4d55-bc5e-490595d7c1be, category pharmacy, confidence 0.73, upstream source Meta, raw names.primary=Pharmacie ait idir."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "09-00005",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 2 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Ennour Khelili\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Ennour Khelili", "name_fr": "Pharmacie Ennour Khelili" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.473773/2.822672",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 91c55de6-c823-429d-b6ea-e95a55106bf7, category pharmacy, confidence 0.87, upstream source Meta, raw names.primary=Pharmacie ENNOUR_KHELILI."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "09-00069",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 4 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Djaouti Miloud", "name_fr": "Pharmacie Djaouti Miloud" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.460782/2.741542",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id fc37a010-0784-4345-953a-5ec0dffbffb4, category pharmacy, confidence 0.45, upstream source Meta, raw names.primary=Pharmacie Djaouti Miloud."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "10-00015",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 9 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Aouchar", "name_fr": "Pharmacie Aouchar" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.253228/4.041035",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id f8a3f9f1-dd00-4cd1-858e-ff53cbace37d, category pharmacy, confidence 0.42, upstream source Meta, raw names.primary=Pharmacie Aouchar."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "13-00004",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 8 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Benhabib Malik", "name_fr": "Pharmacie Benhabib Malik" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/34.882520/-1.303617",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 869b0082-3049-4de7-9593-e798fc626de4, category pharmacy, confidence 0.58, upstream source Meta, raw names.primary=Pharmacie Benhabib Malik."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "13-00035",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 35 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Merabet", "name_fr": "Pharmacie Merabet" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/34.872033/-1.319388",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id d29b2d40-13e8-4f95-8ed2-1d537804c32f, category pharmacy, confidence 0.66, upstream source Meta, raw names.primary=Pharmacie Merabet."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "13-00073",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 25 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Ennasr Sekkal Samira", "name_fr": "Pharmacie Ennasr Sekkal Samira" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/34.885636/-1.305680",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 44fbce69-c873-4f76-838b-a7ba8251d812, category pharmacy, confidence 0.52, upstream source Meta, raw names.primary=Pharmacie Ennasr Sekkal Samira."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "14-00028",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 26 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Bouziane", "name_fr": "Pharmacie Bouziane" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.065796/1.062160",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 740ab373-ed26-45bf-9d10-85ce6f7e894b, category pharmacy, confidence 0.52, upstream source Meta, raw names.primary=Pharmacie Bouziane."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "14-00036",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 24 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Essaada\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Essaada", "name_fr": "Pharmacie Essaada" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.383945/1.316033",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 79dfdd0d-b6c6-4c74-b28f-2a84d7be7b3c, category pharmacy, confidence 0.43, upstream source Meta, raw names.primary=Pharmacie esaada."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "14-00037",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 21 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie El Rayane", "name_fr": "Pharmacie El Rayane" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.356980/1.320762",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id d49b4019-e854-4c1b-8198-d69d5535c938, category pharmacy, confidence 0.48, upstream source Meta, raw names.primary=Pharmacie El Rayane."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "14-00102",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 28 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Z. Hasni\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Z. Hasni", "name_fr": "Pharmacie Z. Hasni" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/34.891022/1.245116",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 7f5e86f6-ec24-4623-9f98-15250e982a8d, category pharmacy, confidence 0.57, upstream source Meta, raw names.primary=Pharmacie z hasni."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "15-00071",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 33 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Dr Khitous Bilal\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Dr Khitous Bilal", "name_fr": "Pharmacie Dr Khitous Bilal" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.575512/4.326139",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 69691b54-091c-40d0-8fdb-db50534c923d, category pharmacy, confidence 0.50, upstream source Meta, raw names.primary=PHARMACIE Dr.KHITOUS BILAL."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "15-00095",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 3 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Ait Kaci\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Ait Kaci", "name_fr": "Pharmacie Ait Kaci" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.709423/4.040776",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 814a834b-befa-4e95-be9c-2ddf52c03ce0, category pharmacy, confidence 0.52, upstream source Meta, raw names.primary=Pharmacie AIT KACI."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00009",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 14 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Louam\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Louam", "name_fr": "Pharmacie Louam" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.753648/2.954351",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 1bd1883e-d958-451b-8f7e-7c121876cf3a, category pharmacy, confidence 0.70, upstream source Meta, raw names.primary=Pharmacie LOUAM."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00017",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 8 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Azerkak Djamila Belarbi", "name_fr": "Pharmacie Azerkak Djamila Belarbi" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.738991/3.284230",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 21e4c097-0822-463d-b6da-360b96c5ad2b, category pharmacy, confidence 0.44, upstream source Meta, raw names.primary=Pharmacie Azerkak Djamila Belarbi."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00023",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 5 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Amara Imene Dehimi", "name_fr": "Pharmacie Amara Imene Dehimi" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.713800/3.010486",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 7f0381b0-a310-436d-89cb-a00ff1a5e3a0, category pharmacy, confidence 0.59, upstream source Meta, raw names.primary=Pharmacie Amara Imene Dehimi."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00051",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 5 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Yahia Boucenna", "name_fr": "Pharmacie Yahia Boucenna" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.791549/3.049774",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 4d87d242-fbac-4694-b677-6fc1ff0c8e2f, category pharmacy, confidence 0.74, upstream source Meta, raw names.primary=Pharmacie Yahia Boucenna."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00053",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 42 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Baghdali Manel", "name_fr": "Pharmacie Baghdali Manel" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.767294/3.229104",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id bfd86769-8c99-4032-903c-39a403028d66, category pharmacy, confidence 0.69, upstream source Meta, raw names.primary=Pharmacie Baghdali Manel."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00059",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 5 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Bentabet\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Bentabet", "name_fr": "Pharmacie Bentabet" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.799965/2.915509",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 25b2c9c5-7758-4acf-95a7-7521ede6f20b, category pharmacy, confidence 0.77, upstream source Meta, raw names.primary=Pharmacie Bentabet-Ain Benian."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00063",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 16 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie A. Derradji\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie A. Derradji", "name_fr": "Pharmacie A. Derradji" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.684777/2.852959",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id a31d3f67-f587-444e-8a12-3eeaed3a3f08, category pharmacy, confidence 0.85, upstream source Meta, raw names.primary=Pharmacie A.DERRADJI - Sidi Abdellah."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00115",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 9 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Farsi\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Farsi", "name_fr": "Pharmacie Farsi" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.712115/2.841361",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 4627971d-5e3f-4a81-be5b-dd7837227a99, category pharmacy, confidence 0.79, upstream source Meta, raw names.primary=Pharmacie Farsi Zéralda Alger."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00124",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 15 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Moulay", "name_fr": "Pharmacie Moulay" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.767800/3.008796",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 4fcbdff3-d98a-4633-884c-2a6e31731e0a, category pharmacy, confidence 0.54, upstream source Meta, raw names.primary=Pharmacie Moulay."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00184",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 9 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Mati", "name_fr": "Pharmacie Mati" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.715479/2.842333",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id cce77c16-61e0-4437-a6f2-86a15241fef1, category pharmacy, confidence 0.43, upstream source Meta, raw names.primary=Pharmacie Mati."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00185",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 4 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Aberkane\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Aberkane", "name_fr": "Pharmacie Aberkane" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.710920/2.845100",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id da5dae75-a47a-473a-b781-be567a3fc518, category pharmacy, confidence 0.53, upstream source Meta, raw names.primary=Pharmacie Aberkane zeralda."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00189",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 5 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Baali Cherif M\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Baali Cherif M", "name_fr": "Pharmacie Baali Cherif M" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.787414/3.062904",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id d8c456dc-9788-4dde-88a2-f937eec67feb, category pharmacy, confidence 0.52, upstream source Meta, raw names.primary=Pharmacie Baali Cherif M."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00196",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 4 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Ait Kaki D\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Ait Kaki D", "name_fr": "Pharmacie Ait Kaki D" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.792896/3.050426",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 3564f499-98b4-47c6-a732-fe360c4727e1, category pharmacy, confidence 0.49, upstream source Meta, raw names.primary=Pharmacie Ait kaki D. - Hôpital Maillot BEO."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00200",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 5 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Tella\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Tella", "name_fr": "Pharmacie Tella" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.765220/3.049972",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id d14f4ca6-79f8-4ed8-8ff0-33f930487682, category pharmacy, confidence 0.49, upstream source Meta, raw names.primary=pharmacie TELLA."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00202",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 24 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"صيدلية آغا\".",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "صيدلية آغا", "name_ar": "صيدلية آغا" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.769274/3.056457",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id d4e35d0c-462e-4b63-a9ef-a2ec670d78cf, category pharmacy, confidence 0.48, upstream source Meta, raw names.primary=صيدلية اغا."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00255",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 1 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Brise Marine", "name_fr": "Pharmacie Brise Marine" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.785215/3.249505",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 02c77411-9a29-4242-a53c-5459c19d8811, category pharmacy, confidence 0.58, upstream source Meta, raw names.primary=Pharmacie Brise Marine."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00324",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 35 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Atek\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Atek", "name_fr": "Pharmacie Atek" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.773119/3.055474",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 0946b06c-5873-4e69-830f-6e0579ec7bbd, category pharmacy, confidence 0.52, upstream source Meta, raw names.primary=Pharmacie atek."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00329",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 5 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Morsli Karim", "name_fr": "Pharmacie Morsli Karim" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.760247/3.025921",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 3ea211a7-b5b9-4421-87fe-bc398a37cc16, category pharmacy, confidence 0.59, upstream source Meta, raw names.primary=Pharmacie Morsli Karim."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00349",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 9 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Khodja H.\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Khodja H.", "name_fr": "Pharmacie Khodja H." },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.697539/2.972892",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 2dd2772b-4ed7-4bfe-b027-9fd2ab832708, category pharmacy, confidence 0.61, upstream source Meta, raw names.primary=Pharmacie KHODJA.H."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00409",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 2 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Lahoubi", "name_fr": "Pharmacie Lahoubi" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.795740/3.051059",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 2b441393-4e2d-41f1-ae59-b324d38261f4, category pharmacy, confidence 0.57, upstream source Meta, raw names.primary=Pharmacie Lahoubi."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00504",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 9 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Bouchama\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Bouchama", "name_fr": "Pharmacie Bouchama" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.666413/3.118465",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 805b06c4-8bdd-492d-9dcc-6f4dda1d5e43, category pharmacy, confidence 0.55, upstream source Meta, raw names.primary=Pharmacie BOUCHAMA."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00506",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 33 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Maache A.\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Maache A.", "name_fr": "Pharmacie Maache A." },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.739875/3.205856",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 1ba37c71-caa8-43f5-b12c-80baed701afc, category pharmacy, confidence 0.81, upstream source Meta, raw names.primary=Pharmacie Maache.A."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00635",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 6 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Ouerdane\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Ouerdane", "name_fr": "Pharmacie Ouerdane" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.720401/3.111934",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id d15d1188-fe63-4d41-a992-a808d605ab9e, category pharmacy, confidence 0.58, upstream source Meta, raw names.primary=Pharmacie OUERDANE."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00656",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 23 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Dey\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Dey", "name_fr": "Pharmacie Dey" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.791848/2.939589",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id db7e52b3-9c78-4fd2-8837-618ca5f6482d, category pharmacy, confidence 0.80, upstream source Meta, raw names.primary=Pharmacie DEY."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "16-00708",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 43 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Clair Matin Dr Chabla Younes\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Clair Matin Dr Chabla Younes", "name_fr": "Pharmacie Clair Matin Dr Chabla Younes" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.742665/3.186758",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id b658e073-1cb3-43a5-a5bf-38c01f44aae9, category pharmacy, confidence 0.79, upstream source Meta, raw names.primary=Pharmacie Clair Matin-Dr.Chabla Younes."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "19-00016",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 23 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Lameche", "name_fr": "Pharmacie Lameche" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.202277/5.423153",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id f480e7a1-8c89-424b-af05-11608677d9dc, category pharmacy, confidence 0.46, upstream source Meta, raw names.primary=Pharmacie Lameche."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "19-00100",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 16 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Abidi Houda\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Abidi Houda", "name_fr": "Pharmacie Abidi Houda" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.185336/5.405002",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 7edc9e45-ea17-4687-95ee-17d015255d7f, category pharmacy, confidence 0.55, upstream source Meta, raw names.primary=Pharmacie ABIDI Houda."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "22-00077",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 37 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Labsari\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Labsari", "name_fr": "Pharmacie Labsari" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/34.781081/-0.449868",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 72743f87-ef03-4565-a95a-d74187bd5f94, category pharmacy, confidence 0.57, upstream source Meta, raw names.primary=Pharmacir labsari."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "23-00039",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 25 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Numidia", "name_fr": "Pharmacie Numidia" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.897200/7.750517",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 8fe9910c-4334-4aaa-8946-0ae4e303a7f5, category pharmacy, confidence 0.91, upstream source Meta, raw names.primary=Pharmacie Numidia."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "25-00006",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 6 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Zekkour\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Zekkour", "name_fr": "Pharmacie Zekkour" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.306048/6.619419",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 129c6ede-4160-4fd8-8f7d-96d9cd1bf311, category pharmacy, confidence 0.57, upstream source Meta, raw names.primary=Pharmacie Zekkour ONAMA Constantine."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "25-00039",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 45 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Aib Raouf", "name_fr": "Pharmacie Aib Raouf" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.385065/6.636319",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 0c534a49-052d-4cd3-bdb5-1c42e2ea5615, category pharmacy, confidence 0.53, upstream source Meta, raw names.primary=Pharmacie Aib Raouf."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "26-00001",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 4 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Benbah\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Benbah", "name_fr": "Pharmacie Benbah" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.224758/2.632446",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 6a998fae-c080-4443-9f55-016f966c6d3b, category pharmacy, confidence 0.90, upstream source Meta, raw names.primary=Pharmacie BenBah."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "26-00037",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 7 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Nahnouh\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Nahnouh", "name_fr": "Pharmacie Nahnouh" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.133209/2.926818",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 944fc6d3-73c1-40a8-8f08-d67f5caeb696, category pharmacy, confidence 0.52, upstream source Meta, raw names.primary=Pharmacie nahnouh."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "30-00002",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 12 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Metmer\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Metmer", "name_fr": "Pharmacie Metmer" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/31.703277/6.067418",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 1a047560-17c4-40d6-952a-f0be66ff901a, category pharmacy, confidence 0.44, upstream source Meta, raw names.primary=Pharmacie METMER."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "30-00011",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 21 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Bensaci", "name_fr": "Pharmacie Bensaci" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/31.955811/5.338109",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id c8d4dccd-2007-440f-9e89-1fd8e5a91845, category pharmacy, confidence 0.51, upstream source Meta, raw names.primary=Pharmacie Bensaci."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "30-00018",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 15 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Amamra", "name_fr": "Pharmacie Amamra" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/31.700579/6.060946",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id de2058e6-8a24-4c0b-9588-59202d1da46b, category pharmacy, confidence 0.67, upstream source Meta, raw names.primary=Pharmacie Amamra."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "30-00029",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 8 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Harieche", "name_fr": "Pharmacie Harieche" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/31.687904/6.066528",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 5708d2f5-9eab-41d4-92d8-afbdc92c57bc, category pharmacy, confidence 0.48, upstream source Meta, raw names.primary=Pharmacie Harieche."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "31-00010",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 7 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Tripoli Bendjaber\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Tripoli Bendjaber", "name_fr": "Pharmacie Tripoli Bendjaber" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.704152/-0.636172",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id b559e24a-231c-4722-bb91-b5f1e8dc090a, category pharmacy, confidence 0.85, upstream source Meta, raw names.primary=Pharmacie Tripoli BENDJABER."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "31-00029",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 5 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie El-Akid", "name_fr": "Pharmacie El-Akid" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.720348/-0.595117",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id da8f6334-068f-491c-b1c0-3522fa6a3108, category pharmacy, confidence 0.62, upstream source Meta, raw names.primary=Pharmacie El-Akid."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "31-00032",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 10 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Moro Foufa A.\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Moro Foufa A.", "name_fr": "Pharmacie Moro Foufa A." },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.704454/-0.640304",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 7e433b4e-5d6e-422b-90f5-befb290a55bd, category pharmacy, confidence 0.57, upstream source Meta, raw names.primary=Pharmacie MORO FOUFA A.."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "31-00034",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 12 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Larribère", "name_fr": "Pharmacie Larribère" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.703505/-0.638082",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 711f9e12-313d-45ab-805f-a302dc2cd40e, category pharmacy, confidence 0.67, upstream source Meta, raw names.primary=Pharmacie Larribère."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "31-00041",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 9 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Bouziane", "name_fr": "Pharmacie Bouziane" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.690404/-0.640938",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id e6bc6fe1-be98-48dd-ab51-142dccf64162, category pharmacy, confidence 0.88, upstream source Meta, raw names.primary=Pharmacie Bouziane."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "31-00056",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 8 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Bouanani A.\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Bouanani A.", "name_fr": "Pharmacie Bouanani A." },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.810274/-0.277104",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 97818053-4b36-485a-9008-49154a12d94a, category pharmacy, confidence 0.59, upstream source Meta, raw names.primary=Pharmacie BOUANANI A.."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "31-00064",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 10 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Bouatar", "name_fr": "Pharmacie Bouatar" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.650408/-0.618389",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 3af1e81a-cd2d-4fb8-b90f-40a10dabba21, category pharmacy, confidence 0.48, upstream source Meta, raw names.primary=Pharmacie Bouatar."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "31-00111",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 4 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Gaouar", "name_fr": "Pharmacie Gaouar" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.693200/-0.610460",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 7a06937e-8749-41b0-8f9c-107ce67d41f2, category pharmacy, confidence 0.69, upstream source Meta, raw names.primary=Pharmacie Gaouar."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "34-00040",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 12 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Lammari Omar\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Lammari Omar", "name_fr": "Pharmacie Lammari Omar" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.066058/4.772432",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 1af72c84-7c82-4a4c-9a20-dc9234192db9, category pharmacy, confidence 0.75, upstream source Meta, raw names.primary=Pharmacie LAMMARI Omar."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "34-00043",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 21 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Hima\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Hima", "name_fr": "Pharmacie Hima" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.066147/4.757421",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 2969797b-e0ce-4023-9f0c-d428e452294e, category pharmacy, confidence 0.49, upstream source Meta, raw names.primary=Pharmacie HIMA."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "42-00012",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 4 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Gaher Djamel Eddine", "name_fr": "Pharmacie Gaher Djamel Eddine" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.642395/2.692008",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 27a618fe-a256-4383-9890-438a9f3ad8b8, category pharmacy, confidence 0.51, upstream source Meta, raw names.primary=Pharmacie Gaher Djamel Eddine."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "42-00075",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 10 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Azli", "name_fr": "Pharmacie Azli" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.665048/2.745885",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 1545b878-0f0d-416d-b7eb-554a08dc5b71, category pharmacy, confidence 0.62, upstream source Meta, raw names.primary=Pharmacie Azli."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "42-00106",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 5 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Bedr Fatima\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Bedr Fatima", "name_fr": "Pharmacie Bedr Fatima" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.549606/1.705138",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 9f4e4687-425b-48d1-81ee-599cfaf1ab93, category pharmacy, confidence 0.41, upstream source Meta, raw names.primary=Pharmacie BEDR Fatima."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "44-00012",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 4 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Kada Bensoltane", "name_fr": "Pharmacie Kada Bensoltane" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.254467/2.220414",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 17458a81-df34-4387-989c-eaf0e481db75, category pharmacy, confidence 0.52, upstream source Meta, raw names.primary=Pharmacie Kada Bensoltane."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "60-00016",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 7 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Zaitouna", "name_fr": "Pharmacie Zaitouna" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.388316/5.373808",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 694ccae4-d087-4f6e-9a36-6be1bde5ac7c, category pharmacy, confidence 0.70, upstream source Meta, raw names.primary=Pharmacie Zaitouna."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "65-00018",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 4 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"صيدلية سلام\".",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "صيدلية سلام", "name_ar": "صيدلية سلام" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.448416/2.904754",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 0f69693a-63b3-4720-a191-e21ca029ab09, category pharmacy, confidence 0.56, upstream source Meta, raw names.primary=صيدلية سلام - عين وسارة - الجلفة."
+        }
+      ]
+    },
+    {
+      "file": "pharmacies.json",
+      "record_id": "68-00016",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 3 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Pharmacie Chatter Nabila\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Pharmacie Chatter Nabila", "name_fr": "Pharmacie Chatter Nabila" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.323396/4.413424",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id fc97b65b-a13a-435a-9872-e2314755ea7c, category pharmacy, confidence 0.47, upstream source Meta, raw names.primary=Pharmacie chatter nabila."
+        }
+      ]
     }
   ]
 }

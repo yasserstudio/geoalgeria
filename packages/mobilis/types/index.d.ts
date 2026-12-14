@@ -52,7 +52,7 @@ export interface Agence {
   /** Mobilis internal code. */
   code: string;
   /** Street address in French. */
-  address: string;
+  address: string | null;
   /** Street address in Arabic. */
   address_ar: string;
   /** Present only when a reviewed correction was applied. */
@@ -106,7 +106,7 @@ export interface Pdv {
   /** Mobilis internal code. */
   code: string;
   /** Street address. */
-  address: string;
+  address: string | null;
 }
 
 /** One provenance entry in `metadata.sources[]`. */

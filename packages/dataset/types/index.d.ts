@@ -523,7 +523,17 @@ declare namespace algeriaGeodata {
 
   /** ATM operational status as published by Algérie Poste. `"1"` is an
    *  undocumented source value carried through verbatim rather than guessed at. */
-  export type AtmStatus = "OPEN" | "CLOSED (OFFLINE)" | "1";
+  export type AtmStatus =
+    | "OPEN"
+    | "CLOSED (OFFLINE)"
+    | "CLOSED (COMMS PROBLEM)"
+    | "CLOSED (IN SUPERVISOR MODE)"
+    | "CLOSED (BY ATNDNT)"
+    | "CLOSED (FATAL HARDWARE ERROR)"
+    | "CLOSED (IN SOFTWARE DISTRIBUTION)"
+    | "UNKNOWN"
+    | "1"
+    | (string & {});
 
   /** A post office (bureau de poste). Mirrored from @geoalgeria/poste. */
   export interface PostOffice {
@@ -564,13 +574,15 @@ declare namespace algeriaGeodata {
     postal_code: string;
     /** Previous postal code, or null when the office was never renumbered. */
     postal_code_old: string | null;
-    address: string;
+    /** Street address; `null` when the source gives only the office's own commune (#605). */
+    address: string | null;
     /** Arabic for `address`: `name_ar` or `commune_ar` when the address only
      *  repeats the office's name or its commune's (`derived`), else our reviewed
-     *  translation (`translation`). Every office has one (#492). */
-    address_ar: string;
-    /** Where `address_ar` comes from (ADR 0007). */
-    address_ar_source: "derived" | "translation";
+     *  translation (`translation`). `null`, with `address`, for a locality-only
+     *  address (#605). */
+    address_ar: string | null;
+    /** Where `address_ar` comes from (ADR 0007); `null` when it is. */
+    address_ar_source: "derived" | "translation" | null;
   }
 
   /** An ATM (GAB). Mirrored from @geoalgeria/poste. */
@@ -578,6 +590,11 @@ declare namespace algeriaGeodata {
     /** Stable id, unique within this file. Opaque: do not parse. */
     id: string;
     name: string;
+    /** Arabic name, only where the name is a Commune of this wilaya (with at most a
+     *  trailing number): that Commune's Arabic name, marked derived (#493). Absent otherwise. */
+    name_ar?: string;
+    /** Where `name_ar` comes from: "derived" (our Communes). */
+    name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
     /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
     wilaya_code: string;
     /** BaridiMap's own wilaya code, when the ATM's commune has since moved to

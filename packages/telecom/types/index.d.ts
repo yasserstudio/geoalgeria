@@ -30,6 +30,11 @@ export interface CoverageSite {
   id: string;
   /** Site label (locality/commune), or null when the source gives none. */
   name: string | null;
+  /** Arabic name, only where the name is a Commune of this wilaya (with at most a
+   *  trailing number): that Commune's Arabic name, marked derived (#493). Absent otherwise. */
+  name_ar?: string;
+  /** Where `name_ar` comes from: "derived" (our Communes). */
+  name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Zero-padded wilaya code ("01".."69"); joins to geoalgeria. */
   wilaya_code: string;
   /** Original operator wilaya when it differs from the current wilaya. */

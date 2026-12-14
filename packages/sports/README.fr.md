@@ -12,7 +12,7 @@
 
 </div>
 
-5 234 infrastructures sportives à travers l'Algérie – **terrains de proximité**, stades,
+5 229 infrastructures sportives à travers l'Algérie – **terrains de proximité**, stades,
 piscines, salles spécialisées, pistes d'athlétisme, courts de tennis, centres équestres,
 bases nautiques et plus – chacune avec son nom, **type** d'infrastructure, adresse,
 commune / daïra / wilaya, capacité, état de fonctionnement, accessibilité PMR, surfaces
@@ -27,7 +27,7 @@ npm install @geoalgeria/sports
 ```js
 import sports from "@geoalgeria/sports";
 
-const toutes = sports.facilities();                  // 5 234
+const toutes = sports.facilities();                  // 5 229
 const aOran = sports.facilitiesByWilaya(31);         // infrastructures de la wilaya 31
 const piscines = sports.facilitiesByType("P25");     // toutes les piscines 25 m
 ```
@@ -43,11 +43,11 @@ const piscines = sports.facilitiesByType("P25");     // toutes les piscines 25 m
 
 | Type | Code | Nombre |
 | --- | --- | --- |
-| Terrain sportif de proximité | `TSP` | 3 295 |
+| Terrain sportif de proximité | `TSP` | 3 291 |
 | Aire de jeux football | `AJF` | 436 |
 | Salle OMS | `SOMS` | 340 |
 | Salle spécialisée | `SS` | 203 |
-| Piscine 25 m | `P25` | 160 |
+| Piscine 25 m | `P25` | 159 |
 | Bassin de natation | `BN` | 157 |
 | Piscine de proximité | `PP` | 117 |
 | Terrain de football | `TF` | 87 |
@@ -71,9 +71,9 @@ const piscines = sports.facilitiesByType("P25");     // toutes les piscines 25 m
 | Centre de formation régional | `CFR` | 1 |
 | Établissement d'éducation physique et sportive | `EPS` | 1 |
 | Parcours d'athlétisme | `PCA` | 1 |
-| **Total** | | **5 234** |
+| **Total** | | **5 229** |
 
-Couvrant **69 wilayas**, chaque infrastructure géolocalisée – 5 106 sur un point
+Couvrant **69 wilayas**, chaque infrastructure géolocalisée – 5 101 sur un point
 `exact`, les 128 restantes `approximate`. `wilaya_code` est relié au modèle de
 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
 
@@ -97,11 +97,15 @@ jamais réutilisé : ceux qui ont quitté le package sont listés dans
 [`data/retired-ids.json`](data/retired-ids.json), avec, pour une fiche saisie deux fois et
 désormais unique, l'id qui porte ses données. Le CSV porte `refs` en colonne JSON après `source`.
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Source
 
 Données du **Ministère de la Jeunesse et des Sports**, via le SIG public
 (<https://sig.mjs.gov.dz/dashboard/viewer>). Exécutez `npm run fetch` pour régénérer les
 données depuis le GIS en direct.
+
+La couche du ministère laisse beaucoup d'installations sans nom. Trois d'entre elles reçoivent un nom revu, celui du lieu correspondant dans Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0), et sept autres le nom d'installation qui ouvre leur propre adresse dans la couche du ministère, via le registre de corrections `quality/overrides/sports.json` du dépôt ; ces enregistrements portent `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence`.
 
 ## Licence et attribution
 

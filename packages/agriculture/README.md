@@ -74,8 +74,9 @@ metadata().wilayas_covered; // 58
 
 | Value | Count | Meaning |
 | --- | --- | --- |
-| `commune_centroid` | 89 | Address matched a commune; centroid of that commune |
-| `wilaya_centroid` | 107 | No commune in the address; centroid of the wilaya chief town |
+| `commune_centroid` | 87 | Address matched a commune; centroid of that commune |
+| `wilaya_centroid` | 103 | No commune in the address; centroid of the wilaya chief town |
+| `osm_point` | 6 | Reviewed correction: the institution's own OpenStreetMap object (`geo_precision: "exact"`) |
 
 > DSA covers all **58 wilayas**. Conservations des Forêts (48) and Chambres d'Agriculture (49) use the pre-2019 **48-wilaya** division, the southern wilayas fold into their parents there.
 
@@ -103,7 +104,9 @@ Extracted from the MADR directory (`madr.gov.dz/contact/دليل-الهاتف/`,
 
 ## On accuracy
 
-> Names, wilaya, address and phone/fax are **official** (from the MADR directory). The directory carries **no coordinates**: each record is placed at the centroid of the commune named in its address, or, when the address has no recognizable commune, at the centroid of the wilaya chief town (see `geo_method`; `geo_precision` is `"approximate"` for every record here, none of these are surveyed points). These are approximate locations for the *wilaya/commune*, not surveyed building points. Some source rows have minor typos that have been normalized.
+> Names, wilaya, address and phone/fax are **official** (from the MADR directory). The directory carries **no coordinates**: each record is placed at the centroid of the commune named in its address, or, when the address has no recognizable commune, at the centroid of the wilaya chief town (see `geo_method`; `geo_precision` is `"approximate"`). These are approximate locations for the *wilaya/commune*, not surveyed building points. The exception: 6 institutions a reviewed correction placed on their own OpenStreetMap object (`geo_method: "osm_point"`, `geo_precision: "exact"`). Some source rows have minor typos that have been normalized.
+
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
 
 ## Source & licence
 

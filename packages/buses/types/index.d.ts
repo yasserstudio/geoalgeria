@@ -35,6 +35,16 @@ export interface BusLine {
   name: string | null;
   name_fr?: string;
   name_ar?: string;
+  /** Where `name_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #497). */
+  name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   wilaya_code: string;
   commune_code: null;
   commune: null;
@@ -52,9 +62,13 @@ export interface BusLine {
   terminus1: string | null;
   terminus1_fr?: string;
   terminus1_ar?: string;
+  /** Where `terminus1_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #497). */
+  terminus1_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   terminus2: string | null;
   terminus2_fr?: string;
   terminus2_ar?: string;
+  /** Where `terminus2_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #497). */
+  terminus2_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   stops: number | null;
   major_stops: number | null;
   service_hours: BusServiceHours[];
@@ -79,6 +93,17 @@ export interface BusStation {
   name: string | null;
   name_fr: string | null;
   name_ar: string | null;
+  /** Where `name_ar` comes from (ADR 0007): "publisher" (the source's own) or
+   *  "translation" (ours, #497). */
+  name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   wilaya_code: string;
   commune_code: null;
   commune: null;
@@ -97,6 +122,14 @@ export interface BusStation {
   roles: string[];
   highway: string | null;
   public_transport: string | null;
+  /** Present only when a reviewed correction was applied to this record. */
+  review_status?: "corrected";
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction rests on. */
+  review_evidence?: string[];
 }
 
 export interface BusOperator {
@@ -125,13 +158,31 @@ export interface BusShape {
   network: string;
   line: string;
   name: string | null;
+  name_ar?: string;
+  /** Where `name_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #609). */
+  name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in French: ours, translated from the Arabic-only `name` (#611).
+   *  Present only on records that carry such a translation. */
+  name_fr?: string;
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   wilaya_code: string;
   terminus1: string | null;
   terminus1_fr?: string;
   terminus1_ar?: string;
+  /** Where `terminus1_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #609). */
+  terminus1_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   terminus2: string | null;
   terminus2_fr?: string;
   terminus2_ar?: string;
+  /** Where `terminus2_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #609). */
+  terminus2_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** The Line's `last_confirmed`, copied so a map feature carries it. */
   last_confirmed: string | null;
   source: "osm";

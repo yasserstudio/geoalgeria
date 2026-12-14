@@ -38,7 +38,7 @@ banques.byId("BNA");          // → Banque Nationale d'Algérie (par id ou acro
 | --- | --- | --- |
 | Banques | **21** | 7 publiques · 14 à capitaux étrangers – code banque RIB, nom FR/AR, propriété + groupe, pays, SWIFT/BIC, siège |
 | Établissements financiers | **8** | crédit-bail, refinancement et crédit mutuel (non-dépôt) |
-| Agences | **1 704** | **les 21 banques** – nom, adresse, téléphone, wilaya, coordonnées ; 1 325 géocodées ; **67/69 wilayas** |
+| Agences | **1 704** | **les 21 banques** – nom, adresse, téléphone, wilaya, coordonnées ; 1 388 géocodées ; **67/69 wilayas** |
 
 Chaque enregistrement porte un `wilaya_code` (siège social) rattaché au modèle
 69 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
@@ -59,11 +59,12 @@ Chaque enregistrement porte un `wilaya_code` (siège social) rattaché au modèl
   supprimé et la wilaya conservée – jamais de coordonnée devinée. Les pages de
   localisation sont récupérées avec la vérification TLS désactivée (`curl -k`)
   car plusieurs hôtes bancaires `.dz` servent des certificats invalides.
-- **Banques entièrement sans coordonnées** : BNH (60 agences), HBTF (10) et
+- **Banques sans coordonnées publiées** : BNH (60 agences), HBTF (10) et
   Fransabank (23). Leurs annuaires officiels ne publient aucun point ; ces
   agences sont donc livrées avec `lat`/`lng` `null` et une wilaya déduite de la
-  localité en fin d'adresse. BEA compte 89 agences géocodées sur 111 et SGA 3
-  sur 84 après des contrôles stricts des sources et des preuves ; leurs autres
+  localité en fin d'adresse, sauf lorsqu'une correspondance OpenStreetMap
+  vérifiée (ci-dessous) en fournit un (HBTF 1, Fransabank 2 ; une de plus pour HBTF via Overture). BEA compte 89
+  agences géocodées sur 111 et SGA 23 sur 84 après des contrôles stricts des sources et des preuves ; leurs autres
   agences restent elles aussi limitées à l'adresse. Le localisateur d'**AGB**
   est protégé par un défi anti-bot :
   ses 63 agences sont capturées via un navigateur headless et rafraîchies
@@ -78,6 +79,16 @@ Chaque enregistrement porte un `wilaya_code` (siège social) rattaché au modèl
 - Trois agences SGA sont complétées uniquement lorsque la banque, la voie, la
   wilaya et la localité concordent dans OSM, avec le numéro également concordant
   lorsqu'il est disponible. Chaque correction publie les deux liens de preuve.
+- 79 autres agences (décembre 2026) reçoivent leur point d'OpenStreetMap
+  uniquement lorsque l'adresse officielle nomme une commune, que cette commune
+  contient le seul objet OSM de la même banque, et qu'aucune autre agence de la
+  banque ne nomme cette commune ni ne s'y trouve. Un nœud est exact ; le contour
+  d'un bâtiment donne un centre approximatif. Le rapprochement est fait par
+  `research/banques/match-osm.mjs` ; chaque fiche publie son lien OSM.
+- 2 autres agences (décembre 2026, HBTF Béjaïa et SGA Chéraga) reçoivent leur
+  point des lieux Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0) selon
+  la même règle, avec `node research/banques/match-osm.mjs overture`. Overture
+  recense peu d'agences bancaires algériennes ; l'apport reste faible.
 - Six agences portaient un **repère arrondi** : des degrés et des minutes, les
   secondes omises, ce qui se lit comme une décimale précise. Le 33.58333,
   2.66667 d'AGB Laghouat correspond à 33°35'N 2°40'E, à 30,9 km de la rue que
@@ -138,6 +149,8 @@ signaler une erreur ou demander une correction/suppression,
 [ouvrez un ticket](https://github.com/yasserstudio/geoalgeria/issues/new/choose).
 
 Conditions complètes : voir le [**DISCLAIMER**](https://github.com/yasserstudio/geoalgeria/blob/main/DISCLAIMER.md) du projet.
+
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
 
 ## Licence
 

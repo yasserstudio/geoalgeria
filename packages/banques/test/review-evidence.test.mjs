@@ -8,12 +8,21 @@ import { fileURLToPath } from "node:url";
 // than reimplemented, so this test rounds exactly as the writers do.
 import { applyReviewedOverrides, caseLatin, round6 } from "../../schema/index.js";
 import { MIGRATIONS } from "../../../scripts/lib/v2-transforms.mjs";
+import { bankOf } from "../../../research/banques/bank-tags.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
 const read = (path) => JSON.parse(readFileSync(join(root, path), "utf8"));
 const ledger = read("quality/overrides/banques.json");
 const candidates = read("research/banques/osm/candidates.json").records;
+const overture = read("research/banques/overture/candidates.json").records;
 const byUrl = new Map(candidates.map((record) => [record.source_url, record]));
+// Overture map-view URLs can repeat at a shared coordinate; key on the GERS id the note cites.
+const overtureById = new Map(overture.map((record) => [record.osm_id.slice("overture/".length), record]));
+// Decisions made by research/banques/match-osm.mjs name it in their notes and have
+// their own test below; the BDL and SGA tests pin the earlier ref and street matches.
+const MATCHER = "research/banques/match-osm.mjs";
+const isCommuneMatch = (d) => (d.notes ?? "").includes(MATCHER);
+const earlier = ledger.decisions.filter((d) => !isCommuneMatch(d));
 
 // The seeds hold the source text the fetcher matches on; the published branch is that
 // text cased (#542), so the binding compares the cased form.
@@ -32,7 +41,7 @@ test("reviewed BNA corrections remain bound to the audited source rows", () => {
 });
 
 test("reviewed BDL coordinates reproduce their exact-ref OSM evidence", () => {
-  const decisions = ledger.decisions.filter(({ record_id }) => record_id.startsWith("bdl-"));
+  const decisions = earlier.filter(({ record_id }) => record_id.startsWith("bdl-"));
   assert.equal(decisions.length, 5);
   for (const decision of decisions) {
     const osmUrl = decision.evidence.map(({ url }) => url).find((url) =>
@@ -56,7 +65,7 @@ test("reviewed BDL coordinates reproduce their exact-ref OSM evidence", () => {
 });
 
 test("reviewed SGA coordinates reproduce matching bank and street evidence", () => {
-  const decisions = ledger.decisions.filter(
+  const decisions = earlier.filter(
     ({ record_id, patch }) => record_id.startsWith("sga-") && patch.lat != null,
   );
   const expectedStreets = new Map([
@@ -214,5 +223,30 @@ test("a fresh locator pull still satisfies every #285 decision", () => {
     assert.equal(row.geo_precision, decisions[i].patch.geo_precision);
     assert.equal(row.geo_method, decisions[i].patch.geo_method);
     assert.equal(row.commune_code, decisions[i].patch.commune_code);
+  }
+});
+
+// --- the commune OpenStreetMap and Overture matches (December 2026) ---------
+// Each patch must be re-derivable from the committed OSM or Overture snapshot: the object it
+// cites, read as the branch's own bank by the matcher's own table, inside the
+// branch's wilaya, carrying exactly the snapshot's coordinate and precision.
+test("commune matches reproduce their snapshot object", () => {
+  const decisions = ledger.decisions.filter(isCommuneMatch);
+  assert.ok(decisions.length > 0);
+  for (const decision of decisions) {
+    const [evidence] = decision.evidence;
+    const fromOverture = decision.patch.geo_method === "overture_place";
+    const candidate = fromOverture
+      ? overtureById.get(/Overture place ([0-9a-f-]{36})/.exec(evidence.note)?.[1])
+      : byUrl.get(evidence.url);
+    if (fromOverture) assert.equal(candidate?.source_url, evidence.url, decision.record_id);
+    assert.ok(candidate, `${decision.record_id}: missing snapshot record`);
+    assert.equal(bankOf(candidate.tags), decision.expect.bank_id, decision.record_id);
+    assert.equal(candidate.wilaya_code, decision.expect.wilaya_code, decision.record_id);
+    assert.equal(candidate.lat, decision.patch.lat);
+    assert.equal(candidate.lng, decision.patch.lng);
+    assert.equal(candidate.precision, decision.patch.geo_precision);
+    const method = fromOverture ? "overture_place" : `osm_${candidate.osm_id.split("/")[0]}`;
+    assert.equal(method, decision.patch.geo_method);
   }
 });

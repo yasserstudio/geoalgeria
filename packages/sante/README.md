@@ -14,20 +14,20 @@
 
 **657 public health establishments** across all **58 wilayas** with health
 directorates, public hospitals (EPH), proximity-health establishments (EPSP),
-specialized hospitals (EHS) and university hospitals (CHU) from the **Ministry of Health (MoH)**, bilingual French/Arabic, **587 geocoded** (123 to a precise
-OpenStreetMap/Wikidata point, 11 verified by hand, 453 to a commune centroid) with commune/wilaya
+specialized hospitals (EHS) and university hospitals (CHU) from the **Ministry of Health (MoH)**, bilingual French/Arabic, **587 geocoded** (189 to a precise
+OpenStreetMap/Wikidata point, 11 verified by hand, 387 to a commune centroid) with commune/wilaya
 linkage. One establishment, CHU Béjaïa, runs on three sites, so it ships **2 extra
 site records** (`site_of`) beside its own: 659 records in all. Shipped as JSON, CSV, GeoJSON, and
 TypeScript. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 > **The community tier lives in [`@geoalgeria/cliniques`](https://www.npmjs.com/package/@geoalgeria/cliniques), and the two must not be summed.**
 > This package is the *registry* tier: the public establishments the Ministry of
-> Health runs, official and closed. `cliniques` is the *community* tier: 1,914
+> Health runs, official and closed. `cliniques` is the *community* tier: 1,902
 > polycliniques, salles de soins, centres de santé, maternités and clinics
 > mapped by OpenStreetMap volunteers, partial by nature. Every OSM element a
 > record here references is excluded there by construction, so no place is
 > published twice under the same element, but the two describe different tiers
-> of a health system and adding 657 to 1,914 counts nothing real.
+> of a health system and adding 657 to 1,902 counts nothing real.
 
 ```bash
 npm install @geoalgeria/sante
@@ -78,17 +78,17 @@ const mappable = all.filter((e) => e.lat != null);
 
 | Value | Count | Meaning |
 | --- | --- | --- |
-| `exact` | 136 | precise point: an OSM or Wikidata facility in the commune, or a location verified by hand |
-| `approximate` | 453 | the establishment's commune centroid |
+| `exact` | 202 | precise point: an OSM or Wikidata facility in the commune, or a location verified by hand |
+| `approximate` | 387 | the establishment's commune centroid |
 | `null` | 70 | locality not resolved to a commune – no coordinates (`lat`/`lng` also `null`) |
 
 **By coordinate method** (`geo_method`)
 
 | Value | Count | Meaning |
 | --- | --- | --- |
-| `osm_point` | 122 | precise point from an OpenStreetMap facility in the commune |
+| `osm_point` | 188 | precise point from an OpenStreetMap facility in the commune |
 | `wikidata_point` | 3 | precise point from a Wikidata facility in the commune |
-| `commune_centroid` | 453 | the establishment's commune centroid (approximate) |
+| `commune_centroid` | 387 | the establishment's commune centroid (approximate) |
 | `owner_verified` | 11 | location read off the map by the project owner, through the reviewed-correction ledger |
 | `null` | 70 | no method – record has no coordinate |
 
@@ -232,6 +232,8 @@ For wilayas, dairas, and communes, use the main
 **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** package, it's how
 you turn an establishment's `commune_code` into a polygon or centroid. Use
 `@geoalgeria/sante` when you *only* need the health establishments.
+
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
 
 ## Source & method
 

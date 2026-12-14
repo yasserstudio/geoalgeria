@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "dataset": "mosquees",
+  "reviewer": "geoalgeria-osm-name-review",
+  "reviewed_at": "2026-12-12",
+  "decisions": [
+    {
+      "file": "mosquees.json",
+      "record_id": "31-0003",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604: the record shipped nameless; its OpenStreetMap object has since been named (name=مسجد الشيخ محمد بلكير; name:fr=Mosquée Cheikh Mohamed Belkir).",
+      "expect": { "name": null, "name_fr": null, "name_ar": null },
+      "patch": { "name": "مسجد الشيخ محمد بلكير", "name_fr": "Mosquée Cheikh Mohamed Belkir", "name_ar": "مسجد الشيخ محمد بلكير" },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/10938390779",
+          "checked_at": "2026-12-12",
+          "note": "Live OSM tags read 12 Dec: name=مسجد الشيخ محمد بلكير; name:fr=Mosquée Cheikh Mohamed Belkir."
+        }
+      ]
+    },
+    {
+      "file": "mosquees.json",
+      "record_id": "05-0013",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 17 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مسجد الغفران", "name_ar": "مسجد الغفران" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.551488/6.157116",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 4f33a374-7db7-4e83-a9a1-10d4915b0c88, category muslim_place_of_worship, confidence 0.54, upstream source Meta, raw names.primary=مسجد الغفران."
+        }
+      ]
+    },
+    {
+      "file": "mosquees.json",
+      "record_id": "09-0434",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 41 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"مسجد التقوى\".",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مسجد التقوى", "name_ar": "مسجد التقوى" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.548363/3.083296",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 22eb125d-14f2-40bd-b249-f4008fef7449, category muslim_place_of_worship, confidence 0.86, upstream source Meta, raw names.primary=مسجد التقوى  بوقرة البليدة."
+        }
+      ]
+    },
+    {
+      "file": "mosquees.json",
+      "record_id": "65-0164",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 10 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"مسجد بلال بن رباح\".",
+      "expect": { "name": null, "name_ar": null },
+      "patch": { "name": "مسجد بلال بن رباح", "name_ar": "مسجد بلال بن رباح" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/35.176874/3.720743",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 13ef1c87-3234-4e72-b495-bacf60a9d25d, category muslim_place_of_worship, confidence 0.60, upstream source Meta, raw names.primary=مسجد بلال بن رباح البطمات."
+        }
+      ]
+    }
+  ]
+}

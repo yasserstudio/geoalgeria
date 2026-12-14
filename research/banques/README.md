@@ -19,6 +19,27 @@ remain candidates.
 reproducible local capture and is ignored because it duplicates the candidate
 snapshot and can be fetched again.
 
+## Commune matches (December 2026)
+
+`match-osm.mjs` matches branches with no exact point to the snapshot. It accepts
+a match only when the official address names a commune, that commune contains
+the OSM object, the object is the only one of the bank there (directorates
+excluded), and no other branch of the bank names or sits in that commune. A
+branch whose own name names a different commune is rejected. Output:
+`osm/matches.json` (ignored, reproducible). 12 Dec 2026: 79 ledger decisions
+(snapshot of the same day). Not published: bdl-233, held in the script's `HELD` list (named Zighout
+Youcef, address Skikda), and bdl-323, rejected by the wilaya rule (its Barika
+point lies in the new Barika wilaya, wilaya 60, while the record says 05).
+
+`node match-osm.mjs overture` runs the same rules against
+`overture/candidates.json`: Overture Maps places, release 2026-11-18.0
+(CDLA-Permissive-2.0; each record lists its upstream sources), pulled with DuckDB
+from the public S3 GeoParquet by `collect-overture.py`: financial-category places whose address country is
+DZ, 715 records. Owner decision 12 Dec 2026: Overture is a source for branches
+OSM cannot place. Yield is small because Overture maps few Algerian branches: 3
+matches, of which 2 are ledger decisions (hbtf-106, sga-cheraga). sga-chlef is
+held in `HELD`: it already carries a reviewed OSM point 8 m away.
+
 ## Pending address geocoding review
 
 As of 2026-09-10, the official BNH directory contributes 60 address-only

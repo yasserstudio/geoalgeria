@@ -12,7 +12,7 @@
 
 </div>
 
-5,234 sports facilities across Algeria, **proximity fields**, stadiums, swimming pools,
+5,229 sports facilities across Algeria, **proximity fields**, stadiums, swimming pools,
 specialized halls, athletics tracks, tennis courts, equestrian centers, nautical bases and
 more, each with its name, facility **type**, address, commune / daïra / wilaya, capacity,
 operational status, PMR accessibility, built and land area, year of reception, and geographic
@@ -27,7 +27,7 @@ npm install @geoalgeria/sports
 ```js
 import sports from "@geoalgeria/sports";
 
-const all = sports.facilities();                    // 5,234
+const all = sports.facilities();                    // 5,229
 const inOran = sports.facilitiesByWilaya(31);       // facilities in wilaya 31
 const pools = sports.facilitiesByType("P25");       // every 25 m pool
 
@@ -45,11 +45,11 @@ const pools = sports.facilitiesByType("P25");       // every 25 m pool
 
 | Type | Code | Count |
 | --- | --- | --- |
-| Terrain sportif de proximité | `TSP` | 3,295 |
+| Terrain sportif de proximité | `TSP` | 3,291 |
 | Aire de jeux football | `AJF` | 436 |
 | Salle OMS | `SOMS` | 340 |
 | Salle spécialisée | `SS` | 203 |
-| Piscine 25 m | `P25` | 160 |
+| Piscine 25 m | `P25` | 159 |
 | Bassin de natation | `BN` | 157 |
 | Piscine de proximité | `PP` | 117 |
 | Terrain de football | `TF` | 87 |
@@ -73,9 +73,9 @@ const pools = sports.facilitiesByType("P25");       // every 25 m pool
 | Centre de formation régional | `CFR` | 1 |
 | Établissement d'éducation physique et sportive | `EPS` | 1 |
 | Parcours d'athlétisme | `PCA` | 1 |
-| **Total** | | **5,234** |
+| **Total** | | **5,229** |
 
-Spanning **69 wilayas**, every facility geocoded, 5,106 to an `exact` point, the
+Spanning **69 wilayas**, every facility geocoded, 5,101 to an `exact` point, the
 remaining 128 `approximate`. `wilaya_code` is linked against the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) wilaya model.
 
@@ -105,10 +105,10 @@ const all: Facility[] = sports.facilities();
 
 ```
 data/
-  facilities.json            # 5,234 facilities (array)
+  facilities.json            # 5,229 facilities (array)
   metadata.json              # sources, counts, by_type, updated
   csv/facilities.csv         # repo + Release bundle (not in npm tarball)
-  geojson/facilities.geojson # Point features (all 5,234 are geocoded)
+  geojson/facilities.geojson # Point features (all 5,229 are geocoded)
 ```
 
 ## Record shape
@@ -180,6 +180,8 @@ If you also need wilayas, dairas, and communes to join against, use the main
 wilaya division dataset that `wilaya_code` here links to. Use `@geoalgeria/sports` when you
 *only* need sports infrastructure data.
 
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+
 ## Source
 
 Data comes from the **Ministry of Youth and Sports**, via the public GIS
@@ -188,6 +190,8 @@ Data comes from the **Ministry of Youth and Sports**, via the public GIS
 regenerate every output from the live GIS. The build resolves wilaya names to codes against
 the flagship dataset, normalises infrastructure types to stable short codes, and fails loudly
 if the facility count collapses or an unknown type appears.
+
+The ministry layer leaves many facilities unnamed. Three of them take a reviewed name from the matching place in Overture Maps (release 2026-11-18.0, CDLA-Permissive-2.0), and seven take the facility name that opens their own address in the ministry layer, through the correction ledger `quality/overrides/sports.json` in the repository; those records carry `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence`.
 
 ## Licence & attribution
 

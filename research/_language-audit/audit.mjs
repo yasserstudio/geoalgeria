@@ -3,6 +3,7 @@ import { join } from "node:path";
 const root = process.argv[2], AR = /[؀-ۿ]/;
 const has = (v) => typeof v === "string" ? v.trim() !== "" && v !== "NULL" : v != null;
 const hasAr = (v) => typeof v === "string" && AR.test(v);
+const LAT = /[A-Za-zÀ-ÿ]/, hasLat = (v) => typeof v === "string" && LAT.test(v);
 const files = [];
 const walk = (d) => { for (const f of readdirSync(d)) { const p = join(d, f); if (statSync(p).isDirectory()) { if (!/^(csv|geojson|sql|ecommerce|delivery|fires)$/.test(f)) walk(p); } else if (f.endsWith(".json") && !/metadata|retired|provenance|lineage|history|osm-links|memberships|directions|routes\.json|coverage/.test(f)) files.push(p); } };
 for (const pkg of readdirSync(join(root, "packages"))) if (pkg !== "dataset" || true) { try { walk(join(root, "packages", pkg, "data")); } catch {} }
@@ -14,11 +15,15 @@ for (const f of files) {
   if (!rows?.length) continue;
   const k = new Set(rows.flatMap((r) => Object.keys(r)));
   const c = (pred) => rows.filter(pred).length;
-  const latin = (r) => r.name_fr ?? r.name;
+  // A name is in a script when name_fr/name (Latin) or name_ar/name (Arabic) is written
+  // in it: an Arabic-only record often keeps its Arabic in `name` itself, so the
+  // presence of `name` alone says nothing about Latin.
+  const latin = (r) => hasLat(r.name_fr) || hasLat(r.name);
+  const arabic = (r) => hasAr(r.name_ar) || hasAr(r.name);
   const g = {
     file: f.replace(root + "/packages/", "").replace("/data/", "/"), rows: rows.length,
-    name_no_ar: c((r) => has(latin(r)) && !hasAr(r.name_ar)),
-    name_no_fr: k.has("name_ar") || k.has("name_fr") || k.has("name") ? c((r) => hasAr(r.name_ar) && !has(latin(r))) : 0,
+    name_no_ar: c((r) => latin(r) && !arabic(r)),
+    name_no_fr: k.has("name_ar") || k.has("name_fr") || k.has("name") ? c((r) => arabic(r) && !latin(r)) : 0,
     commune_no_ar: k.has("commune") ? c((r) => has(r.commune) && !hasAr(r.commune_ar)) : 0,
     address_no_ar: c((r) => has(r.address ?? r.adresse ?? r.adresse_fr) && !hasAr(r.address_ar)),
     // A label is in Arabic when it is itself Arabic (MFEP's type_label) or has an _ar sibling.

@@ -47,7 +47,7 @@ const named = all.filter((m) => m.name_fr);
 
 | Dataset | Count | Coordinates | Notes |
 | --- | --- | --- | --- |
-| Mosques | **20,759** | ✅ all | 19,783 named, 69 wilayas |
+| Mosques | **20,759** | ✅ all | 19,787 named, 69 wilayas |
 
 **By source**
 
@@ -106,7 +106,7 @@ data/
   "commune_ar_source": "derived",
   "lat": 36.779365,
   "lng": 3.05949,
-  "geo_precision": "approximate",
+  "geo_precision": "exact",
   "geo_method": "osm_relation",
   "source": "wikidata+osm",
   "refs": {
@@ -132,6 +132,8 @@ GeoAlgeria's `wilaya_code`.
 
 **Casing.** Latin mosque names are written in normal case ("Mosquée de
 Beni-Haoua"); acronyms such as AADL or USTHB stay in capitals.
+
+**Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/mosquees.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull, or, where OpenStreetMap has none, the name of the matching place in Overture Maps (release 2026-11-18.0, CDLA-Permissive-2.0; 3 records in December 2026). A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
 
 ## Need the administrative divisions too?
 

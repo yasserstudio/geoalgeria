@@ -1,0 +1,480 @@
+{
+  "package": "aviation",
+  "note": "Airport names and addresses ANAC publishes in French only (#497): our Arabic and English, marked translation.",
+  "fields": [
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "fr",
+      "script": "latin",
+      "fill": {
+        "ar": "name_ar",
+        "en": "name_en"
+      }
+    },
+    {
+      "field": "address",
+      "source": "address",
+      "lang": "fr",
+      "script": "latin",
+      "fill": {
+        "ar": "address_ar"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "field": "address",
+      "text": "Touat‐Cheikh Sidi Mohamed Belkebir BP15‐Adrar",
+      "ar": "توات - الشيخ سيدي محمد بلكبير صندوق بريد 15 - أدرار",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aboubakr Belkaid Airport, Chlef",
+      "ar": "مطار أبو بكر بلقايد، الشلف",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Batna-Mostepha Ben Boulaid aeroport",
+      "ar": "باتنة - مطار مصطفى بن بولعيد",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Soummam‐Abane Ramdane‐ Bejaia",
+      "ar": "الصومام - عبان رمضان - بجاية",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "ENNA – Direction de la Sécurité Aéronautique BP 27 star Melouk Biskra, Biskra",
+      "ar": "المؤسسة الوطنية للملاحة الجوية - مديرية السلامة الجوية صندوق بريد 27 ستار ملوك بسكرة، بسكرة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Boudghene Ben Ali Lotfi‐ BP: 69/Bechar",
+      "ar": "بودغن بن علي لطفي - صندوق بريد: 69/بشار",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Tamenghasset/Aguenar-Hadj Bey Akhamok- BP 38/Tamenghasset",
+      "ar": "مطار تمنراست/آقنار - الحاج باي أخاموك - صندوق بريد 38/تمنراست",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Tebessa/Cheikh Larbi Tébessi BP 78‐Tebessa",
+      "ar": "مطار تبسة/الشيخ العربي التبسي صندوق بريد 78 - تبسة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Tlemcen/Zenata-Messali El Hadj/BP50- Zenata/Tlemcen",
+      "ar": "مطار تلمسان/زناتة - مصالي الحاج/صندوق بريد 50 - زناتة/تلمسان",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport Tiaret / Abdelhafid Boussouf Bou Chekif ‐BP 12/Tiaret",
+      "ar": "مطار تيارت / عبد الحفيظ بوصوف بوشقيف - صندوق بريد 12/تيارت",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Alger BP 164 Dar El Beida",
+      "ar": "الجزائر صندوق بريد 164 الدار البيضاء",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Jijel/Ferhat Abbas BP :37- Taher / Jijel",
+      "ar": "مطار جيجل/فرحات عباس صندوق بريد: 37 - الطاهير / جيجل",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Setif /8 Mai 45 ‐ BP 219 /Sétif",
+      "ar": "مطار سطيف /8 ماي 45 - صندوق بريد 219 /سطيف",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Rabah Bitat BP 296‐ Annaba",
+      "ar": "رابح بيطاط صندوق بريد 296 - عنابة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "AVA, Aéroport de Constantine",
+      "ar": "AVA، مطار قسنطينة",
+      "review": "checked",
+      "note": "acronym kept Latin: AVA"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Ghriss BP 12 - Ghriss",
+      "ar": "مطار غريس صندوق بريد 12 - غريس",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Hassi Messaoud/Oued Irara‐Krim Belkacem BP 130",
+      "ar": "مطار حاسي مسعود/واد إيرارة - كريم بلقاسم صندوق بريد 130",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Ouargla‐ BP 11 /Ouargla",
+      "ar": "مطار ورقلة - صندوق بريد 11 /ورقلة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroportd’ORAN/Ahmed BenbellaBP13 -Oran",
+      "ar": "مطار وهران/أحمد بن بلة صندوق بريد 13 - وهران",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport d’El Bayadh BP 209 RP/ El Bayadh",
+      "ar": "مطار البيض صندوق بريد 209 RP/ البيض",
+      "review": "checked",
+      "note": "acronym kept Latin: RP"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Illizi/Takhamalt BP 39 ‐Illizi",
+      "ar": "مطار إليزي/تخمالت صندوق بريد 39 - إليزي",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de In Amenas B.P 51 /In Amenas",
+      "ar": "مطار إن أمناس صندوق بريد 51 /إن أمناس",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "AVA, Direction de la Sécurité Aéronautique BP 72 /Tindouf",
+      "ar": "AVA، مديرية السلامة الجوية صندوق بريد 72 /تندوف",
+      "review": "checked",
+      "note": "acronym kept Latin: AVA"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport d’El Oued/Guemar BP 110 / El Oued",
+      "ar": "مطار الوادي/قمار صندوق بريد 110 / الوادي",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Ghardaia/Noumérat‐Moufdi Zakaria BP 123/Ghardaia",
+      "ar": "مطار غرداية/نومرات - مفدي زكرياء صندوق بريد 123/غرداية",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Timimoun ‐ BP 440/ Timimoun",
+      "ar": "مطار تيميمون - صندوق بريد 440/ تيميمون",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Bordj Mokhtar",
+      "ar": "برج مختار",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de In Salah BP 23 - In Salah",
+      "ar": "مطار إن صالح صندوق بريد 23 - إن صالح",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport d’IN Guezzam / In Guezzam",
+      "ar": "مطار عين قزام / عين قزام",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Touggourt /Sidi Mahdi ‐BP 47 / Touggourt",
+      "ar": "مطار تقرت /سيدي مهدي - صندوق بريد 47 / تقرت",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport de Djanet / Tiska BP 29. ‐Djanet",
+      "ar": "مطار جانت / تيسكا صندوق بريد 29. - جانت",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "Aéroport d’El Golea BP 30- El Golea",
+      "ar": "مطار المنيعة صندوق بريد 30 - المنيعة",
+      "review": "checked"
+    },
+    {
+      "field": "address",
+      "text": "BP 278/ Bou Saada",
+      "ar": "صندوق بريد 278/ بوسعادة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport d’Adrar - Touat - Cheikh Sidi Mohamed Belkebir",
+      "ar": "مطار أدرار - توات - الشيخ سيدي محمد بلكبير",
+      "en": "Adrar Touat - Cheikh Sidi Mohamed Belkebir Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Chlef",
+      "ar": "مطار الشلف",
+      "en": "Chlef Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Hassi R'Mel - Tilrhemt",
+      "ar": "مطار حاسي الرمل - تيلغمت",
+      "en": "Hassi R'Mel - Tilrhemt Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Laghouat - Moulay Ahmed Medeghri",
+      "ar": "مطار الأغواط - مولاي أحمد مدغري",
+      "en": "Laghouat - Moulay Ahmed Medeghri Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport Batna/ Mostepha Ben Boulaid",
+      "ar": "مطار باتنة/مصطفى بن بولعيد",
+      "en": "Batna - Mostepha Ben Boulaid Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Bejaia/Soummam ‐Abane Ramdane",
+      "ar": "مطار بجاية/الصومام - عبان رمضان",
+      "en": "Bejaia - Soummam - Abane Ramdane Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Biskra/ Mohamed Khider",
+      "ar": "مطار بسكرة/محمد خيضر",
+      "en": "Biskra - Mohamed Khider Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Bechar/Boudghene Ben Ali Lotf",
+      "ar": "مطار بشار/بودغن بن علي لطفي",
+      "en": "Bechar - Boudghene Ben Ali Lotfi Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Tamanrasset - Aguenar - Hadj Bey Akhamok",
+      "ar": "مطار تمنراست - آقنار - الحاج باي أخاموك",
+      "en": "Tamanrasset - Aguenar - Hadj Bey Akhamok Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Tébessa - Cheikh Larbi Tébessi",
+      "ar": "مطار تبسة - الشيخ العربي التبسي",
+      "en": "Tebessa - Cheikh Larbi Tebessi Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Tlemcen - Zenata - Messali El Hadj",
+      "ar": "مطار تلمسان - زناتة - مصالي الحاج",
+      "en": "Tlemcen - Zenata - Messali El Hadj Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport Tiaret - Abdelhafid Boussouf Bou Chekif",
+      "ar": "مطار تيارت - عبد الحفيظ بوصوف بوشقيف",
+      "en": "Tiaret - Abdelhafid Boussouf Bou Chekif Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport d’Alger - Houari Boumediene",
+      "ar": "مطار الجزائر - هواري بومدين",
+      "en": "Algiers - Houari Boumediene Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Jijel/Ferhat Abbas",
+      "ar": "مطار جيجل/فرحات عباس",
+      "en": "Jijel - Ferhat Abbas Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Setif /8 Mai 45",
+      "ar": "مطار سطيف /8 ماي 45",
+      "en": "Setif 8 May 45 Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport Annaba - Rabah Bitat",
+      "ar": "مطار عنابة - رابح بيطاط",
+      "en": "Annaba - Rabah Bitat Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Constantine - Mohamed Boudiaf",
+      "ar": "مطار قسنطينة - محمد بوضياف",
+      "en": "Constantine - Mohamed Boudiaf Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Ghriss",
+      "ar": "مطار غريس",
+      "en": "Ghriss Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Hassi Messaoud - Oued Irara - Krim Belkacem",
+      "ar": "مطار حاسي مسعود - واد إيرارة - كريم بلقاسم",
+      "en": "Hassi Messaoud - Oued Irara - Krim Belkacem Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Ouargla/Ain Beida",
+      "ar": "مطار ورقلة/عين البيضاء",
+      "en": "Ouargla - Ain Beida Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport d’Oran - Ahmed Benbella",
+      "ar": "مطار وهران - أحمد بن بلة",
+      "en": "Oran - Ahmed Benbella Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport d'EL Bayadh",
+      "ar": "مطار البيض",
+      "en": "El Bayadh Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Illizi/Takhamalt",
+      "ar": "مطار إليزي/تخمالت",
+      "en": "Illizi - Takhamalt Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Zarzaitine - In Aménas",
+      "ar": "مطار زرزايتين - إن أمناس",
+      "en": "Zarzaitine - In Amenas Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Tindouf",
+      "ar": "مطار تندوف",
+      "en": "Tindouf Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport d’El Oued/Guemar",
+      "ar": "مطار الوادي/قمار",
+      "en": "El Oued - Guemar Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Mécheria",
+      "ar": "مطار المشرية",
+      "en": "Mecheria Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Ghardaïa - Noumérat Moufdi Zakaria",
+      "ar": "مطار غرداية - نومرات مفدي زكرياء",
+      "en": "Ghardaia - Noumerat Moufdi Zakaria Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Timimoun",
+      "ar": "مطار تيميمون",
+      "en": "Timimoun Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Bordj Mokhtar - Bordj Mokhtar",
+      "ar": "مطار برج مختار - برج مختار",
+      "en": "Bordj Mokhtar Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de In Salah BP 23 - In Salah",
+      "ar": "مطار إن صالح صندوق بريد 23 - إن صالح",
+      "en": "In Salah Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport d’IN Guezzam",
+      "ar": "مطار عين قزام",
+      "en": "In Guezzam Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Touggourt /Sidi Mahdi",
+      "ar": "مطار تقرت /سيدي مهدي",
+      "en": "Touggourt - Sidi Mahdi Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Djanet / Tiska-Djanet",
+      "ar": "مطار جانت / تيسكا - جانت",
+      "en": "Djanet - Tiska Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport d’El Golea",
+      "ar": "مطار المنيعة",
+      "en": "El Golea Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Aéroport de Bou Saada/Ain Eddis",
+      "ar": "مطار بوسعادة/عين الديس",
+      "en": "Bou Saada - Ain Eddis Airport",
+      "review": "checked"
+    }
+  ]
+}

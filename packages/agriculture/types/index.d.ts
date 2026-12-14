@@ -20,9 +20,10 @@ export type AgricultureSector = "public";
  *  `null` when the record has no coordinate at all. */
 export type GeoPrecision = "exact" | "approximate" | null;
 
-/** How the coordinate was obtained: always a centroid fallback; no
- *  institution in this directory carries a surveyed point. */
-export type GeoMethod = "commune_centroid" | "wilaya_centroid";
+/** How the coordinate was obtained: a centroid fallback, since the directory
+ *  publishes no point, unless a reviewed correction placed the institution on
+ *  its OpenStreetMap object (`osm_point`). */
+export type GeoMethod = "commune_centroid" | "wilaya_centroid" | "osm_point";
 
 /** One provenance entry in `metadata.sources[]`. */
 export interface SourceRef {
@@ -44,6 +45,14 @@ export interface AgricultureInstitution {
   name_fr: string | null;
   /** Arabic name. */
   name_ar: string;
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Wilaya code, zero-padded 2-digit string ("01".."58"). */
   wilaya_code: string;
   /** Commune (ONS) code, best-effort nearest-centroid join. Null when unresolved. */
@@ -56,12 +65,12 @@ export interface AgricultureInstitution {
   /** Where `commune_ar` comes from (ADR 0007): "publisher" (the source's own),
    *  "derived" (our Communes), "translation" (ours) or a key of `metadata.sources`. */
   commune_ar_source?: "publisher" | "derived" | "translation" | (string & {});
-  /** Latitude: a commune or wilaya centroid, never a surveyed point. */
+  /** Latitude: a commune or wilaya centroid, or a reviewed OpenStreetMap point. */
   lat: number;
   /** Longitude: see `lat`. */
   lng: number;
-  /** Always "approximate": every position here is a centroid fallback. */
-  geo_precision: "approximate";
+  /** "approximate" for a centroid fallback; "exact" only for a reviewed `osm_point`. */
+  geo_precision: "exact" | "approximate";
   /** How `lat`/`lng` were derived. */
   geo_method: GeoMethod;
   /** Provenance key into `metadata.sources[]`: always "madr". */
@@ -93,6 +102,15 @@ export interface AgricultureInstitution {
   fax: string | null;
   /** URL slug. */
   slug: string;
+  /** Present only when a reviewed correction was applied to this record
+   *  (quality/overrides/), e.g. a point moved onto its OpenStreetMap object. */
+  review_status?: "corrected";
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction was checked against. */
+  review_evidence?: string[];
 }
 
 /** Dataset metadata (data/metadata.json). */
@@ -107,7 +125,7 @@ export interface Metadata {
    *  resolves to at least a wilaya centroid. */
   geocoded_count: number;
   geocoded_pct: number;
-  /** Count by `geo_precision`; this dataset is centroid-only, so `exact` is 0. */
+  /** Count by `geo_precision`; `exact` counts reviewed OpenStreetMap points. */
   precision: { exact: number; approximate: number };
   estimated_universe: number | null;
   coverage_pct: number | null;

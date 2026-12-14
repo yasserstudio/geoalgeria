@@ -14,7 +14,10 @@
 // file's own afterReview pass, so it sees the reviewed commune. pharmacies has its
 // own writer and calls it from packages/pharmacies/scripts/fetch.mjs. It is stateless per
 // record: a value with no `_source` is the publisher's and is never changed, except in
-// a language a translation table declares `ours` (our own fetch script wrote it); a
+// a language a translation table declares `ours` (our own fetch script wrote it), or
+// `ours_if_entry` on a record the table has a checked entry for (#496); a table field
+// with `script: "latin"` skips a record whose source text is Arabic or mixed, and one
+// with `script: "arabic"` skips a record that has a Latin name we did not write; a
 // value we derived is derived again on every pass, so a corrected Communes name
 // follows on the next emit and a publisher value arriving in a later fetch replaces
 // ours; a translation follows its table's checked entry, and is removed when there is
@@ -25,6 +28,9 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { canonicalCommunes, padCommuneCode } from "./commune-index.mjs";
 import { caseLatin } from "../../packages/schema/index.js";
+import { PLACE_NAME_FILES, placeNameArabic } from "./place-name-ar.mjs";
+import { ARABIC_LETTER, LATIN_LETTER } from "./name-script.mjs";
+import { withoutEmDash } from "./no-em-dash.mjs";
 
 const TRANSLATIONS = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "translations");
 
@@ -40,12 +46,23 @@ const FIELDS = [
     applies: (record) => record.commune_code != null && record.commune_code !== "",
     derive: (record, table) => table.get(padCommuneCode(record.commune_code)) ?? null,
   },
+  {
+    // A name that is only a Commune of the wilaya (#493), in the files where names
+    // often are: 5G coverage points and ATMs.
+    field: "name_ar",
+    after: ["name"],
+    applies: (record, file) => PLACE_NAME_FILES.has(file) && !missing(record.name),
+    derive: (record) => placeNameArabic(record),
+  },
 ];
 
 /** Our Communes as a table: commune code ("0101") to its Arabic name. */
 export function communeTable() {
   return new Map(canonicalCommunes.map((c) => [padCommuneCode(c.code_commune), c.name_ar]));
 }
+
+let cachedCommuneTable = null;
+const derivedTable = () => (cachedCommuneTable ??= communeTable());
 
 const missing = (value) => value == null || value === "";
 
@@ -57,7 +74,9 @@ function resolve(spec, record, table) {
   if (!missing(value) && !ours) return { value, source: source ?? "publisher" };
   const derived = spec.derive(record, table);
   if (derived) return { value: derived, source: "derived" };
-  // A translation stays until a higher rung has the value.
+  // A derived value whose rule no longer holds is removed; a translation stays until
+  // a higher rung has the value.
+  if (source === "derived") return { remove: true };
   if (!missing(value)) return { value, source };
   return null;
 }
@@ -108,10 +127,16 @@ export function translationTable(pkg) {
 /**
  * Source text as a table lookup compares it, up to casing: casing names at the source
  * (private tracker #536, #537) never re-keys a table, so an entry written in capitals
- * still matches. The text goes through caseLatin first because casing also joins a
- * spaced ordinal ("1 ER" to "1er", #586), the one change it makes beyond case.
+ * still matches. The text goes through caseLatin first because casing also writes an
+ * ordinal as its French abbreviation ("1 ER" to "1er", "1ERE" to "1re", #586), the
+ * one change it makes beyond case.
  */
-export const textMatchKey = (text) => (typeof text === "string" ? caseLatin(text).toLowerCase() : text);
+// A name dash is folded too: the writer translates before foldNameDashes, the
+// validator reads the published text, and one entry serves both (#611).
+// A field's value as its publisher wrote it: our translation does not count (#611).
+export const publisherValue = (record, field) => (record[`${field}_source`] === "translation" ? undefined : record[field]);
+
+export const textMatchKey = (text) => (typeof text === "string" ? caseLatin(withoutEmDash(text)).toLowerCase() : text);
 
 // Checked entries of a table, by field and id, and by field and source text ignoring case.
 const indexes = new WeakMap();
@@ -135,7 +160,7 @@ function tableIndex(table) {
  * outdated), then an entry keyed by the source text itself. Both compare ignoring case.
  */
 function entryFor(table, spec, record) {
-  const text = record[spec.source];
+  const text = sourceText(spec, record);
   const index = tableIndex(table);
   const byId = index.byId.get(`${spec.field}\u0000${record.id}`);
   if (byId && textMatchKey(byId.text) === textMatchKey(text)) return byId;
@@ -144,12 +169,12 @@ function entryFor(table, spec, record) {
 
 /**
  * Whether one language of a field is ours to write: empty, marked `translation`, or
- * unmarked in a language the table declares `ours` (our own fetch script wrote it).
+ * unmarked where the table makes it ours (`ours`, or `ours_if_entry` with a checked entry).
  * A publisher or named-source value is not.
  */
-function isOurs(record, field, oursUnmarked) {
+function isOurs(record, field, unmarkedIsOurs) {
   const source = record[`${field}_source`];
-  return missing(record[field]) || source === "translation" || (source == null && oursUnmarked);
+  return missing(record[field]) || source === "translation" || (source == null && unmarkedIsOurs);
 }
 
 /** The record without `field` and its `_source`, key order otherwise kept. */
@@ -158,21 +183,61 @@ function without(record, field) {
   return rest;
 }
 
+/**
+ * The field holding a table field's source text on one record: `source` names one
+ * field, or a list read in order, the first set one winning (jeunesse has its Arabic
+ * name in `name` on some records and only in `name_ar` on others, #611).
+ */
+const sourceField = (spec, record) => [spec.source].flat().find((field) => !missing(record[field])) ?? [spec.source].flat()[0];
+const sourceText = (spec, record) => record[sourceField(spec, record)];
+
 /** The table's fields that apply to one file: a field naming a `file` applies to that file only. */
 const fieldsFor = (table, file) => (table?.fields ?? []).filter((spec) => !spec.file || spec.file === file);
+
+/**
+ * Whether a table field covers one record's source text. A field with
+ * `script: "latin"` covers Latin-only text: `name` and `address` mix scripts (most
+ * mosques and most pharmacy addresses are already Arabic), and the table
+ * translates only the Latin ones (#496). A field with `script: "arabic"` covers an
+ * Arabic-only name: Arabic source text with no Latin letter, on a record whose `name`
+ * and fill fields hold no Latin value except our own translation (#611).
+ */
+function covers(spec, record) {
+  const text = sourceText(spec, record);
+  if (spec.script == null) return true;
+  if (spec.script === "latin") return LATIN_LETTER.test(text) && !ARABIC_LETTER.test(text);
+  if (spec.script === "arabic") {
+    if (!ARABIC_LETTER.test(text) || LATIN_LETTER.test(text)) return false;
+    // Arabic-only means no Latin name on the record that we did not write (#611).
+    const latin = (field) => record[`${field}_source`] !== "translation" && LATIN_LETTER.test(record[field] ?? "");
+    return !latin("name") && !Object.values(spec.fill).some(latin);
+  }
+  throw new Error(`translation table field ${spec.field}: unknown script ${JSON.stringify(spec.script)}`);
+}
 
 /** The record with each table field's missing languages filled from its checked entry. */
 function translatedFields(record, table, file) {
   let out = record;
   for (const spec of fieldsFor(table, file)) {
-    if (missing(out[spec.source])) continue;
+    if (missing(sourceText(spec, out))) continue;
+    if (!covers(spec, out)) {
+      // Source text the field no longer covers (now Arabic or mixed): our translation of
+      // the old text is stale, so it goes; a publisher value stays.
+      for (const field of Object.values(spec.fill)) if (out[`${field}_source`] === "translation") out = without(out, field);
+      continue;
+    }
     const entry = entryFor(table, spec, out);
-    let anchor = spec.source;
+    let anchor = sourceField(spec, out);
     for (const lang of LANGUAGES) {
       const field = spec.fill[lang];
       if (!field) continue;
       const unmarked = out[`${field}_source`] == null;
-      if (isOurs(out, field, spec.ours?.includes(lang))) {
+      // `ours_if_entry`: an unmarked value is ours only where our fetch misfiled the
+      // source text itself (a Wikidata English label copied into name_fr, #496) and the
+      // table has a checked entry; a different value, such as OSM's name:fr, is kept.
+      const misfiled = textMatchKey(out[field]) === textMatchKey(sourceText(spec, out)) && !missing(entry?.[lang]);
+      const unmarkedIsOurs = spec.ours?.includes(lang) || (spec.ours_if_entry?.includes(lang) && misfiled);
+      if (isOurs(out, field, unmarkedIsOurs)) {
         const translated = entry?.[lang];
         // No checked entry any more (withdrawn, or the source text changed): ours is
         // removed, so the record fails validation instead of shipping a stale value.
@@ -193,9 +258,10 @@ function translatedFields(record, table, file) {
 export function languageFields(record, communes, translations = null, file = null) {
   let out = record;
   for (const spec of FIELDS) {
-    if (!spec.applies(record)) continue;
+    if (!spec.applies(record, file)) continue;
     const resolved = resolve(spec, out, communes);
-    if (resolved) out = place(out, spec.field, resolved.value, resolved.source, spec.after);
+    if (resolved?.remove) out = without(out, spec.field);
+    else if (resolved) out = place(out, spec.field, resolved.value, resolved.source, spec.after);
   }
   return translatedFields(out, translations, file);
 }
@@ -216,12 +282,25 @@ export function languageProblems(record, { enabled, sources = [], translations =
     else if (!LANGUAGE_SOURCES.includes(source) && !sources.includes(source))
       problems.push(`${sourceKey} ${JSON.stringify(source)} is not publisher, derived, translation or a declared source`);
   };
-  for (const spec of FIELDS) if (enabled.includes(spec.field) && spec.applies(record)) check(spec.field);
+  for (const spec of FIELDS) {
+    if (!spec.applies(record, file)) continue;
+    // A field a ticket has not enabled yet may be absent, but a value it has must say
+    // where it came from, and a derived one must be what the rule derives now.
+    if (enabled.includes(spec.field) || !missing(record[spec.field])) check(spec.field);
+    if (!missing(record[spec.field]) && record[`${spec.field}_source`] === "derived" && record[spec.field] !== spec.derive(record, derivedTable()))
+      problems.push(`${spec.field} ${JSON.stringify(record[spec.field])} is marked derived but our data no longer derives it`);
+  }
   // Every field the package's translation table declares, wherever its source is set.
   // A value marked translation must be the table's checked entry, so published data a
   // table change has not been re-emitted into fails.
   for (const spec of fieldsFor(translations, file)) {
-    if (missing(record[spec.source])) continue;
+    if (missing(sourceText(spec, record))) continue;
+    if (!covers(spec, record)) {
+      for (const field of Object.values(spec.fill))
+        if (record[`${field}_source`] === "translation")
+          problems.push(`${field} is marked translation but its source text is not covered by translations/${translations.package}.json`);
+      continue;
+    }
     const entry = entryFor(translations, spec, record);
     for (const lang of LANGUAGES) {
       const field = spec.fill[lang];

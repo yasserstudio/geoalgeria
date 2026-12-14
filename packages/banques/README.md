@@ -37,7 +37,7 @@ banques.byId("BNA");          // → Banque Nationale d'Algérie (by id or acron
 | --- | --- | --- |
 | Banks | **21** | 7 public · 14 foreign-owned – RIB bank code, name FR/AR, ownership + parent, country, SWIFT/BIC, HQ |
 | Financial institutions | **8** | leasing, refinancing & mutual-credit entities (non-deposit) |
-| Branch locations | **1,704** | **all 21 banks** – name, address, phone, wilaya, coordinates; 1,325 geocoded; **67/69 wilayas** |
+| Branch locations | **1,704** | **all 21 banks** – name, address, phone, wilaya, coordinates; 1,388 geocoded; **67/69 wilayas** |
 
 Every record carries `wilaya_code` (head office) linked to the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) 69-wilaya model.
@@ -55,10 +55,11 @@ Every record carries `wilaya_code` (head office) linked to the
   wilaya); otherwise the point is dropped and the wilaya kept, never a guessed
   coordinate. Locator pages are fetched with TLS verification disabled
   (`curl -k`) because several `.dz` bank hosts serve broken certificates.
-- **Fully address-only banks** are BNH (60 branches), HBTF (10), and Fransabank
-  (23): their official directories publish no coordinates, so those branches
+- **Banks with no published coordinates** are BNH (60 branches), HBTF (10), and
+  Fransabank (23): their official directories publish no point, so their branches
   ship with `lat`/`lng` `null` and a wilaya read from the address's trailing
-  locality. BEA has 89 of 111 branches geocoded and SGA 3 of 84 after strict
+  locality, unless a reviewed OpenStreetMap match below gives one (HBTF 1,
+  Fransabank 2; one more for HBTF from Overture). BEA has 89 of 111 branches geocoded and SGA 23 of 84 after strict
   source and evidence checks; their remaining branches also stay address-only.
   **AGB**'s locator sits behind a bot challenge, so
   its 63 branches are captured via a headless browser and refreshed manually;
@@ -72,6 +73,15 @@ Every record carries `wilaya_code` (head office) linked to the
 - Three SGA agencies are supplemented only where the bank, street, wilaya, and
   locality match in OSM, with the house number also matched where available. Each
   corrected record carries both locator and OSM evidence URLs.
+- 79 more branches (December 2026) take their point from OpenStreetMap only where
+  the official address names a commune, that commune holds the only OSM object of
+  the same bank, and no other branch of the bank names or sits in it. Nodes are
+  exact; building outlines give an approximate centre. The matcher is
+  `research/banques/match-osm.mjs`; each record carries its OSM evidence URL.
+- 2 more branches (December 2026, HBTF Béjaïa and SGA Chéraga) take their point
+  from Overture Maps places (release 2026-11-18.0, CDLA-Permissive-2.0) under the
+  same rule, run with `node research/banques/match-osm.mjs overture`. Overture
+  maps few Algerian bank branches, so it adds little.
 - Six branches sat on a **rounded placeholder**: degrees and minutes with the
   seconds dropped, which reads as a precise decimal. AGB Laghouat's 33.58333,
   2.66667 is 33°35'N 2°40'E, 30.9 km from the street its own address names. Four
@@ -125,6 +135,8 @@ financial or legal advice. To report an error or request a correction/removal,
 [open an issue](https://github.com/yasserstudio/geoalgeria/issues/new/choose).
 
 Full terms: see the project [**DISCLAIMER**](https://github.com/yasserstudio/geoalgeria/blob/main/DISCLAIMER.md).
+
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
 
 ## Licence
 

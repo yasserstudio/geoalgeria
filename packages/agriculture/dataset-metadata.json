@@ -4,7 +4,7 @@
   "name": "Algeria agricultural institutions",
   "alternateName": "Institutions agricoles d'Algérie",
   "identifier": "@geoalgeria/agriculture",
-  "description": "Agricultural institutions (training institutes, research, services) from the MADR; all positions are wilaya- or commune-centroid approximations (no surveyed points).",
+  "description": "Agricultural institutions (training institutes, research, services) from the MADR; positions are wilaya- or commune-centroid approximations, except institutions a reviewed correction placed on their OpenStreetMap object (geo_method osm_point).",
   "conditionsOfAccess": "Factual public institutional listing (MADR)",
   "isAccessibleForFree": true,
   "creator": {

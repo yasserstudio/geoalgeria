@@ -8,8 +8,8 @@
   "geocoded_count": 20759,
   "geocoded_pct": 100,
   "precision": {
-    "exact": 16225,
-    "approximate": 4534
+    "exact": 20616,
+    "approximate": 143
   },
   "estimated_universe": 18449,
   "coverage_pct": 112.5,
@@ -41,7 +41,7 @@
   ],
   "license": "MIT AND ODbL-1.0",
   "updated": "2026-06-25",
-  "named": 19783,
+  "named": 19787,
   "by_source": {
     "osm": 1662,
     "wikidata": 13200,

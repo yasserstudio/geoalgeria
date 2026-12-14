@@ -41,7 +41,7 @@ export interface Awem {
   /** Internal ANEM code, or null when none is assigned. */
   code: string | null;
   /** Street address. */
-  address: string;
+  address: string | null;
   /** Phone number. */
   phone: string;
   /** Fax number. */
@@ -86,7 +86,7 @@ export interface Alem {
   /** Internal ANEM code, or null when none is assigned. */
   code: string | null;
   /** Street address. */
-  address: string;
+  address: string | null;
   /** Phone number. */
   phone: string;
   /** Fax number, or null. */

@@ -34,9 +34,11 @@ import { reconcileCurrentWilayaByCommune } from "./current-wilaya-by-commune.mjs
 import { relabelCommuneAr } from "./telecom-commune-ar.mjs";
 import { withCommuneByName } from "./commune-by-name.mjs";
 import { foldNameDashes } from "./no-em-dash.mjs";
-import { communeTable, languageFields, translationTable } from "./language-pass.mjs";
+import { communeTable, languageFields, publisherValue, translationTable } from "./language-pass.mjs";
 import { postOfficeArabicFields } from "./poste-arabic.mjs";
 import { caseRecord } from "./casing.mjs";
+import { dropLocalityAddress } from "./locality-address.mjs";
+import { withRoadAddresses } from "./road-address.mjs";
 
 /** Write via a temp sibling + rename so a reader never sees a torn file. Not a
  *  whole-directory transaction; a crash between renames can still leave a mix of
@@ -149,6 +151,19 @@ export const geoAt = (r, precision, method) => {
  *  private tracker #288. */
 export const geoAtMeasured = (r, precision, method) =>
   geoAt(r, precision === "exact" && onArcminuteGrid(r.lat, r.lng) ? "approximate" : precision, method);
+/** OpenStreetMap methods that place a point on the facility itself: a node, or the
+ *  centre of the facility's own outline (ADR 0008). Both are `exact`. */
+/** OSM methods whose point is the centre of the facility's own outline (a way or relation). */
+export const OUTLINE_METHODS = new Set(["osm_centroid", "osm_way", "osm_relation"]);
+export const EXACT_OSM_METHODS = new Set(["osm_node", ...OUTLINE_METHODS]);
+/** Points measured more than 20 m off their own OSM outline, or whose outline could not
+ *  be measured (ADR 0008): they stay `approximate` on every pull until re-measured with
+ *  research/_outline-precision/measure.py. Keyed `package:type/id`. */
+const OFF_OUTLINE = new Set(
+  JSON.parse(readFileSync(new URL("../../research/_outline-precision/off-outline.json", import.meta.url), "utf-8"))
+    .records.map((r) => `${r.package}:${r.osm}`),
+);
+export const isOffOutline = (pkg, osmId) => OFF_OUTLINE.has(`${pkg}:${osmId}`);
 /** the common case: a real per-facility point. */
 export const geoExact = (r, method) => geoAt(r, "exact", method);
 /** `geoExact` for a generator whose rounded placeholders have been swept: see
@@ -255,12 +270,14 @@ export const MIGRATIONS = {
   mosquees: {
     file: "mosquees.json",
     map: (r) => {
-      const isArea = typeof r.osm_id === "string" && /^(way|relation)\//.test(r.osm_id);
+      // A per-facility point: a node, the centre of the mosque's own outline or a
+      // Wikidata point on it. A merged Wikidata point keeps its coordinate and only
+      // borrows the OSM id, so the measured off-outline list decides (ADR 0008).
       const method = r.osm_id ? "osm_" + r.osm_id.split("/")[0] : "wikidata";
       return clean({
         id: r.id, name: r.name, name_fr: r.name_fr, name_ar: r.name_ar,
         wilaya_code: r.wilaya_code, commune_code: padC(r.commune_code), commune: r.commune,
-        ...geoAtMeasured(r, isArea ? "approximate" : "exact", method),
+        ...geoAtMeasured(r, isOffOutline("mosquees", r.osm_id) ? "approximate" : "exact", method),
         source: r.source,
         refs: refs({ wikidata: r.wikidata, osm: r.osm_id }),
         denomination: r.denomination,
@@ -285,7 +302,7 @@ export const MIGRATIONS = {
     map: (r) => clean({
       id: r.id, name: r.name, name_fr: r.name_fr, name_ar: r.name_ar,
       wilaya_code: r.wilaya_code, commune_code: padC(r.commune_code), commune: r.commune,
-      ...geoAt(r, r.geo_precision === "osm_node" ? "exact" : "approximate", r.geo_precision),
+      ...geoAtMeasured(r, EXACT_OSM_METHODS.has(r.geo_precision) && !isOffOutline("ecoles", r.osm_id) ? "exact" : "approximate", r.geo_precision),
       source: r.source, refs: refs({ osm: r.osm_id }),
       cycle: r.cycle, cycle_label_fr: r.cycle_label_fr, cycle_label_ar: r.cycle_label_ar,
       kind: r.kind, kind_label_fr: r.kind_label_fr, kind_label_ar: r.kind_label_ar,
@@ -398,7 +415,7 @@ export const MIGRATIONS = {
       estimatedUniverse: null,
       coverageNote: `Public health establishments (EPH/EPSP/EHS/CHU) from the Ministry of Health registry. ${TWIN_POSTS_NOTE} ${REPEAT_POSTS_NOTE} Coordinates layered on via OSM/Wikidata; where no point was found the commune centroid is used (approximate) and 70 remain ungeocoded.`,
       titles: { en: "Algeria public health establishments", fr: "Établissements de santé publique d'Algérie", ar: "المؤسسات الصحية العمومية الجزائرية" },
-      stats: (rows) => ({ by_type: count(rows, "type"), by_sector: count(rows, "sector"), by_geo_method: count(rows, "geo_method"), bilingual: rows.filter((r) => r.name_ar && r.name_fr).length, sites: rows.filter((r) => r.site_of).length, linkage_note: LINKAGE }),
+      stats: (rows) => ({ by_type: count(rows, "type"), by_sector: count(rows, "sector"), by_geo_method: count(rows, "geo_method"), bilingual: rows.filter((r) => r.name_ar && publisherValue(r, "name_fr")).length, sites: rows.filter((r) => r.site_of).length, linkage_note: LINKAGE }),
     },
   },
 
@@ -407,7 +424,7 @@ export const MIGRATIONS = {
     map: (r) => clean({
       id: r.id, name: r.name, name_fr: r.name_fr, name_ar: r.name_ar,
       wilaya_code: r.wilaya_code, commune_code: padC(r.commune_code), commune: r.commune,
-      ...geoAt(r, r.geo_precision === "osm_node" ? "exact" : "approximate", r.geo_precision),
+      ...geoAtMeasured(r, EXACT_OSM_METHODS.has(r.geo_precision) && !isOffOutline("cliniques", r.osm_id) ? "exact" : "approximate", r.geo_precision),
       source: r.source, refs: refs({ osm: r.osm_id }),
       type: r.type, type_label_fr: r.type_label_fr, type_label_ar: r.type_label_ar,
       sector: r.sector, speciality: r.speciality, address: r.address,
@@ -538,7 +555,7 @@ export const MIGRATIONS = {
       sources: [{ key: "madr", name: "Ministry of Agriculture, Rural Development and Fisheries (MADR)", url: "https://madr.gov.dz", license: "Factual public institutional listing (MADR)", retrieved: "2026-06-30" }],
       license: "Factual public institutional listing (MADR)",
       estimatedUniverse: null,
-      coverageNote: "Agricultural institutions (training institutes, research, services) from the MADR; all positions are wilaya- or commune-centroid approximations (no surveyed points).",
+      coverageNote: "Agricultural institutions (training institutes, research, services) from the MADR; positions are wilaya- or commune-centroid approximations, except institutions a reviewed correction placed on their OpenStreetMap object (geo_method osm_point).",
       titles: { en: "Algeria agricultural institutions", fr: "Institutions agricoles d'Algérie", ar: "المؤسسات الفلاحية الجزائرية" },
       stats: (rows) => ({ by_type: count(rows, "type"), by_sector: count(rows, "sector"), by_geo_method: count(rows, "geo_method"), linkage_note: LINKAGE }),
     },
@@ -559,7 +576,7 @@ export const MIGRATIONS = {
       sources: [{ key: "mip", name: "Ministère de l'Industrie Pharmaceutique (MIP): approved manufacturers register", url: "https://www.miph.gov.dz", license: "Factual public register (MIP)", retrieved: "2026-07-05" }],
       license: "Factual public register (MIP)",
       estimatedUniverse: null,
-      coverageNote: "Approved pharmaceutical & medical-device manufacturers from the MIP register, geocoded to commune/wilaya centroids (approximate).",
+      coverageNote: "Approved pharmaceutical & medical-device manufacturers from the MIP register, geocoded to commune/wilaya centroids (approximate), except makers a reviewed correction placed on their OpenStreetMap object (geo_method osm_point).",
       titles: { en: "Algeria pharmaceutical manufacturers", fr: "Industrie pharmaceutique d'Algérie", ar: "الصناعة الصيدلانية الجزائرية" },
       stats: (rows) => ({ by_nature: count(rows, "nature"), by_role: count(rows, "role"), by_geo_method: count(rows, "geo_method"), linkage_note: LINKAGE }),
     },
@@ -839,10 +856,12 @@ export const MIGRATIONS = {
         { key: "boa", name: "Banque d'Algérie: liste des banques et établissements financiers agréés (JO n° 9, 6 février 2026)", url: "https://www.bank-of-algeria.dz/banques-commerciales/", license: "Factual public regulatory listing (Banque d'Algérie)", retrieved: "2026-06-16", evidence_type: "official" },
         { key: "bank_locator", name: "Each licensed bank's own branch locator (site/API/KML)", license: "Data © respective banks; redistributed for reference", retrieved: "2026-06-16", evidence_type: "official" },
         { key: "osm", name: "OpenStreetMap: reviewed bank coordinate evidence", url: "https://www.openstreetmap.org", license: "ODbL 1.0 (© OpenStreetMap contributors)", retrieved: "2026-09-09", evidence_type: "crowdsourced" },
+        // crowdsourced, pinned: Overture Places aggregates Meta and Microsoft listings.
+        { key: "overture", name: "Overture Maps Foundation, Places (release 2026-11-18.0): two reviewed branch coordinates", url: "https://overturemaps.org", license: "CDLA-Permissive-2.0 (attribution: Overture Maps Foundation)", retrieved: "2026-12-12", evidence_type: "crowdsourced" },
       ],
-      license: "Compiled from public regulatory listings and official institution sites/locators; twelve reviewed branch coordinates use OpenStreetMap under ODbL 1.0 (© OpenStreetMap contributors). See README.",
+      license: "Compiled from public regulatory listings and official institution sites/locators; ninety-one reviewed branch coordinates use OpenStreetMap under ODbL 1.0 (© OpenStreetMap contributors) and two use Overture Maps places under CDLA-Permissive-2.0. See README.",
       estimatedUniverse: null,
-      coverageNote: "The Banque d'Algérie agréé roster (21 banks + 8 financial institutions) is complete. Branch locations cover all 21 banks' own locators (1,704 branches); 1,325 carry a geocoded point. Twelve of those are reviewed OpenStreetMap matches on BDL, SGA, AGB and BADR branches, each agreeing on bank, wilaya and locality, and nine of the twelve on an agency number or street address as well; the other three (BADR Aïn Témouchent, BADR Kenadsa and AGB Constantine) rest on bank and locality alone, the source carrying no street to match. Two further branches sat on a rounded placeholder their locator published as degrees and minutes, and carry their commune's centre as approximate because OpenStreetMap maps no object of their bank there. The rest remain address-only (see README).",
+      coverageNote: "The Banque d'Algérie agréé roster (21 banks + 8 financial institutions) is complete. Branch locations cover all 21 banks' own locators (1,704 branches); 1,388 carry a geocoded point. Ninety-one of those are reviewed OpenStreetMap matches. The first twelve (BDL, SGA, AGB and BADR) agree on bank, wilaya and locality, nine of them on an agency number or street address as well. The other 79 (December 2026) come from a strict pass: the official address names a commune, the OpenStreetMap object is the only one of that bank in that commune, and no other branch of the bank names or sits in it. Two more (December 2026) pass the same rule against Overture Maps places (release 2026-11-18.0, CDLA-Permissive-2.0). Two further branches sat on a rounded placeholder their locator published as degrees and minutes, and carry their commune's centre as approximate because OpenStreetMap maps no object of their bank there. The rest remain address-only (see README).",
       titles: { en: "Algeria banks & financial institutions", fr: "Banques et institutions financières d'Algérie", ar: "البنوك والمؤسسات المالية الجزائرية" },
       stats: (rows) => {
         const registry = rows.filter((r) => r.source === "boa");
@@ -1047,7 +1066,7 @@ export const MIGRATIONS = {
       license: "Data © respective operators (Djezzy, Mobilis, Ooredoo); redistributed for reference. No open licence.",
       estimatedUniverse: null,
       coverageNote:
-        "5G presence records from each operator's published coverage map, as claimed by the operators (not measured RF coverage). Djezzy and Mobilis publish cell-site level points; 18 Djezzy records and 6 Mobilis records have their coordinates withheld because the operator's own wilaya and commune labels contradict the published point. Ooredoo publishes covered communes, so its points are commune-level and marked approximate. Mobilis still labels some communes under their pre-2026 mother wilaya; 40 records are reconciled to the current wilaya only where an exact current or official ONS 2021 French or Arabic commune match and polygon containment agree, with source_wilaya_code preserving the operator value, and 8 more carry a reviewed wilaya correction with the evidence that settled it. `commune_ar` is the official Arabic name from the national commune registry wherever a record resolves to a canonical commune, 3,013 of 4,093; the operator's own Arabic label publishes only where nothing resolves, because the operators rewrite that column between pulls and the 2026-10 Mobilis capture moved 46 records off the registry name. Other commune names remain unlinked free text.",
+        "5G presence records from each operator's published coverage map, as claimed by the operators (not measured RF coverage). Djezzy and Mobilis publish cell-site level points; 18 Djezzy records and 6 Mobilis records have their coordinates withheld because the operator's own wilaya and commune labels contradict the published point. Ooredoo publishes covered communes, so its points are commune-level and marked approximate. Mobilis still labels some communes under their pre-2026 mother wilaya; 40 records are reconciled to the current wilaya only where an exact current or official ONS 2021 French or Arabic commune match and polygon containment agree, with source_wilaya_code preserving the operator value, and 8 more carry a reviewed wilaya correction with the evidence that settled it. `commune_ar` is the official Arabic name from the national commune registry wherever a record resolves to a canonical commune, 3,013 of 4,092; the operator's own Arabic label publishes only where nothing resolves, because the operators rewrite that column between pulls and the 2026-10 Mobilis capture moved 46 records off the registry name. Other commune names remain unlinked free text.",
       titles: { en: "Algeria 5G coverage points", fr: "Points de couverture 5G en Algérie", ar: "نقاط تغطية الجيل الخامس في الجزائر" },
       stats: (rows) => ({
         technologies: [...new Set(rows.map((r) => r.technology))].sort(),
@@ -1074,7 +1093,7 @@ let cachedCommuneTable = null;
  *   meta: { sources: object[], license: string, estimatedUniverse?: number|null,
  *           coverageNote?: string, titles?: object, preserve?: string[],
  *           stats?: (rows: object[]) => object },
- *   oldMeta?: object, reviewLedger?: object|null,
+ *   oldMeta?: object, reviewLedger?: object|null, roadAddresses?: object|null,
  *   retiredIds?: Set<string>|null,
  *   retiredMigrations?: Record<string, { merged_into: string, msp_posts?: string[], note: string }>|null,
  * }} input
@@ -1100,6 +1119,7 @@ export function writePackageV2({
   oldMeta = {},
   runMeta = null,
   reviewLedger = undefined,
+  roadAddresses = undefined,
   retiredIds = null,
   retiredMigrations = null,
   retiredPending = null,
@@ -1138,7 +1158,9 @@ export function writePackageV2({
     // Latin names and addresses are cased here, once, for every package (private
     // tracker #536, #546), for the reasons the dash fold below gives. It runs before
     // the review ledger because the ledger's `expect` values are written cased.
-    const reviewed = reviewer.apply(f.file, f.rows.map((row) => caseRecord(row, pkg)));
+    // A locality-only address (CONTEXT.md, #605) is dropped here for the same reason: the ledger
+    // quotes it as null, so a fresh pull and a re-emit both match.
+    const reviewed = reviewer.apply(f.file, f.rows.map((row) => dropLocalityAddress(caseRecord(row, pkg), pkg)));
     for (const key of Object.keys(review)) review[key] += reviewed.stats[key];
     // No published name carries an em dash or an en dash as a separator: each
     // becomes " - ", a range between two digits is left alone, and nothing but a
@@ -1163,13 +1185,23 @@ export function writePackageV2({
     // package's translation table (translations/<pkg>.json, #491) fills its labels.
     const languageTable = (cachedCommuneTable ??= communeTable());
     const translations = translationTable(pkg);
+    // A locality-only address (CONTEXT.md) is published as null
+    // (scripts/lib/locality-address.mjs, private tracker #605). It runs again after
+    // the language pass, so a ledger patch or a derived Arabic address is judged
+    // too, and before the mirrors are built so the CSV and GeoJSON agree.
     const rows = foldNameDashes(
       (afterReview ? reviewed.records.map((row) => afterReview(row)) : reviewed.records).map((row) =>
-        languageFields(row, languageTable, translations, f.file),
+        dropLocalityAddress(languageFields(row, languageTable, translations, f.file), pkg),
       ),
     );
     demoteSharedPoints(rows);
     demoteRoundedPlaceholders(rows);
+    // Then a road address (CONTEXT.md, scripts/lib/road-address.mjs, private tracker #606):
+    // a record still without an address takes the nearest named OSM street from the
+    // package's committed table, marked `address_source: "derived_osm_road"`. It runs
+    // last, after the demotions, so no operator, mapper or reviewed address is replaced
+    // and only a point still `exact` qualifies. `roadAddresses: null` gives no table (test fixtures).
+    rows.splice(0, rows.length, ...withRoadAddresses(rows, pkg, f.file, roadAddresses));
     // Plain codepoint order: localeCompare() without a locale reads the ambient
     // ICU and can reorder committed JSON between machines.
     rows.sort(f.sortRows ?? ((a, b) => (String(a.id) < String(b.id) ? -1 : String(a.id) > String(b.id) ? 1 : 0)));

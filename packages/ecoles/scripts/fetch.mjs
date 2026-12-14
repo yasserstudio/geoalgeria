@@ -108,23 +108,27 @@ const OSM_REF_MIGRATIONS = new Map([
 
 const canonicalOsmRef = (ref) => OSM_REF_MIGRATIONS.get(ref)?.previousRef || ref;
 
-// Military establishments. Owner decision of 2026-10-29: the project publishes no
-// military location anywhere, so these OSM elements never become records, however
-// they are tagged upstream. Keyed on the OSM element, as the id carry-over is, so a
-// later refresh drops them again instead of re-issuing them a public id; their ids
-// are reserved in data/retired-ids.json, which carryOverIds fills from the committed
-// records these keys no longer match. A school that merely MENTIONS a military place
-// in its address or carries a person's name is not one of these and stays published.
-const MILITARY_OSM_REFS = new Set([
-  "node/5428846525",  // 11-00007 Ecole des cadets, Tamanrasset
-  "way/534625413",    // 05-00282 Ecole des Cadets - Aberkane Mohammed, Batna
-  "way/475311580",    // 06-00248 Ecole des cadets de la nation, Bejaia
-  "way/307562168",    // 09-00144 Ecole des Cadets de la nation, Blida
-  "way/1442191635",   // 11-00010 Ecole des Cadets de la Nation, Tamanrasset
-  "way/579968141",    // 14-00230 Ecole des cadets de la Nation du Chahid Ammar Mohamed
-  "way/375393547",    // 19-00426 Ecole des cadets de la nation, Setif
-  "way/274025641",    // 08-00046 مدرسة النحية العسكرية الثالثة, Bechar
-  "node/1696620548",  // 16-00043 Creche militaire, Alger
+// Military and police establishments, each with the reason it is logged under. Owner
+// decisions of 2026-10-29 (no military location anywhere in the project) and 2026-11-17
+// (no police place either, Gendarmerie and DGSN alike; private tracker #603), so these
+// OSM elements never become records, however they are tagged upstream. Keyed on the OSM
+// element, as the id carry-over is, so a later refresh drops them again instead of
+// re-issuing them a public id; their ids are reserved in data/retired-ids.json, which
+// carryOverIds fills from the committed records these keys no longer match. A school
+// that merely MENTIONS a military or police place in its address or carries a person's
+// name is not one of these and stays published.
+const SECURITY_OSM_REFS = new Map([
+  ["node/5428846525", "military"],  // 11-00007 Ecole des cadets, Tamanrasset
+  ["way/534625413", "military"],    // 05-00282 Ecole des Cadets - Aberkane Mohammed, Batna
+  ["way/475311580", "military"],    // 06-00248 Ecole des cadets de la nation, Bejaia
+  ["way/307562168", "military"],    // 09-00144 Ecole des Cadets de la nation, Blida
+  ["way/1442191635", "military"],   // 11-00010 Ecole des Cadets de la Nation, Tamanrasset
+  ["way/579968141", "military"],    // 14-00230 Ecole des cadets de la Nation du Chahid Ammar Mohamed
+  ["way/375393547", "military"],    // 19-00426 Ecole des cadets de la nation, Setif
+  ["way/274025641", "military"],    // 08-00046 مدرسة النحية العسكرية الثالثة, Bechar
+  ["node/1696620548", "military"],  // 16-00043 Creche militaire, Alger
+  ["node/5641635842", "police"],    // 16-00206 Maternelle DGSN, El Achour
+  ["way/386949621", "police"],      // 30-00088 الوحدة 6 لحفظ النظام, a police public-order unit, Ouargla
 ]);
 const PRESERVED_OSM_FIELDS = [
   "name", "name_fr", "name_ar",
@@ -542,12 +546,16 @@ async function main() {
   const OFFLINE = process.argv.includes("--cache");
   const osmRaw = OFFLINE ? readCapture("ecoles", "osm").elements : await fetchOSM();
   let rows = normOSM(osmRaw);
-  // Military establishments leave the package before anything else sees them.
-  const before = rows.length;
-  rows = rows.filter(
-    (r) => !MILITARY_OSM_REFS.has(r.osm_id) && !MILITARY_OSM_REFS.has(canonicalOsmRef(r.osm_id)),
-  );
-  if (before !== rows.length) console.log(`  military: ${before - rows.length} record(s) excluded`);
+  // Military and police establishments leave the package before anything else sees them.
+  const securityReason = (r) =>
+    SECURITY_OSM_REFS.get(r.osm_id) ?? SECURITY_OSM_REFS.get(canonicalOsmRef(r.osm_id));
+  const excludedBy = {};
+  rows = rows.filter((r) => {
+    const reason = securityReason(r);
+    if (reason) excludedBy[reason] = (excludedBy[reason] ?? 0) + 1;
+    return !reason;
+  });
+  for (const [reason, n] of Object.entries(excludedBy)) console.log(`  ${reason}: ${n} record(s) excluded`);
   console.log(`  OSM: ${rows.length} geocoded schools`);
 
   const communes = loadCommunes();

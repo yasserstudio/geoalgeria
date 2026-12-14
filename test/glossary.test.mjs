@@ -62,6 +62,13 @@ test("an Arabic source is checked through the entry's French", () => {
   ]);
 });
 
+test("a source text is the publisher's own words: only our renderings are checked (#611)", () => {
+  // Tashkeel, a missing term and a forbidden word in the Arabic source are the
+  // publisher's; the glossary binds the French and English we write from it.
+  const t = table([{ text: "صراف آلي لمدرسة إحّدادين", fr: "Centre de proximité", en: "Local hub" }], "ar");
+  assert.deepEqual(glossaryProblems(t, glossary), ['jeunesse type_label "صراف آلي لمدرسة إحّدادين": en lacks "centre" (Centre)']);
+});
+
 test("an entry pending review is checked too, so Codex output is checked before anyone marks it", () => {
   const t = table([{ text: "Centre culturel", ar: "دار ثقافية", en: "Cultural centre", review: "pending" }]);
   assert.equal(glossaryProblems(t, glossary).length, 1);

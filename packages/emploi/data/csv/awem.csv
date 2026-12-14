@@ -9,7 +9,7 @@ id,name,wilaya_code,commune_code,commune,lat,lng,geo_precision,geo_method,source
 08,AWEM Bechar,08,,,31.59196,-2.24117,exact,anem,anem,AWEM,0800,La Zone Bleue B.P 498 RDC - Béchar,(049) 216 - 856,(049) 216 - 856,awem.bechar@anem.dz,CHAFAA BELAID ABDELGHANI
 09,AWEM Blida,09,,,36.48,2.84,approximate,anem,anem,AWEM,0900,Cité des 402 logt -  Ouled –Yaich - Blida,(025) 225 - 777,(025) 225 - 776,awem.blida@anem.dz,SELLAMI Ahmed
 10,AWEM Bouira,10,,,36.37845,3.90231,exact,anem,anem,AWEM,,01 rue Med Zammoum - Bouira,(026) 730 - 891,(026) 730 - 891,awem.bouira@anem.dz,DIAB DJEFFAL MOURAD
-11,AWEM Tamanrasset,11,,,22.7938,5.53933,exact,anem,anem,AWEM,,Centre ville Tamanrasset,(029) 303 - 490,(029) 303 - 519,awem.tamanrasset@anem.dz,OUGACEM MOHAMMED SALAH
+11,AWEM Tamanrasset,11,,,22.7938,5.53933,exact,anem,anem,AWEM,,,(029) 303 - 490,(029) 303 - 519,awem.tamanrasset@anem.dz,OUGACEM MOHAMMED SALAH
 12,AWEM Tebessa,12,,,35.40783,8.09316,exact,anem,anem,AWEM,,hai sekanska - face à la direction de l'environnement,(037) 502 - 149,(037) 502 - 151,awem.tebessa@anem.dz,HEDADJI KHALED
 13,AWEM Tlemcen,13,,,34.87746,-1.35599,exact,anem,anem,AWEM,,Cité administrative Bouhanak,(043) 381 - 608,(043) 381 - 620,awem.tlemcen@anem.dz,ZIANI Mohamed
 14,AWEM Tiaret,14,,,35.36598,1.33292,exact,anem,anem,AWEM,,Cité du nouveau stade –les préfabriqués - Tiaret,(046) 255 - 486,(046) 255 - 477,awem.tiaret@anem.dz,DAHMANI ABDELBAKI
@@ -52,7 +52,7 @@ id,name,wilaya_code,commune_code,commune,lat,lng,geo_precision,geo_method,source
 51,AWEM Ouled Djellal,51,,,34.42673,5.06277,exact,anem,anem,AWEM,5100,Rue Larbi Ben M'Hidi - Ouled Djellal,(033) 663 - 294,(033) 663 - 298,awem.ouleddjellal@anem.dz,RAGAD Nacira
 52,AWEM Beni Abbes,52,,,30.13321,-2.16887,exact,anem,anem,AWEM,5200,Rue Hamel Dahmane – Béni Abbés,(049) 285 - 696,(049) 285 - 697,awem.beniabbes@anem.dz,Mansouri rachid
 53,AWEM In Salah,53,,,27.19962,2.47956,exact,anem,anem,AWEM,5300,Ex siège du tribunal – In Salah,(029) 365 - 897,(029)365 - 840/ 365 - 863,awem.insalah@anem.dz,DAALACHE MOURAD
-54,AWEM In Guezzam,54,,,19.56506,5.77252,exact,anem,anem,AWEM,5400,Centre ville In Guezzam,(029) 354 - 506,(029) 354 - 506,awem.inguezzam@anem.dz,BOUKHAMI ABIDINE
+54,AWEM In Guezzam,54,,,19.56506,5.77252,exact,anem,anem,AWEM,5400,,(029) 354 - 506,(029) 354 - 506,awem.inguezzam@anem.dz,BOUKHAMI ABIDINE
 55,AWEM Touggourt,55,,,33.10848,6.07601,exact,anem,anem,AWEM,5500,Boulevard Mohamed Khemisti -  Touggourt,(029) 674 - 009,(029) 682 - 761,awem.touggourt@anem.dz,GASMI SLIMANE
 56,AWEM Djanet,56,,,24.47759,9.51197,exact,anem,anem,AWEM,5600,Cité Ifri - Djanet,(029) 480 - 008,(029) 480 - 012,awem.djanet@anem.dz,BELAZZOUG Badr
 57,AWEM El Meghaier,57,,,33.94949,5.92079,exact,anem,anem,AWEM,5700,Cite El- Moudjahidine- El Meghaier,(032) 194 - 151,(032) 194 - 152,awem.elmeghaier@anem.dz,CHERITI Mustapha

@@ -427,6 +427,220 @@
           "checked_at": "2026-10-01"
         }
       ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "03533",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 3 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Stade du 20-Août-1955\".",
+      "expect": { "name": null },
+      "patch": { "name": "Stade du 20-Août-1955" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.069423/4.786090",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id a7789fc3-5732-4611-9184-2c1c1be90e86, category stadium_arena, confidence 0.71, upstream source Meta, raw names.primary=Stade du 20-Août-1955 (Bordj Bou Arreridj)."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "03573",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 3 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Salle Omnisports Mohamed Benlaredj\".",
+      "expect": { "name": null },
+      "patch": { "name": "Salle Omnisports Mohamed Benlaredj" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.761489/3.470831",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 6fb170e0-d215-4f18-8f8a-0076587f3807, category gym, confidence 0.46, upstream source Meta, raw names.primary=Salle Omnisport Mohamed Benlaredj."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "04243",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 28 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Stade Olympique de Koléa\".",
+      "expect": { "name": null },
+      "patch": { "name": "Stade Olympique de Koléa" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.643380/2.755818",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 685099d2-ebef-48df-aa1f-5d76e4623348, category stadium_arena, confidence 0.46, upstream source Meta, raw names.primary=Stade olympique de Koléa."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "04443",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-address-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 3: the record shipped nameless. The ministry's own address field opens with the facility's name, of the record's own type, followed by the street or commune. Published as \"Salle OMS Chahid Boudhiaf Sadek\", the source text trimmed before the street or commune, spelling unchanged.",
+      "expect": { "name": null, "address": "Salle OMS Chahid Boudhiaf Sadek Rue Chahid Med Bouras Miliana" },
+      "patch": { "name": "Salle OMS Chahid Boudhiaf Sadek" },
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz/dashboard/viewer",
+          "checked_at": "2026-12-12",
+          "note": "MJS SIG layer infrastructures_sportives, capture of 2026-10-27, uuid 2c9c3e18-b3a7-4176-9b90-f0667893ac89, adresse_de_linfrastructure=\"Salle OMS Chahid Boudhiaf Sadek Rue Chahid Med Bouras Miliana\", nomination_de_linfrastructure empty."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "04444",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-address-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 3: the record shipped nameless. The ministry's own address field opens with the facility's name, of the record's own type, followed by the street or commune. Published as \"Salle OMS Chahid belkacem abdelkader\", the source text trimmed before the street or commune, spelling unchanged.",
+      "expect": { "name": null, "address": "Salle OMS Chahid belkacem abdelkader boomedfaa" },
+      "patch": { "name": "Salle OMS Chahid belkacem abdelkader" },
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz/dashboard/viewer",
+          "checked_at": "2026-12-12",
+          "note": "MJS SIG layer infrastructures_sportives, capture of 2026-10-27, uuid 2d03c633-2e8c-42ba-a379-52eea5928c57, adresse_de_linfrastructure=\"Salle OMS Chahid belkacem abdelkader boomedfaa\", nomination_de_linfrastructure empty."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "04445",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-address-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 3: the record shipped nameless. The ministry's own address field opens with the facility's name, of the record's own type, followed by the street or commune. Published as \"Salle OMS Chahid Wazzani Ahmed\", the source text trimmed before the street or commune, spelling unchanged.",
+      "expect": { "name": null, "address": "Salle OMS Chahid Wazzani Ahmed Rue chahid Chebbak Djeloul Djendel" },
+      "patch": { "name": "Salle OMS Chahid Wazzani Ahmed" },
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz/dashboard/viewer",
+          "checked_at": "2026-12-12",
+          "note": "MJS SIG layer infrastructures_sportives, capture of 2026-10-27, uuid e5ad7f32-1458-4011-a101-7a75dae70367, adresse_de_linfrastructure=\"Salle OMS Chahid Wazzani Ahmed Rue chahid Chebbak Djeloul Djendel\", nomination_de_linfrastructure empty."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "04449",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-address-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 3: the record shipped nameless. The ministry's own address field opens with the facility's name, of the record's own type, followed by the street or commune. Published as \"Salle Spécialisée Chahid mssane med\", the source text trimmed before the street or commune, spelling unchanged.",
+      "expect": { "name": null, "address": "Salle Spécialisée Chahid mssane med Oued Djemaa centre" },
+      "patch": { "name": "Salle Spécialisée Chahid mssane med" },
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz/dashboard/viewer",
+          "checked_at": "2026-12-12",
+          "note": "MJS SIG layer infrastructures_sportives, capture of 2026-10-27, uuid 291337b4-bc8f-43df-843e-0f587eb7f6c0, adresse_de_linfrastructure=\"Salle Spécialisée Chahid mssane med Oued Djemaa centre\", nomination_de_linfrastructure empty."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "04453",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-address-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 3: the record shipped nameless. The ministry's own address field opens with the facility's name, of the record's own type, followed by the street or commune. Published as \"Stade OMS Chahid Belkebir AEK\", the source text trimmed before the nickname that follows it (Surnomé \"Si Balehcen\"), spelling unchanged.",
+      "expect": { "name": null, "address": "Stade OMS Chahid Belkebir AEK Surnomé \" Si Balehcen \"" },
+      "patch": { "name": "Stade OMS Chahid Belkebir AEK" },
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz/dashboard/viewer",
+          "checked_at": "2026-12-12",
+          "note": "MJS SIG layer infrastructures_sportives, capture of 2026-10-27, uuid abc671c9-75f9-4d50-8a02-899dd4a3ed5a, adresse_de_linfrastructure=\"Stade OMS Chahid Belkebir AEK Surnomé \" Si Balehcen \"\", nomination_de_linfrastructure empty."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "03115",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-address-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 3: the record shipped nameless. The ministry's own address field opens with the facility's name, of the record's own type, followed by the street or commune. Published as \"Stade OMS 18 Fevrier\", the source text trimmed before the street or commune, spelling unchanged.",
+      "expect": { "name": null, "address": "Stade OMS 18 Fevrier Rouissat" },
+      "patch": { "name": "Stade OMS 18 Fevrier" },
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz/dashboard/viewer",
+          "checked_at": "2026-12-12",
+          "note": "MJS SIG layer infrastructures_sportives, capture of 2026-10-27, uuid faba7f87-6d69-4ad2-8508-4e9b1373af3f, adresse_de_linfrastructure=\"Stade OMS 18 Fevrier Rouissat\", nomination_de_linfrastructure empty."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "02171",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-address-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 3: the record shipped nameless. The ministry's own address field is the name of a football ground, the record's own kind, and nothing else; no record within 600 m carries it. Published as \"Terrain Saouli Bachir\", the source text unchanged.",
+      "expect": { "name": null, "address": "Terrain Saouli Bachir" },
+      "patch": { "name": "Terrain Saouli Bachir" },
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz/dashboard/viewer",
+          "checked_at": "2026-12-12",
+          "note": "MJS SIG layer infrastructures_sportives, capture of 2026-10-27, uuid 8949fc96-9b39-4849-8bb3-bfec15102084, adresse_de_linfrastructure=\"Terrain Saouli Bachir\", nomination_de_linfrastructure empty."
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "04975",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewed_at": "2026-12-14",
+      "expect": { "name": "يلبلايببل" },
+      "patch": { "name": null },
+      "notes": "The publisher's name field is a keyboard run with no readable word. Cleared so the record publishes unnamed like 1,647 other facilities (#611).",
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz",
+          "checked_at": "2026-12-14",
+          "note": "MJS SIG row refs.mjs of this record; its name field holds no facility name (#611)"
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "05129",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewed_at": "2026-12-14",
+      "expect": { "name": "بالقطب الحضري الجديد" },
+      "patch": { "name": null },
+      "notes": "The publisher's name field reads 'at the new urban pole', a location phrase, not a facility name. Cleared so the record publishes unnamed; the place stays in its coordinates and commune (#611).",
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz",
+          "checked_at": "2026-12-14",
+          "note": "MJS SIG row refs.mjs of this record; its name field holds no facility name (#611)"
+        }
+      ]
     }
   ]
 }

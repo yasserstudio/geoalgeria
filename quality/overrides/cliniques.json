@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "dataset": "cliniques",
+  "reviewer": "geoalgeria-osm-name-review",
+  "reviewed_at": "2026-12-12",
+  "decisions": [
+    {
+      "file": "cliniques.json",
+      "record_id": "02-00022",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604: the record shipped nameless; its OpenStreetMap object has since been named (name:en=El Amal). The writers do not read name:en, so the name lands through this ledger.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "El Amal", "name_fr": "El Amal" },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/6371448889",
+          "checked_at": "2026-12-12",
+          "note": "Live OSM tags read 12 Dec: name:en=El Amal."
+        }
+      ]
+    },
+    {
+      "file": "cliniques.json",
+      "record_id": "13-00016",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604: the record shipped nameless; its OpenStreetMap object has since been named (name:en=Clinique BOUZOUR). The writers do not read name:en, so the name lands through this ledger.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Clinique Bouzour", "name_fr": "Clinique Bouzour" },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/4848442023",
+          "checked_at": "2026-12-12",
+          "note": "Live OSM tags read 12 Dec: name:en=Clinique BOUZOUR."
+        }
+      ]
+    },
+    {
+      "file": "cliniques.json",
+      "record_id": "31-00056",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-osm-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604: the record shipped nameless; its OpenStreetMap object has since been named (name:en=clinique el mawloud). The writers do not read name:en, so the name lands through this ledger.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "clinique el mawloud", "name_fr": "clinique el mawloud" },
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/8038634713",
+          "checked_at": "2026-12-12",
+          "note": "Live OSM tags read 12 Dec: name:en=clinique el mawloud."
+        }
+      ]
+    },
+    {
+      "file": "cliniques.json",
+      "record_id": "15-00064",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 7 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Clinique Nord Africa", "name_fr": "Clinique Nord Africa" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.541252/3.958500",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 7ccb467b-94f6-488c-86e1-b87d452f5cc6, category hospital, confidence 0.52, upstream source Meta, raw names.primary=Clinique Nord Africa."
+        }
+      ]
+    },
+    {
+      "file": "cliniques.json",
+      "record_id": "16-00276",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 33 m away, no other record of the package is nearer to it, and its name states the kind of place. Published as \"Clinique ORL Hussein Dey\".",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Clinique ORL Hussein Dey", "name_fr": "Clinique ORL Hussein Dey" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.736671/3.095581",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 667c9be5-b3d2-46e8-8ac5-705fdb1620ee, category health_care, confidence 0.75, upstream source Meta, raw names.primary=Clinique O.R.L Hussein Dey."
+        }
+      ]
+    },
+    {
+      "file": "cliniques.json",
+      "record_id": "34-00012",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-overture-name-review",
+      "reviewed_at": "2026-12-12",
+      "notes": "#604 step 2: the record shipped nameless and its sources carry no name. One Overture place of the same kind lies 28 m away, no other record of the package is nearer to it, and its name states the kind of place.",
+      "expect": { "name": null, "name_fr": null },
+      "patch": { "name": "Clinique Ophtalmologique Mohabeddine Slimane", "name_fr": "Clinique Ophtalmologique Mohabeddine Slimane" },
+      "evidence": [
+        {
+          "url": "https://explore.overturemaps.org/#19/36.076627/4.768026",
+          "checked_at": "2026-12-12",
+          "note": "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0), id 2aa4ef3b-fa6e-4812-b2b7-c642b30ffed7, category hospital, confidence 0.73, upstream source Meta, raw names.primary=Clinique Ophtalmologique Mohabeddine Slimane."
+        }
+      ]
+    }
+  ]
+}

@@ -10,8 +10,8 @@
       "geocoded_count": 196,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 0,
-        "approximate": 196
+        "exact": 6,
+        "approximate": 190
       },
       "wilayas_covered": 58,
       "bbox": [
@@ -49,11 +49,11 @@
       "schema_version": "2.0.0",
       "title": "Algeria banks & financial institutions",
       "record_count": 1733,
-      "geocoded_count": 1325,
-      "geocoded_pct": 76.5,
+      "geocoded_count": 1388,
+      "geocoded_pct": 80.1,
       "precision": {
-        "exact": 1160,
-        "approximate": 165
+        "exact": 1226,
+        "approximate": 162
       },
       "wilayas_covered": 67,
       "bbox": [
@@ -62,7 +62,7 @@
         9.577856,
         37.008375
       ],
-      "license": "Compiled from public regulatory listings and official institution sites/locators; twelve reviewed branch coordinates use OpenStreetMap under ODbL 1.0 (© OpenStreetMap contributors). See README.",
+      "license": "Compiled from public regulatory listings and official institution sites/locators; ninety-one reviewed branch coordinates use OpenStreetMap under ODbL 1.0 (© OpenStreetMap contributors) and two use Overture Maps places under CDLA-Permissive-2.0. See README.",
       "updated": "2026-09-09"
     },
     {
@@ -90,12 +90,12 @@
       "package": "@geoalgeria/cliniques",
       "schema_version": "2.0.0",
       "title": "Algeria clinics & care facilities",
-      "record_count": 1914,
-      "geocoded_count": 1914,
+      "record_count": 1902,
+      "geocoded_count": 1902,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 1083,
-        "approximate": 831
+        "exact": 1900,
+        "approximate": 2
       },
       "wilayas_covered": 66,
       "bbox": [
@@ -153,12 +153,12 @@
       "package": "@geoalgeria/ecoles",
       "schema_version": "2.0.0",
       "title": "Algeria schools",
-      "record_count": 11849,
-      "geocoded_count": 11849,
+      "record_count": 11847,
+      "geocoded_count": 11847,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 2838,
-        "approximate": 9011
+        "exact": 11835,
+        "approximate": 12
       },
       "coverage": {
         "pct": 39.9,
@@ -288,8 +288,8 @@
       "geocoded_count": 171,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 0,
-        "approximate": 171
+        "exact": 1,
+        "approximate": 170
       },
       "wilayas_covered": 25,
       "bbox": [
@@ -372,8 +372,8 @@
       "geocoded_count": 20759,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 16225,
-        "approximate": 4534
+        "exact": 20616,
+        "approximate": 143
       },
       "ratio": {
         "pct": 112.5,
@@ -415,17 +415,17 @@
       "package": "@geoalgeria/pharmacies",
       "schema_version": "2.0.0",
       "title": "Algeria pharmacies (officines)",
-      "record_count": 3810,
-      "geocoded_count": 3810,
+      "record_count": 3808,
+      "geocoded_count": 3808,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 3507,
-        "approximate": 303
+        "exact": 3808,
+        "approximate": 0
       },
       "coverage": {
         "pct": 34.6,
         "of": 11000,
-        "note": "3810 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north."
+        "note": "3808 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north."
       },
       "wilayas_covered": 67,
       "bbox": [
@@ -441,11 +441,11 @@
       "package": "@geoalgeria/poste",
       "schema_version": "2.0.0",
       "title": "Algeria post offices & ATMs",
-      "record_count": 5930,
-      "geocoded_count": 5916,
+      "record_count": 5929,
+      "geocoded_count": 5915,
       "geocoded_pct": 99.8,
       "precision": {
-        "exact": 5916,
+        "exact": 5915,
         "approximate": 0
       },
       "wilayas_covered": 69,
@@ -456,7 +456,7 @@
         37.067213
       ],
       "license": "Data © Algérie Poste; redistributed for reference",
-      "updated": "2026-10-25"
+      "updated": "2026-12-12"
     },
     {
       "package": "@geoalgeria/protection-civile",
@@ -492,8 +492,8 @@
       "geocoded_count": 589,
       "geocoded_pct": 89.4,
       "precision": {
-        "exact": 136,
-        "approximate": 453
+        "exact": 202,
+        "approximate": 387
       },
       "wilayas_covered": 58,
       "bbox": [
@@ -503,17 +503,17 @@
         37.065039
       ],
       "license": "Official registry (Ministry of Health); geocoding ODbL/CC0",
-      "updated": "2026-10-25"
+      "updated": "2026-12-12"
     },
     {
       "package": "@geoalgeria/sports",
       "schema_version": "2.0.0",
       "title": "Algeria sports facilities",
-      "record_count": 5234,
-      "geocoded_count": 5234,
+      "record_count": 5229,
+      "geocoded_count": 5229,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 5106,
+        "exact": 5101,
         "approximate": 128
       },
       "wilayas_covered": 69,
@@ -530,11 +530,11 @@
       "package": "@geoalgeria/telecom",
       "schema_version": "2.0.0",
       "title": "Algeria 5G coverage points",
-      "record_count": 4093,
-      "geocoded_count": 4069,
+      "record_count": 4092,
+      "geocoded_count": 4068,
       "geocoded_pct": 99.4,
       "precision": {
-        "exact": 3884,
+        "exact": 3883,
         "approximate": 185
       },
       "wilayas_covered": 67,
@@ -551,11 +551,11 @@
       "package": "@geoalgeria/tourisme",
       "schema_version": "2.0.0",
       "title": "Algeria tourism",
-      "record_count": 4299,
-      "geocoded_count": 4299,
+      "record_count": 4258,
+      "geocoded_count": 4258,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 4264,
+        "exact": 4223,
         "approximate": 35
       },
       "wilayas_covered": 69,

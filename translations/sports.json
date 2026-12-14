@@ -9,6 +9,16 @@
         "ar": "type_label_ar",
         "en": "type_label_en"
       }
+    },
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "ar",
+      "script": "arabic",
+      "fill": {
+        "fr": "name_fr",
+        "en": "name_en"
+      }
     }
   ],
   "entries": [
@@ -206,6 +216,48 @@
       "text": "Parcours d'athlétisme",
       "ar": "مسار ألعاب القوى",
       "en": "Athletics course",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "ملعب المجاهد المتوفى بن الصم بن أ‘عمر بن أحمد",
+      "fr": "Stade Moudjahid Ben Essem Ben Omar Ben Ahmed",
+      "en": "Moudjahid Ben Essem Ben Omar Ben Ahmed Stadium",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بدار الشباب دحماني محمد بادريان",
+      "fr": "À la maison de jeunes Dahmani Mohamed Badriane",
+      "en": "At Dahmani Mohamed Badriane Youth Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بملعب بلبشير",
+      "fr": "Au stade Belbachir",
+      "en": "At Belbachir Stadium",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المجاهد بن عبد النبي حماني",
+      "fr": "Moudjahid Ben Abdennabi Hamani",
+      "en": "Moudjahid Ben Abdennabi Hamani",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "خالدي الحسناوي بن العربي",
+      "fr": "Khaldi El Hasnaoui Ben Larbi",
+      "en": "Khaldi El Hasnaoui Ben Larbi",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "ملعب +حوض سباحة +قاعة متعددة الرياضات",
+      "fr": "Stade +piscine +salle omnisports",
+      "en": "Stadium +swimming pool +multi-sports hall",
       "review": "checked"
     }
   ]

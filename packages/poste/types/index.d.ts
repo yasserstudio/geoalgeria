@@ -20,7 +20,17 @@ export type OfficeClass = "CE" | "GA" | "HC" | "R1" | "R2" | "R3" | "R4";
 
 /** ATM operational status as published by Algérie Poste. `"1"` is an
  *  undocumented source value carried through verbatim rather than guessed at. */
-export type AtmStatus = "OPEN" | "CLOSED (OFFLINE)" | "1";
+export type AtmStatus =
+  | "OPEN"
+  | "CLOSED (OFFLINE)"
+  | "CLOSED (COMMS PROBLEM)"
+  | "CLOSED (IN SUPERVISOR MODE)"
+  | "CLOSED (BY ATNDNT)"
+  | "CLOSED (FATAL HARDWARE ERROR)"
+  | "CLOSED (IN SOFTWARE DISTRIBUTION)"
+  | "UNKNOWN"
+  | "1"
+  | (string & {});
 
 /** A post office (bureau de poste). */
 export interface PostOffice {
@@ -68,14 +78,15 @@ export interface PostOffice {
   postal_code: string;
   /** Previous postal code, or null when the office was never renumbered. */
   postal_code_old: string | null;
-  /** Street address. */
-  address: string;
+  /** Street address; `null` when the source gives only the office's own commune (#605). */
+  address: string | null;
   /** Arabic for `address`: `name_ar` or `commune_ar` when the address only
    *  repeats the office's name or its commune's (`derived`), else our reviewed
-   *  translation (`translation`). Every office has one (#492). */
-  address_ar: string;
-  /** Where `address_ar` comes from (ADR 0007). */
-  address_ar_source: "derived" | "translation";
+   *  translation (`translation`). `null`, with `address`, when the address
+   *  names only the office's own commune (#605). */
+  address_ar: string | null;
+  /** Where `address_ar` comes from (ADR 0007); `null` when it is. */
+  address_ar_source: "derived" | "translation" | null;
   /** Present when a versioned evidence review corrected this record
    *  (quality/overrides/). */
   review_status?: "corrected";
@@ -90,6 +101,11 @@ export interface Atm {
   id: string;
   /** ATM name/label. */
   name: string;
+  /** Arabic name, only where the name is a Commune of this wilaya (with at most a
+   *  trailing number): that Commune's Arabic name, marked derived (#493). Absent otherwise. */
+  name_ar?: string;
+  /** Where `name_ar` comes from: "derived" (our Communes). */
+  name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
   wilaya_code: string;
   /** Provider wilaya code when it differs from the reconciled current code. */

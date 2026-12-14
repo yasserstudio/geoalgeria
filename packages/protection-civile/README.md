@@ -59,7 +59,7 @@ metadata().wilayas_covered; // 69
 
 **By status tier (`statut`):** UNITE SECONDAIRE 444 · POSTE AVANCE 146 · UNITE DE SECTEUR 132 · UNITE PRINCIPALE 62 · SIEGE DE DIRECTION WILAYA 58 · POSTE DE SECOURS ROUTIER 20 · UNITE MARINE 15 · U.N D'INSTRUCTION ET D'INTERVENTION 1 · DIRECTION GENERALE 1 · CELLULE DE SECURITE 1
 
-Every unit carries `tel`, `fax` and `address`; **867** communes were matched by the DGPC's own name (**782** exactly, **85** across a spelling difference of up to two edits) and **13** by the commune outline that contains the point; one of them, `23-017`, is then re-placed by a reviewed ledger decision.
+Every unit carries `tel` and `fax`, and all but **26** carry an `address` (those 26 gave only their own commune's name, published as null); **867** communes were matched by the DGPC's own name (**782** exactly, **85** across a spelling difference of up to two edits) and **13** by the commune outline that contains the point; one of them, `23-017`, is then re-placed by a reviewed ledger decision.
 
 **Casing.** Latin addresses are written in normal case ("Zone Industrielle,
 Oued Smar"); road numbers such as RN06 stay in capitals, and `statut` keeps the
@@ -91,6 +91,8 @@ Downloaded from the DGPC's own GeoJSON (`dgpc.dz/dgpc2/unite.geojson`). Coordina
 > **This is the DGPC's complete published unit network, 880 units.** Six coarse DGPC points have evidence-backed unit coordinates; 21 unresolved coincident, polygon-centroid, or coarse points remain honestly marked `approximate`, and 859 are `exact`. There is no French name in the source, so `name_fr` is not derived, nothing is machine-translated. Commune is name-matched (exactly, then within two edits), then outline-matched, best-effort; **wilaya is boundary-derived, then cross-checked against the DGPC's own code**: conflicts among pre-reform codes (a border unit misfiled by a simplified outline) resolve to the DGPC's official code.
 >
 > The DGPC's original `cod_wilaya` is pre-2026-reform and is kept only as `refs.dgpc_wilaya`. Use `wilaya_code` (the geometry-derived, post-reform code) for any wilaya join.
+
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
 
 ## Source & licence
 

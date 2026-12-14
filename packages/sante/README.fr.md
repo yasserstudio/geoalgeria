@@ -16,8 +16,8 @@
 direction de la santé – établissements publics hospitaliers (EPH), de santé de
 proximité (EPSP), hospitaliers spécialisés (EHS) et centres hospitalo-universitaires
 (CHU) du **Ministère de la Santé (MSP)**, bilingues français/arabe, **587
-géolocalisés** (123 sur un point précis OpenStreetMap/Wikidata, 11 vérifiés à la
-main, 453 sur un centroïde de commune) avec rattachement commune/wilaya. Un
+géolocalisés** (189 sur un point précis OpenStreetMap/Wikidata, 11 vérifiés à la
+main, 387 sur un centroïde de commune) avec rattachement commune/wilaya. Un
 établissement, le CHU de Béjaïa, fonctionne sur trois sites : il livre donc **2
 enregistrements de site** (`site_of`) en plus du sien, soit 659 enregistrements.
 Livré en JSON, CSV, GeoJSON et TypeScript. Fait partie de
@@ -26,12 +26,12 @@ Livré en JSON, CSV, GeoJSON et TypeScript. Fait partie de
 > **Le volet communautaire vit dans [`@geoalgeria/cliniques`](https://www.npmjs.com/package/@geoalgeria/cliniques), et les deux ne doivent jamais être additionnés.**
 > Ce paquet est le volet *registre* : les établissements publics que gère le
 > ministère de la Santé, officiel et clos. `cliniques` est le volet
-> *communautaire* : 1 914 polycliniques, salles de soins, centres de santé,
+> *communautaire* : 1 902 polycliniques, salles de soins, centres de santé,
 > maternités et cliniques cartographiés par les contributeurs OpenStreetMap,
 > partiel par nature. Tout élément OSM référencé par un enregistrement d'ici en
 > est exclu par construction, donc aucun lieu n'est publié deux fois sous le
 > même élément, mais les deux décrivent des volets différents d'un système de
-> santé : additionner 657 et 1 914 ne compte rien de réel.
+> santé : additionner 657 et 1 902 ne compte rien de réel.
 
 ```bash
 npm install @geoalgeria/sante
@@ -82,17 +82,17 @@ const mappable = all.filter((e) => e.lat != null);
 
 | Valeur | Nombre | Signification |
 | --- | --- | --- |
-| `exact` | 136 | point précis : un établissement OSM ou Wikidata dans la commune, ou une position vérifiée à la main |
-| `approximate` | 453 | centroïde de la commune de l'établissement |
+| `exact` | 202 | point précis : un établissement OSM ou Wikidata dans la commune, ou une position vérifiée à la main |
+| `approximate` | 387 | centroïde de la commune de l'établissement |
 | `null` | 70 | localité non rattachée à une commune – pas de coordonnées (`lat`/`lng` aussi `null`) |
 
 **Par méthode d'obtention** (`geo_method`)
 
 | Valeur | Nombre | Signification |
 | --- | --- | --- |
-| `osm_point` | 122 | point précis d'un établissement OpenStreetMap dans la commune |
+| `osm_point` | 188 | point précis d'un établissement OpenStreetMap dans la commune |
 | `wikidata_point` | 3 | point précis d'un établissement Wikidata dans la commune |
-| `commune_centroid` | 453 | centroïde de la commune de l'établissement (approximatif) |
+| `commune_centroid` | 387 | centroïde de la commune de l'établissement (approximatif) |
 | `owner_verified` | 11 | position relevée sur la carte par le propriétaire du projet, via le registre de corrections révisées |
 | `null` | 70 | aucune méthode – l'enregistrement n'a pas de coordonnées |
 
@@ -240,6 +240,8 @@ Pour les wilayas, dairas et communes, utilisez le paquet principal
 transforme le `commune_code` d'un établissement en polygone ou centroïde.
 Utilisez `@geoalgeria/sante` quand vous n'avez besoin *que* des établissements de
 santé.
+
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
 
 ## Source & méthode
 

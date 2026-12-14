@@ -8360,23 +8360,6 @@
     "type": "castle"
   },
   {
-    "id": "historic-376",
-    "name": "قلعة المرسى الكبير",
-    "name_fr": "Fort de Mers el-Kébir",
-    "wilaya_code": "31",
-    "commune_code": null,
-    "commune": null,
-    "lat": 35.7375872,
-    "lng": -0.6993826,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "9248254171"
-    },
-    "type": "castle"
-  },
-  {
     "id": "historic-377",
     "name": "تلي أحمد",
     "name_ar": "تلي أحمد",
@@ -14737,22 +14720,6 @@
     "source": "osm",
     "refs": {
       "osm": "4581680198"
-    },
-    "type": "monument"
-  },
-  {
-    "id": "historic-715",
-    "name": "HR001",
-    "wilaya_code": "03",
-    "commune_code": null,
-    "commune": null,
-    "lat": 32.9320144,
-    "lng": 3.2691909,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "1145621674"
     },
     "type": "monument"
   },

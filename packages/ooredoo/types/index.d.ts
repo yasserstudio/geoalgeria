@@ -74,7 +74,7 @@ export interface OoredooStore {
    *  "publisher" or a key of `metadata.sources`. */
   type_label_en_source: "publisher" | "derived" | "translation" | (string & {});
   /** Street address as listed by the operator. */
-  address: string;
+  address: string | null;
   /** The operator's own declared wilaya name, for transparency: a few points
    *  carry inaccurate source coordinates, so their derived `wilaya_code`/
    *  `commune` (nearest-centroid) may not match this. */

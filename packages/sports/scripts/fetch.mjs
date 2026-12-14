@@ -63,6 +63,23 @@ const SOURCE = MJS_SOURCE;
 
 const MIN_EXPECTED = 4000;
 
+/**
+ * Police places, by MJS SIG uuid. Owner decision of 2026-11-17 (private tracker #603):
+ * no police place anywhere in the project, Gendarmerie and DGSN alike. Each of these
+ * grounds stands inside a police or gendarmerie site, so its point is that site; the
+ * id each one published under is retired and never reused. A ground that only sits
+ * NEAR one ("à côté du commissariat") or in a "cité police" neighbourhood stays.
+ * Keyed on the uuid, the stable source key, so a later pull that renames one cannot
+ * bring it back.
+ */
+const POLICE_MJS_IDS = new Set([
+  "7a675931-753c-4db2-86a1-f07fb2e9f519", // 01531 TSP, "centre de police", Mansourah (13)
+  "d0255044-837c-4eee-9d6c-2cd80ef5c624", // 01976 pool, gendarmerie NCO school, Ouled Saber (19)
+  "d2212c45-8710-443c-996f-1443e4ea6c44", // 02154 TSP, Sûreté Nationale leisure centre, Saida (20)
+  "8694b615-457f-41f1-a3c7-2343d0166eef", // 02666 TSP inside the Gendarmerie, El Mansourah, Constantine (25)
+  "cb5f4d19-7ed1-40a3-a82b-fbfbd85a7093", // 03776 TSP "groupement gendarmerie el tarf" (36)
+]);
+
 // Infrastructure type codes: short, stable keys for the 27 types the source publishes.
 const TYPE_MAP = {
   "Terrains Sportif de Proximité": { code: "TSP", fr: "Terrain sportif de proximité" },
@@ -685,6 +702,7 @@ async function main() {
   for (const feat of features) {
     const p = feat.properties;
     if (p.deleted === true || p.deleted === "true") continue;
+    if (POLICE_MJS_IDS.has(p.id)) { dropped.push({ id: p.id, reason: "police" }); continue; }
 
     // Coordinates
     const coords = feat.geometry?.coordinates;

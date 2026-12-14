@@ -384,3 +384,12 @@ test("cliniques is registered everywhere a package must be", () => {
     );
   }
 });
+
+test("a military or police element is excluded by id under its own reason (Owner decisions 2026-10-29, 2026-11-17), whatever its name", () => {
+  const tags = { amenity: "clinic", name: "Clinique Ennour" };
+  assert.deepEqual(classify(tags, "way/186937625"), { excluded: "military" });
+  assert.deepEqual(classify(tags, "way/272971869"), { excluded: "military" });
+  assert.deepEqual(classify(tags, "way/266335603"), { excluded: "police" });
+  assert.deepEqual(classify(tags, "node/7817989485"), { excluded: "police" });
+  assert.deepEqual(classify(tags, "way/1"), { type: "clinique" });
+});

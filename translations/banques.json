@@ -1,0 +1,948 @@
+{
+  "package": "banques",
+  "fields": [
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "ar",
+      "script": "arabic",
+      "fill": {
+        "fr": "name_fr",
+        "en": "name_en"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "field": "name",
+      "text": "فـرع دالـي إبراهيـم",
+      "fr": "Agence Dely Ibrahim",
+      "en": "Dely Ibrahim Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع القبـة",
+      "fr": "Agence Kouba",
+      "en": "Kouba Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع بـاب الـزوار",
+      "fr": "Agence Bab Ezzouar",
+      "en": "Bab Ezzouar Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع البـليـدة",
+      "fr": "Agence Blida",
+      "en": "Blida Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع حسيـبة",
+      "fr": "Agence Hassiba",
+      "en": "Hassiba Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع سيـدي يحيـى",
+      "fr": "Agence Sidi Yahia",
+      "en": "Sidi Yahia Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع اسطاوالـي",
+      "fr": "Agence Staoueli",
+      "en": "Staoueli Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع العنـاصـر",
+      "fr": "Agence El Annasser",
+      "en": "El Annasser Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع الرويبــة",
+      "fr": "Agence Rouiba",
+      "en": "Rouiba Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع دالي ابراهيم 2",
+      "fr": "Agence Dely Ibrahim 2",
+      "en": "Dely Ibrahim 2 Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع سطيـف",
+      "fr": "Agence Sétif",
+      "en": "Sétif Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع قسنطيـنة",
+      "fr": "Agence Constantine",
+      "en": "Constantine Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع بـاتنـة",
+      "fr": "Agence Batna",
+      "en": "Batna Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع عنـابة",
+      "fr": "Agence Annaba",
+      "en": "Annaba Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع مسيـلة",
+      "fr": "Agence M'Sila",
+      "en": "M'Sila Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع بجـايـة",
+      "fr": "Agence Béjaïa",
+      "en": "Béjaïa Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع عيـن مليـلة",
+      "fr": "Agence Ain M'lila",
+      "en": "Ain M'lila Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فرع قسنطينة رتاج مول",
+      "fr": "Agence Constantine Retaj Mall",
+      "en": "Constantine Retaj Mall Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فرع برج بوعريريج",
+      "fr": "Agence Bordj Bou Arreridj",
+      "en": "Bordj Bou Arreridj Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع وهـران",
+      "fr": "Agence Oran",
+      "en": "Oran Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع وهران العثمانيـة",
+      "fr": "Agence Oran El Othmania",
+      "en": "Oran El Othmania Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فرع الشلف",
+      "fr": "Agence Chlef",
+      "en": "Chlef Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع بسـكرة",
+      "fr": "Agence Biskra",
+      "en": "Biskra Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "فـرع عيـن وسـارة",
+      "fr": "Agence Aïn Ouessara",
+      "en": "Aïn Ouessara Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وكالة حيدرة",
+      "fr": "Agence Hydra",
+      "en": "Hydra Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية الجهوية الجزائر شرق",
+      "fr": "Direction régionale Alger Est",
+      "en": "Algiers East Regional Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وكالة مطار هواري بومدين",
+      "fr": "Agence Aéroport Houari Boumediene",
+      "en": "Houari Boumediene Airport Branch",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "غيفارا",
+      "fr": "Guevara",
+      "en": "Guevara",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قصر المعارض",
+      "fr": "Palais des expositions",
+      "en": "Exhibition Palace",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حماني",
+      "fr": "Hamani",
+      "en": "Hamani",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بلكور",
+      "fr": "Belcourt",
+      "en": "Belcourt",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حسين داي",
+      "fr": "Hussein Dey",
+      "en": "Hussein Dey",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الحراش",
+      "fr": "El Harrach",
+      "en": "El Harrach",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حسيبة بن بوعلي",
+      "fr": "Hassiba Ben Bouali",
+      "en": "Hassiba Ben Bouali",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية الجهوية الجزائر غرب",
+      "fr": "Direction régionale Alger Ouest",
+      "en": "Algiers West Regional Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عميروش",
+      "fr": "Amirouche",
+      "en": "Amirouche",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بن مهيدي",
+      "fr": "Ben M'hidi",
+      "en": "Ben M'hidi",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الاعتماديات",
+      "fr": "El Itimadiate",
+      "en": "El Itimadiate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "دالي إبراهيم",
+      "fr": "Dely Ibrahim",
+      "en": "Dely Ibrahim",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "براقي",
+      "fr": "Baraki",
+      "en": "Baraki",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بئر مراد رايس (رافين)",
+      "fr": "Bir Mourad Rais (Ravin)",
+      "en": "Bir Mourad Rais (Ravin)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الجزائر",
+      "fr": "Alger",
+      "en": "Algiers",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "زيغود المرادية",
+      "fr": "Zighoud El Mouradia",
+      "en": "Zighoud El Mouradia",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حيدرة الورود",
+      "fr": "Hydra El Ouroud",
+      "en": "Hydra El Ouroud",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية الجهوية الجزائر المحيطية",
+      "fr": "Direction régionale Alger Périphérie",
+      "en": "Algiers Periphery Regional Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الرويبة القنادس",
+      "fr": "Rouiba El Kanadis",
+      "en": "Rouiba El Kanadis",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "تيزي وزو 2",
+      "fr": "Tizi Ouzou 2",
+      "en": "Tizi Ouzou 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشراقة موقع نافطال",
+      "fr": "Cheraga site Naftal",
+      "en": "Cheraga Naftal Site",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "تيزي وزو 1",
+      "fr": "Tizi Ouzou 1",
+      "en": "Tizi Ouzou 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الرويبة الكنز",
+      "fr": "Rouiba El Kenz",
+      "en": "Rouiba El Kenz",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وادي عيسي موقع إنييم",
+      "fr": "Oued Aissi site ENIEM",
+      "en": "Oued Aissi ENIEM Site",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "سطاوالي سابقا زرالدة",
+      "fr": "Staoueli (anciennement Zeralda)",
+      "en": "Staoueli (formerly Zeralda)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "درارية",
+      "fr": "Draria",
+      "en": "Draria",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بومرداس",
+      "fr": "Boumerdès",
+      "en": "Boumerdès",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "تيبازة",
+      "fr": "Tipaza",
+      "en": "Tipaza",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية الجهوية عنابة",
+      "fr": "Direction régionale Annaba",
+      "en": "Annaba Regional Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عنابة طارق بن زياد",
+      "fr": "Annaba Tarik Ibn Ziad",
+      "en": "Annaba Tarik Ibn Ziad",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "تبسة",
+      "fr": "Tébessa",
+      "en": "Tébessa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "سكيكدة",
+      "fr": "Skikda",
+      "en": "Skikda",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قالمة",
+      "fr": "Guelma",
+      "en": "Guelma",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "سوق أهراس",
+      "fr": "Souk Ahras",
+      "en": "Souk Ahras",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عنابة الحجار موقع ميتال ستيل",
+      "fr": "Annaba El Hadjar site Metal Steel",
+      "en": "Annaba El Hadjar Metal Steel Site",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عنابة (البوني)",
+      "fr": "Annaba (El Bouni)",
+      "en": "Annaba (El Bouni)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "سكيكدة موقع سوناطراك",
+      "fr": "Skikda site Sonatrach",
+      "en": "Skikda Sonatrach Site",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عنابة إليزا",
+      "fr": "Annaba Elisa",
+      "en": "Annaba Elisa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية الجهويةالبليدة",
+      "fr": "Direction régionale Blida",
+      "en": "Blida Regional Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بوفاريك",
+      "fr": "Boufarik",
+      "en": "Boufarik",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عين الدفلى",
+      "fr": "Aïn Defla",
+      "en": "Aïn Defla",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "البليدة 1",
+      "fr": "Blida 1",
+      "en": "Blida 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بني مراد",
+      "fr": "Beni Mered",
+      "en": "Beni Mered",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المدية",
+      "fr": "Médéa",
+      "en": "Médéa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الجلفة",
+      "fr": "Djelfa",
+      "en": "Djelfa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشلف",
+      "fr": "Chlef",
+      "en": "Chlef",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "أولاد يعيش",
+      "fr": "Ouled Yaich",
+      "en": "Ouled Yaich",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "البليدة 2",
+      "fr": "Blida 2",
+      "en": "Blida 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية الجهوية قسنطينة",
+      "fr": "Direction régionale Constantine",
+      "en": "Constantine Regional Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "جيجل أمير عبد القادر",
+      "fr": "Jijel Emir Abdelkader",
+      "en": "Jijel Emir Abdelkader",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "جيجل (المركز)",
+      "fr": "Jijel (Centre)",
+      "en": "Jijel (Centre)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قسنطينة خميستي",
+      "fr": "Constantine Khemisti",
+      "en": "Constantine Khemisti",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "أم البواقي",
+      "fr": "Oum El Bouaghi",
+      "en": "Oum El Bouaghi",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "باتنة لا فيردور",
+      "fr": "Batna La Verdure",
+      "en": "Batna La Verdure",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "باتنة بوعكال",
+      "fr": "Batna Bouakal",
+      "en": "Batna Bouakal",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الميلية",
+      "fr": "El Milia",
+      "en": "El Milia",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قسنطينة سي الحواس",
+      "fr": "Constantine Si El Haouès",
+      "en": "Constantine Si El Haouès",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "قسنطينة الباي",
+      "fr": "Constantine El Bey",
+      "en": "Constantine El Bey",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية الجهوية مستغانم",
+      "fr": "Direction régionale Mostaganem",
+      "en": "Mostaganem Regional Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "معسكر",
+      "fr": "Mascara",
+      "en": "Mascara",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "تيارت",
+      "fr": "Tiaret",
+      "en": "Tiaret",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "أرزيو المرسى",
+      "fr": "Arzew El Marsa",
+      "en": "Arzew El Marsa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "غليزان",
+      "fr": "Relizane",
+      "en": "Relizane",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "أرزيو المدينة",
+      "fr": "Arzew Ville",
+      "en": "Arzew Town",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مستغانم الشركات",
+      "fr": "Mostaganem Entreprises",
+      "en": "Mostaganem Business",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "تيارت تور",
+      "fr": "Tiaret Tour",
+      "en": "Tiaret Tour",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية الجهوية وهران",
+      "fr": "Direction régionale Oran",
+      "en": "Oran Regional Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الملحق توسيالي بتيوة",
+      "fr": "Annexe Tosyali à Bethioua",
+      "en": "Tosyali Annex in Bethioua",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وهران خميستي",
+      "fr": "Oran Khemisti",
+      "en": "Oran Khemisti",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بشار",
+      "fr": "Béchar",
+      "en": "Béchar",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وهران يوغوسلافيا",
+      "fr": "Oran Yougoslavie",
+      "en": "Oran Yougoslavie",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وهران الجمال",
+      "fr": "Oran El Djemal",
+      "en": "Oran El Djemal",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وهران زبانا",
+      "fr": "Oran Zabana",
+      "en": "Oran Zabana",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية الجهوية سطيف",
+      "fr": "Direction régionale Sétif",
+      "en": "Sétif Regional Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "البويرة",
+      "fr": "Bouira",
+      "en": "Bouira",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "برج بوعريرج 2",
+      "fr": "Bordj Bou Arreridj 2",
+      "en": "Bordj Bou Arreridj 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "أولاد جلال",
+      "fr": "Ouled Djellal",
+      "en": "Ouled Djellal",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بجاية سي الحواس",
+      "fr": "Béjaïa Si El Haouès",
+      "en": "Béjaïa Si El Haouès",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بجاية إحّدادين",
+      "fr": "Béjaïa Ihaddadene",
+      "en": "Béjaïa Ihaddadene",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المسيلة",
+      "fr": "M'Sila",
+      "en": "M'Sila",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "سطيف بل إير",
+      "fr": "Sétif Bel Air",
+      "en": "Sétif Bel Air",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بسكرة",
+      "fr": "Biskra",
+      "en": "Biskra",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "برج بوعريرج",
+      "fr": "Bordj Bou Arreridj",
+      "en": "Bordj Bou Arreridj",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بوعسادة",
+      "fr": "Bou Saâda",
+      "en": "Bou Saâda",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الأولمة",
+      "fr": "El Oulma",
+      "en": "El Oulma",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية الجهوية الجنوب",
+      "fr": "Direction régionale Sud",
+      "en": "South Regional Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الأغواط",
+      "fr": "Laghouat",
+      "en": "Laghouat",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوادي",
+      "fr": "El Oued",
+      "en": "El Oued",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حاسي إلأتو",
+      "fr": "Hassi El Atou",
+      "en": "Hassi El Atou",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "أدرار",
+      "fr": "Adrar",
+      "en": "Adrar",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "تيميمون",
+      "fr": "Timimoun",
+      "en": "Timimoun",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "ورقلة",
+      "fr": "Ouargla",
+      "en": "Ouargla",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حاسي مسعود الأمير عبد القادر",
+      "fr": "Hassi Messaoud Emir Abdelkader",
+      "en": "Hassi Messaoud Emir Abdelkader",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حاسي الرمل",
+      "fr": "Hassi R'Mel",
+      "en": "Hassi R'Mel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "توقرت",
+      "fr": "Touggourt",
+      "en": "Touggourt",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "إن أمناس (إليزي)",
+      "fr": "In Amenas (Illizi)",
+      "en": "In Amenas (Illizi)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مكتب صرافة مطار جانت",
+      "fr": "Bureau de change Aéroport de Djanet",
+      "en": "Djanet Airport Currency Exchange Office",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية الجهوية تلمسان",
+      "fr": "Direction régionale Tlemcen",
+      "en": "Tlemcen Regional Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "تلمسان",
+      "fr": "Tlemcen",
+      "en": "Tlemcen",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "سيدي بلعباس 1",
+      "fr": "Sidi Bel Abbès 1",
+      "en": "Sidi Bel Abbès 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "عين تموشنت",
+      "fr": "Aïn Témouchent",
+      "en": "Aïn Témouchent",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بني صاف",
+      "fr": "Beni Saf",
+      "en": "Beni Saf",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "تلمسان الكيفان",
+      "fr": "Tlemcen Kiffane",
+      "en": "Tlemcen Kiffane",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مغنية",
+      "fr": "Maghnia",
+      "en": "Maghnia",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "سيدي بلعباس 2",
+      "fr": "Sidi Bel Abbès 2",
+      "en": "Sidi Bel Abbès 2",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية العامة",
+      "fr": "Direction générale",
+      "en": "General Directorate",
+      "review": "checked"
+    }
+  ]
+}

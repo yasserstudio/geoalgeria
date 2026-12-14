@@ -1,0 +1,978 @@
+{
+ "max_off_m": 20,
+ "measured": 14654,
+ "records": [
+  {
+   "package": "ecoles",
+   "id": "09-00304",
+   "osm": "way/697414806",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "ecoles",
+   "id": "25-00113",
+   "osm": "way/168453750",
+   "reason": "off_outline",
+   "metres": 24
+  },
+  {
+   "package": "ecoles",
+   "id": "44-00050",
+   "osm": "relation/5554809",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "ecoles",
+   "id": "44-00121",
+   "osm": "way/204866875",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "ecoles",
+   "id": "44-00236",
+   "osm": "relation/5553815",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "ecoles",
+   "id": "44-00237",
+   "osm": "relation/5553817",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "ecoles",
+   "id": "44-00246",
+   "osm": "relation/5548568",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "mosquees",
+   "id": "01-0062",
+   "osm": "way/314766078",
+   "reason": "off_outline",
+   "metres": 93
+  },
+  {
+   "package": "mosquees",
+   "id": "01-0193",
+   "osm": "way/432369116",
+   "reason": "off_outline",
+   "metres": 99
+  },
+  {
+   "package": "mosquees",
+   "id": "01-0231",
+   "osm": "way/296957087",
+   "reason": "off_outline",
+   "metres": 95
+  },
+  {
+   "package": "mosquees",
+   "id": "02-0370",
+   "osm": "way/784903845",
+   "reason": "off_outline",
+   "metres": 82
+  },
+  {
+   "package": "mosquees",
+   "id": "03-0038",
+   "osm": "way/42424596",
+   "reason": "off_outline",
+   "metres": 99
+  },
+  {
+   "package": "mosquees",
+   "id": "04-0149",
+   "osm": "way/594366457",
+   "reason": "off_outline",
+   "metres": 77
+  },
+  {
+   "package": "mosquees",
+   "id": "05-0213",
+   "osm": "way/342936706",
+   "reason": "off_outline",
+   "metres": 109
+  },
+  {
+   "package": "mosquees",
+   "id": "05-0348",
+   "osm": "way/196538801",
+   "reason": "off_outline",
+   "metres": 23
+  },
+  {
+   "package": "mosquees",
+   "id": "05-0430",
+   "osm": "way/196930899",
+   "reason": "off_outline",
+   "metres": 71
+  },
+  {
+   "package": "mosquees",
+   "id": "06-0352",
+   "osm": "way/404554331",
+   "reason": "off_outline",
+   "metres": 39
+  },
+  {
+   "package": "mosquees",
+   "id": "06-0431",
+   "osm": "way/1185752553",
+   "reason": "off_outline",
+   "metres": 62
+  },
+  {
+   "package": "mosquees",
+   "id": "08-0095",
+   "osm": "way/855662605",
+   "reason": "off_outline",
+   "metres": 113
+  },
+  {
+   "package": "mosquees",
+   "id": "09-0062",
+   "osm": "way/407466022",
+   "reason": "off_outline",
+   "metres": 21
+  },
+  {
+   "package": "mosquees",
+   "id": "09-0092",
+   "osm": "way/1172158691",
+   "reason": "off_outline",
+   "metres": 31
+  },
+  {
+   "package": "mosquees",
+   "id": "09-0154",
+   "osm": "way/407466063",
+   "reason": "off_outline",
+   "metres": 23
+  },
+  {
+   "package": "mosquees",
+   "id": "09-0176",
+   "osm": "way/407465890",
+   "reason": "off_outline",
+   "metres": 82
+  },
+  {
+   "package": "mosquees",
+   "id": "10-0131",
+   "osm": "way/725212353",
+   "reason": "off_outline",
+   "metres": 125
+  },
+  {
+   "package": "mosquees",
+   "id": "10-0206",
+   "osm": "way/851392129",
+   "reason": "off_outline",
+   "metres": 48
+  },
+  {
+   "package": "mosquees",
+   "id": "11-0035",
+   "osm": "way/298583874",
+   "reason": "off_outline",
+   "metres": 20
+  },
+  {
+   "package": "mosquees",
+   "id": "12-0012",
+   "osm": "way/209388092",
+   "reason": "off_outline",
+   "metres": 29
+  },
+  {
+   "package": "mosquees",
+   "id": "12-0141",
+   "osm": "way/668328276",
+   "reason": "off_outline",
+   "metres": 51
+  },
+  {
+   "package": "mosquees",
+   "id": "13-0034",
+   "osm": "way/87266733",
+   "reason": "off_outline",
+   "metres": 50
+  },
+  {
+   "package": "mosquees",
+   "id": "13-0036",
+   "osm": "way/529828980",
+   "reason": "off_outline",
+   "metres": 60
+  },
+  {
+   "package": "mosquees",
+   "id": "13-0039",
+   "osm": "way/529829001",
+   "reason": "off_outline",
+   "metres": 59
+  },
+  {
+   "package": "mosquees",
+   "id": "13-0124",
+   "osm": "way/1172745092",
+   "reason": "off_outline",
+   "metres": 23
+  },
+  {
+   "package": "mosquees",
+   "id": "13-0236",
+   "osm": "way/1148072727",
+   "reason": "off_outline",
+   "metres": 70
+  },
+  {
+   "package": "mosquees",
+   "id": "13-0310",
+   "osm": "way/93305210",
+   "reason": "off_outline",
+   "metres": 25
+  },
+  {
+   "package": "mosquees",
+   "id": "13-0368",
+   "osm": "way/799187089",
+   "reason": "off_outline",
+   "metres": 46
+  },
+  {
+   "package": "mosquees",
+   "id": "13-0413",
+   "osm": "way/1092728416",
+   "reason": "off_outline",
+   "metres": 80
+  },
+  {
+   "package": "mosquees",
+   "id": "13-0518",
+   "osm": "way/518034615",
+   "reason": "off_outline",
+   "metres": 78
+  },
+  {
+   "package": "mosquees",
+   "id": "14-0058",
+   "osm": "way/262103020",
+   "reason": "off_outline",
+   "metres": 23
+  },
+  {
+   "package": "mosquees",
+   "id": "14-0105",
+   "osm": "way/254533862",
+   "reason": "off_outline",
+   "metres": 25
+  },
+  {
+   "package": "mosquees",
+   "id": "15-0128",
+   "osm": "way/561340444",
+   "reason": "off_outline",
+   "metres": 50
+  },
+  {
+   "package": "mosquees",
+   "id": "15-0223",
+   "osm": "way/238075781",
+   "reason": "off_outline",
+   "metres": 21
+  },
+  {
+   "package": "mosquees",
+   "id": "15-0455",
+   "osm": "way/372264372",
+   "reason": "off_outline",
+   "metres": 107
+  },
+  {
+   "package": "mosquees",
+   "id": "15-0497",
+   "osm": "way/499898802",
+   "reason": "off_outline",
+   "metres": 22
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0028",
+   "osm": "relation/8303186",
+   "reason": "off_outline",
+   "metres": 28
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0051",
+   "osm": "way/240449830",
+   "reason": "off_outline",
+   "metres": 28
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0110",
+   "osm": "way/108286707",
+   "reason": "off_outline",
+   "metres": 27
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0135",
+   "osm": "way/355286692",
+   "reason": "off_outline",
+   "metres": 60
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0139",
+   "osm": "way/70165830",
+   "reason": "off_outline",
+   "metres": 27
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0209",
+   "osm": "way/931975705",
+   "reason": "off_outline",
+   "metres": 26
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0280",
+   "osm": "way/300832886",
+   "reason": "off_outline",
+   "metres": 40
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0348",
+   "osm": "way/299068978",
+   "reason": "off_outline",
+   "metres": 21
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0351",
+   "osm": "way/1172151202",
+   "reason": "off_outline",
+   "metres": 20
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0436",
+   "osm": "way/1171871260",
+   "reason": "off_outline",
+   "metres": 28
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0590",
+   "osm": "way/272572116",
+   "reason": "off_outline",
+   "metres": 23
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0625",
+   "osm": "way/321665308",
+   "reason": "off_outline",
+   "metres": 114
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0628",
+   "osm": "way/364964640",
+   "reason": "off_outline",
+   "metres": 45
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0658",
+   "osm": "way/241176586",
+   "reason": "off_outline",
+   "metres": 111
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0689",
+   "osm": "way/272572123",
+   "reason": "off_outline",
+   "metres": 122
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0819",
+   "osm": "way/240439548",
+   "reason": "off_outline",
+   "metres": 68
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0820",
+   "osm": "way/1171569658",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0909",
+   "osm": "way/659513964",
+   "reason": "off_outline",
+   "metres": 22
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0912",
+   "osm": "way/1174556971",
+   "reason": "off_outline",
+   "metres": 34
+  },
+  {
+   "package": "mosquees",
+   "id": "16-0913",
+   "osm": "way/1184434724",
+   "reason": "off_outline",
+   "metres": 513
+  },
+  {
+   "package": "mosquees",
+   "id": "17-0132",
+   "osm": "way/255487959",
+   "reason": "off_outline",
+   "metres": 27
+  },
+  {
+   "package": "mosquees",
+   "id": "18-0371",
+   "osm": "way/1414289311",
+   "reason": "off_outline",
+   "metres": 23
+  },
+  {
+   "package": "mosquees",
+   "id": "19-0136",
+   "osm": "way/443622826",
+   "reason": "off_outline",
+   "metres": 40
+  },
+  {
+   "package": "mosquees",
+   "id": "19-0465",
+   "osm": "way/431414990",
+   "reason": "off_outline",
+   "metres": 26
+  },
+  {
+   "package": "mosquees",
+   "id": "19-0489",
+   "osm": "way/375391552",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "mosquees",
+   "id": "19-0497",
+   "osm": "way/181335986",
+   "reason": "off_outline",
+   "metres": 48
+  },
+  {
+   "package": "mosquees",
+   "id": "19-0695",
+   "osm": "way/366900849",
+   "reason": "off_outline",
+   "metres": 21
+  },
+  {
+   "package": "mosquees",
+   "id": "19-1138",
+   "osm": "way/457747905",
+   "reason": "off_outline",
+   "metres": 24
+  },
+  {
+   "package": "mosquees",
+   "id": "21-0009",
+   "osm": "way/283402436",
+   "reason": "off_outline",
+   "metres": 33
+  },
+  {
+   "package": "mosquees",
+   "id": "21-0011",
+   "osm": "way/284336529",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "mosquees",
+   "id": "21-0324",
+   "osm": "way/1209041158",
+   "reason": "off_outline",
+   "metres": 45
+  },
+  {
+   "package": "mosquees",
+   "id": "21-0391",
+   "osm": "relation/17510451",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "mosquees",
+   "id": "23-0195",
+   "osm": "way/1192392056",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "mosquees",
+   "id": "23-0214",
+   "osm": "way/342314638",
+   "reason": "off_outline",
+   "metres": 31
+  },
+  {
+   "package": "mosquees",
+   "id": "24-0016",
+   "osm": "way/1181369407",
+   "reason": "off_outline",
+   "metres": 97
+  },
+  {
+   "package": "mosquees",
+   "id": "26-0150",
+   "osm": "way/1189616461",
+   "reason": "off_outline",
+   "metres": 28
+  },
+  {
+   "package": "mosquees",
+   "id": "26-0332",
+   "osm": "way/171922363",
+   "reason": "off_outline",
+   "metres": 56
+  },
+  {
+   "package": "mosquees",
+   "id": "27-0270",
+   "osm": "way/314173174",
+   "reason": "off_outline",
+   "metres": 83
+  },
+  {
+   "package": "mosquees",
+   "id": "28-0260",
+   "osm": "way/492369215",
+   "reason": "off_outline",
+   "metres": 29
+  },
+  {
+   "package": "mosquees",
+   "id": "28-0287",
+   "osm": "way/912576938",
+   "reason": "off_outline",
+   "metres": 76
+  },
+  {
+   "package": "mosquees",
+   "id": "28-0309",
+   "osm": "way/640493281",
+   "reason": "off_outline",
+   "metres": 135
+  },
+  {
+   "package": "mosquees",
+   "id": "28-0328",
+   "osm": "way/556231291",
+   "reason": "off_outline",
+   "metres": 41
+  },
+  {
+   "package": "mosquees",
+   "id": "29-0093",
+   "osm": "way/1157285463",
+   "reason": "off_outline",
+   "metres": 51
+  },
+  {
+   "package": "mosquees",
+   "id": "29-0138",
+   "osm": "way/545789939",
+   "reason": "off_outline",
+   "metres": 58
+  },
+  {
+   "package": "mosquees",
+   "id": "29-0246",
+   "osm": "way/277169074",
+   "reason": "off_outline",
+   "metres": 25
+  },
+  {
+   "package": "mosquees",
+   "id": "30-0015",
+   "osm": "way/392282455",
+   "reason": "off_outline",
+   "metres": 93
+  },
+  {
+   "package": "mosquees",
+   "id": "30-0095",
+   "osm": "way/440382899",
+   "reason": "off_outline",
+   "metres": 30
+  },
+  {
+   "package": "mosquees",
+   "id": "30-0155",
+   "osm": "way/393405767",
+   "reason": "off_outline",
+   "metres": 41
+  },
+  {
+   "package": "mosquees",
+   "id": "30-0162",
+   "osm": "way/485076422",
+   "reason": "off_outline",
+   "metres": 118
+  },
+  {
+   "package": "mosquees",
+   "id": "30-0166",
+   "osm": "way/393204188",
+   "reason": "off_outline",
+   "metres": 103
+  },
+  {
+   "package": "mosquees",
+   "id": "31-0197",
+   "osm": "way/638358100",
+   "reason": "off_outline",
+   "metres": 25
+  },
+  {
+   "package": "mosquees",
+   "id": "31-0336",
+   "osm": "way/335673796",
+   "reason": "off_outline",
+   "metres": 101
+  },
+  {
+   "package": "mosquees",
+   "id": "31-0368",
+   "osm": "way/1035573827",
+   "reason": "off_outline",
+   "metres": 53
+  },
+  {
+   "package": "mosquees",
+   "id": "31-0371",
+   "osm": "way/195337277",
+   "reason": "off_outline",
+   "metres": 98
+  },
+  {
+   "package": "mosquees",
+   "id": "31-0493",
+   "osm": "way/1350955386",
+   "reason": "off_outline",
+   "metres": 56
+  },
+  {
+   "package": "mosquees",
+   "id": "31-0658",
+   "osm": "relation/6991177",
+   "reason": "off_outline",
+   "metres": 384
+  },
+  {
+   "package": "mosquees",
+   "id": "33-0030",
+   "osm": "way/753427973",
+   "reason": "off_outline",
+   "metres": 132
+  },
+  {
+   "package": "mosquees",
+   "id": "33-0036",
+   "osm": "way/753427974",
+   "reason": "off_outline",
+   "metres": 94
+  },
+  {
+   "package": "mosquees",
+   "id": "34-0259",
+   "osm": "way/1187383345",
+   "reason": "off_outline",
+   "metres": 87
+  },
+  {
+   "package": "mosquees",
+   "id": "34-0332",
+   "osm": "way/567865686",
+   "reason": "off_outline",
+   "metres": 123
+  },
+  {
+   "package": "mosquees",
+   "id": "34-0348",
+   "osm": "way/1194091371",
+   "reason": "off_outline",
+   "metres": 32
+  },
+  {
+   "package": "mosquees",
+   "id": "34-0392",
+   "osm": "way/641665178",
+   "reason": "off_outline",
+   "metres": 112
+  },
+  {
+   "package": "mosquees",
+   "id": "35-0127",
+   "osm": "way/1176818874",
+   "reason": "off_outline",
+   "metres": 28
+  },
+  {
+   "package": "mosquees",
+   "id": "35-0220",
+   "osm": "way/1160707807",
+   "reason": "off_outline",
+   "metres": 48
+  },
+  {
+   "package": "mosquees",
+   "id": "35-0334",
+   "osm": "way/253847292",
+   "reason": "off_outline",
+   "metres": 77
+  },
+  {
+   "package": "mosquees",
+   "id": "35-0501",
+   "osm": "way/317108901",
+   "reason": "off_outline",
+   "metres": 33
+  },
+  {
+   "package": "mosquees",
+   "id": "36-0033",
+   "osm": "way/796674028",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "mosquees",
+   "id": "36-0079",
+   "osm": "way/1181428412",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "mosquees",
+   "id": "36-0114",
+   "osm": "way/796674031",
+   "reason": "off_outline",
+   "metres": 51
+  },
+  {
+   "package": "mosquees",
+   "id": "36-0181",
+   "osm": "way/1442293065",
+   "reason": "off_outline",
+   "metres": 124
+  },
+  {
+   "package": "mosquees",
+   "id": "39-0028",
+   "osm": "way/1141337994",
+   "reason": "off_outline",
+   "metres": 38
+  },
+  {
+   "package": "mosquees",
+   "id": "39-0314",
+   "osm": "way/1465064702",
+   "reason": "off_outline",
+   "metres": 80
+  },
+  {
+   "package": "mosquees",
+   "id": "39-0423",
+   "osm": "way/1185068096",
+   "reason": "off_outline",
+   "metres": 68
+  },
+  {
+   "package": "mosquees",
+   "id": "42-0262",
+   "osm": "way/448134339",
+   "reason": "off_outline",
+   "metres": 55
+  },
+  {
+   "package": "mosquees",
+   "id": "43-0046",
+   "osm": "way/1199488648",
+   "reason": "off_outline",
+   "metres": 42
+  },
+  {
+   "package": "mosquees",
+   "id": "43-0253",
+   "osm": "way/436151955",
+   "reason": "off_outline",
+   "metres": 33
+  },
+  {
+   "package": "mosquees",
+   "id": "43-0272",
+   "osm": "way/440221228",
+   "reason": "off_outline",
+   "metres": 48
+  },
+  {
+   "package": "mosquees",
+   "id": "43-0413",
+   "osm": "way/477333149",
+   "reason": "off_outline",
+   "metres": 51
+  },
+  {
+   "package": "mosquees",
+   "id": "44-0034",
+   "osm": "way/204999089",
+   "reason": "off_outline",
+   "metres": 49
+  },
+  {
+   "package": "mosquees",
+   "id": "44-0094",
+   "osm": "way/338703813",
+   "reason": "off_outline",
+   "metres": 105
+  },
+  {
+   "package": "mosquees",
+   "id": "44-0126",
+   "osm": "way/254009736",
+   "reason": "off_outline",
+   "metres": 68
+  },
+  {
+   "package": "mosquees",
+   "id": "46-0047",
+   "osm": "way/337390286",
+   "reason": "off_outline",
+   "metres": 31
+  },
+  {
+   "package": "mosquees",
+   "id": "46-0056",
+   "osm": "way/722364314",
+   "reason": "off_outline",
+   "metres": 79
+  },
+  {
+   "package": "mosquees",
+   "id": "46-0170",
+   "osm": "way/715713592",
+   "reason": "outline_unmeasured"
+  },
+  {
+   "package": "mosquees",
+   "id": "48-0033",
+   "osm": "way/308396305",
+   "reason": "off_outline",
+   "metres": 25
+  },
+  {
+   "package": "mosquees",
+   "id": "48-0145",
+   "osm": "way/1386614807",
+   "reason": "off_outline",
+   "metres": 33
+  },
+  {
+   "package": "mosquees",
+   "id": "49-0023",
+   "osm": "way/453364456",
+   "reason": "off_outline",
+   "metres": 24
+  },
+  {
+   "package": "mosquees",
+   "id": "49-0057",
+   "osm": "way/1001551103",
+   "reason": "off_outline",
+   "metres": 23
+  },
+  {
+   "package": "mosquees",
+   "id": "52-0018",
+   "osm": "way/641343081",
+   "reason": "off_outline",
+   "metres": 24
+  },
+  {
+   "package": "mosquees",
+   "id": "55-0141",
+   "osm": "way/369728454",
+   "reason": "off_outline",
+   "metres": 58
+  },
+  {
+   "package": "mosquees",
+   "id": "55-0203",
+   "osm": "way/404426362",
+   "reason": "off_outline",
+   "metres": 39
+  },
+  {
+   "package": "mosquees",
+   "id": "55-0223",
+   "osm": "way/289011320",
+   "reason": "off_outline",
+   "metres": 95
+  },
+  {
+   "package": "mosquees",
+   "id": "60-0080",
+   "osm": "way/980518321",
+   "reason": "off_outline",
+   "metres": 79
+  },
+  {
+   "package": "mosquees",
+   "id": "61-0036",
+   "osm": "way/449539123",
+   "reason": "off_outline",
+   "metres": 85
+  },
+  {
+   "package": "mosquees",
+   "id": "65-0131",
+   "osm": "way/255742394",
+   "reason": "off_outline",
+   "metres": 96
+  },
+  {
+   "package": "mosquees",
+   "id": "68-0252",
+   "osm": "way/503828338",
+   "reason": "off_outline",
+   "metres": 78
+  },
+  {
+   "package": "mosquees",
+   "id": "69-0012",
+   "osm": "way/310240825",
+   "reason": "off_outline",
+   "metres": 56
+  },
+  {
+   "package": "cliniques",
+   "id": "15-00050",
+   "osm": "way/1191501854",
+   "reason": "outline_unmeasured"
+  }
+ ]
+}

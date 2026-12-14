@@ -423,6 +423,74 @@
           "checked_at": "2026-10-01"
         }
       ]
+    },
+    {
+      "file": "institutions.json",
+      "record_id": "01916",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewed_at": "2026-12-14",
+      "expect": { "name_ar": "لايوجد" },
+      "patch": { "name_ar": null },
+      "notes": "The publisher's name field reads لايوجد ('none'), a placeholder, not a name. Cleared so the record publishes unnamed like the other 64 unnamed institutions, instead of a placeholder translated as a name (#611).",
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz",
+          "checked_at": "2026-12-14",
+          "note": "MJS SIG row refs.mjs of this record; its name field holds no facility name (#611)"
+        }
+      ]
+    },
+    {
+      "file": "institutions.json",
+      "record_id": "00444",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewed_at": "2026-12-14",
+      "expect": { "name": "/" },
+      "patch": { "name": null },
+      "notes": "The publisher's Latin name field reads '/', a placeholder, not a name. Cleared. Its Arabic name stays, and carries the translation. (#611)",
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz",
+          "checked_at": "2026-12-14",
+          "note": "MJS SIG row refs.mjs of this record; its Latin name field holds only '/' (#611)"
+        }
+      ]
+    },
+    {
+      "file": "institutions.json",
+      "record_id": "00445",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewed_at": "2026-12-14",
+      "expect": { "name": "/" },
+      "patch": { "name": null },
+      "notes": "The publisher's Latin name field reads '/', a placeholder, not a name. Cleared. (#611)",
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz",
+          "checked_at": "2026-12-14",
+          "note": "MJS SIG row refs.mjs of this record; its Latin name field holds only '/' (#611)"
+        }
+      ]
+    },
+    {
+      "file": "institutions.json",
+      "record_id": "00446",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewed_at": "2026-12-14",
+      "expect": { "name": "/" },
+      "patch": { "name": null },
+      "notes": "The publisher's Latin name field reads '/', a placeholder, not a name. Cleared. (#611)",
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz",
+          "checked_at": "2026-12-14",
+          "note": "MJS SIG row refs.mjs of this record; its Latin name field holds only '/' (#611)"
+        }
+      ]
     }
   ]
 }

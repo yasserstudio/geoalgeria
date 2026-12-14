@@ -226,7 +226,10 @@ function normWikidata(bindings) {
     if (!inAlgeria(lat, lng)) continue;
     const itemLabel = isQid(x.itemLabel?.value) ? null : str(x.itemLabel?.value);
     const nameAr = str(x.arLabel?.value) || (isArabic(itemLabel) ? itemLabel : null);
-    const nameFr = str(x.frLabel?.value) || (itemLabel && !isArabic(itemLabel) ? itemLabel : null);
+    // name_fr holds a French label only. The label service falls back to English, and
+    // most Algerian mosque items have only an English label: that stays in `name`, and
+    // translations/mosquees.json writes our French and Arabic (#496, Owner 12 Dec 2026).
+    const nameFr = str(x.frLabel?.value);
     byId.set(qid, {
       source: "wikidata",
       wikidata: qid,

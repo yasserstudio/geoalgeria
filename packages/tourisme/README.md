@@ -12,7 +12,7 @@
 
 </div>
 
-4,299 geocoded tourism sites across Algeria's 69 wilayas, **hotels**, attractions, historic
+4,258 geocoded tourism sites across Algeria's 69 wilayas, **hotels**, attractions, historic
 sites, thermal springs and protected areas, each with coordinates, wilaya linkage and source
 attribution. Sourced from **ASAL Geoportail** (thermal springs), **OpenStreetMap** (hotels,
 attractions, historic sites, parks) and **Wikidata** (heritage sites, museums, parks). Shipped
@@ -25,11 +25,11 @@ npm install @geoalgeria/tourisme
 ```js
 import tourisme from "@geoalgeria/tourisme";
 
-const everything = tourisme.all();               // 4,299
-const hotels = tourisme.lodging();               // 1,586
+const everything = tourisme.all();               // 4,258
+const hotels = tourisme.lodging();               // 1,571
 const springs = tourisme.thermalSprings();        // 282
 const inTipaza = tourisme.byWilaya(42);           // all tourism sites in wilaya 42
-const ruins = tourisme.byLayer("historic");       // 1,180 historic sites
+const ruins = tourisme.byLayer("historic");       // 1,178 historic sites
 
 // Everything has lat/lng – distance-sort, map, or nearest-site in a few lines.
 ```
@@ -46,12 +46,12 @@ const ruins = tourisme.byLayer("historic");       // 1,180 historic sites
 
 | Layer | Function | Count | Notes |
 | --- | --- | --- | --- |
-| Lodging | `lodging()` | **1,586** | hotels, hostels, guest houses, chalets, alpine huts |
-| Attractions | `attractions()` | **1,224** | museums, viewpoints, caves, waterfalls, zoos |
-| Historic | `historic()` | **1,180** | archaeological sites, ruins, monuments, forts, castles |
+| Lodging | `lodging()` | **1,571** | hotels, hostels, guest houses, chalets, alpine huts |
+| Attractions | `attractions()` | **1,200** | museums, viewpoints, caves, waterfalls, zoos |
+| Historic | `historic()` | **1,178** | archaeological sites, ruins, monuments, forts, castles |
 | Thermal springs | `thermalSprings()` | **282** | temperature, flow rate, altitude, minerality |
 | Parks | `parks()` | **27** | national parks, nature reserves, protected areas |
-| **Total** | `all()` | **4,299** | |
+| **Total** | `all()` | **4,258** | |
 
 Spanning **69 wilayas**. `wilaya_code` is linked against the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) wilaya model (69-wilaya scheme).
@@ -60,14 +60,23 @@ Spanning **69 wilayas**. `wilaya_code` is linked against the
 were removed on 2026-10-29: 15 on the lodging layer (military hotels, an army rest centre,
 the national army club, military housing), four on the historic layer (military housing, a
 naval command, a gendarmerie brigade, a named army base) and three gendarmerie units the
-attractions layer had picked up. Their ids are reserved for good in
+attractions layer had picked up. Police places followed on 2026-12-12: seven police hotels,
+hostels and rest centres and one police housing block on the lodging layer, and a judicial
+police brigade the attractions layer had picked up. A 3rd Military Region facility in service,
+tagged as a theme park on the attractions layer, followed the same day, with the Mers el-Kébir fort,
+which stands inside the naval base in service. Their ids are reserved for good in
 [`data/retired-ids.json`](data/retired-ids.json). Colonial-era military heritage stays:
-old forts, city walls, barracks and former French army camps are published as heritage.
+old forts, city walls, barracks, former French army camps and the CIEES launch pads used from
+1952 to 1967 are published as heritage.
 
 **Points with no real name are out too.** 22 OpenStreetMap points, 20 in Algiers and 2 in Boumerdès, 21
 artworks and one apartment, were removed on 2026-12-10: their only name was an inventory
 code ("112PA123456,87,IN,INV") or a bare number ("213406"), and no other tag named the
-place. Their ids are reserved in the same file.
+place. Their ids are reserved in the same file. Eight more followed on 2026-12-12: three palm
+plots in Ouargla numbered "2-10" to "2-12", a hotel named "2015" and four housing estates
+tagged as artworks or attractions ("435 logts", "Cité 96 logts", "Cite 800 log chahmi",
+"logement lpp -chantier-"). Twenty-two more left the same day, named only by a block, plot
+or survey label such as "A1", "CS2", "D1", "HR001" or "Îlot 616".
 
 ## Formats
 
@@ -92,9 +101,9 @@ const springs: ThermalSpring[] = tourisme.thermalSprings();
 
 ```
 data/
-  lodging.json            # 1,586 lodging entries
-  attractions.json        # 1,224 attractions
-  historic.json           # 1,180 historic sites
+  lodging.json            # 1,571 lodging entries
+  attractions.json        # 1,200 attractions
+  historic.json           # 1,178 historic sites
   thermal-springs.json    # 282 thermal springs
   parks.json              # 27 parks
   metadata.json           # sources, counts, coverage
@@ -135,7 +144,7 @@ correction moved into the wilaya a reform gave their commune (quality/overrides/
 which carry the `commune_code` the correction was derived from.
 
 Optional contact and classification fields are present where the source publishes them, and
-absent otherwise, never null. On lodging: `address` (208 records), `phone` (204, several
+absent otherwise, never null. On lodging: `address` (206 records), `phone` (204, several
 numbers `;`-separated as OSM tags them), `website` (84), `stars` (60) and `rooms` (24). On
 attractions: `description` (26). On historic sites: `heritage_status` (17, e.g.
 `"part of UNESCO World Heritage Site"`) and `heritage` (12, the OSM protection level).

@@ -12,7 +12,7 @@
 
 </div>
 
-3,907 post offices and 2,023 ATMs across Algeria, with **real postal codes**, bilingual (French / Arabic) names, GPS coordinates, and commune/wilaya linkage. Sourced from Algérie Poste, shipped as JSON, CSV, and GeoJSON. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
+3,907 post offices and 2,022 ATMs across Algeria, with **real postal codes**, bilingual (French / Arabic) names, GPS coordinates, and commune/wilaya linkage. Sourced from Algérie Poste, shipped as JSON, CSV, and GeoJSON. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash
 npm install @geoalgeria/poste
@@ -22,7 +22,7 @@ npm install @geoalgeria/poste
 import poste from "@geoalgeria/poste";
 
 const offices = poste.postOffices();   // 3,907
-const atms = poste.atms();             // 2,023
+const atms = poste.atms();             // 2,022
 
 // Post offices in a commune (joins GeoAlgeria's code_commune)
 const inAdrar = offices.filter((o) => o.commune_code === "0101");
@@ -42,7 +42,7 @@ const inAdrar = offices.filter((o) => o.commune_code === "0101");
 | Dataset | Count | Notes |
 | --- | --- | --- |
 | Post offices | **3,907** | each with its own postal code (`postal_code`) |
-| ATMs | **2,023** | Algérie Poste GAB network |
+| ATMs | **2,022** | Algérie Poste GAB network |
 
 ## Formats
 
@@ -67,7 +67,7 @@ const offices: PostOffice[] = poste.postOffices();
 ```
 data/
   postoffices.json            # 3,907 offices (array)
-  atms.json                   # 2,023 ATMs (array)
+  atms.json                   # 2,022 ATMs (array)
   metadata.json               # counts, sources, license, updated
   csv/postoffices.csv         # repo + Release bundle (not in npm tarball)
   csv/atms.csv
@@ -126,17 +126,21 @@ isn't geocoded); `geo_method` names how the point was obtained.
 Poste's own (`"publisher"`, 3,890 offices), or the Arabic commune when the name
 only repeats the commune's (`"derived"`, 4). `address_ar` is `name_ar` or
 `commune_ar` when `address` only repeats the office's name or its commune's
-(`"derived"`, 740 offices). Every other office has our reviewed translation
-(`"translation"`: 13 names, 3,167 addresses), so no office has a `null`
-`name_ar` or `address_ar`. Streets named after a person use the published Arabic
+(`"derived"`, 458 offices). Every other office has our reviewed translation
+(`"translation"`: 13 names, 2,896 addresses), so no office has a `null`
+`name_ar`. An address that only gives the office's own commune is `null`
+(`address` and `address_ar`, 553 offices). Streets named after a person use the published Arabic
 form for national figures and our own spelling otherwise. Garbled text in
 BaridiMap addresses ("CitÃ©") is repaired to what was meant ("Cité").
 
 **ATM** – same shape, keyed by `id`/`name`/`wilaya_code`/`postal_code` with
-`lat`/`lng`, plus a `status` field (`"OPEN"`, `"CLOSED (OFFLINE)"`, or the
-undocumented source value `"1"`). `commune_code` is populated for 90
+`lat`/`lng`, plus a `status` field: Algérie Poste's own status code at the time of the
+fetch, as published (`"OPEN"`, `"CLOSED (OFFLINE)"`, `"CLOSED (COMMS PROBLEM)"`,
+`"UNKNOWN"`, other `"CLOSED (...)"` codes, or the undocumented value `"1"`). `commune_code` is populated for 90
 corroborated records and is otherwise `null`; `address` is always `null`.
-ATMs have no `name_ar` and no `address_ar`.
+An ATM whose name is only a Commune of its wilaya, with at most a number
+("Kouba 2"), has that Commune's Arabic as `name_ar` (`name_ar_source`
+`"derived"`, 678 ATMs); other ATMs have no `name_ar`, and none has `address_ar`.
 
 ## Need the administrative divisions too?
 

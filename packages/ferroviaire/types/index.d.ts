@@ -32,6 +32,9 @@ export type GeoPrecision = "exact" | "approximate" | null;
  *  real Wikidata or OSM point. */
 export type GeoMethod = "osm_node" | "osm_way" | "wikidata";
 
+/** A reviewed correction from the package's correction ledger. */
+export type ReviewStatus = "corrected";
+
 /** External identifiers keyed by source system. At least one is present. */
 export interface Refs {
   /** Wikidata QID, present when the Station matched a Wikidata entity. */
@@ -50,6 +53,18 @@ export interface Station {
   name_fr: string | null;
   /** Arabic name, or null. */
   name_ar: string | null;
+  /** Where `name_ar` comes from (ADR 0007): "publisher" (the source's own) or
+   *  "translation" (ours, #497). Absent where `name` itself is Arabic: an
+   *  unmarked value is the source's own. */
+  name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
   wilaya_code: string;
   /** Commune (ONS) code as a 4-digit string, best-effort. Null when unresolved. */
@@ -83,6 +98,14 @@ export interface Station {
   operator: Operator | null;
   /** Transit network (tram/metro city network), or null when not applicable. */
   network: Network | null;
+  /** Present only when a reviewed correction was applied to this record. */
+  review_status?: ReviewStatus;
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction rests on. */
+  review_evidence?: string[];
 }
 
 /** One provenance entry in `metadata.sources[]`. */

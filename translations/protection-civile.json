@@ -1,0 +1,6114 @@
+{
+  "package": "protection-civile",
+  "fields": [
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "ar",
+      "script": "arabic",
+      "fill": {
+        "fr": "name_fr",
+        "en": "name_en"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية أدرار",
+      "fr": "Unité principale d'Adrar",
+      "en": "Adrar Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية زاوية كنتة",
+      "fr": "Unité secondaire de Zaouiet Kounta",
+      "en": "Zaouiet Kounta Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولف",
+      "fr": "Unité secondaire d'Aoulef",
+      "en": "Aoulef Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية رقان",
+      "fr": "Unité secondaire de Reggane",
+      "en": "Reggane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مدرية الحماية المدنية أدرار",
+      "fr": "Direction de la protection civile d'Adrar",
+      "en": "Adrar Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تسابيت",
+      "fr": "Unité secondaire de Tsabit",
+      "en": "Tsabit Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم فنوغيل",
+      "fr": "Poste avancé de Fenoughil",
+      "en": "Fenoughil Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية أدرار(تفتح قريبا)",
+      "fr": "Unité principale d'Adrar (ouvre bientôt)",
+      "en": "Adrar Main Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بني حواء",
+      "fr": "Unité secondaire de Beni Haoua",
+      "en": "Beni Haoua Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تنس",
+      "fr": "Unité secondaire de Tenes",
+      "en": "Tenes Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية تنس",
+      "fr": "Unité maritime de Tenes",
+      "en": "Tenes Maritime Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع سيدي عكاشة",
+      "fr": "Unité sectorielle de Sidi Akkacha",
+      "en": "Sidi Akkacha Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بوزغاية",
+      "fr": "Unité sectorielle de Bouzeghaia",
+      "en": "Bouzeghaia Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الشطية",
+      "fr": "Unité sectorielle de Chettia",
+      "en": "Chettia Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أبو الحسن",
+      "fr": "Unité secondaire d'Abou El Hassane",
+      "en": "Abou El Hassane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تاوقريت",
+      "fr": "Unité secondaire de Taougrit",
+      "en": "Taougrit Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين مران",
+      "fr": "Unité secondaire d'Ain Merane",
+      "en": "Ain Merane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوقادير",
+      "fr": "Unité secondaire de Boukadir",
+      "en": "Boukadir Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع وادي سلي",
+      "fr": "Unité sectorielle d'Oued Sly",
+      "en": "Oued Sly Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولاد بن عبد القادر",
+      "fr": "Unité secondaire d'Ouled Ben Abdelkader",
+      "en": "Ouled Ben Abdelkader Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الشرفة_الشلف",
+      "fr": "Poste avancé de Chorfa, Chlef",
+      "en": "Chorfa Forward Post, Chlef",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع سنجاس",
+      "fr": "Unité sectorielle de Sendjas",
+      "en": "Sendjas Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الكريمية",
+      "fr": "Unité secondaire d'El Karimia",
+      "en": "El Karimia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وادي الفضة",
+      "fr": "Unité secondaire d'Oued Fodda",
+      "en": "Oued Fodda Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الزبوجة",
+      "fr": "Unité secondaire de Zeboudja",
+      "en": "Zeboudja Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع أم الدروع",
+      "fr": "Unité sectorielle d'Oum Drou",
+      "en": "Oum Drou Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الحمادية_الشلف",
+      "fr": "Poste avancé de Hamadia, Chlef",
+      "en": "Hamadia Forward Post, Chlef",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية الشلف",
+      "fr": "Unité principale de Chlef",
+      "en": "Chlef Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بني راشد",
+      "fr": "Unité sectorielle de Beni Rached",
+      "en": "Beni Rached Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية الشلف",
+      "fr": "Direction de la protection civile de Chlef",
+      "en": "Chlef Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولاد فارس",
+      "fr": "Unité secondaire d'Ouled Fares",
+      "en": "Ouled Fares Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بوقادير",
+      "fr": "Poste avancé de Boukadir",
+      "en": "Boukadir Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع تاجنة",
+      "fr": "Unité sectorielle de Tadjena",
+      "en": "Tadjena Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية المرسى",
+      "fr": "Unité secondaire d'El Marsa",
+      "en": "El Marsa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قصر الحيران",
+      "fr": "Unité secondaire de Ksar El Hirane",
+      "en": "Ksar El Hirane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية الأغواط",
+      "fr": "Unité principale de Laghouat",
+      "en": "Laghouat Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حاسي الرمل",
+      "fr": "Unité secondaire de Hassi R'Mel",
+      "en": "Hassi R'Mel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين ماضي",
+      "fr": "Unité secondaire d'Aïn Madhi",
+      "en": "Aïn Madhi Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية الأغواط",
+      "fr": "Direction de la protection civile de Laghouat",
+      "en": "Laghouat Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي مخلوف",
+      "fr": "Unité secondaire de Sidi Makhlouf",
+      "en": "Sidi Makhlouf Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم المقدر_الأغواط",
+      "fr": "Poste avancé de Mekdar, Laghouat",
+      "en": "Mekdar Forward Post, Laghouat",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بليل_حاسي الرمل",
+      "fr": "Poste avancé de Belil, Hassi R'Mel",
+      "en": "Belil Forward Post, Hassi R'Mel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع حاسي الدلاعة",
+      "fr": "Unité sectorielle de Hassi Delaa",
+      "en": "Hassi Delaa Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع تاجرونة",
+      "fr": "Unité sectorielle de Tadjrouna",
+      "en": "Tadjrouna Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قصرالصباحي",
+      "fr": "Unité secondaire de Ksar Sbahi",
+      "en": "Ksar Sbahi Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين البيضاء",
+      "fr": "Unité secondaire d'Ain Beida",
+      "en": "Ain Beida Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية فكرينة",
+      "fr": "Unité secondaire de Fkirina",
+      "en": "Fkirina Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مسكيانة",
+      "fr": "Unité secondaire de Meskiana",
+      "en": "Meskiana Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين فكرون",
+      "fr": "Unité secondaire d'Ain Fekroun",
+      "en": "Ain Fekroun Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين كرشة",
+      "fr": "Unité secondaire d'Ain Kercha",
+      "en": "Ain Kercha Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين مليلة",
+      "fr": "Unité secondaire d'Ain M'lila",
+      "en": "Ain M'lila Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سوق نعمان",
+      "fr": "Unité secondaire de Souk Naamane",
+      "en": "Souk Naamane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية أم البواقي",
+      "fr": "Unité principale d'Oum El Bouaghi",
+      "en": "Oum El Bouaghi Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيقوس",
+      "fr": "Unité secondaire de Sigus",
+      "en": "Sigus Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية أم البواقي",
+      "fr": "Direction de la protection civile d'Oum El Bouaghi",
+      "en": "Oum El Bouaghi Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الضلعة",
+      "fr": "Unité secondaire de Dhalaa",
+      "en": "Dhalaa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين ببوش",
+      "fr": "Unité secondaire d'Ain Babouche",
+      "en": "Ain Babouche Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بريش",
+      "fr": "Unité secondaire de Berriche",
+      "en": "Berriche Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم أولاد حملة",
+      "fr": "Poste avancé d'Ouled Hamla",
+      "en": "Ouled Hamla Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بئر الشهداء(يفتح قريبا)",
+      "fr": "Poste avancé de Bir Chouhada (ouvre bientôt)",
+      "en": "Bir Chouhada Forward Post (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سريانة",
+      "fr": "Unité secondaire de Seriana",
+      "en": "Seriana Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين جاسر",
+      "fr": "Unité secondaire d'Ain Djasser",
+      "en": "Ain Djasser Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مروانة",
+      "fr": "Unité secondaire de Merouana",
+      "en": "Merouana Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية رأس العيون",
+      "fr": "Unité secondaire de Ras El Aïoun",
+      "en": "Ras El Aïoun Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية نقاوس",
+      "fr": "Unité secondaire de N'Gaous",
+      "en": "N'Gaous Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين التوتة",
+      "fr": "Unité secondaire d'Aïn Touta",
+      "en": "Aïn Touta Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تكوت",
+      "fr": "Unité secondaire de T'Kout",
+      "en": "T'Kout Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أريس",
+      "fr": "Unité secondaire d'Arris",
+      "en": "Arris Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية منعة",
+      "fr": "Unité secondaire de Menaa",
+      "en": "Menaa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تيمقاد",
+      "fr": "Unité secondaire de Timgad",
+      "en": "Timgad Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الشمرة",
+      "fr": "Unité secondaire de Chemora",
+      "en": "Chemora Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية المعذر",
+      "fr": "Unité secondaire d'Elmadher",
+      "en": "Elmadher Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عين ياقوت",
+      "fr": "Unité sectorielle d'Ain Yagout",
+      "en": "Ain Yagout Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية باتنة",
+      "fr": "Unité principale de Batna",
+      "en": "Batna Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية باتنة",
+      "fr": "Direction de la protection civile de Batna",
+      "en": "Batna Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم باتنة",
+      "fr": "Poste avancé de Batna",
+      "en": "Batna Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع حملة",
+      "fr": "Unité sectorielle de Hamla",
+      "en": "Hamla Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات جرمة",
+      "fr": "Centre de secours routier de Djerma",
+      "en": "Djerma Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ثنية العابد(تفتح قريبا)",
+      "fr": "Unité secondaire de Teniet El Abed (ouvre bientôt)",
+      "en": "Teniet El Abed Secondary Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أوقاس",
+      "fr": "Unité secondaire d'Aokas",
+      "en": "Aokas Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سوق الإثنين",
+      "fr": "Unité secondaire de Souk El Tenine",
+      "en": "Souk El Tenine Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية بجاية",
+      "fr": "Unité maritime de Bejaia",
+      "en": "Bejaia Maritime Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية إغيل علي",
+      "fr": "Unité secondaire d'Ighil-Ali",
+      "en": "Ighil-Ali Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تازمالت",
+      "fr": "Unité secondaire de Tazmalt",
+      "en": "Tazmalt Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية صدوق",
+      "fr": "Unité secondaire de Seddouk",
+      "en": "Seddouk Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية آقبو",
+      "fr": "Unité secondaire d'Akbou",
+      "en": "Akbou Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية بجاية",
+      "fr": "Direction de la protection civile de Bejaia",
+      "en": "Bejaia Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية بجاية",
+      "fr": "Unité principale de Bejaia",
+      "en": "Bejaia Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية القصر",
+      "fr": "Unité secondaire d'El Kseur",
+      "en": "El Kseur Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أميزور",
+      "fr": "Unité secondaire d'Amizour",
+      "en": "Amizour Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تيشي",
+      "fr": "Unité secondaire de Tichy",
+      "en": "Tichy Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية خراطة",
+      "fr": "Unité secondaire de Kherrata",
+      "en": "Kherrata Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات برج ميرة_ تاسكريوت",
+      "fr": "Centre de secours routier de Bordj Mira, Taskriout",
+      "en": "Bordj Mira Road Rescue Centre, Taskriout",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع وادي غير",
+      "fr": "Unité sectorielle d'Oued Ghir",
+      "en": "Oued Ghir Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع أكفادو",
+      "fr": "Unité sectorielle d'Akfadou",
+      "en": "Akfadou Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي عيش",
+      "fr": "Unité secondaire de Sidi-Aich",
+      "en": "Sidi-Aich Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أذكار",
+      "fr": "Unité secondaire d'Adekar",
+      "en": "Adekar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم افلاين الماثن",
+      "fr": "Poste avancé de Fenaia Il Maten",
+      "en": "Fenaia Il Maten Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع تيزي نبربر",
+      "fr": "Unité sectorielle de Tizi-N'berber",
+      "en": "Tizi-N'berber Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بني معوش",
+      "fr": "Unité secondaire de Benimaouche",
+      "en": "Benimaouche Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية شميني",
+      "fr": "Unité secondaire de Chemini",
+      "en": "Chemini Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية اوزلاقن",
+      "fr": "Unité secondaire d'Ouzellaguen",
+      "en": "Ouzellaguen Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بسكرة",
+      "fr": "Unité secondaire de Biskra",
+      "en": "Biskra Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية طولقة",
+      "fr": "Unité secondaire de Tolga",
+      "en": "Tolga Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أورلال",
+      "fr": "Unité secondaire d'Ourlal",
+      "en": "Ourlal Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي عقبة",
+      "fr": "Unité secondaire de Sidi Okba",
+      "en": "Sidi Okba Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية زريبة الوادي",
+      "fr": "Unité secondaire de Zeribet El Oued",
+      "en": "Zeribet El Oued Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية بسكرة",
+      "fr": "Unité principale de Biskra",
+      "en": "Biskra Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية بسكرة",
+      "fr": "Direction de la protection civile de Biskra",
+      "en": "Biskra Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع شتمة",
+      "fr": "Unité sectorielle de Chetma",
+      "en": "Chetma Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مشونش(تفتح قريبا)",
+      "fr": "Unité secondaire de M'Chounèche (ouvre bientôt)",
+      "en": "M'Chounèche Secondary Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بن زيرق_بشار",
+      "fr": "Poste avancé de Ben Zirek, Bechar",
+      "en": "Ben Zirek Forward Post, Bechar",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بني ونيف",
+      "fr": "Unité secondaire de Beni-Ounif",
+      "en": "Beni-Ounif Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية القنادسة",
+      "fr": "Unité secondaire de Kenadsa",
+      "en": "Kenadsa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الاحمر",
+      "fr": "Unité secondaire de Lahmar",
+      "en": "Lahmar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تاغيت",
+      "fr": "Unité secondaire de Taghit",
+      "en": "Taghit Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية بشار",
+      "fr": "Unité principale de Bechar",
+      "en": "Bechar Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الدبدابة_بشار",
+      "fr": "Poste avancé de Debdaba, Bechar",
+      "en": "Debdaba Forward Post, Bechar",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم حماقير_عرق فراج",
+      "fr": "Poste avancé de Hammaguir, Erg-Ferradj",
+      "en": "Hammaguir Forward Post, Erg-Ferradj",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية بشار",
+      "fr": "Direction de la protection civile de Bechar",
+      "en": "Bechar Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العبادلة",
+      "fr": "Unité secondaire d'Abadla",
+      "en": "Abadla Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مفتاح",
+      "fr": "Unité secondaire de Meftah",
+      "en": "Meftah Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الأربعاء",
+      "fr": "Unité secondaire de Larbaa",
+      "en": "Larbaa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوقرة",
+      "fr": "Unité secondaire de Bougara",
+      "en": "Bougara Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوعينان",
+      "fr": "Unité secondaire de Bouinan",
+      "en": "Bouinan Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوفاريك",
+      "fr": "Unité secondaire de Boufarik",
+      "en": "Boufarik Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وادي العلايق",
+      "fr": "Unité secondaire d'Oued El Alleug",
+      "en": "Oued El Alleug Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الشفة",
+      "fr": "Unité sectorielle de Chiffa",
+      "en": "Chiffa Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العفرون",
+      "fr": "Unité secondaire d'El-Affroun",
+      "en": "El-Affroun Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بني مراد",
+      "fr": "Unité sectorielle de Beni Mered",
+      "en": "Beni Mered Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولاد يعيش",
+      "fr": "Unité secondaire d'Ouled Yaich",
+      "en": "Ouled Yaich Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية البليدة",
+      "fr": "Unité principale de Blida",
+      "en": "Blida Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية موزاية",
+      "fr": "Unité secondaire de Mouzaia",
+      "en": "Mouzaia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية البليدة",
+      "fr": "Direction de la protection civile de Blida",
+      "en": "Blida Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بوعرفة",
+      "fr": "Unité sectorielle de Bouarfa",
+      "en": "Bouarfa Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع وادي جر",
+      "fr": "Unité sectorielle d'Oued Djer",
+      "en": "Oued Djer Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع صوحان",
+      "fr": "Unité sectorielle de Souhane",
+      "en": "Souhane Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الصومعة",
+      "fr": "Unité sectorielle de Soumaa",
+      "en": "Soumaa Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم باب الدزاير_البليدة",
+      "fr": "Poste avancé de Bab Dzair, Blida",
+      "en": "Bab Dzair Forward Post, Blida",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع حمام ملوان",
+      "fr": "Unité sectorielle de Hammam Elouane",
+      "en": "Hammam Elouane Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم البليدة",
+      "fr": "Poste avancé de Blida",
+      "en": "Blida Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الشريعة",
+      "fr": "Unité sectorielle de Chrea",
+      "en": "Chrea Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الأخضرية",
+      "fr": "Unité secondaire de Lakhdaria",
+      "en": "Lakhdaria Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قادرية",
+      "fr": "Unité secondaire de Kadiria",
+      "en": "Kadiria Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سور الغزلان",
+      "fr": "Unité secondaire de Sour El Ghozlane",
+      "en": "Sour El Ghozlane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بودربالة",
+      "fr": "Unité sectorielle de Bouderbala",
+      "en": "Bouderbala Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عمر",
+      "fr": "Unité sectorielle d'Aomar",
+      "en": "Aomar Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الحيزر",
+      "fr": "Unité secondaire de Haizer",
+      "en": "Haizer Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين بسام",
+      "fr": "Unité secondaire d'Ain-Bessem",
+      "en": "Ain-Bessem Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الهاشمية",
+      "fr": "Unité secondaire d'El Hachimia",
+      "en": "El Hachimia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم سور الغزلان",
+      "fr": "Poste avancé de Sour El Ghozlane",
+      "en": "Sour El Ghozlane Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بشلول",
+      "fr": "Unité secondaire de Bechloul",
+      "en": "Bechloul Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مشدالة",
+      "fr": "Unité secondaire de M Chedallah",
+      "en": "M Chedallah Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع ديرة",
+      "fr": "Unité sectorielle de Dirah",
+      "en": "Dirah Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية برج أوخريص",
+      "fr": "Unité secondaire de Bordj Okhriss",
+      "en": "Bordj Okhriss Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بئر أغبالو",
+      "fr": "Unité secondaire de Bir Ghbalou",
+      "en": "Bir Ghbalou Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية البويرة",
+      "fr": "Unité principale de Bouira",
+      "en": "Bouira Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية البويرة",
+      "fr": "Direction de la protection civile de Bouira",
+      "en": "Bouira Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الجباحية",
+      "fr": "Poste avancé de Djebahia",
+      "en": "Djebahia Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع وادي البردي",
+      "fr": "Unité sectorielle d'Oued El Berdi",
+      "en": "Oued El Berdi Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم تيكجدة_الأسنام",
+      "fr": "Poste avancé de Tikjda, El Asnam",
+      "en": "Tikjda Forward Post, El Asnam",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم حركات_البويرة",
+      "fr": "Poste avancé de Harakat, Bouira",
+      "en": "Harakat Forward Post, Bouira",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الحضائر_البويرة",
+      "fr": "Poste avancé de El Hadhair, Bouira",
+      "en": "El Hadhair Forward Post, Bouira",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع أغبالو",
+      "fr": "Unité sectorielle d'Aghbalou",
+      "en": "Aghbalou Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع العجيبة",
+      "fr": "Unité sectorielle d'El Adjiba",
+      "en": "El Adjiba Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سوق الخميس",
+      "fr": "Unité secondaire de Souk El Khemis",
+      "en": "Souk El Khemis Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع أهل القصر",
+      "fr": "Unité sectorielle d'Ahl El Ksar",
+      "en": "Ahl El Ksar Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع أحنيف",
+      "fr": "Unité sectorielle de Hanif",
+      "en": "Hanif Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية ومركز الإتقان العملياتي(تفتح قريبا)",
+      "fr": "Unité principale et centre d'excellence opérationnelle (ouvre bientôt)",
+      "en": "Main Unit and Operational Excellence Centre (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية تامنغست",
+      "fr": "Direction de la protection civile de Tamanrasset",
+      "en": "Tamanrasset Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية تامنغست",
+      "fr": "Unité principale de Tamanrasset",
+      "en": "Tamanrasset Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع إن أمقل",
+      "fr": "Unité sectorielle d'Ain Amguel",
+      "en": "Ain Amguel Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم قرية أراك_إن أمقل",
+      "fr": "Poste avancé du village d'Arak, Ain Amguel",
+      "en": "Arak Village Forward Post, Ain Amguel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم تهقارت_تامنغست",
+      "fr": "Poste avancé de Tahaggart, Tamanrasset",
+      "en": "Tahaggart Forward Post, Tamanrasset",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيلت",
+      "fr": "Unité secondaire de Silet",
+      "en": "Silet Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تاظروك",
+      "fr": "Unité secondaire de Tazrouk",
+      "en": "Tazrouk Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الماء الابيض",
+      "fr": "Unité secondaire d'El Ma Labiod",
+      "en": "El Ma Labiod Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية تبسة",
+      "fr": "Unité principale de Tébessa",
+      "en": "Tébessa Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية تبسة",
+      "fr": "Direction de la protection civile de Tébessa",
+      "en": "Tébessa Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الشريعة",
+      "fr": "Unité secondaire de Cheria",
+      "en": "Cheria Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العوينات",
+      "fr": "Unité secondaire d'El Aouinet",
+      "en": "El Aouinet Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الونزة",
+      "fr": "Unité secondaire d'Ouenza",
+      "en": "Ouenza Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الكويف",
+      "fr": "Unité secondaire d'El Kouif",
+      "en": "El Kouif Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العقلة",
+      "fr": "Unité secondaire d'El Ogla",
+      "en": "El Ogla Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الحمامات",
+      "fr": "Unité sectorielle de Hammamet",
+      "en": "Hammamet Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بكارية",
+      "fr": "Unité sectorielle de Bekkaria",
+      "en": "Bekkaria Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الوشواشة_الونزة",
+      "fr": "Poste avancé d'Ouachouacha, Ouenza",
+      "en": "Ouachouacha Forward Post, Ouenza",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع باب زياتين_تبسة",
+      "fr": "Unité sectorielle de Bab Ziatine, Tébessa",
+      "en": "Bab Ziatine Sector Unit, Tébessa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مرسط",
+      "fr": "Unité secondaire de Morsott",
+      "en": "Morsott Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الشريعة",
+      "fr": "Poste avancé de Cheria",
+      "en": "Cheria Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم أم علي(يفتح قريبا)",
+      "fr": "Poste avancé d'Oum Ali (ouvre bientôt)",
+      "en": "Oum Ali Forward Post (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عين الزرقاء",
+      "fr": "Poste avancé d'Ain Zerga",
+      "en": "Ain Zerga Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مغنية",
+      "fr": "Unité secondaire de Maghnia",
+      "en": "Maghnia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الغزوات",
+      "fr": "Poste avancé de Ghazaouet",
+      "en": "Ghazaouet Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ندرومة",
+      "fr": "Unité secondaire de Nédroma",
+      "en": "Nédroma Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الرمشي",
+      "fr": "Unité secondaire de Remchi",
+      "en": "Remchi Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بن سكران",
+      "fr": "Unité secondaire de Bensekrane",
+      "en": "Bensekrane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سبدو",
+      "fr": "Unité secondaire de Sebdou",
+      "en": "Sebdou Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بني سنوس",
+      "fr": "Unité secondaire de Béni Snous",
+      "en": "Béni Snous Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية صبرة",
+      "fr": "Unité secondaire de Sabra",
+      "en": "Sabra Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولاد ميمون",
+      "fr": "Unité secondaire d'Ouled Mimoun",
+      "en": "Ouled Mimoun Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم باب وهران_تلمسان",
+      "fr": "Poste avancé de Bab Oran, Tlemcen",
+      "en": "Bab Oran Forward Post, Tlemcen",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية تلمسان",
+      "fr": "Unité principale de Tlemcen",
+      "en": "Tlemcen Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية المنصورة",
+      "fr": "Direction de la protection civile de Mansourah",
+      "en": "Mansourah Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بوكانون_مسيردة الفواقة",
+      "fr": "Poste avancé de Boukanoun, Msirda Fouaga",
+      "en": "Boukanoun Forward Post, Msirda Fouaga",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية باب العسة",
+      "fr": "Unité secondaire de Bab El Assa",
+      "en": "Bab El Assa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم شتوان",
+      "fr": "Poste avancé de Chetouane",
+      "en": "Chetouane Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الرمشي",
+      "fr": "Poste avancé de Remchi",
+      "en": "Remchi Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات كبيريت_الرمشي",
+      "fr": "Centre de secours routier de Kebirit, Remchi",
+      "en": "Kebirit Road Rescue Centre, Remchi",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم لالة ستي_تلمسان",
+      "fr": "Poste avancé de Lalla Setti, Tlemcen",
+      "en": "Lalla Setti Forward Post, Tlemcen",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الحناية",
+      "fr": "Unité secondaire de Hennaya",
+      "en": "Hennaya Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم مرسى بن مهيدي",
+      "fr": "Poste avancé de Marsa Ben M'Hidi",
+      "en": "Marsa Ben M'Hidi Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الغزوات",
+      "fr": "Unité secondaire de Ghazaouet",
+      "en": "Ghazaouet Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم هنين",
+      "fr": "Poste avancé de Honaïne",
+      "en": "Honaïne Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عين تالوت",
+      "fr": "Poste avancé d'Aïn Tallout",
+      "en": "Aïn Tallout Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية تيارت",
+      "fr": "Direction de la protection civile de Tiaret",
+      "en": "Tiaret Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية رحوية",
+      "fr": "Unité secondaire de Rahouia",
+      "en": "Rahouia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مشرع الصفاء",
+      "fr": "Unité secondaire de Mechraa Sfa",
+      "en": "Mechraa Sfa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية السوقر",
+      "fr": "Unité secondaire de Sougueur",
+      "en": "Sougueur Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين الذهب",
+      "fr": "Unité secondaire d'Aïn Deheb",
+      "en": "Aïn Deheb Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين كرمس",
+      "fr": "Unité secondaire d'Aïn Kermes",
+      "en": "Aïn Kermes Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية فرندة",
+      "fr": "Unité secondaire de Frenda",
+      "en": "Frenda Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية تيارت",
+      "fr": "Unité principale de Tiaret",
+      "en": "Tiaret Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع تاخمرت",
+      "fr": "Unité sectorielle de Takhemaret",
+      "en": "Takhemaret Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مدروسة",
+      "fr": "Unité secondaire de Medroussa",
+      "en": "Medroussa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وادي ليلي",
+      "fr": "Unité secondaire d'Oued Lili",
+      "en": "Oued Lili Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم دهموني",
+      "fr": "Poste avancé de Dahmouni",
+      "en": "Dahmouni Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية المهدية",
+      "fr": "Unité secondaire de Mahdia",
+      "en": "Mahdia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ذراع الميزان",
+      "fr": "Unité secondaire de Draa-El-Mizan",
+      "en": "Draa-El-Mizan Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تقزرت",
+      "fr": "Unité secondaire de Tigzirt",
+      "en": "Tigzirt Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أزفون",
+      "fr": "Unité secondaire d'Azeffoun",
+      "en": "Azeffoun Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوزقن",
+      "fr": "Unité secondaire de Bouzeguene",
+      "en": "Bouzeguene Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية تيزي وزو",
+      "fr": "Direction de la protection civile de Tizi-Ouzou",
+      "en": "Tizi-Ouzou Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الاربعاء نايث اراثن",
+      "fr": "Unité secondaire de Larbaa Nath Irathen",
+      "en": "Larbaa Nath Irathen Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين الحمام",
+      "fr": "Unité secondaire d'Ain-El-Hammam",
+      "en": "Ain-El-Hammam Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية تيزي وزو",
+      "fr": "Unité principale de Tizi-Ouzou",
+      "en": "Tizi-Ouzou Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية واسيف",
+      "fr": "Unité secondaire d'Ouacif",
+      "en": "Ouacif Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية واضية",
+      "fr": "Unité secondaire d'Ouadhias",
+      "en": "Ouadhias Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ذراع بن خدة",
+      "fr": "Unité secondaire de Draa-Ben-Khedda",
+      "en": "Draa-Ben-Khedda Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عزازقة",
+      "fr": "Unité secondaire d'Azazga",
+      "en": "Azazga Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية تقزيرت",
+      "fr": "Unité maritime de Tigzirt",
+      "en": "Tigzirt Maritime Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تيزي غنيف",
+      "fr": "Unité secondaire de Tizi-Gheniff",
+      "en": "Tizi-Gheniff Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بني دوالة",
+      "fr": "Unité secondaire de Beni-Douala",
+      "en": "Beni-Douala Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم تيزي وزو",
+      "fr": "Poste avancé de Tizi-Ouzou",
+      "en": "Tizi-Ouzou Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات تيزي راشد",
+      "fr": "Centre de secours routier de Tizi-Rached",
+      "en": "Tizi-Rached Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ماكودة",
+      "fr": "Unité secondaire de Makouda",
+      "en": "Makouda Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوغني",
+      "fr": "Unité secondaire de Boghni",
+      "en": "Boghni Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية واقنون(تفتح قريبا)",
+      "fr": "Unité secondaire d'Ouaguenoun (ouvre bientôt)",
+      "en": "Ouaguenoun Secondary Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وادي السمار",
+      "fr": "Unité secondaire d'Oued Smar",
+      "en": "Oued Smar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم  مطارالجزائر_الدار البيضاء",
+      "fr": "Poste avancé de l'aéroport d'Alger, Dar El Beida",
+      "en": "Algiers Airport Forward Post, Dar El Beida",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الرويبة",
+      "fr": "Unité secondaire de Rouiba",
+      "en": "Rouiba Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الرغاية",
+      "fr": "Unité sectorielle de Reghaia",
+      "en": "Reghaia Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع باب الوادى",
+      "fr": "Unité sectorielle de Bab El Oued",
+      "en": "Bab El Oued Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع أربعة مدافع_الجزائر الوسطى",
+      "fr": "Unité sectorielle de Quatre Canons, Alger Centre",
+      "en": "Quatre Canons Sector Unit, Alger Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية زرالدة",
+      "fr": "Unité secondaire de Zeralda",
+      "en": "Zeralda Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات حديقة التسلية_حسين داي",
+      "fr": "Centre de secours routier du Parc d'attractions, Hussein Dey",
+      "en": "Amusement Park Road Rescue Centre, Hussein Dey",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات عين النعجة_القبة",
+      "fr": "Centre de secours routier d'Ain Naadja, Kouba",
+      "en": "Ain Naadja Road Rescue Centre, Kouba",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عين البنيان",
+      "fr": "Unité sectorielle d'Ain Benian",
+      "en": "Ain Benian Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية سيدي فرج_سطاوالي",
+      "fr": "Unité maritime de Sidi Fredj, Staoueli",
+      "en": "Sidi Fredj Maritime Unit, Staoueli",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية  لابروفال_القبة",
+      "fr": "Unité secondaire de La Provalle, Kouba",
+      "en": "La Provalle Secondary Unit, Kouba",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع محمد بلوزداد",
+      "fr": "Unité sectorielle de Mohamed Belouzdad",
+      "en": "Mohamed Belouzdad Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بئر توتة",
+      "fr": "Unité secondaire de Bir Touta",
+      "en": "Bir Touta Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الحراش",
+      "fr": "Unité sectorielle d'El Harrach",
+      "en": "El Harrach Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بني مسوس",
+      "fr": "Unité sectorielle de Beni Messous",
+      "en": "Beni Messous Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع المرادية",
+      "fr": "Unité sectorielle d'El Mouradia",
+      "en": "El Mouradia Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عين طاية",
+      "fr": "Unité sectorielle d'Ain Taya",
+      "en": "Ain Taya Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الشراقة",
+      "fr": "Unité secondaire de Cheraga",
+      "en": "Cheraga Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع لابريجة_سطاولي",
+      "fr": "Unité sectorielle de La Bridja, Staoueli",
+      "en": "La Bridja Sector Unit, Staoueli",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية خليفي_الجزائر الوسطى",
+      "fr": "Unité secondaire de Khelifi, Alger Centre",
+      "en": "Khelifi Secondary Unit, Alger Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع سوريكال_برج الكيفان",
+      "fr": "Unité sectorielle de Sorecal, Bordj El Kiffan",
+      "en": "Sorecal Sector Unit, Bordj El Kiffan",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الدرارية",
+      "fr": "Unité sectorielle de Draria",
+      "en": "Draria Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الحمامات الرومانية",
+      "fr": "Unité sectorielle des Bains romains",
+      "en": "Roman Baths Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية ميناء الجزائر_الجزائر الوسطى",
+      "fr": "Unité maritime du port d'Alger, Alger Centre",
+      "en": "Alger Port Maritime Unit, Alger Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الكالتوس",
+      "fr": "Unité sectorielle des Eucalyptus",
+      "en": "Les Eucalyptus Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الدويرة",
+      "fr": "Unité sectorielle de Douira",
+      "en": "Douira Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بئر مراد رايس",
+      "fr": "Unité secondaire de Bir Mourad Rais",
+      "en": "Bir Mourad Rais Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم نادي الصنوبر_الشراقة",
+      "fr": "Poste avancé de Club des Pins, Cheraga",
+      "en": "Club des Pins Forward Post, Cheraga",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حي الموز_المحمدية",
+      "fr": "Unité secondaire de Hai El Mouz, Mohammadia",
+      "en": "Hai El Mouz Secondary Unit, Mohammadia",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية زميرلي_الحراش",
+      "fr": "Unité principale de Zemirli, El Harrach",
+      "en": "Zemirli Main Unit, El Harrach",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع السويدانية",
+      "fr": "Unité sectorielle de Souidania",
+      "en": "Souidania Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع براقي",
+      "fr": "Unité sectorielle de Baraki",
+      "en": "Baraki Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بولوغين ابن زيري",
+      "fr": "Unité secondaire de Bologhine Ibnou Ziri",
+      "en": "Bologhine Ibnou Ziri Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي موسى",
+      "fr": "Unité secondaire de Sidi Moussa",
+      "en": "Sidi Moussa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي يوسف_بوزريعة",
+      "fr": "Unité secondaire de Sidi Youcef, Bouzareah",
+      "en": "Sidi Youcef Secondary Unit, Bouzareah",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع البرج البحري",
+      "fr": "Unité sectorielle de Bordj El Bahri",
+      "en": "Bordj El Bahri Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع جسر قسنطينة",
+      "fr": "Unité sectorielle de Djasr Kasentina",
+      "en": "Djasr Kasentina Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بن طلحة_براقي",
+      "fr": "Unité sectorielle de Bentalha, Baraki",
+      "en": "Bentalha Sector Unit, Baraki",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع السباعات_الرويبة",
+      "fr": "Unité sectorielle de Sebaat, Rouiba",
+      "en": "Sebaat Sector Unit, Rouiba",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سبالة_الدرارية",
+      "fr": "Unité secondaire de Sebala, Draria",
+      "en": "Sebala Secondary Unit, Draria",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عين الكحلة_هراوة",
+      "fr": "Unité sectorielle d'Ain El Kahla, Herraoua",
+      "en": "Ain El Kahla Sector Unit, Herraoua",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية الجزائر_الحراش",
+      "fr": "Direction de la protection civile d'Alger, El Harrach",
+      "en": "Alger, El Harrach Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الوطنية للتدريب و التدخل_الدار البيضاء",
+      "fr": "Unité nationale de formation et d'intervention, Dar El Beida",
+      "en": "National Training and Intervention Unit, Dar El Beida",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المديرية العامة للحماية المدنية_حيدرة",
+      "fr": "Direction générale de la protection civile, Hydra",
+      "en": "General Directorate of Civil Protection, Hydra",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي عبد الله_المعالمة",
+      "fr": "Unité secondaire de Sidi Abdellah, Maalma",
+      "en": "Sidi Abdellah Secondary Unit, Maalma",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم حديقة الحيوانات_بن عكنون",
+      "fr": "Poste avancé du Zoo, Ben Aknoun",
+      "en": "Zoo Forward Post, Ben Aknoun",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات سهل الرياح الكبرى_دالي ابراهيم",
+      "fr": "Centre de secours routier de Sahl Er Riah El Kobra, Dely Ibrahim",
+      "en": "Sahl Er Riah El Kobra Road Rescue Centre, Dely Ibrahim",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "خلية أمنية صابلات(عملي في موسم الإصطياف)_حسين داي",
+      "fr": "Cellule de sécurité Les Sablettes (opérationnelle en saison estivale), Hussein Dey",
+      "en": "Les Sablettes Security Cell (operating in the summer season), Hussein Dey",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية الجلفة",
+      "fr": "Unité principale de Djelfa",
+      "en": "Djelfa Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية الجلفة",
+      "fr": "Direction de la protection civile de Djelfa",
+      "en": "Djelfa Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الجلفة",
+      "fr": "Unité secondaire de Djelfa",
+      "en": "Djelfa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حاسي بحباح",
+      "fr": "Unité secondaire de Hassi Bahbah",
+      "en": "Hassi Bahbah Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الشارف",
+      "fr": "Unité secondaire de Charef",
+      "en": "Charef Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الإدريسية",
+      "fr": "Unité secondaire d'El Idrissia",
+      "en": "El Idrissia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية دار الشيوخ",
+      "fr": "Unité secondaire de Dar Chioukh",
+      "en": "Dar Chioukh Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين الابل",
+      "fr": "Unité secondaire d'Aïn El Ibel",
+      "en": "Aïn El Ibel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم وادي الصدر_عين الابل",
+      "fr": "Poste avancé d'Oued Sedr, Aïn El Ibel",
+      "en": "Oued Sedr Forward Post, Aïn El Ibel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم حاسي بحبح",
+      "fr": "Poste avancé de Hassi Bahbah",
+      "en": "Hassi Bahbah Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الجلفة",
+      "fr": "Poste avancé de Djelfa",
+      "en": "Djelfa Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية زيامة منصورية",
+      "fr": "Unité secondaire de Ziama Mansouriah",
+      "en": "Ziama Mansouriah Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية جيجل",
+      "fr": "Direction de la protection civile de Jijel",
+      "en": "Jijel Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية الطاهير",
+      "fr": "Unité maritime de Taher",
+      "en": "Taher Maritime Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية جيجل",
+      "fr": "Unité principale de Jijel",
+      "en": "Jijel Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العنصر",
+      "fr": "Unité secondaire d'El Ancer",
+      "en": "El Ancer Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية جميلة",
+      "fr": "Unité secondaire de Djimla",
+      "en": "Djimla Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العوانة",
+      "fr": "Unité secondaire d'El Aouana",
+      "en": "El Aouana Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الميلية",
+      "fr": "Unité secondaire d'El Milia",
+      "en": "El Milia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية السطارة",
+      "fr": "Unité secondaire de Settara",
+      "en": "Settara Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي معروف",
+      "fr": "Unité secondaire de Sidi Marouf",
+      "en": "Sidi Marouf Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الطاهير",
+      "fr": "Poste avancé de Taher",
+      "en": "Taher Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تاكسنة",
+      "fr": "Unité secondaire de Texenna",
+      "en": "Texenna Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع زيامة منصورية",
+      "fr": "Unité sectorielle de Ziama Mansouriah",
+      "en": "Ziama Mansouriah Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية جيجل",
+      "fr": "Unité secondaire de Jijel",
+      "en": "Jijel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بوتياس_الميلية",
+      "fr": "Poste avancé de Boutias, El Milia",
+      "en": "Boutias Forward Post, El Milia",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولاد صلاح_الطاهير",
+      "fr": "Unité secondaire d'Ouled Salah, Taher",
+      "en": "Ouled Salah Secondary Unit, Taher",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الشقفة",
+      "fr": "Unité secondaire de Chekfa",
+      "en": "Chekfa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية سطيف",
+      "fr": "Unité principale de Setif",
+      "en": "Setif Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية سطيف",
+      "fr": "Direction de la protection civile de Setif",
+      "en": "Setif Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عين تبينت_سطيف",
+      "fr": "Poste avancé d'Ain Tebinet, Setif",
+      "en": "Ain Tebinet Forward Post, Setif",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حمام السخنة",
+      "fr": "Unité secondaire de Hamam Soukhna",
+      "en": "Hamam Soukhna Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العلمة",
+      "fr": "Unité secondaire d'El Eulma",
+      "en": "El Eulma Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بني عزيز",
+      "fr": "Unité secondaire de Beni-Aziz",
+      "en": "Beni-Aziz Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين الكبيرة",
+      "fr": "Unité secondaire d'Ain El Kebira",
+      "en": "Ain El Kebira Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عموشة",
+      "fr": "Unité secondaire d'Amoucha",
+      "en": "Amoucha Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوعنداس",
+      "fr": "Unité secondaire de Bouandas",
+      "en": "Bouandas Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بني ورثيلان",
+      "fr": "Unité secondaire de Beni Ourtilane",
+      "en": "Beni Ourtilane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوقاعة",
+      "fr": "Unité secondaire de Bougaa",
+      "en": "Bougaa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين أرنات",
+      "fr": "Unité secondaire d'Ain Arnat",
+      "en": "Ain Arnat Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين أزال",
+      "fr": "Unité secondaire d'Ain Azel",
+      "en": "Ain Azel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين أولمان",
+      "fr": "Unité secondaire d'Ain Oulmene",
+      "en": "Ain Oulmene Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قنزات",
+      "fr": "Unité secondaire de Guenzet",
+      "en": "Guenzet Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قجال",
+      "fr": "Unité secondaire de Guidjel",
+      "en": "Guidjel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات سطيف",
+      "fr": "Centre de secours routier de Setif",
+      "en": "Setif Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم طانجة_سطيف",
+      "fr": "Poste avancé de Tanger, Setif",
+      "en": "Tanger Forward Post, Setif",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بئر العرش",
+      "fr": "Poste avancé de Bir-El-Arch",
+      "en": "Bir-El-Arch Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بابور",
+      "fr": "Unité secondaire de Babor",
+      "en": "Babor Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المقتدم صالح باي(ليس في الخدمة)",
+      "fr": "Poste avancé de Salah Bey (hors service)",
+      "en": "Salah Bey Forward Post (out of service)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المقتدم ماوكلان(ليس في الخدمة)",
+      "fr": "Poste avancé de Maouaklane (hors service)",
+      "en": "Maouaklane Forward Post (out of service)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المقتدم سرج الغول(ليس في الخدمة)",
+      "fr": "Poste avancé de Serdj-El-Ghoul (hors service)",
+      "en": "Serdj-El-Ghoul Forward Post (out of service)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية سعيدة",
+      "fr": "Unité principale de Saida",
+      "en": "Saida Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية سعيدة",
+      "fr": "Direction de la protection civile de Saida",
+      "en": "Saida Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين الحجر",
+      "fr": "Unité secondaire d'Ain El Hadjar",
+      "en": "Ain El Hadjar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الحساسنة",
+      "fr": "Unité secondaire d'El Hassasna",
+      "en": "El Hassasna Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولاد ابراهيم",
+      "fr": "Unité secondaire d'Ouled Brahim",
+      "en": "Ouled Brahim Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي بوبكر",
+      "fr": "Unité secondaire de Sidi Boubekeur",
+      "en": "Sidi Boubekeur Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية يوب",
+      "fr": "Unité secondaire de Youb",
+      "en": "Youb Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم سعيدة01",
+      "fr": "Poste avancé de Saida01",
+      "en": "Saida01 Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عين السخونة",
+      "fr": "Unité sectorielle d'Ain Sekhouna",
+      "en": "Ain Sekhouna Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع المعمورة",
+      "fr": "Unité sectorielle de Maamora",
+      "en": "Maamora Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع سيدي أحمد",
+      "fr": "Unité sectorielle de Sidi Ahmed",
+      "en": "Sidi Ahmed Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم سعيدة 02",
+      "fr": "Poste avancé de Saida 02",
+      "en": "Saida 02 Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية سكيكدة",
+      "fr": "Direction de la protection civile de Skikda",
+      "en": "Skikda Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عزابة",
+      "fr": "Unité secondaire d'Azzaba",
+      "en": "Azzaba Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية سطورة_سكيكدة",
+      "fr": "Unité maritime de Stora, Skikda",
+      "en": "Stora Maritime Unit, Skikda",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية رمضان جمال",
+      "fr": "Unité secondaire de Ramdane Djamel",
+      "en": "Ramdane Djamel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الحروش",
+      "fr": "Unité secondaire d'El Arrouch",
+      "en": "El Arrouch Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تمالوس",
+      "fr": "Unité secondaire de Tamalous",
+      "en": "Tamalous Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية القل",
+      "fr": "Unité secondaire de Collo",
+      "en": "Collo Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسة حمادي كرومة_سكيكدة",
+      "fr": "Unité principale de Hammadi Krouma, Skikda",
+      "en": "Hammadi Krouma Main Unit, Skikda",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم القل",
+      "fr": "Poste avancé de Collo",
+      "en": "Collo Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سكيكدة",
+      "fr": "Unité secondaire de Skikda",
+      "en": "Skikda Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع سكيكدة",
+      "fr": "Unité sectorielle de Skikda",
+      "en": "Skikda Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولاد عطية",
+      "fr": "Unité secondaire d'Ouled Attia",
+      "en": "Ouled Attia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين قشرة",
+      "fr": "Unité secondaire d'Ain Kechra",
+      "en": "Ain Kechra Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم سكيكدة",
+      "fr": "Poste avancé de Skikda",
+      "en": "Skikda Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية الحدائق(تفتح قريبا)",
+      "fr": "Unité principale d'El Hadaiek (ouvre bientôt)",
+      "en": "El Hadaiek Main Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بن عزوز",
+      "fr": "Unité secondaire de Ben Azzouz",
+      "en": "Ben Azzouz Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي مزغيش",
+      "fr": "Unité secondaire de Sidi Mezghiche",
+      "en": "Sidi Mezghiche Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الزيتونة(يفتح قريبا)",
+      "fr": "Poste avancé de Zitouna (ouvre bientôt)",
+      "en": "Zitouna Forward Post (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم المرسى",
+      "fr": "Poste avancé d'El Marsa",
+      "en": "El Marsa Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سفيزف",
+      "fr": "Unité secondaire de Sfisef",
+      "en": "Sfisef Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية سيدي بلعباس",
+      "fr": "Direction de la protection civile de Sidi Bel-Abbes",
+      "en": "Sidi Bel-Abbes Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بن عشيبة شلية",
+      "fr": "Unité sectorielle de Benachiba Chelia",
+      "en": "Benachiba Chelia Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تلاغ",
+      "fr": "Unité secondaire de Telagh",
+      "en": "Telagh Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية رأس الماء",
+      "fr": "Unité secondaire de Ras El Ma",
+      "en": "Ras El Ma Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مولاي سليسن",
+      "fr": "Unité secondaire de Moulay Slissen",
+      "en": "Moulay Slissen Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي علي بن يوب",
+      "fr": "Unité secondaire de Sidi Ali Benyoub",
+      "en": "Sidi Ali Benyoub Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ابن باديس",
+      "fr": "Unité secondaire de Ben Badis",
+      "en": "Ben Badis Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بوخنيفيس",
+      "fr": "Unité sectorielle de Boukhanefis",
+      "en": "Boukhanefis Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع سيدي بلعباس",
+      "fr": "Unité sectorielle de Sidi Bel-Abbes",
+      "en": "Sidi Bel-Abbes Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع تلموني",
+      "fr": "Unité sectorielle de Tilmouni",
+      "en": "Tilmouni Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين البرد",
+      "fr": "Unité secondaire d'Ain El Berd",
+      "en": "Ain El Berd Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية سيدي بلعباس",
+      "fr": "Unité principale de Sidi Bel-Abbes",
+      "en": "Sidi Bel-Abbes Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مرين",
+      "fr": "Unité secondaire de Merine",
+      "en": "Merine Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مرحوم",
+      "fr": "Unité secondaire de Marhoum",
+      "en": "Marhoum Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي علي بوسيدي",
+      "fr": "Unité secondaire de Sidi Ali Boussidi",
+      "en": "Sidi Ali Boussidi Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مصطفى بن ابراهيم(تفتح قريبا)",
+      "fr": "Unité secondaire de Mostefa Ben Brahim (ouvre bientôt)",
+      "en": "Mostefa Ben Brahim Secondary Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تنيرة(تفتح قريبا)",
+      "fr": "Unité secondaire de Tenira (ouvre bientôt)",
+      "en": "Tenira Secondary Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الحجار",
+      "fr": "Unité secondaire d'El Hadjar",
+      "en": "El Hadjar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية عنابة",
+      "fr": "Unité principale d'Annaba",
+      "en": "Annaba Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع سرايدي",
+      "fr": "Unité sectorielle de Seraidi",
+      "en": "Seraidi Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية البوني",
+      "fr": "Unité secondaire d'El Bouni",
+      "en": "El Bouni Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العين الباردة",
+      "fr": "Unité secondaire d'Ain El Berda",
+      "en": "Ain El Berda Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع االشرفة",
+      "fr": "Unité sectorielle de Cheurfa",
+      "en": "Cheurfa Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع العلمة",
+      "fr": "Unité sectorielle d'El Eulma",
+      "en": "El Eulma Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية برحال",
+      "fr": "Unité secondaire de Berrahal",
+      "en": "Berrahal Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية شطايبي",
+      "fr": "Unité secondaire de Chetaibi",
+      "en": "Chetaibi Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية عنابة",
+      "fr": "Unité maritime d'Annaba",
+      "en": "Annaba Maritime Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عنابة وسط",
+      "fr": "Poste avancé d'Annaba centre",
+      "en": "Annaba Centre Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم المطار_ البوني",
+      "fr": "Poste avancé de l'aéroport, El Bouni",
+      "en": "Airport Forward Post, El Bouni",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم  سيدي عاشور_عنابة",
+      "fr": "Poste avancé de Sidi Achour, Annaba",
+      "en": "Sidi Achour Forward Post, Annaba",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية عنابة",
+      "fr": "Direction de la protection civile d'Annaba",
+      "en": "Annaba Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم سيدي سالم_البوني",
+      "fr": "Poste avancé de Sidi Salem, El Bouni",
+      "en": "Sidi Salem Forward Post, El Bouni",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع وادي العنب",
+      "fr": "Unité sectorielle d'Oued El Aneb",
+      "en": "Oued El Aneb Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم وادي زياد_وادي العنب",
+      "fr": "Poste avancé d'Oued Ziad, Oued El Aneb",
+      "en": "Oued Ziad Forward Post, Oued El Aneb",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع التريعات",
+      "fr": "Unité sectorielle de Treat",
+      "en": "Treat Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع سيدي عمار",
+      "fr": "Unité sectorielle de Sidi Amar",
+      "en": "Sidi Amar Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم وادي القبة_عنابة",
+      "fr": "Poste avancé d'Oued Kouba, Annaba",
+      "en": "Oued Kouba Forward Post, Annaba",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم  حجر الديس_سيدي عمار",
+      "fr": "Poste avancé de Hadjar Eddis, Sidi Amar",
+      "en": "Hadjar Eddis Forward Post, Sidi Amar",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية قالمة",
+      "fr": "Unité principale de Guelma",
+      "en": "Guelma Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وادي الزناتي",
+      "fr": "Unité secondaire d'Oued Zenati",
+      "en": "Oued Zenati Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حمام  دباغ",
+      "fr": "Unité secondaire de Hammam Debagh",
+      "en": "Hammam Debagh Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوشقوف",
+      "fr": "Unité secondaire de Bouchegouf",
+      "en": "Bouchegouf Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حمام االنبايل",
+      "fr": "Unité secondaire de Hammam N'bail",
+      "en": "Hammam N'bail Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم قالمة",
+      "fr": "Poste avancé de Guelma",
+      "en": "Guelma Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية قالمة",
+      "fr": "Direction de la protection civile de Guelma",
+      "en": "Guelma Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين مخلوف",
+      "fr": "Unité secondaire d'Ain Makhlouf",
+      "en": "Ain Makhlouf Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية خزارة",
+      "fr": "Unité secondaire de Khezaras",
+      "en": "Khezaras Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عين بن بيضاء",
+      "fr": "Unité sectorielle d'Ain Ben Beida",
+      "en": "Ain Ben Beida Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية هواري بومدين",
+      "fr": "Unité secondaire de Houari Boumedienne",
+      "en": "Houari Boumedienne Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع تاملوكة",
+      "fr": "Unité sectorielle de Tamlouka",
+      "en": "Tamlouka Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قلعة بوسبع",
+      "fr": "Unité secondaire de Guelaat Bou Sbaa",
+      "en": "Guelaat Bou Sbaa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية علي منجلي_الخروب",
+      "fr": "Unité principale d'Ali Mendjeli, El Khroub",
+      "en": "Ali Mendjeli Main Unit, El Khroub",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم باب القنطرة_قسنطينة",
+      "fr": "Poste avancé de Bab El Kantara, Constantine",
+      "en": "Bab El Kantara Forward Post, Constantine",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم قسنطينة وسط",
+      "fr": "Poste avancé de Constantine centre",
+      "en": "Constantine Centre Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قسنطينة",
+      "fr": "Unité secondaire de Constantine",
+      "en": "Constantine Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية قسنطينة",
+      "fr": "Direction de la protection civile de Constantine",
+      "en": "Constantine Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين سمارة",
+      "fr": "Unité secondaire d'Ain Smara",
+      "en": "Ain Smara Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الخروب",
+      "fr": "Unité secondaire d'El Khroub",
+      "en": "El Khroub Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين عبيد",
+      "fr": "Unité secondaire d'Ain Abid",
+      "en": "Ain Abid Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية زيغود يوسف",
+      "fr": "Unité secondaire de Zighoud Youcef",
+      "en": "Zighoud Youcef Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع ديدوش مراد",
+      "fr": "Unité sectorielle de Didouche Mourad",
+      "en": "Didouche Mourad Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حامة بوزيان",
+      "fr": "Unité secondaire de Hamma Bouziane",
+      "en": "Hamma Bouziane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ابن زياد",
+      "fr": "Unité secondaire d'Ibn Ziad",
+      "en": "Ibn Ziad Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم البوليقون_قسنطينة",
+      "fr": "Poste avancé de Polygone, Constantine",
+      "en": "Polygone Forward Post, Constantine",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم قدور بومدوس_قسنطينة",
+      "fr": "Poste avancé Kaddour Boumedous, Constantine",
+      "en": "Kaddour Boumedous Forward Post, Constantine",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم جبل الوحش",
+      "fr": "Poste avancé de Djebel El Ouahch, Constantine",
+      "en": "Djebel El Ouahch Forward Post, Constantine",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية المدية",
+      "fr": "Direction de la protection civile de Médéa",
+      "en": "Médéa Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سي المحجوب",
+      "fr": "Unité secondaire de Si Mahdjoub",
+      "en": "Si Mahdjoub Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية المدية",
+      "fr": "Unité principale de Médéa",
+      "en": "Médéa Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بني سليمان",
+      "fr": "Unité secondaire de Béni Slimane",
+      "en": "Béni Slimane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية البرواقية",
+      "fr": "Unité secondaire de Berrouaghia",
+      "en": "Berrouaghia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العزيزية",
+      "fr": "Unité secondaire d'Al Azizia",
+      "en": "Al Azizia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العمارية",
+      "fr": "Unité secondaire d'El Omaria",
+      "en": "El Omaria Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية السواقي",
+      "fr": "Unité secondaire de Souagui",
+      "en": "Souagui Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الحمدانية",
+      "fr": "Unité sectorielle d'El Hamdania",
+      "en": "El Hamdania Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بن شكاو",
+      "fr": "Unité sectorielle de Benchicao",
+      "en": "Benchicao Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تابلاط",
+      "fr": "Unité secondaire de Tablat",
+      "en": "Tablat Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وزرة",
+      "fr": "Unité secondaire d'Ouzera",
+      "en": "Ouzera Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بزيوش_المدية",
+      "fr": "Poste avancé de Beziouche, Médéa",
+      "en": "Beziouche Forward Post, Médéa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وامري",
+      "fr": "Unité secondaire d'Ouamri",
+      "en": "Ouamri Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع فج الحوضان",
+      "fr": "Unité sectorielle de Fedj Deux Bassins",
+      "en": "Fedj Deux Bassins Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع مجبر",
+      "fr": "Unité sectorielle de Medjebar",
+      "en": "Medjebar Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية المدية(تفتح قريبا)",
+      "fr": "Unité principale de Médéa (ouvre bientôt)",
+      "en": "Médéa Main Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عشعاشة",
+      "fr": "Unité secondaire d'Achaacha",
+      "en": "Achaacha Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي الاخضر",
+      "fr": "Unité secondaire de Sidi-Lakhdar",
+      "en": "Sidi-Lakhdar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين تادلس",
+      "fr": "Unité secondaire d'Ain-Tedles",
+      "en": "Ain-Tedles Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوقيراط",
+      "fr": "Unité secondaire de Bouguirat",
+      "en": "Bouguirat Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حاسي معمش",
+      "fr": "Unité secondaire de Hassi Mameche",
+      "en": "Hassi Mameche Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم العقيد عميروش_مستغانم",
+      "fr": "Poste avancé du Colonel Amirouche, Mostaganem",
+      "en": "Colonel Amirouche Forward Post, Mostaganem",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية مستغانم",
+      "fr": "Direction de la protection civile de Mostaganem",
+      "en": "Mostaganem Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية مستغانم",
+      "fr": "Unité principale de Mostaganem",
+      "en": "Mostaganem Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي علي",
+      "fr": "Unité secondaire de Sidi Ali",
+      "en": "Sidi Ali Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية خير الدين",
+      "fr": "Unité secondaire de Kheir-Eddine",
+      "en": "Kheir-Eddine Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع فرناقة",
+      "fr": "Unité sectorielle de Fornaka",
+      "en": "Fornaka Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين نويسي",
+      "fr": "Unité secondaire d'Ain-Nouissy",
+      "en": "Ain-Nouissy Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم خروبة_مستغانم",
+      "fr": "Poste avancé de Kharrouba, Mostaganem",
+      "en": "Kharrouba Forward Post, Mostaganem",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم ميناء مستغانم",
+      "fr": "Poste avancé du port de Mostaganem",
+      "en": "Mostaganem Port Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية صلامندر_مستغانم",
+      "fr": "Unité maritime de Salamandre, Mostaganem",
+      "en": "Salamandre Maritime Unit, Mostaganem",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع وادي الخير",
+      "fr": "Unité sectorielle d'Oued El Kheir",
+      "en": "Oued El Kheir Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية المسيلة",
+      "fr": "Unité principale de M'Sila",
+      "en": "M'Sila Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي عيسى",
+      "fr": "Unité secondaire de Sidi Aïssa",
+      "en": "Sidi Aïssa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية المسيلة",
+      "fr": "Direction de la protection civile de M'Sila",
+      "en": "M'Sila Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حمام الضلعة",
+      "fr": "Unité secondaire de Hammam Dhalaa",
+      "en": "Hammam Dhalaa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولاد دراج",
+      "fr": "Unité secondaire d'Ouled Derradj",
+      "en": "Ouled Derradj Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين الحجل",
+      "fr": "Unité secondaire d'Aïn El Hadjel",
+      "en": "Aïn El Hadjel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع برهوم",
+      "fr": "Unité sectorielle de Berhoum",
+      "en": "Berhoum Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية شلال",
+      "fr": "Unité secondaire de Chellal",
+      "en": "Chellal Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات أولاد منصور",
+      "fr": "Centre de secours routier d'Ouled Mansour",
+      "en": "Ouled Mansour Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية المسيلة",
+      "fr": "Unité secondaire de M'Sila",
+      "en": "M'Sila Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مقرة",
+      "fr": "Unité secondaire de Magra",
+      "en": "Magra Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية المسيلة(تفتح قريبا)",
+      "fr": "Unité secondaire de M'Sila (ouvre bientôt)",
+      "en": "M'Sila Secondary Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية معسكر",
+      "fr": "Unité principale de Mascara",
+      "en": "Mascara Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم القواير_معسكر",
+      "fr": "Poste avancé d'El Kouair, Mascara",
+      "en": "El Kouair Forward Post, Mascara",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تيغنيف",
+      "fr": "Unité secondaire de Tighennif",
+      "en": "Tighennif Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وادي الأبطال",
+      "fr": "Unité secondaire d'Oued El Abtal",
+      "en": "Oued El Abtal Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية غريس",
+      "fr": "Unité secondaire de Ghriss",
+      "en": "Ghriss Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم مهور محي الدين_معسكر",
+      "fr": "Poste avancé Mahour Mohiddine, Mascara",
+      "en": "Mahour Mohiddine Forward Post, Mascara",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية المحمدية",
+      "fr": "Unité secondaire de Mohammadia",
+      "en": "Mohammadia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية زهانة",
+      "fr": "Unité secondaire de Zahana",
+      "en": "Zahana Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيق",
+      "fr": "Unité secondaire de Sig",
+      "en": "Sig Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوحنيفية",
+      "fr": "Unité secondaire de Bouhanifia",
+      "en": "Bouhanifia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية معسكر",
+      "fr": "Direction de la protection civile de Mascara",
+      "en": "Mascara Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وادي تاغية",
+      "fr": "Unité secondaire d'Oued Taria",
+      "en": "Oued Taria Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات رأس عين عميروش",
+      "fr": "Centre de secours routier de Ras El Ain Amirouche",
+      "en": "Ras El Ain Amirouche Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية البرج",
+      "fr": "Unité secondaire d'El Bordj",
+      "en": "El Bordj Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم حسين",
+      "fr": "Poste avancé de Hacine",
+      "en": "Hacine Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم المحمدية",
+      "fr": "Poste avancé de Mohammadia",
+      "en": "Mohammadia Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم زلامطة",
+      "fr": "Poste avancé de Zelamta",
+      "en": "Zelamta Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عوف",
+      "fr": "Poste avancé d'Aouf",
+      "en": "Aouf Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عين فكان",
+      "fr": "Poste avancé d'Ain Fekan",
+      "en": "Ain Fekan Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم تيغنيف",
+      "fr": "Poste avancé de Tighennif",
+      "en": "Tighennif Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عين فارس",
+      "fr": "Poste avancé d'Ain Fares",
+      "en": "Ain Fares Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية البرمة",
+      "fr": "Unité secondaire d'El Borma",
+      "en": "El Borma Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية ورقلة",
+      "fr": "Unité principale d'Ouargla",
+      "en": "Ouargla Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية ورقلة",
+      "fr": "Direction de la protection civile d'Ouargla",
+      "en": "Ouargla Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حاسي مسعود",
+      "fr": "Unité secondaire de Hassi Messaoud",
+      "en": "Hassi Messaoud Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم القصر_ورقلة",
+      "fr": "Poste avancé de Ksar, Ouargla",
+      "en": "Ksar Forward Post, Ouargla",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بني ثور_ورقلة",
+      "fr": "Poste avancé de Beni Thour, Ouargla",
+      "en": "Beni Thour Forward Post, Ouargla",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية نقوسة",
+      "fr": "Unité secondaire de N'goussa",
+      "en": "N'goussa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم المخادمة_ورقلة",
+      "fr": "Poste avancé d'El Mekhadma, Ouargla",
+      "en": "El Mekhadma Forward Post, Ouargla",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع حاسي بن عبد الله",
+      "fr": "Unité sectorielle de Hassi Ben Abdellah",
+      "en": "Hassi Ben Abdellah Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الرويسات",
+      "fr": "Poste avancé de Rouissat",
+      "en": "Rouissat Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية وهران",
+      "fr": "Direction de la protection civile d'Oran",
+      "en": "Oran Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بطيوة",
+      "fr": "Unité secondaire de Bethioua",
+      "en": "Bethioua Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أرزيو",
+      "fr": "Unité secondaire d'Arzew",
+      "en": "Arzew Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قديل",
+      "fr": "Unité secondaire de Gdyel",
+      "en": "Gdyel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية غين الترك",
+      "fr": "Unité secondaire d'Ain Turk",
+      "en": "Ain Turk Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وادى تليلات",
+      "fr": "Unité secondaire d'Oued Tlelat",
+      "en": "Oued Tlelat Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوتليليس",
+      "fr": "Unité secondaire de Boutlelis",
+      "en": "Boutlelis Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بئر الجير",
+      "fr": "Unité secondaire de Bir El Djir",
+      "en": "Bir El Djir Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية السانية",
+      "fr": "Unité secondaire d'Es Senia",
+      "en": "Es Senia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بوفتيس",
+      "fr": "Unité sectorielle de Boufatis",
+      "en": "Boufatis Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع مسرغين",
+      "fr": "Unité sectorielle de Messerghin",
+      "en": "Messerghin Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع حاسي بونيف",
+      "fr": "Unité sectorielle de Hassi Bounif",
+      "en": "Hassi Bounif Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع طفراوي",
+      "fr": "Unité sectorielle de Tafraoui",
+      "en": "Tafraoui Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع مرسى الحجاج",
+      "fr": "Unité sectorielle de Marsat El Hadjadj",
+      "en": "Marsat El Hadjadj Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بوصفر",
+      "fr": "Unité sectorielle de Bousfer",
+      "en": "Bousfer Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بن قاسمية_وهران",
+      "fr": "Poste avancé de Ben Kassemia, Oran",
+      "en": "Ben Kassemia Forward Post, Oran",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية وهران_السانية",
+      "fr": "Unité principale d'Oran, Es Senia",
+      "en": "Oran Main Unit, Es Senia",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عين البيضاء_السانية",
+      "fr": "Poste avancé d'Ain El Beida, Es Senia",
+      "en": "Ain El Beida Forward Post, Es Senia",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم تسورية بلعيد_وهران",
+      "fr": "Poste avancé de Tessouria Belaid, Oran",
+      "en": "Tessouria Belaid Forward Post, Oran",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بئر الجير",
+      "fr": "Poste avancé de Bir El Djir",
+      "en": "Bir El Djir Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم ميناء وهران",
+      "fr": "Poste avancé du port d'Oran",
+      "en": "Oran Port Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم مطار وهران_الكرمة",
+      "fr": "Poste avancé de l'aéroport d'Oran, El Kerma",
+      "en": "Oran Airport Forward Post, El Kerma",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية وهران",
+      "fr": "Unité maritime d'Oran",
+      "en": "Oran Maritime Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات المرسى الكبير01",
+      "fr": "Centre de secours routier de Mers El Kebir 01",
+      "en": "Mers El Kebir 01 Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات المرسى الكبير02",
+      "fr": "Centre de secours routier de Mers El Kebir 02",
+      "en": "Mers El Kebir 02 Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات العنصر",
+      "fr": "Centre de secours routier d'El Ancor",
+      "en": "El Ancor Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وهران",
+      "fr": "Unité secondaire d'Oran",
+      "en": "Oran Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع حاسي مفسوخ",
+      "fr": "Unité sectorielle de Hassi Mefsoukh",
+      "en": "Hassi Mefsoukh Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عين الكرمة(ليست في الخدمة)",
+      "fr": "Unité sectorielle d'Ain Kerma (hors service)",
+      "en": "Ain Kerma Sector Unit (out of service)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الكرمة",
+      "fr": "Unité sectorielle d'El Kerma",
+      "en": "El Kerma Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المقتدم بن عبدلي محمد أمين_وهران(ليس في الخدمة)",
+      "fr": "Poste avancé Ben Abdelli Mohamed Amine, Oran (hors service)",
+      "en": "Ben Abdelli Mohamed Amine Forward Post, Oran (out of service)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الخيثر",
+      "fr": "Unité sectorielle d'El Kheïther",
+      "en": "El Kheïther Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوقطب",
+      "fr": "Unité secondaire de Bougtob",
+      "en": "Bougtob Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوعلام",
+      "fr": "Unité secondaire de Boualem",
+      "en": "Boualem Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية البيض",
+      "fr": "Unité principale d'El Bayadh",
+      "en": "El Bayadh Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية البيض",
+      "fr": "Direction de la protection civile d'El Bayadh",
+      "en": "El Bayadh Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم البيض",
+      "fr": "Poste avancé d'El Bayadh",
+      "en": "El Bayadh Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بريزينة",
+      "fr": "Unité secondaire de Brézina",
+      "en": "Brézina Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية روقاصة",
+      "fr": "Unité secondaire de Rogassa",
+      "en": "Rogassa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الكاف لحمر",
+      "fr": "Poste avancé de Kef El Ahmar",
+      "en": "Kef El Ahmar Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم غسول",
+      "fr": "Poste avancé de Ghassoul",
+      "en": "Ghassoul Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بوغرارة_الشقيق",
+      "fr": "Poste avancé de Bougrara, Cheguig",
+      "en": "Bougrara Forward Post, Cheguig",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية إيليزي",
+      "fr": "Direction de la protection civile d'Illizi",
+      "en": "Illizi Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية إن أميناس",
+      "fr": "Unité secondaire d'In Amenas",
+      "en": "In Amenas Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع برج عمرادريس",
+      "fr": "Unité sectorielle de Bordj Omar Driss",
+      "en": "Bordj Omar Driss Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع دبداب",
+      "fr": "Unité sectorielle de Debdeb",
+      "en": "Debdeb Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية إيليزي",
+      "fr": "Unité principale d'Illizi",
+      "en": "Illizi Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم إيليزي",
+      "fr": "Poste avancé d'Illizi",
+      "en": "Illizi Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم إن أميناس",
+      "fr": "Poste avancé d'In Amenas",
+      "en": "In Amenas Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية برج بوعريريج",
+      "fr": "Unité principale de Bordj Bou Arreridj",
+      "en": "Bordj Bou Arreridj Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية رأس الوادي",
+      "fr": "Unité secondaire de Ras El Oued",
+      "en": "Ras El Oued Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات بومرقد_برج بوعريريج",
+      "fr": "Centre de secours routier de Boumergued, Bordj Bou Arreridj",
+      "en": "Boumergued Road Rescue Centre, Bordj Bou Arreridj",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الحمادية",
+      "fr": "Unité secondaire d'Elhammadia",
+      "en": "Elhammadia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الجعافرة",
+      "fr": "Unité secondaire de Djaafra",
+      "en": "Djaafra Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية برج الغدير",
+      "fr": "Unité secondaire de Bordj Ghedir",
+      "en": "Bordj Ghedir Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم برج بوعريريج",
+      "fr": "Poste avancé de Bordj Bou Arreridj",
+      "en": "Bordj Bou Arreridj Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية برج بوعريريج",
+      "fr": "Direction de la protection civile de Bordj Bou Arreridj",
+      "en": "Bordj Bou Arreridj Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين تاغروت",
+      "fr": "Unité secondaire d'Ain Taghrout",
+      "en": "Ain Taghrout Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تسمرت",
+      "fr": "Unité secondaire de Tassamert",
+      "en": "Tassamert Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية المنصورة",
+      "fr": "Unité secondaire de Mansoura",
+      "en": "Mansoura Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بئر قصد علي",
+      "fr": "Unité secondaire de Bir Kasdali",
+      "en": "Bir Kasdali Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع تقلعيت",
+      "fr": "Unité sectorielle de Taglait",
+      "en": "Taglait Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات الياشير",
+      "fr": "Centre de secours routier d'El Achir",
+      "en": "El Achir Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحة الثانوية مجانة",
+      "fr": "Unité secondaire de Medjana",
+      "en": "Medjana Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية برج منايل",
+      "fr": "Unité secondaire de Bordj Menaiel",
+      "en": "Bordj Menaiel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية يسر",
+      "fr": "Unité secondaire d'Isser",
+      "en": "Isser Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الثنية",
+      "fr": "Unité secondaire de Thenia",
+      "en": "Thenia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية بومرداس",
+      "fr": "Direction de la protection civile de Boumerdes",
+      "en": "Boumerdes Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية بومرداس",
+      "fr": "Unité principale de Boumerdes",
+      "en": "Boumerdes Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بودواو",
+      "fr": "Unité secondaire de Boudouaou",
+      "en": "Boudouaou Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية خميس الخشنة",
+      "fr": "Unité secondaire de Khemis El Khechna",
+      "en": "Khemis El Khechna Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع زموري",
+      "fr": "Unité sectorielle de Zemmouri",
+      "en": "Zemmouri Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية دلس",
+      "fr": "Unité secondaire de Dellys",
+      "en": "Dellys Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بني عمران",
+      "fr": "Unité sectorielle de Beni Amrane",
+      "en": "Beni Amrane Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية زموري",
+      "fr": "Unité maritime de Zemmouri",
+      "en": "Zemmouri Maritime Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بغلية",
+      "fr": "Unité secondaire de Baghlia",
+      "en": "Baghlia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الناصرية(تفتح قريبا)",
+      "fr": "Unité secondaire de Naciria (ouvre bientôt)",
+      "en": "Naciria Secondary Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع تيجلابين(تفتح قريبا)",
+      "fr": "Unité sectorielle de Tidjelabine (ouvre bientôt)",
+      "en": "Tidjelabine Sector Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عين العسل",
+      "fr": "Unité sectorielle d'Ain El Assel",
+      "en": "Ain El Assel Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية الطارف",
+      "fr": "Direction de la protection civile d'El Tarf",
+      "en": "El Tarf Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوحجار",
+      "fr": "Unité secondaire de Bouhadjar",
+      "en": "Bouhadjar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الذرعان",
+      "fr": "Unité secondaire de Drean",
+      "en": "Drean Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية البسباس",
+      "fr": "Unité secondaire de Besbes",
+      "en": "Besbes Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بن مهيدي",
+      "fr": "Poste avancé de Ben M Hidi",
+      "en": "Ben M Hidi Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية القالة",
+      "fr": "Unité maritime d'El Kala",
+      "en": "El Kala Maritime Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية القالة",
+      "fr": "Unité secondaire d'El Kala",
+      "en": "El Kala Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوثلجة",
+      "fr": "Unité secondaire de Bouteldja",
+      "en": "Bouteldja Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع برحان",
+      "fr": "Unité sectorielle de Berrihane",
+      "en": "Berrihane Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم القالة",
+      "fr": "Poste avancé d'El Kala",
+      "en": "El Kala Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بن مهيدي",
+      "fr": "Unité secondaire de Ben M Hidi",
+      "en": "Ben M Hidi Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية الطارف",
+      "fr": "Unité principale d'El Tarf",
+      "en": "El Tarf Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع السوارخ",
+      "fr": "Unité sectorielle de Souarekh",
+      "en": "Souarekh Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم حاسي خبي_أم العسل",
+      "fr": "Poste avancé de Hassi Khebi, Oum El Assel",
+      "en": "Hassi Khebi Forward Post, Oum El Assel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم أم العسل",
+      "fr": "Poste avancé d'Oum El Assel",
+      "en": "Oum El Assel Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم تندوف",
+      "fr": "Poste avancé de Tindouf",
+      "en": "Tindouf Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية تندوف",
+      "fr": "Direction de la protection civile de Tindouf",
+      "en": "Tindouf Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع تندوف",
+      "fr": "Unité sectorielle de Tindouf",
+      "en": "Tindouf Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية تندوف",
+      "fr": "Unité principale de Tindouf",
+      "en": "Tindouf Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية برج الأميرعبد القادر",
+      "fr": "Unité secondaire de Bordj El Emir Abdelkader",
+      "en": "Bordj El Emir Abdelkader Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ثنية الاحد",
+      "fr": "Unité secondaire de Theniet El Had",
+      "en": "Theniet El Had Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية خميستي",
+      "fr": "Unité secondaire de Khemisti",
+      "en": "Khemisti Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الأزهرية",
+      "fr": "Unité secondaire de Lazharia",
+      "en": "Lazharia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية برج بونعامة",
+      "fr": "Unité secondaire de Bordj Bounaama",
+      "en": "Bordj Bounaama Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الأرجم",
+      "fr": "Unité secondaire de Lardjem",
+      "en": "Lardjem Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عماري",
+      "fr": "Unité secondaire d'Ammari",
+      "en": "Ammari Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية تيسمسيلت",
+      "fr": "Unité principale de Tissemsilt",
+      "en": "Tissemsilt Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية تيسمسيلت",
+      "fr": "Direction de la protection civile de Tissemsilt",
+      "en": "Tissemsilt Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع تيسمسيلت",
+      "fr": "Unité sectorielle de Tissemsilt",
+      "en": "Tissemsilt Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم سلمانة_العيون",
+      "fr": "Poste avancé de Salmana, Layoune",
+      "en": "Salmana Forward Post, Layoune",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم سيدي سليمان",
+      "fr": "Poste avancé de Sidi Slimane",
+      "en": "Sidi Slimane Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية الوادي",
+      "fr": "Unité principale d'El-Oued",
+      "en": "El-Oued Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية الوادي",
+      "fr": "Direction de la protection civile d'El-Oued",
+      "en": "El-Oued Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الوادي",
+      "fr": "Poste avancé d'El-Oued",
+      "en": "El-Oued Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قمار",
+      "fr": "Unité secondaire de Guemar",
+      "en": "Guemar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الدبيلة",
+      "fr": "Unité secondaire de Debila",
+      "en": "Debila Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية اميه ونسه",
+      "fr": "Unité secondaire de Mih Ouansa",
+      "en": "Mih Ouansa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية طالب العربي",
+      "fr": "Unité secondaire de Taleb Larbi",
+      "en": "Taleb Larbi Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع حمراية",
+      "fr": "Unité sectorielle de Hamraia",
+      "en": "Hamraia Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية المقرن",
+      "fr": "Unité secondaire de Magrane",
+      "en": "Magrane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حاسي خليفة",
+      "fr": "Unité secondaire de Hassi Khalifa",
+      "en": "Hassi Khalifa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الرباح",
+      "fr": "Unité secondaire de Robbah",
+      "en": "Robbah Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الرقيبة",
+      "fr": "Unité secondaire de Reguiba",
+      "en": "Reguiba Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم دوار الماء",
+      "fr": "Poste avancé de Douar El Maa",
+      "en": "Douar El Maa Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية خنشلة_أنسيغة",
+      "fr": "Unité principale de Khenchela, Ensigha",
+      "en": "Khenchela Main Unit, Ensigha",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع المحمل",
+      "fr": "Unité sectorielle d'El Mahmal",
+      "en": "El Mahmal Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بابار",
+      "fr": "Unité secondaire de Babar",
+      "en": "Babar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ششار",
+      "fr": "Unité secondaire de Chechar",
+      "en": "Chechar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين الطويلة",
+      "fr": "Unité secondaire d'Ain Touila",
+      "en": "Ain Touila Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قايس",
+      "fr": "Unité secondaire de Kais",
+      "en": "Kais Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع تاوزيانات",
+      "fr": "Unité sectorielle de Taouzianat",
+      "en": "Taouzianat Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوحمامة",
+      "fr": "Unité secondaire de Bouhmama",
+      "en": "Bouhmama Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولاد رشاش",
+      "fr": "Unité secondaire d'Ouled Rechache",
+      "en": "Ouled Rechache Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم خنشلة",
+      "fr": "Poste avancé de Khenchela",
+      "en": "Khenchela Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية خنشلة",
+      "fr": "Direction de la protection civile de Khenchela",
+      "en": "Khenchela Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الحامة",
+      "fr": "Unité secondaire d'El Hamma",
+      "en": "El Hamma Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم الولجة(ليس في الخدمة)",
+      "fr": "Poste avancé d'El Oueldja (hors service)",
+      "en": "El Oueldja Forward Post (out of service)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بابار(ليست في الخدمة)",
+      "fr": "Unité secondaire de Babar (hors service)",
+      "en": "Babar Secondary Unit (out of service)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سدراتة",
+      "fr": "Unité secondaire de Sedrata",
+      "en": "Sedrata Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بئر بوحوش",
+      "fr": "Unité secondaire de Bir Bouhouche",
+      "en": "Bir Bouhouche Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أم العظايم",
+      "fr": "Unité secondaire d'Oum El Adhaim",
+      "en": "Oum El Adhaim Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مداوروش",
+      "fr": "Unité secondaire de M'daourouche",
+      "en": "M'daourouche Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تاورة",
+      "fr": "Unité secondaire de Taoura",
+      "en": "Taoura Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية المراهنة",
+      "fr": "Unité secondaire de Merahna",
+      "en": "Merahna Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع سيدي فرج",
+      "fr": "Unité sectorielle de Sidi Fredj",
+      "en": "Sidi Fredj Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الحدادة",
+      "fr": "Unité secondaire de Haddada",
+      "en": "Haddada Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم سوق أهراس01",
+      "fr": "Poste avancé de Souk Ahras 01",
+      "en": "Souk Ahras 01 Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية سوق أهراس",
+      "fr": "Direction de la protection civile de Souk Ahras",
+      "en": "Souk Ahras Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين سينور_المشروحة",
+      "fr": "Unité secondaire d'Ain Sinour, Machroha",
+      "en": "Ain Sinour Secondary Unit, Machroha",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية سوق أهراس",
+      "fr": "Unité principale de Souk Ahras",
+      "en": "Souk Ahras Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولاد إدريس",
+      "fr": "Unité secondaire d'Ouled Driss",
+      "en": "Ouled Driss Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المثقدم سوق أهراس02",
+      "fr": "Poste avancé de Souk Ahras 02",
+      "en": "Souk Ahras 02 Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "(الوحدة الثانوية تاورة(ليست في الخدمة",
+      "fr": "Unité secondaire de Taoura (hors service)",
+      "en": "Taoura Secondary Unit (out of service)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية دواودة",
+      "fr": "Unité secondaire de Douaouda",
+      "en": "Douaouda Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوإسماعيل",
+      "fr": "Unité secondaire de Bou Ismail",
+      "en": "Bou Ismail Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عين تاقوريت",
+      "fr": "Unité sectorielle d'Ain Tagourait",
+      "en": "Ain Tagourait Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية تيبازة",
+      "fr": "Unité principale de Tipaza",
+      "en": "Tipaza Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم شرشال",
+      "fr": "Poste avancé de Cherchell",
+      "en": "Cherchell Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية شرشال",
+      "fr": "Unité maritime de Cherchell",
+      "en": "Cherchell Maritime Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية شرشال",
+      "fr": "Unité secondaire de Cherchell",
+      "en": "Cherchell Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم حجوط",
+      "fr": "Poste avancé de Hadjout",
+      "en": "Hadjout Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم تيبازة",
+      "fr": "Poste avancé de Tipaza",
+      "en": "Tipaza Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية تيبازة",
+      "fr": "Direction de la protection civile de Tipaza",
+      "en": "Tipaza Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي عمر",
+      "fr": "Unité secondaire de Sidi-Amar",
+      "en": "Sidi-Amar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قوراية",
+      "fr": "Unité secondaire de Gouraya",
+      "en": "Gouraya Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الداموس",
+      "fr": "Unité secondaire de Damous",
+      "en": "Damous Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حجوط",
+      "fr": "Unité secondaire de Hadjout",
+      "en": "Hadjout Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أحمر العين",
+      "fr": "Unité secondaire d'Ahmer El Ain",
+      "en": "Ahmer El Ain Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع الحطاطبة",
+      "fr": "Unité sectorielle d'Attatba",
+      "en": "Attatba Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية القليعة",
+      "fr": "Unité secondaire de Kolea",
+      "en": "Kolea Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع حجرة النص",
+      "fr": "Unité sectorielle de Hadjret Ennous",
+      "en": "Hadjret Ennous Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم شنوة_تيبازة",
+      "fr": "Poste avancé de Chenoua, Tipaza",
+      "en": "Chenoua Forward Post, Tipaza",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع مسلمون",
+      "fr": "Unité sectorielle de Messelmoun",
+      "en": "Messelmoun Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم االقليعة",
+      "fr": "Poste avancé de Kolea",
+      "en": "Kolea Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع أغبال",
+      "fr": "Unité sectorielle d'Aghbal",
+      "en": "Aghbal Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تلاغمة",
+      "fr": "Unité secondaire de Teleghma",
+      "en": "Teleghma Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وادى النجاء",
+      "fr": "Unité secondaire d'Oued Endja",
+      "en": "Oued Endja Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية شلغوم العيد",
+      "fr": "Unité secondaire de Chelghoum Laid",
+      "en": "Chelghoum Laid Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع وادي العثمانية",
+      "fr": "Unité sectorielle d'Oued Athmenia",
+      "en": "Oued Athmenia Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع المشيرة",
+      "fr": "Unité sectorielle d'El Mechira",
+      "en": "El Mechira Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تاجنانت",
+      "fr": "Unité secondaire de Tadjenanet",
+      "en": "Tadjenanet Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية فرجيوة",
+      "fr": "Unité secondaire de Ferdjioua",
+      "en": "Ferdjioua Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تسدان حدادة",
+      "fr": "Unité secondaire de Tassadane Haddada",
+      "en": "Tassadane Haddada Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قرارم قوقة",
+      "fr": "Unité secondaire de Grarem Gouga",
+      "en": "Grarem Gouga Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية ميلة",
+      "fr": "Direction de la protection civile de Mila",
+      "en": "Mila Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية ميلة",
+      "fr": "Unité principale de Mila",
+      "en": "Mila Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات تاجنانت",
+      "fr": "Centre de secours routier de Tadjenanet",
+      "en": "Tadjenanet Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ترعي باينان",
+      "fr": "Unité secondaire de Terrai Bainen",
+      "en": "Terrai Bainen Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوحاتم",
+      "fr": "Unité secondaire de Bouhatem",
+      "en": "Bouhatem Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم شلغوم العيد",
+      "fr": "Poste avancé de Chelghoum Laid",
+      "en": "Chelghoum Laid Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الرواشد",
+      "fr": "Unité secondaire de Rouached",
+      "en": "Rouached Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي مروان",
+      "fr": "Unité secondaire de Sidi Merouane",
+      "en": "Sidi Merouane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بني هارون_حمالة",
+      "fr": "Poste avancé de Beni Haroun, Hamala",
+      "en": "Beni Haroun Forward Post, Hamala",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بومدفع",
+      "fr": "Unité secondaire de Boumedfaa",
+      "en": "Boumedfaa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حمام ريغة",
+      "fr": "Unité secondaire de Hammam-Righa",
+      "en": "Hammam-Righa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مليانة",
+      "fr": "Unité secondaire de Miliana",
+      "en": "Miliana Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية خميس مليانة",
+      "fr": "Unité secondaire de Khemis-Miliana",
+      "en": "Khemis-Miliana Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية عين الدفلى",
+      "fr": "Unité principale d'Ain-Defla",
+      "en": "Ain-Defla Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العبادية",
+      "fr": "Unité secondaire d'El-Abadia",
+      "en": "El-Abadia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العطاف",
+      "fr": "Unité secondaire d'El-Attaf",
+      "en": "El-Attaf Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الروينة",
+      "fr": "Unité secondaire de Rouina",
+      "en": "Rouina Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية عين االدفلى",
+      "fr": "Direction de la protection civile d'Ain-Defla",
+      "en": "Ain-Defla Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية جندل",
+      "fr": "Unité secondaire de Djendel",
+      "en": "Djendel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات بومدفع",
+      "fr": "Centre de secours routier de Boumedfaa",
+      "en": "Boumedfaa Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات بوراشد",
+      "fr": "Centre de secours routier de Bourached",
+      "en": "Bourached Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية جليدة",
+      "fr": "Unité secondaire de Djelida",
+      "en": "Djelida Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عين االدفلى",
+      "fr": "Poste avancé d'Ain-Defla",
+      "en": "Ain-Defla Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية برج الأميرخالد",
+      "fr": "Unité secondaire de Bordj-Emir-Khaled",
+      "en": "Bordj-Emir-Khaled Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العامرة",
+      "fr": "Unité secondaire d'El-Amra",
+      "en": "El-Amra Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مشرية",
+      "fr": "Unité secondaire de Mecheria",
+      "en": "Mecheria Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عسلة",
+      "fr": "Unité secondaire d'Asla",
+      "en": "Asla Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين الصفراء",
+      "fr": "Unité secondaire d'Ain Sefra",
+      "en": "Ain Sefra Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مغرار",
+      "fr": "Unité secondaire de Moghrar",
+      "en": "Moghrar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مكمن بن عمر",
+      "fr": "Unité secondaire de Makmen Ben Amar",
+      "en": "Makmen Ben Amar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع البيوض",
+      "fr": "Unité sectorielle d'El Biodh",
+      "en": "El Biodh Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية النعامة",
+      "fr": "Direction de la protection civile de Naama",
+      "en": "Naama Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية النعامة",
+      "fr": "Unité principale de Naama",
+      "en": "Naama Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع جنين بورزق",
+      "fr": "Unité sectorielle de Djenienne Bourezg",
+      "en": "Djenienne Bourezg Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية صفيصيفة",
+      "fr": "Unité secondaire de Sfissifa",
+      "en": "Sfissifa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عين بن خليل",
+      "fr": "Unité sectorielle d'Ain Ben Khelil",
+      "en": "Ain Ben Khelil Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع حاسي الغلة",
+      "fr": "Unité sectorielle de Hassi El Ghella",
+      "en": "Hassi El Ghella Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية المالح",
+      "fr": "Unité secondaire d'El Maleh",
+      "en": "El Maleh Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عين تموشنت01",
+      "fr": "Poste avancé d'Ain Temouchent 01",
+      "en": "Ain Temouchent 01 Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية عين تموشنت",
+      "fr": "Unité principale d'Ain Temouchent",
+      "en": "Ain Temouchent Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع عين الطلبة",
+      "fr": "Unité sectorielle d'Ain Tolba",
+      "en": "Ain Tolba Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بني صاف",
+      "fr": "Unité secondaire de Beni Saf",
+      "en": "Beni Saf Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة البحرية بني صاف",
+      "fr": "Unité maritime de Beni Saf",
+      "en": "Beni Saf Maritime Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ولهاصة الغرابة",
+      "fr": "Unité secondaire d'Oulhaca El Gheraba",
+      "en": "Oulhaca El Gheraba Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين الأربعاء",
+      "fr": "Unité secondaire d'Ain El Arbaa",
+      "en": "Ain El Arbaa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حمام بوحجر",
+      "fr": "Unité secondaire de Hammam Bou Hadjar",
+      "en": "Hammam Bou Hadjar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية عين تيموشنت",
+      "fr": "Direction de la protection civile d'Ain Temouchent",
+      "en": "Ain Temouchent Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بوزجار",
+      "fr": "Unité sectorielle de Bouzedjar",
+      "en": "Bouzedjar Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عين تموشنت02",
+      "fr": "Poste avancé d'Ain Temouchent 02",
+      "en": "Ain Temouchent 02 Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع سيدي بن عدة",
+      "fr": "Unité sectorielle de Sidi Ben Adda",
+      "en": "Sidi Ben Adda Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية العامرية",
+      "fr": "Unité secondaire d'El Amria",
+      "en": "El Amria Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية غرداية",
+      "fr": "Direction de la protection civile de Ghardaia",
+      "en": "Ghardaia Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع غرداية",
+      "fr": "Unité sectorielle de Ghardaia",
+      "en": "Ghardaia Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية غرداية",
+      "fr": "Unité principale de Ghardaia",
+      "en": "Ghardaia Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بريان",
+      "fr": "Unité secondaire de Berriane",
+      "en": "Berriane Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية القرارة",
+      "fr": "Unité secondaire d'El Guerrara",
+      "en": "El Guerrara Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية متليلي",
+      "fr": "Unité secondaire de Metlili",
+      "en": "Metlili Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية زلفانة",
+      "fr": "Unité secondaire de Zelfana",
+      "en": "Zelfana Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية ضاية بن ضحوة",
+      "fr": "Unité secondaire de Dhayet Bendhahoua",
+      "en": "Dhayet Bendhahoua Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بونورة",
+      "fr": "Unité secondaire de Bounoura",
+      "en": "Bounoura Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم العطف",
+      "fr": "Poste avancé d'El Atteuf",
+      "en": "El Atteuf Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم غرداية",
+      "fr": "Poste avancé de Ghardaia",
+      "en": "Ghardaia Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم سبسب",
+      "fr": "Poste avancé de Sebseb",
+      "en": "Sebseb Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وادي رهيو",
+      "fr": "Unité secondaire d'Oued-Rhiou",
+      "en": "Oued-Rhiou Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الحمادنة",
+      "fr": "Unité secondaire d'El H'madna",
+      "en": "El H'madna Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية منداس",
+      "fr": "Unité secondaire de Mendes",
+      "en": "Mendes Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية زمورة",
+      "fr": "Unité secondaire de Zemmoura",
+      "en": "Zemmoura Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية غليزان",
+      "fr": "Direction de la protection civile de Relizane",
+      "en": "Relizane Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية بن داود",
+      "fr": "Unité principale de Bendaoud",
+      "en": "Bendaoud Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عمي موسى",
+      "fr": "Unité secondaire d'Ammi Moussa",
+      "en": "Ammi Moussa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي محمد بن علي",
+      "fr": "Unité secondaire de Sidi M'hamed Benali",
+      "en": "Sidi M'hamed Benali Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية يلل",
+      "fr": "Unité secondaire d'Yellel",
+      "en": "Yellel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع غليزان",
+      "fr": "Unité sectorielle de Relizane",
+      "en": "Relizane Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات يلل",
+      "fr": "Centre de secours routier d'Yellel",
+      "en": "Yellel Road Rescue Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مازونة",
+      "fr": "Unité secondaire de Mazouna",
+      "en": "Mazouna Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية جديوية",
+      "fr": "Unité secondaire de Djidiouia",
+      "en": "Djidiouia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية تيميمون",
+      "fr": "Unité principale de Timimoun",
+      "en": "Timimoun Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أوقروت",
+      "fr": "Unité secondaire d'Aougrout",
+      "en": "Aougrout Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تنيركوك",
+      "fr": "Unité secondaire de Tinerkouk",
+      "en": "Tinerkouk Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية شروين",
+      "fr": "Unité secondaire de Charouine",
+      "en": "Charouine Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية تيميمون",
+      "fr": "Direction de la protection civile de Timimoun",
+      "en": "Timimoun Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم تيميمون",
+      "fr": "Poste avancé de Timimoun",
+      "en": "Timimoun Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية برج باجي مختار",
+      "fr": "Unité principale de Bordj Badji Mokhtar",
+      "en": "Bordj Badji Mokhtar Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية برج باجي مختار",
+      "fr": "Direction de la protection civile de Bordj Badji Mokhtar",
+      "en": "Bordj Badji Mokhtar Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية أولاد جلال",
+      "fr": "Unité principale d'Ouled Djellal",
+      "en": "Ouled Djellal Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي خالد",
+      "fr": "Unité secondaire de Sidi Khaled",
+      "en": "Sidi Khaled Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية أولاد جلال",
+      "fr": "Direction de la protection civile d'Ouled Djellal",
+      "en": "Ouled Djellal Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية بني عباس",
+      "fr": "Unité principale de Beni-Abbes",
+      "en": "Beni-Abbes Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية كرزاز",
+      "fr": "Unité secondaire de Kerzaz",
+      "en": "Kerzaz Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تبلبلة",
+      "fr": "Unité secondaire de Tabelbala",
+      "en": "Tabelbala Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم تبلبلة",
+      "fr": "Poste avancé de Tabelbala",
+      "en": "Tabelbala Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الواتة",
+      "fr": "Unité secondaire d'El Ouata",
+      "en": "El Ouata Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية أولاد خضير",
+      "fr": "Unité secondaire d'Ouled-Khodeir",
+      "en": "Ouled-Khodeir Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية إقلي",
+      "fr": "Unité secondaire d'Igli",
+      "en": "Igli Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية بني عباس",
+      "fr": "Direction de la protection civile de Beni-Abbes",
+      "en": "Beni-Abbes Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم تيقنتور_إن صالح",
+      "fr": "Poste avancé de Tiguentour, Ain Salah",
+      "en": "Tiguentour Forward Post, Ain Salah",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية إن صالح",
+      "fr": "Unité principale d'Ain Salah",
+      "en": "Ain Salah Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية إن غار",
+      "fr": "Unité secondaire d'Inghar",
+      "en": "Inghar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية إن صالح",
+      "fr": "Direction de la protection civile d'Ain Salah",
+      "en": "Ain Salah Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية إن قزام",
+      "fr": "Unité principale d'Ain Guezzam",
+      "en": "Ain Guezzam Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تين زواتين",
+      "fr": "Unité secondaire de Tin Zouatine",
+      "en": "Tin Zouatine Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية إن قزام",
+      "fr": "Direction de la protection civile d'Ain Guezzam",
+      "en": "Ain Guezzam Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الطيبات",
+      "fr": "Unité secondaire de Taibet",
+      "en": "Taibet Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية توقرت",
+      "fr": "Unité secondaire de Touggourt",
+      "en": "Touggourt Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية المقارين",
+      "fr": "Unité secondaire de Megarine",
+      "en": "Megarine Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية تماسين",
+      "fr": "Unité secondaire de Temacine",
+      "en": "Temacine Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية توقرت",
+      "fr": "Direction de la protection civile de Touggourt",
+      "en": "Touggourt Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية توقرت",
+      "fr": "Unité principale de Touggourt",
+      "en": "Touggourt Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز إسعاف الطرقات حاسي معمر_الحجيرة",
+      "fr": "Centre de secours routier de Hassi Mamar, El-Hadjira",
+      "en": "Hassi Mamar Road Rescue Centre, El-Hadjira",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الحجيرة",
+      "fr": "Unité secondaire d'El-Hadjira",
+      "en": "El-Hadjira Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية جانت",
+      "fr": "Unité principale de Djanet",
+      "en": "Djanet Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم برج الحواس",
+      "fr": "Poste avancé de Bordj El Haouass",
+      "en": "Bordj El Haouass Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم معركة تغرغرت1958_جانت",
+      "fr": "Poste avancé de la bataille de Tagherghert 1958, Djanet",
+      "en": "Battle of Tagherghert 1958 Forward Post, Djanet",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية جانت",
+      "fr": "Direction de la protection civile de Djanet",
+      "en": "Djanet Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية المغير",
+      "fr": "Unité principale d'El-M'ghaier",
+      "en": "El-M'ghaier Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع سطيل",
+      "fr": "Unité sectorielle de Still",
+      "en": "Still Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية جامعة",
+      "fr": "Unité secondaire de Djamaa",
+      "en": "Djamaa Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع مرارة(ليست في الخدمة)",
+      "fr": "Unité sectorielle de M'rara (hors service)",
+      "en": "M'rara Sector Unit (out of service)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع أم الطيور",
+      "fr": "Unité sectorielle d'Oum Touyour",
+      "en": "Oum Touyour Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية المغير",
+      "fr": "Direction de la protection civile d'El-M'ghaier",
+      "en": "El-M'ghaier Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم حاسي الفحل",
+      "fr": "Poste avancé de Hassi Fehal",
+      "en": "Hassi Fehal Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الرئيسية المنيعة",
+      "fr": "Unité principale d'El Meniaa",
+      "en": "El Meniaa Main Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم حاسي القارة(يفتح قريبا)",
+      "fr": "Poste avancé de Hassi Gara (ouvre bientôt)",
+      "en": "Hassi Gara Forward Post (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مديرية الحماية المدنية المنيعة",
+      "fr": "Direction de la protection civile d'El Meniaa",
+      "en": "El Meniaa Civil Protection Directorate",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قلتة سيدي سعد",
+      "fr": "Unité secondaire de Gueltat Sidi Saad",
+      "en": "Gueltat Sidi Saad Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية آفلو",
+      "fr": "Unité secondaire d'Aflou",
+      "en": "Aflou Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية وادي مرة",
+      "fr": "Unité secondaire d'Oued Morra",
+      "en": "Oued Morra Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بريدة",
+      "fr": "Unité secondaire de Brida",
+      "en": "Brida Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الغيشة",
+      "fr": "Unité secondaire d'El Ghicha",
+      "en": "El Ghicha Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بريكة",
+      "fr": "Unité secondaire de Barika",
+      "en": "Barika Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الجزار",
+      "fr": "Unité secondaire de Djezzar",
+      "en": "Djezzar Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية القنطرة",
+      "fr": "Unité secondaire d'El Kantara",
+      "en": "El Kantara Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الوطاية(تفتح قريبا)",
+      "fr": "Unité secondaire d'El Outaya (ouvre bientôt)",
+      "en": "El Outaya Secondary Unit (opening soon)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بئر العاتر",
+      "fr": "Unité secondaire de Bir El Ater",
+      "en": "Bir El Ater Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية نقرين",
+      "fr": "Unité secondaire de Negrine",
+      "en": "Negrine Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي الجيلالي",
+      "fr": "Unité secondaire de Sidi Djillali",
+      "en": "Sidi Djillali Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قصر الشلالة",
+      "fr": "Unité secondaire de Ksar Chellala",
+      "en": "Ksar Chellala Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع زمالة الأميرعبد القادر",
+      "fr": "Unité sectorielle de Zmalet El Emir Abdelkader",
+      "en": "Zmalet El Emir Abdelkader Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين وسارة",
+      "fr": "Unité secondaire d'Aïn Ouessara",
+      "en": "Aïn Ouessara Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية حد الصحاري",
+      "fr": "Unité secondaire de Had Sahary",
+      "en": "Had Sahary Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بيرين",
+      "fr": "Unité secondaire de Birine",
+      "en": "Birine Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي لعجال",
+      "fr": "Unité secondaire de Sidi Ladjel",
+      "en": "Sidi Ladjel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بويرة الاحداب",
+      "fr": "Poste avancé de Bouira Lahdab",
+      "en": "Bouira Lahdab Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم مسعد",
+      "fr": "Poste avancé de Messaad",
+      "en": "Messaad Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية فيض البطمة",
+      "fr": "Unité secondaire de Faïdh El Botma",
+      "en": "Faïdh El Botma Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مسعد",
+      "fr": "Unité secondaire de Messaad",
+      "en": "Messaad Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع أم العظام",
+      "fr": "Unité sectorielle d'Oum Laadham",
+      "en": "Oum Laadham Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم عجلانة_قصر البخاري",
+      "fr": "Poste avancé d'Adjlana, Ksar El Boukhari",
+      "en": "Adjlana Forward Post, Ksar El Boukhari",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية قصر البوخاري",
+      "fr": "Unité secondaire de Ksar El Boukhari",
+      "en": "Ksar El Boukhari Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الشهبونية",
+      "fr": "Unité secondaire de Chahbounia",
+      "en": "Chahbounia Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية شلالة العذاورة",
+      "fr": "Unité secondaire de Chelalet El Adhaoura",
+      "en": "Chelalet El Adhaoura Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين بوسيف",
+      "fr": "Unité secondaire d'Aïn Boucif",
+      "en": "Aïn Boucif Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سبت عزيز",
+      "fr": "Unité secondaire de Sebt Aziz",
+      "en": "Sebt Aziz Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "وحدة القطاع بوغزول",
+      "fr": "Unité sectorielle de Boughezoul",
+      "en": "Boughezoul Sector Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية مجدل",
+      "fr": "Unité secondaire de Medjedel",
+      "en": "Medjedel Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بوسعادة",
+      "fr": "Poste avancé de Bou Saada",
+      "en": "Bou Saada Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية عين الملح",
+      "fr": "Unité secondaire d'Aïn El Meleh",
+      "en": "Aïn El Meleh Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بن سرور",
+      "fr": "Unité secondaire de Ben Srour",
+      "en": "Ben Srour Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية سيدي عامر",
+      "fr": "Unité secondaire de Sidi Ameur",
+      "en": "Sidi Ameur Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية بوسعادة",
+      "fr": "Unité secondaire de Bou Saada",
+      "en": "Bou Saada Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم سليم",
+      "fr": "Poste avancé de Slim",
+      "en": "Slim Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية شلالة",
+      "fr": "Unité secondaire de Chellala",
+      "en": "Chellala Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الوحدة الثانوية الابيض سيدي الشيخ",
+      "fr": "Unité secondaire d'El Abiodh Sidi Cheikh",
+      "en": "El Abiodh Sidi Cheikh Secondary Unit",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم المهارة",
+      "fr": "Poste avancé d'El Meharra",
+      "en": "El Meharra Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم بوسمغون",
+      "fr": "Poste avancé de Boussemghoun",
+      "en": "Boussemghoun Forward Post",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز المتقدم البنود",
+      "fr": "Poste avancé d'El Bnoud",
+      "en": "El Bnoud Forward Post",
+      "review": "checked"
+    }
+  ]
+}

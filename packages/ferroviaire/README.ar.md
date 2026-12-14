@@ -56,6 +56,12 @@ const alger = ferroviaire.stationsByWilaya(16);
 Universitaire CUBE 1" يصبح "Cité Universitaire Cube 1". وتبقى المختصرات مثل SNTF
 أو IGMO أو USTO بأحرف كبيرة.
 
+**تصحيحات مُراجَعة.** يمكن أن يتلقّى السجل تصحيحًا مُراجَعًا من سجل تصحيحات المشروع (`quality/overrides/ferroviaire.json` في المستودع)، مثل اسم أضافه مساهمو OpenStreetMap بعد سحبنا للبيانات. ويحمل السجل المصحَّح أيضًا `review_status` و`reviewed_at` و`reviewed_by` و`review_evidence` (الروابط العامة التي يستند إليها التصحيح)، وفي ملف CSV هذه الأعمدة الأربعة.
+
+الأسماء بالعربية. المحطة ذات الاسم اللاتيني التي لا اسم عربي لها في Wikidata ولا OpenStreetMap تحمل ترجمتنا المراجَعة في `name_ar`، موسومة `"translation"` في `name_ar_source` (ADR 0007).
+
+الأسماء بالفرنسية والإنجليزية. السجل الذي اسمه بالعربية فقط يحمل ترجمتنا المراجعة في `name_fr` و`name_en`، موسومة `"translation"` في `name_fr_source` و`name_en_source` (ADR 0007).
+
 ## المصدر والرخصة
 
 تجميعة من **Wikidata** (CC0) و**OpenStreetMap** (© مساهمو OpenStreetMap، ODbL 1.0)، مع

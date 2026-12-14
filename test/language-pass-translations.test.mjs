@@ -182,7 +182,7 @@ test("every published label field is translated by its package's table", () => {
     const dir = join(packages, pkg, "data");
     if (!existsSync(dir)) continue;
     const table = translationTable(pkg);
-    const covered = new Set((table?.fields ?? []).flatMap((f) => [f.source, ...Object.values(f.fill)]));
+    const covered = new Set((table?.fields ?? []).flatMap((f) => [f.source, ...Object.values(f.fill)].flat()));
     for (const file of readdirSync(dir).filter((f) => f.endsWith(".json") && f !== "metadata.json")) {
       const data = JSON.parse(readFileSync(join(dir, file), "utf8"));
       if (!Array.isArray(data)) continue;
@@ -193,7 +193,7 @@ test("every published label field is translated by its package's table", () => {
     }
   }
   assert.deepEqual(uncovered, []);
-  assert.ok(rows >= 26144, `checked ${rows} labelled rows`);
+  assert.ok(rows >= 26125, `checked ${rows} labelled rows`);
 });
 
 test("a draft table is not applied, so a half-written table never empties published fields (#492)", () => {
@@ -260,4 +260,200 @@ test("checked text entries that differ only by case agree on every language, sin
     }
   }
   assert.deepEqual(conflicts, []);
+});
+
+// Mosques from Wikidata whose only label is English (#496, Owner 12 Dec 2026): the
+// fetch put that English label in name_fr too. The table reads the English name as
+// its source and writes our French and Arabic; an unmarked name_fr is ours to replace
+// only on a record the table has a checked entry for, so an OpenStreetMap mosque's
+// own French name is kept.
+const mosqueTable = {
+  package: "mosquees",
+  fields: [{ field: "name", source: "name", lang: "en", fill: { fr: "name_fr", ar: "name_ar" }, ours_if_entry: ["fr"] }],
+  entries: [
+    {
+      field: "name",
+      text: "Imam Malik bin Anas mosque in Akabli",
+      fr: "Mosquée Imam Malik ibn Anas",
+      ar: "مسجد الإمام مالك بن أنس",
+      review: "checked",
+    },
+  ],
+};
+
+const wikidataMosque = (fields = {}) => ({
+  id: "01-0001",
+  name: "Imam Malik bin Anas mosque in Akabli",
+  name_fr: "Imam Malik bin Anas mosque in Akabli",
+  name_ar: null,
+  wilaya_code: "01",
+  source: "wikidata",
+  ...fields,
+});
+
+test("an English source name fills French and Arabic, replacing the English label in name_fr (#496)", () => {
+  const row = languageFields(wikidataMosque(), communes, mosqueTable);
+  assert.equal(row.name, "Imam Malik bin Anas mosque in Akabli");
+  assert.equal(row.name_fr, "Mosquée Imam Malik ibn Anas");
+  assert.equal(row.name_fr_source, "translation");
+  assert.equal(row.name_ar, "مسجد الإمام مالك بن أنس");
+  assert.equal(row.name_ar_source, "translation");
+  assert.deepEqual(languageProblems(row, { enabled: [], translations: mosqueTable }), []);
+});
+
+test("an unmarked French name with no table entry is the publisher's and is kept (#496)", () => {
+  const osm = { id: "16-0001", name: "Mosquée El Feth", name_fr: "Mosquée El Feth", name_ar: "مسجد الفتح", source: "osm" };
+  const row = languageFields(osm, communes, mosqueTable);
+  assert.equal(row.name_fr, "Mosquée El Feth");
+  assert.equal(row.name_fr_source, "publisher");
+  assert.equal(row.name_ar_source, "publisher");
+});
+
+test("an English source name passes twice to the same record (#496)", () => {
+  const once = languageFields(wikidataMosque(), communes, mosqueTable);
+  assert.deepEqual(languageFields(once, communes, mosqueTable), once);
+});
+
+test("a merged mosque keeps OpenStreetMap's French name even when its English label has an entry (#496)", () => {
+  const merged = wikidataMosque({ name_fr: "Mosquée Imam Malik", source: "wikidata+osm" });
+  const row = languageFields(merged, communes, mosqueTable);
+  assert.equal(row.name_fr, "Mosquée Imam Malik");
+  assert.equal(row.name_fr_source, "publisher");
+  assert.equal(row.name_ar, "مسجد الإمام مالك بن أنس");
+});
+
+// A `name` or `address` field mixes scripts: most mosques and most pharmacy
+// addresses are already Arabic. `script: "latin"` scopes a table field to records
+// whose source text is Latin only, so an Arabic name is neither filled nor required
+// to carry the other languages by this table (#496).
+const latinOnlyTable = {
+  ...mosqueTable,
+  fields: [{ ...mosqueTable.fields[0], script: "latin" }],
+};
+
+test("a Latin-only table field leaves an Arabic source name alone (#496)", () => {
+  const arabic = { id: "16-0002", name: "مسجد الفتح", name_ar: "مسجد الفتح", source: "osm" };
+  const row = languageFields(arabic, communes, latinOnlyTable);
+  assert.deepEqual(row, arabic);
+  assert.deepEqual(languageProblems(row, { enabled: [], translations: latinOnlyTable }), []);
+});
+
+test("a Latin-only table field leaves a mixed-script source name alone (#496)", () => {
+  const mixed = { id: "16-0003", name: "Mosquée El Feth مسجد الفتح", name_ar: null, source: "osm" };
+  assert.deepEqual(languageFields(mixed, communes, latinOnlyTable), mixed);
+  assert.deepEqual(languageProblems(mixed, { enabled: [], translations: latinOnlyTable }), []);
+});
+
+test("a Latin-only table field still fills and checks a Latin source name (#496)", () => {
+  const row = languageFields(wikidataMosque(), communes, latinOnlyTable);
+  assert.equal(row.name_ar, "مسجد الإمام مالك بن أنس");
+  assert.deepEqual(languageProblems(row, { enabled: [], translations: latinOnlyTable }), []);
+  const unfilled = wikidataMosque({ name: "Another mosque", name_fr: "Another mosque" });
+  assert.match(languageProblems(languageFields(unfilled, communes, latinOnlyTable), { enabled: [], translations: latinOnlyTable }).join("\n"), /name_ar is missing/);
+});
+
+test("a table field with an unknown script is refused (#496)", () => {
+  const typo = { ...mosqueTable, fields: [{ ...mosqueTable.fields[0], script: "Latin" }] };
+  assert.throws(() => languageFields(wikidataMosque(), communes, typo), /unknown script "Latin"/);
+});
+
+test("a translation is removed and refused once its source text is no longer Latin-only (#496)", () => {
+  const filled = languageFields(wikidataMosque(), communes, latinOnlyTable);
+  const nowMixed = { ...filled, name: "Imam Malik bin Anas mosque in Akabli مسجد" };
+  assert.match(languageProblems(nowMixed, { enabled: [], translations: latinOnlyTable }).join("\n"), /name_ar.*not covered/);
+  const row = languageFields(nowMixed, communes, latinOnlyTable);
+  assert.equal(row.name_ar, undefined);
+  assert.equal(row.name_fr, undefined);
+});
+
+// Most Arabic-only names keep their Arabic in `name` itself, with no Latin name on
+// the record at all (#611). `script: "arabic"` scopes a table field to those records:
+// the source text is Arabic with no Latin letter, and neither `name` nor a fill field
+// holds a Latin name we did not write.
+const arabicOnlyTable = {
+  package: "protection-civile",
+  fields: [{ field: "name", source: "name", lang: "ar", fill: { fr: "name_fr", en: "name_en" }, script: "arabic" }],
+  entries: [
+    { field: "name", text: "الوحدة الرئيسية أدرار", fr: "Unité principale d'Adrar", en: "Adrar Main Unit", review: "checked" },
+  ],
+};
+
+const unit = (fields = {}) => ({ id: "01-001", name: "الوحدة الرئيسية أدرار", name_ar: "الوحدة الرئيسية أدرار", wilaya_code: "01", ...fields });
+
+test("an Arabic-only name fills French and English, marked translation (#611)", () => {
+  const row = languageFields(unit(), communes, arabicOnlyTable);
+  assert.equal(row.name_fr, "Unité principale d'Adrar");
+  assert.equal(row.name_fr_source, "translation");
+  assert.equal(row.name_en, "Adrar Main Unit");
+  assert.equal(row.name_en_source, "translation");
+  assert.deepEqual(languageProblems(row, { enabled: [], translations: arabicOnlyTable }), []);
+  assert.deepEqual(languageFields(row, communes, arabicOnlyTable), row);
+});
+
+test("an Arabic-only name with no checked entry is refused (#611)", () => {
+  const other = unit({ name: "الوحدة الثانوية أولف", name_ar: "الوحدة الثانوية أولف" });
+  assert.match(languageProblems(languageFields(other, communes, arabicOnlyTable), { enabled: [], translations: arabicOnlyTable }).join("\n"), /name_fr is missing/);
+});
+
+test("an Arabic-only table field leaves Latin and mixed source names alone (#611)", () => {
+  for (const name of ["Unité principale Adrar", "Unité principale الوحدة الرئيسية"]) {
+    const row = unit({ name });
+    assert.deepEqual(languageFields(row, communes, arabicOnlyTable), row);
+    assert.deepEqual(languageProblems(row, { enabled: [], translations: arabicOnlyTable }), []);
+  }
+});
+
+test("an Arabic name whose record already has a publisher Latin name is not covered (#611)", () => {
+  const ecole = { id: "e1", name: "ثانوية قروط بوعلام", name_fr: "Lycée Kerrouat Boualem", name_ar: "ثانوية قروط بوعلام" };
+  assert.deepEqual(languageFields(ecole, communes, arabicOnlyTable), ecole);
+  assert.deepEqual(languageProblems(ecole, { enabled: [], translations: arabicOnlyTable }), []);
+  const jeunesse = { id: "j1", name: "Maison de jeunes", name_ar: "الوحدة الرئيسية أدرار" };
+  const byNameAr = { ...arabicOnlyTable, fields: [{ ...arabicOnlyTable.fields[0], source: "name_ar" }] };
+  assert.deepEqual(languageFields(jeunesse, communes, byNameAr), jeunesse);
+});
+
+test("a publisher Latin name arriving later removes our translations (#611)", () => {
+  const filled = languageFields(unit(), communes, arabicOnlyTable);
+  const { name_fr_source: _ours, ...published } = { ...filled, name_fr: "Unité principale Adrar (DGPC)" };
+  assert.match(languageProblems(published, { enabled: [], translations: arabicOnlyTable }).join("\n"), /name_en.*not covered/);
+  const row = languageFields(published, communes, arabicOnlyTable);
+  assert.equal(row.name_fr, "Unité principale Adrar (DGPC)");
+  assert.equal(row.name_en, undefined);
+});
+
+// jeunesse publishes an Arabic name in `name` on some records and only in `name_ar` on
+// others: a field whose source lists both reads the first one set (#611).
+test("a table field with a list of sources reads the first one set (#611)", () => {
+  const table = {
+    ...arabicOnlyTable,
+    fields: [{ ...arabicOnlyTable.fields[0], source: ["name", "name_ar"] }],
+    entries: [
+      ...arabicOnlyTable.entries,
+      { field: "name", text: "دار الشباب أولف", fr: "Maison de jeunes d'Aoulef", en: "Aoulef Youth Centre", review: "checked" },
+    ],
+  };
+  const fromName = languageFields(unit({ name_ar: "دار الشباب أولف" }), communes, table);
+  assert.equal(fromName.name_en, "Adrar Main Unit");
+  const { name: _name, ...noName } = unit({ name_ar: "دار الشباب أولف" });
+  const fromNameAr = languageFields(noName, communes, table);
+  assert.equal(fromNameAr.name_fr, "Maison de jeunes d'Aoulef");
+  assert.equal(fromNameAr.name_en_source, "translation");
+  for (const row of [fromName, fromNameAr]) {
+    assert.deepEqual(languageProblems(row, { enabled: [], translations: table }), []);
+    assert.deepEqual(languageFields(row, communes, table), row);
+  }
+  assert.deepEqual(languageFields({ id: "x", wilaya_code: "01" }, communes, table), { id: "x", wilaya_code: "01" });
+});
+
+test("an entry matches its source text whether the name dash is raw or folded (#611)", () => {
+  // The writer translates before foldNameDashes turns a name's en dash into " - ",
+  // and the validator reads the folded text: one entry has to serve both.
+  const table = {
+    ...arabicOnlyTable,
+    entries: [{ field: "name", text: "معهد - ابن رشد", fr: "Institut, Ibn Rochd", en: "Institute, Ibn Rochd", review: "checked" }],
+  };
+  const raw = languageFields(unit({ name: "معهد – ابن رشد" }), communes, table);
+  assert.equal(raw.name_fr, "Institut, Ibn Rochd");
+  const folded = { ...raw, name: "معهد - ابن رشد" };
+  assert.deepEqual(languageProblems(folded, { enabled: [], translations: table }), []);
 });

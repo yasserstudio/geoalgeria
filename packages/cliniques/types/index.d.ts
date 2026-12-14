@@ -18,6 +18,9 @@ export type GeoPrecision = "exact" | "approximate";
  *  the facility's OSM building/area. */
 export type GeoMethod = "osm_node" | "osm_centroid";
 
+/** A reviewed correction from the package's correction ledger. */
+export type ReviewStatus = "corrected";
+
 /** Kind of care facility, classified from the French + Arabic name. */
 export type CliniqueType =
   | "polyclinique" // polyclinique / عيادة متعددة الخدمات (public proximity tier)
@@ -46,6 +49,14 @@ export interface Clinique {
   name_fr: string | null;
   /** Arabic name, or null. */
   name_ar: string | null;
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
   wilaya_code: string;
   /** Commune (ONS) code, nearest-centroid within the containing wilaya. Null when unresolved. */
@@ -62,7 +73,7 @@ export interface Clinique {
   lat: number;
   /** Longitude. */
   lng: number;
-  /** "exact" for a surveyed OSM node, "approximate" for a building/area centroid. */
+  /** "exact" for a surveyed OSM node or the centre of the facility's own outline (ADR 0008); "approximate" when that centre sits off its outline or is rounded. */
   geo_precision: GeoPrecision;
   /** How `lat`/`lng` were obtained. */
   geo_method: GeoMethod;
@@ -89,8 +100,13 @@ export interface Clinique {
   sector: CliniqueSector | null;
   /** OSM `healthcare:speciality`, a ";"-joined list (e.g. "gynaecology;paediatrics"); null if absent. */
   speciality: string | null;
-  /** Single-line address from OSM addr:* tags, or null when none are present. */
+  /** Single-line address from OSM addr:* tags, or null when none are present; or a road address (see `address_source`). */
   address: string | null;
+  /**
+   * `"derived_osm_road"` when `address` is the nearest named OSM street within 25 m
+   * and its commune, derived by GeoAlgeria rather than given by a mapper. Absent otherwise.
+   */
+  address_source?: "derived_osm_road";
   /** Phone from OSM `phone` / `contact:phone`, or null. */
   phone: string | null;
   /** Opening hours in OSM syntax (e.g. "24/7"), or null. */
@@ -98,6 +114,14 @@ export interface Clinique {
   /** `true` when OSM tags `emergency=yes`; null when it says nothing (never false:
    *  a silent map is not a claim that there is no emergency service). */
   emergency: true | null;
+  /** Present only when a reviewed correction was applied to this record. */
+  review_status?: ReviewStatus;
+  /** ISO date of the reviewed correction. */
+  reviewed_at?: string;
+  /** Who recorded the reviewed correction. */
+  reviewed_by?: string;
+  /** Public evidence URLs the correction rests on. */
+  review_evidence?: string[];
 }
 
 /** One provenance entry in `metadata.sources[]`. */
