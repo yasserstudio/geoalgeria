@@ -11,8 +11,9 @@
 // tell what the publisher wrote from what we wrote.
 //
 // It runs in writePackageV2 for every package, after the review ledger and the
-// file's own afterReview pass, so it sees the reviewed commune. pharmacies has its
-// own writer and calls it from packages/pharmacies/scripts/fetch.mjs. It is stateless per
+// file's own afterReview pass, so it sees the reviewed commune. Files a package writes
+// itself call it from that package's fetch.mjs: pharmacies, and buses shapes.json and
+// operators.json. It is stateless per
 // record: a value with no `_source` is the publisher's and is never changed, except in
 // a language a translation table declares `ours` (our own fetch script wrote it), or
 // `ours_if_entry` on a record the table has a checked entry for (#496); a table field
@@ -191,8 +192,11 @@ function without(record, field) {
 const sourceField = (spec, record) => [spec.source].flat().find((field) => !missing(record[field])) ?? [spec.source].flat()[0];
 const sourceText = (spec, record) => record[sourceField(spec, record)];
 
-/** The table's fields that apply to one file: a field naming a `file` applies to that file only. */
-const fieldsFor = (table, file) => (table?.fields ?? []).filter((spec) => !spec.file || spec.file === file);
+/**
+ * The table's fields that apply to one file: a field naming a `file`, or a list of
+ * them, applies to those files only (#492, #610).
+ */
+const fieldsFor = (table, file) => (table?.fields ?? []).filter((spec) => !spec.file || [spec.file].flat().includes(file));
 
 /**
  * Whether a table field covers one record's source text. A field with

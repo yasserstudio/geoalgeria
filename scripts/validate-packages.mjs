@@ -1397,22 +1397,25 @@ function languageOptions(pkg, meta, file, enabled) {
   return { enabled, sources: (meta.sources ?? []).map((s) => s.key), translations: translationTable(pkg), file };
 }
 
-// Shapes are written outside writePackageV2, so the generic per-file language check
-// never sees them: each Shape must carry every Arabic label the buses translation
-// table declares, from a checked entry or its publisher (#609).
-function validateBusShapeLanguages() {
-  const label = "buses/shapes.json [languages]";
-  let shapes, metadata;
-  try {
-    shapes = readJson(join(ROOT, "packages", "buses", "data", "shapes.json"));
-    metadata = readJson(join(ROOT, "packages", "buses", "data", "metadata.json"));
-  } catch (e) {
-    return fail(`${label}: cannot read: ${e.message}`);
+// Shapes and Operators are written outside writePackageV2, so the generic per-file
+// language check never sees them: each row must carry every Arabic label the buses
+// translation table declares, from a checked entry or its publisher (#609, #610).
+function validateBusLanguages() {
+  for (const [file, noun] of [["shapes.json", "shapes"], ["operators.json", "operators"]]) {
+    const label = `buses/${file} [languages]`;
+    let rows, metadata;
+    try {
+      rows = readJson(join(ROOT, "packages", "buses", "data", file));
+      metadata = readJson(join(ROOT, "packages", "buses", "data", "metadata.json"));
+    } catch (e) {
+      fail(`${label}: cannot read: ${e.message}`);
+      continue;
+    }
+    const languages = languageOptions("buses", metadata, file, []);
+    const problems = rows.flatMap((row) => languageProblems(row, languages).map((problem) => `${row.id}: ${problem}`));
+    if (problems.length) fail(`${label}: ${problems.length} problem(s): ${problems.slice(0, 5).join("; ")}`);
+    else console.log(`  OK: ${label}, ${rows.length} ${noun} carry their Arabic labels`);
   }
-  const languages = languageOptions("buses", metadata, "shapes.json", []);
-  const problems = shapes.flatMap((shape) => languageProblems(shape, languages).map((problem) => `${shape.id}: ${problem}`));
-  if (problems.length) return fail(`${label}: ${problems.length} problem(s): ${problems.slice(0, 5).join("; ")}`);
-  console.log(`  OK: ${label}, ${shapes.length} shapes carry their Arabic labels`);
 }
 
 // A Line's `last_confirmed` is an ISO date no later than the package's
@@ -2258,7 +2261,7 @@ if (!only || only === "buses") {
   console.log(`\n[buses accuracy]`);
   validateBusSequenceStatus();
   validateBusLastConfirmed();
-  validateBusShapeLanguages();
+  validateBusLanguages();
 }
 
 if (!only || only === "aviation") {

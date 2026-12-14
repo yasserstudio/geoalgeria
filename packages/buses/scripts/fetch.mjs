@@ -658,7 +658,13 @@ const operatorContacts = {
   "etusl-laghouat": { website_url: null, facebook_url: "https://www.facebook.com/ETUSL/" },
 };
 for (const row of operatorRows) Object.assign(row, operatorContacts[row.id] ?? { website_url: null, facebook_url: null });
-write(join(DATA, "operators.json"), operatorRows.sort((a, b) => a.id.localeCompare(b.id)));
+// The buses translation table reaches operators.json here too, as it does shapes.json:
+// a published Arabic name is marked publisher, a missing one gets the checked entry
+// for the Operator's French name (the table's operator_name field, #610).
+const operatorsOut = operatorRows
+  .map((row) => languageFields(row, null, busTranslations, "operators.json"))
+  .sort((a, b) => a.id.localeCompare(b.id));
+write(join(DATA, "operators.json"), operatorsOut);
 write(join(DATA, "directions.json"), directions.sort((a, b) => a.osm_relation_id - b.osm_relation_id));
 write(join(DATA, "station-memberships.json"), memberships.sort((a, b) => a.osm_relation_id - b.osm_relation_id || a.osm_member_index - b.osm_member_index));
 write(join(DATA, "shapes.json"), shapes);

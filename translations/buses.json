@@ -1,6 +1,6 @@
 {
   "package": "buses",
-  "note": "Latin Line, Terminus and Station names with no published Arabic (#497): our Arabic, marked translation. Applied to lines.json and stations.json by writePackageV2, and to shapes.json by packages/buses/scripts/fetch.mjs (#609); operators.json does not use it.",
+  "note": "Latin Line, Terminus and Station names with no published Arabic (#497): our Arabic, marked translation. Applied to lines.json and stations.json by writePackageV2, and to shapes.json (#609) by packages/buses/scripts/fetch.mjs. Operators (#610): operators.json has its own field, operator_name, translating the French name_fr, since an Operator's name is a short label such as ETO; fetch.mjs applies it.",
   "fields": [
     {
       "field": "name",
@@ -9,7 +9,12 @@
       "script": "latin",
       "fill": {
         "ar": "name_ar"
-      }
+      },
+      "file": [
+        "lines.json",
+        "stations.json",
+        "shapes.json"
+      ]
     },
     {
       "field": "terminus1",
@@ -18,7 +23,12 @@
       "script": "latin",
       "fill": {
         "ar": "terminus1_ar"
-      }
+      },
+      "file": [
+        "lines.json",
+        "stations.json",
+        "shapes.json"
+      ]
     },
     {
       "field": "terminus2",
@@ -27,7 +37,12 @@
       "script": "latin",
       "fill": {
         "ar": "terminus2_ar"
-      }
+      },
+      "file": [
+        "lines.json",
+        "stations.json",
+        "shapes.json"
+      ]
     },
     {
       "field": "name",
@@ -37,6 +52,21 @@
       "fill": {
         "fr": "name_fr",
         "en": "name_en"
+      },
+      "file": [
+        "lines.json",
+        "stations.json",
+        "shapes.json"
+      ]
+    },
+    {
+      "field": "operator_name",
+      "source": "name_fr",
+      "lang": "fr",
+      "script": "latin",
+      "file": "operators.json",
+      "fill": {
+        "ar": "name_ar"
       }
     }
   ],
@@ -1502,33 +1532,39 @@
       "review": "checked"
     },
     {
-      "field": "name",
+      "field": "operator_name",
       "text": "Entreprise de transport d'Oran",
       "ar": "مؤسسة النقل لوهران",
       "review": "checked"
     },
     {
-      "field": "name",
+      "field": "operator_name",
       "text": "Entreprise de transport urbain et suburbain d'Aïn Defla",
       "ar": "مؤسسة النقل الحضري وشبه الحضري لعين الدفلى",
       "review": "checked"
     },
     {
-      "field": "name",
+      "field": "operator_name",
       "text": "Entreprise de transport urbain et suburbain de Mostaganem",
       "ar": "مؤسسة النقل الحضري وشبه الحضري لمستغانم",
       "review": "checked"
     },
     {
-      "field": "name",
+      "field": "operator_name",
       "text": "Entreprise de transport urbain et suburbain de Tiaret",
       "ar": "مؤسسة النقل الحضري وشبه الحضري لتيارت",
       "review": "checked"
     },
     {
-      "field": "name",
+      "field": "operator_name",
       "text": "Établissement public de transport urbain et suburbain de Tizi Ouzou",
       "ar": "المؤسسة العمومية للنقل الحضري وشبه الحضري لتيزي وزو",
+      "review": "checked"
+    },
+    {
+      "field": "operator_name",
+      "text": "Entreprise de Transport Urbain et Suburbain de Béjaïa",
+      "ar": "مؤسسة النقل الحضري وشبه الحضري لبجاية",
       "review": "checked"
     },
     {

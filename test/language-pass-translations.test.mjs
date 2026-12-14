@@ -218,6 +218,33 @@ test("a table field scoped to one file leaves the package's other files alone (#
   assert.equal(languageProblems({ id: "1", name: "X" }, { enabled: [], translations: table, file: "postoffices.json" }).length, 1);
 });
 
+// Two fields can fill the same label from different source text, one file each: buses
+// Lines take their Arabic from the Latin `name`, Operators from `name_fr`, since an
+// Operator's `name` is a short label such as "ETO" (#610).
+test("a table field may name several files, and a file it does not name is left alone (#610)", () => {
+  const table = {
+    package: "buses",
+    fields: [
+      { field: "name", source: "name", lang: "fr", script: "latin", file: ["lines.json", "stations.json"], fill: { ar: "name_ar" } },
+      { field: "operator_name", source: "name_fr", lang: "fr", script: "latin", file: "operators.json", fill: { ar: "name_ar" } },
+    ],
+    entries: [
+      { field: "name", text: "Gare routière", ar: "المحطة البرية", review: "checked" },
+      { field: "operator_name", text: "Entreprise de transport d'Oran", ar: "مؤسسة النقل لوهران", review: "checked" },
+    ],
+  };
+  const station = { id: "s1", name: "Gare routière", name_ar: null };
+  const operator = { id: "etus-oran", name: "ETO", name_fr: "Entreprise de transport d'Oran", name_ar: null };
+  assert.equal(languageFields(station, communes, table, "stations.json").name_ar, "المحطة البرية");
+  const out = languageFields(operator, communes, table, "operators.json");
+  assert.equal(out.name_ar, "مؤسسة النقل لوهران");
+  assert.equal(out.name_ar_source, "translation");
+  assert.deepEqual(languageProblems(out, { enabled: [], translations: table, file: "operators.json" }), []);
+  // The French name changes: our Arabic of the old one no longer ships.
+  const renamed = { ...out, name_fr: "Entreprise de transport urbain et suburbain d'Oran" };
+  assert.equal(languageFields(renamed, communes, table, "operators.json").name_ar, undefined);
+});
+
 // Casing at the source (#536, #537) never re-keys a table: lookup by text ignores case.
 const capitalsTable = {
   package: "poste",

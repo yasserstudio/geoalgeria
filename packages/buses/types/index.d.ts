@@ -136,7 +136,10 @@ export interface BusOperator {
   id: string;
   name: string;
   name_fr: string;
-  name_ar: string | null;
+  name_ar: string;
+  /** Where `name_ar` comes from (ADR 0007): "publisher", or "translation" (ours, of
+   *  `name_fr`, where the Operator publishes no Arabic name, #610). */
+  name_ar_source: "publisher" | "derived" | "translation" | (string & {});
   wilaya_codes: string[];
   scope: "urban_suburban";
   line_count: number;
