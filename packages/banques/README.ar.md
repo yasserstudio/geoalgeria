@@ -133,6 +133,8 @@ Vite SPA، صفحات ASP.NET/TYPO3، JSON مضمّن، Google My Maps KML – �
 
 الشروط الكاملة: انظر [**DISCLAIMER**](https://github.com/yasserstudio/geoalgeria/blob/main/DISCLAIMER.md) الخاص بالمشروع.
 
+الأسماء بالفرنسية والإنجليزية. السجل الذي اسمه بالعربية فقط يحمل ترجمتنا المراجعة في `name_fr` و`name_en`، موسومة `"translation"` في `name_fr_source` و`name_en_source` (ADR 0007).
+
 ## الترخيص
 
 **الكود** (المُحمِّلات، الأنماط): [MIT](LICENSE). **البيانات**: بيانات واقعية

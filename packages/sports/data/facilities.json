@@ -58097,6 +58097,10 @@
   {
     "id": "01943",
     "name": "ملعب المجاهد المتوفى بن الصم بن أ‘عمر بن أحمد",
+    "name_fr": "Stade Moudjahid Ben Essem Ben Omar Ben Ahmed",
+    "name_fr_source": "translation",
+    "name_en": "Moudjahid Ben Essem Ben Omar Ben Ahmed Stadium",
+    "name_en_source": "translation",
     "wilaya_code": "18",
     "commune_code": "1807",
     "commune": "CHEKFA",
@@ -148473,7 +148477,7 @@
   },
   {
     "id": "04975",
-    "name": "يلبلايببل",
+    "name": null,
     "wilaya_code": "52",
     "commune_code": "5210",
     "commune": "TAMTERT",
@@ -148500,7 +148504,13 @@
     "operational": false,
     "pmr": true,
     "surface_built_m2": 1200,
-    "surface_land_m2": 120
+    "surface_land_m2": 120,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-14",
+    "reviewed_by": "geoalgeria-maintainers",
+    "review_evidence": [
+      "https://sig.mjs.gov.dz"
+    ]
   },
   {
     "id": "04976",
@@ -153060,6 +153070,10 @@
   {
     "id": "05127",
     "name": "بدار الشباب دحماني محمد بادريان",
+    "name_fr": "À la maison de jeunes Dahmani Mohamed Badriane",
+    "name_fr_source": "translation",
+    "name_en": "At Dahmani Mohamed Badriane Youth Centre",
+    "name_en_source": "translation",
     "wilaya_code": "58",
     "commune_code": "5801",
     "commune": "EL MENIAA",
@@ -153121,7 +153135,7 @@
   },
   {
     "id": "05129",
-    "name": "بالقطب الحضري الجديد",
+    "name": null,
     "wilaya_code": "58",
     "commune_code": "5803",
     "commune": "HASSI GARA",
@@ -153148,11 +153162,21 @@
     "operational": true,
     "pmr": true,
     "surface_built_m2": null,
-    "surface_land_m2": 9375
+    "surface_land_m2": 9375,
+    "review_status": "corrected",
+    "reviewed_at": "2026-12-14",
+    "reviewed_by": "geoalgeria-maintainers",
+    "review_evidence": [
+      "https://sig.mjs.gov.dz"
+    ]
   },
   {
     "id": "05130",
     "name": "بملعب بلبشير",
+    "name_fr": "Au stade Belbachir",
+    "name_fr_source": "translation",
+    "name_en": "At Belbachir Stadium",
+    "name_en_source": "translation",
     "wilaya_code": "58",
     "commune_code": "5801",
     "commune": "EL MENIAA",
@@ -153184,6 +153208,10 @@
   {
     "id": "05131",
     "name": "المجاهد بن عبد النبي حماني",
+    "name_fr": "Moudjahid Ben Abdennabi Hamani",
+    "name_fr_source": "translation",
+    "name_en": "Moudjahid Ben Abdennabi Hamani",
+    "name_en_source": "translation",
     "wilaya_code": "58",
     "commune_code": "5802",
     "commune": "HASSI FEHAL",
@@ -154814,6 +154842,10 @@
   {
     "id": "05184",
     "name": "خالدي الحسناوي بن العربي",
+    "name_fr": "Khaldi El Hasnaoui Ben Larbi",
+    "name_fr_source": "translation",
+    "name_en": "Khaldi El Hasnaoui Ben Larbi",
+    "name_en_source": "translation",
     "wilaya_code": "12",
     "commune_code": "1201",
     "commune": "TEBESSA",
@@ -162152,6 +162184,10 @@
   {
     "id": "05421",
     "name": "ملعب +حوض سباحة +قاعة متعددة الرياضات",
+    "name_fr": "Stade +piscine +salle omnisports",
+    "name_fr_source": "translation",
+    "name_en": "Stadium +swimming pool +multi-sports hall",
+    "name_en_source": "translation",
     "wilaya_code": "58",
     "commune_code": "5801",
     "commune": "EL MENIAA",

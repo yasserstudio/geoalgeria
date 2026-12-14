@@ -60,6 +60,8 @@ Universitaire CUBE 1" يصبح "Cité Universitaire Cube 1". وتبقى المخ
 
 الأسماء بالعربية. المحطة ذات الاسم اللاتيني التي لا اسم عربي لها في Wikidata ولا OpenStreetMap تحمل ترجمتنا المراجَعة في `name_ar`، موسومة `"translation"` في `name_ar_source` (ADR 0007).
 
+الأسماء بالفرنسية والإنجليزية. السجل الذي اسمه بالعربية فقط يحمل ترجمتنا المراجعة في `name_fr` و`name_en`، موسومة `"translation"` في `name_fr_source` و`name_en_source` (ADR 0007).
+
 ## المصدر والرخصة
 
 تجميعة من **Wikidata** (CC0) و**OpenStreetMap** (© مساهمو OpenStreetMap، ODbL 1.0)، مع

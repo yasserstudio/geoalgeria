@@ -43,7 +43,7 @@ export const LATIN_CASE_KEEP = Object.freeze([
   "CTA", "CTRI", "DAT", "DFEP", "DPA", "DPE", "DRE", "DSA", "DUPW", "EAK",
   "EBRC", "ECTI", "EFAG", "EFC", "EFCO", "EFED", "EFP", "EFPP", "EFR", "EFTPA",
   "EGAOGEP", "EGIC", "EHDEC", "EHP", "EHS", "EHU", "EIFCM", "EJAS", "EMEB",
-  "ENGCB", "ENGTP", "ENNA", "ENP", "ENPI", "ENSA", "ENSET", "ENSP", "ENTP",
+  "ENGCB", "ENGTP", "ENIEM", "ENNA", "ENP", "ENPI", "ENSA", "ENSET", "ENSP", "ENTP",
   "ENTV", "EO", "EPA", "EPDM", "EPE", "EPFEP", "EPFP", "EPH", "EPI", "EPIC",
   "EPITA", "EPLF", "EPRS", "EPSECG", "EPSIMA", "EPSP", "EPW", "EREPEV", "ESG",
   "ESGI", "ESMRE", "ESO", "ESP", "ESRS", "ETFP", "ETHT", "ETO", "ETRAVIA",

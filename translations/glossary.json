@@ -341,7 +341,11 @@
       "fr": "Culture",
       "ar": "ثقاف",
       "en": "culture",
-      "status": "approved"
+      "status": "approved",
+      "except_fr": [
+        "culture des",
+        "cultures industrielles"
+      ]
     },
     {
       "fr": "Musée",

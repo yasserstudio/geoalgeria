@@ -97,6 +97,8 @@ jamais réutilisé : ceux qui ont quitté le package sont listés dans
 [`data/retired-ids.json`](data/retired-ids.json), avec, pour une fiche saisie deux fois et
 désormais unique, l'id qui porte ses données. Le CSV porte `refs` en colonne JSON après `source`.
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Source
 
 Données du **Ministère de la Jeunesse et des Sports**, via le SIG public

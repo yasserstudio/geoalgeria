@@ -9,6 +9,16 @@
         "fr": "type_label_fr",
         "en": "type_label_en"
       }
+    },
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "ar",
+      "script": "arabic",
+      "fill": {
+        "fr": "name_fr",
+        "en": "name_en"
+      }
     }
   ],
   "entries": [
@@ -80,6 +90,62 @@
       "text": "معهد وطني للتكوين والتعليم المهنيين",
       "fr": "Institut national de la formation et de l'enseignement professionnels",
       "en": "National Institute of Vocational Training and Education",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز الوطني للتكوين و التعليم المهنيين عن بعد الملحقة الجهوية الجزائر",
+      "fr": "Centre national de formation et d'enseignement professionnels à distance annexe régionale d'Alger",
+      "en": "National Centre for Distance Vocational Training and Education Alger Regional Annex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "استرا للتدريب التطوير و الاستشارات",
+      "fr": "Astra pour la formation, le développement et le conseil",
+      "en": "Astra for Training, Development and Consulting",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الخاصة للتكوين و تطوير المهارات",
+      "fr": "Établissement privé de formation et de développement des compétences",
+      "en": "Private Training and Skills Development Establishment",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز التكوين المهني و التمهين بعوامري",
+      "fr": "Centre de formation professionnelle et d'apprentissage à Ouamri",
+      "en": "Vocational Training and Apprenticeship Centre in Ouamri",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز التكوين المهني و التمهين بالنخلة",
+      "fr": "Centre de formation professionnelle et d'apprentissage à Nakhla",
+      "en": "Vocational Training and Apprenticeship Centre in Nakhla",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الخاصة للتكوين المهني مجد العلوم",
+      "fr": "Établissement privé de formation professionnelle Majd El Oulum",
+      "en": "Majd El Oulum Private Vocational Training Establishment",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الخاصة للتكوين المهني معهد التكوينات الطاقوية",
+      "fr": "Établissement privé de formation professionnelle Institut des formations énergétiques",
+      "en": "Private Vocational Training Establishment Institute of Energy Training",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الخاصة للتكوين المهني مدرسة مهن انتاج الكهرباء - سونلغاز الخدمات",
+      "fr": "Établissement privé de formation professionnelle École des métiers de production d'électricité - Sonelgaz Services",
+      "en": "Private Vocational Training Establishment School of Electricity Production Trades - Sonelgaz Services",
       "review": "checked"
     }
   ]

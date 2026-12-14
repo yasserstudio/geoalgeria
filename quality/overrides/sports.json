@@ -607,6 +607,40 @@
           "note": "MJS SIG layer infrastructures_sportives, capture of 2026-10-27, uuid 8949fc96-9b39-4849-8bb3-bfec15102084, adresse_de_linfrastructure=\"Terrain Saouli Bachir\", nomination_de_linfrastructure empty."
         }
       ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "04975",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewed_at": "2026-12-14",
+      "expect": { "name": "يلبلايببل" },
+      "patch": { "name": null },
+      "notes": "The publisher's name field is a keyboard run with no readable word. Cleared so the record publishes unnamed like 1,647 other facilities (#611).",
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz",
+          "checked_at": "2026-12-14",
+          "note": "MJS SIG row refs.mjs of this record; its name field holds no facility name (#611)"
+        }
+      ]
+    },
+    {
+      "file": "facilities.json",
+      "record_id": "05129",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewed_at": "2026-12-14",
+      "expect": { "name": "بالقطب الحضري الجديد" },
+      "patch": { "name": null },
+      "notes": "The publisher's name field reads 'at the new urban pole', a location phrase, not a facility name. Cleared so the record publishes unnamed; the place stays in its coordinates and commune (#611).",
+      "evidence": [
+        {
+          "url": "https://sig.mjs.gov.dz",
+          "checked_at": "2026-12-14",
+          "note": "MJS SIG row refs.mjs of this record; its name field holds no facility name (#611)"
+        }
+      ]
     }
   ]
 }

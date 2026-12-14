@@ -92,6 +92,8 @@ Downloaded from the DGPC's own GeoJSON (`dgpc.dz/dgpc2/unite.geojson`). Coordina
 >
 > The DGPC's original `cod_wilaya` is pre-2026-reform and is kept only as `refs.dgpc_wilaya`. Use `wilaya_code` (the geometry-derived, post-reform code) for any wilaya join.
 
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+
 ## Source & licence
 
 DGPC records © **General Directorate of Civil Protection (DGPC)**: official government content, redistributed here for reference. There is **no stated open licence**; treat it as a factual public listing and attribute the DGPC. Reviewed coordinate evidence © **OpenStreetMap contributors**, ODbL 1.0. Wilaya/commune linkage uses the geoalgeria base dataset. Package code under MIT (see [LICENSE](LICENSE)).

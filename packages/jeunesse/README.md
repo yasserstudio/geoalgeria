@@ -164,6 +164,8 @@ If you also need wilayas, dairas, and communes to join against, use the main
 **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** package, it ships the full
 wilaya division dataset that `wilaya_code` here links to.
 
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+
 ## Source
 
 Data comes from the **Ministry of Youth and Sports**, via its public GIS

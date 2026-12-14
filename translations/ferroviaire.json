@@ -10,6 +10,19 @@
       "fill": {
         "ar": "name_ar"
       }
+    },
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "ar",
+      "script": "arabic",
+      "fill": {
+        "fr": "name_fr",
+        "en": "name_en"
+      },
+      "ours_if_entry": [
+        "fr"
+      ]
     }
   ],
   "entries": [
@@ -672,6 +685,34 @@
       "field": "name",
       "text": "Gare abandonnée",
       "ar": "محطة مهجورة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "محطة طالب عبد الرحمن",
+      "fr": "Gare Taleb Abderrahmane",
+      "en": "Taleb Abderrahmane Station",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "محطة الساعات الثلاث",
+      "fr": "Gare Les Trois Horloges",
+      "en": "Les Trois Horloges Station",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "محطة تريولي",
+      "fr": "Gare Triolet",
+      "en": "Triolet Station",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "محطة القطار القديمة تأسست سنة 1912",
+      "fr": "Ancienne gare ferroviaire fondée en 1912",
+      "en": "Old train station founded in 1912",
       "review": "checked"
     }
   ]

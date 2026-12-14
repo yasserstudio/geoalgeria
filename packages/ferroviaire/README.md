@@ -126,6 +126,8 @@ stay in capitals.
 
 Arabic names. A station with a Latin name and no Arabic on Wikidata or OpenStreetMap carries our reviewed translation in `name_ar`, marked `"translation"` in `name_ar_source` (ADR 0007).
 
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+
 ## Source & licence
 
 A composite of **Wikidata** (CC0) and **OpenStreetMap** (© OpenStreetMap contributors,

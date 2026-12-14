@@ -150,6 +150,8 @@ signaler une erreur ou demander une correction/suppression,
 
 Conditions complètes : voir le [**DISCLAIMER**](https://github.com/yasserstudio/geoalgeria/blob/main/DISCLAIMER.md) du projet.
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Licence
 
 **Code** (chargeurs, types) : [MIT](LICENSE). **Données** : données factuelles

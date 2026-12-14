@@ -22,13 +22,14 @@
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { publisherValue } from "../scripts/lib/language-pass.mjs";
 import { readFileSync } from "node:fs";
 import {
   TWIN_PAIR_TABLE,
   UNPAIRED_CANDIDATES,
   assertPairTable,
 } from "../packages/sante/scripts/twin-pair-table.mjs";
-import { pairPosts } from "../packages/sante/scripts/fetch.mjs";
+import { halfRecordCandidates, pairPosts } from "../packages/sante/scripts/fetch.mjs";
 
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const records = read("../packages/sante/data/sante.json");
@@ -268,7 +269,8 @@ test("pair table: the measurement lists every candidate still open and nothing i
       `${row.msp_fr}/${row.msp_ar} is recorded as left unpaired but is not an open candidate`,
     );
   // the measurement is derived, so it has to match the records it is derived from
-  const halves = new Set(records.filter((r) => !(r.name_fr && r.name_ar)).map((r) => r.id));
+  // our translated French (#611) is not a French post: the record stays a Half-record
+  const halves = new Set(records.filter((r) => !(publisherValue(r, "name_fr") && r.name_ar)).map((r) => r.id));
   for (const c of candidates) {
     assert.ok(halves.has(c.id_fr), `${c.id_fr} is listed as a French Half-record but is not one`);
     assert.ok(halves.has(c.id_ar), `${c.id_ar} is listed as an Arabic Half-record but is not one`);
@@ -289,4 +291,16 @@ test("pair table: no retirement forwards to another retired id", () => {
       `${from} forwards to ${entry.merged_into}, which is not a live record`,
     );
   }
+});
+
+test("halfRecordCandidates: our translated French does not make an Arabic Half-record bilingual (#611)", () => {
+  const rows = [
+    { id: "a", wilaya_code: "01", type: "epsp", name_fr: "EPSP Adrar", name_ar: null, refs: { msp: "10" } },
+    { id: "b", wilaya_code: "01", type: "epsp", name_fr: "EPSP d'Adrar", name_fr_source: "translation", name_ar: "م ع ص ج أدرار", refs: { msp: "11" } },
+  ];
+  const [candidate, ...rest] = halfRecordCandidates(rows);
+  assert.deepEqual(rest, []);
+  assert.equal(candidate.id_fr, "a");
+  assert.equal(candidate.id_ar, "b");
+  assert.equal(candidate.name_ar, "م ع ص ج أدرار");
 });

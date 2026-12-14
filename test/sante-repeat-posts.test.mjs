@@ -12,6 +12,7 @@
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { publisherValue } from "../scripts/lib/language-pass.mjs";
 import { readFileSync } from "node:fs";
 import { conservativeKey, looseKey } from "../packages/normalize/index.js";
 import { mergeRepeatPosts, mspPosts } from "../packages/sante/scripts/fetch.mjs";
@@ -46,10 +47,12 @@ test("sante repeats: every merged pair is one record citing both posts", () => {
     assert.equal(record.refs.msp_repeat, pair.msp_repeat);
     // the repeat post is in a language the record already publishes, which is
     // what separates a repeat post from a twin post
-    const name = pair.language === "fr" ? record.name_fr : record.name_ar;
+    // our translated French (#611) is not a French post
+    const publisherFr = publisherValue(record, "name_fr");
+    const name = pair.language === "fr" ? publisherFr : record.name_ar;
     assert.ok(name, `${pair.kept_id} cites a ${pair.language} repeat post but has no ${pair.language} name`);
     const langPost =
-      pair.language === "fr" || !record.name_fr ? record.refs.msp : record.refs.msp_twin;
+      pair.language === "fr" || !publisherFr ? record.refs.msp : record.refs.msp_twin;
     assert.equal(
       pair.msp_kept,
       langPost,

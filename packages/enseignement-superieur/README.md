@@ -194,6 +194,8 @@ If you also need wilayas, dairas, and communes to join against, use the main
 division dataset that `wilaya_code` here links to. Use `@geoalgeria/enseignement-superieur` when
 you *only* need higher-education institution data.
 
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+
 ## Source
 
 Institution identity comes from the **MESRS**, via two of the ministry's own publications.

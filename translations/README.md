@@ -47,7 +47,9 @@ is checked, then re-emit. `note` (optional) is for the reader, never published.
 
 - `field`: the name entries refer to.
 - `source`: the published field holding the source text. It is never changed and
-  never gets a `_source`.
+  never gets a `_source`. An entry's `text` matches the source with name dashes
+  folded, so one entry serves both the raw text and the published " - ". A list (`["name", "name_ar"]`) reads the first field
+  set on the record, for a package that keeps its Arabic name in either.
 - `lang`: the source text's language (`fr`, `ar`, or `en` for a name a source gives
   only in English, such as a Wikidata mosque label).
 - `fill`: the published field each other language is written to.
@@ -55,7 +57,11 @@ is checked, then re-emit. `note` (optional) is for the reader, never published.
   written by our own fetch script, not the publisher. The table replaces it and marks
   it `translation`. Without `ours`, an unmarked value is the publisher's and is kept.
 - `script` (optional): `"latin"` limits the field to records whose source text has
-  a Latin letter and no Arabic one. Any other value is refused. `name` and `address`
+  a Latin letter and no Arabic one. `"arabic"` limits it to Arabic-only names: source
+  text with an Arabic letter and no Latin one, on a record whose `name` and fill
+  fields hold no Latin value other than our own translation (#611); a publisher
+  Latin name arriving later takes the record out, and our translations go. Any other
+  value is refused. `name` and `address`
   mix scripts (most mosque names and most pharmacy addresses are already Arabic), so
   a table translating the Latin ones neither fills nor requires the other languages
   on an Arabic or mixed text; a translation left on such a record is removed on the
@@ -100,7 +106,8 @@ lists words forbidden in every entry.
 
 `test/glossary.test.mjs` checks every entry of every table, pending ones included,
 against the approved terms (a proposed term is advisory), and refuses Arabic with
-tashkeel (CONTRIBUTING.md, Naming). French terms match as whole words, ignoring case and accents.
+tashkeel (CONTRIBUTING.md, Naming). Only our renderings are checked: an entry's source
+text, in the table's `lang`, is the publisher's own words and passes as written. French terms match as whole words, ignoring case and accents.
 Arabic matches as a substring without short vowels, so مركز also covers المركز. An
 Arabic-source entry is checked through its French.
 

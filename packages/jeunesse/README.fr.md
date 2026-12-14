@@ -164,6 +164,8 @@ Si vous avez aussi besoin des wilayas, daïras et communes pour les jointures, u
 **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – il fournit le jeu de données complet
 des divisions de wilayas auquel `wilaya_code` fait référence ici.
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Source
 
 Les données proviennent du **Ministère de la Jeunesse et des Sports**, via son SIG public

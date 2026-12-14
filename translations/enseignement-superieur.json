@@ -9,6 +9,16 @@
         "ar": "type_label_ar",
         "en": "type_label_en"
       }
+    },
+    {
+      "field": "name",
+      "source": "name_ar",
+      "lang": "ar",
+      "script": "arabic",
+      "fill": {
+        "fr": "name_fr",
+        "en": "name_en"
+      }
     }
   ],
   "entries": [
@@ -38,6 +48,363 @@
       "text": "Centre universitaire",
       "ar": "مركز جامعي",
       "en": "University centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المدرسة العليا للضمان الاجتماعي (بن عكنون، ولاية الجزائر).",
+      "fr": "École supérieure de la sécurité sociale (Ben Aknoun, wilaya d'Alger).",
+      "en": "Higher School of Social Security (Ben Aknoun, Alger Province).",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المدرسة العليا للعلوم والتكنولوجيا واد الرمان العاشور.الجزائر",
+      "fr": "École supérieure des sciences et de la technologie Oued Romane El Achour.Alger",
+      "en": "Higher School of Science and Technology Oued Romane El Achour.Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المدرسة العليا للفندقة والإطعام عين البنيان بالجزائر",
+      "fr": "École supérieure d'hôtellerie et de restauration Ain Benian à Alger",
+      "en": "Higher School of Hotel Management and Catering Ain Benian in Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المدرسة العليا للفنون الجميلة (الجزائر)",
+      "fr": "École supérieure des beaux-arts (Alger)",
+      "en": "Higher School of Fine Arts (Alger)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المدرسة العليا لمهن البناء بلوزداد.الجزائر",
+      "fr": "École supérieure des métiers du bâtiment Mohamed Belouzdad.Alger",
+      "en": "Higher School of Building Trades Mohamed Belouzdad.Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المدرسة الوطنية العليا للاتصالات السلكية واللّاسلكية وتكنولوجيات الإعلام والاتصال (وهران).",
+      "fr": "École nationale supérieure des télécommunications et des technologies de l'information et de la communication (Oran).",
+      "en": "National Higher School of Telecommunications and Information and Communication Technologies (Oran).",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المدرسة الوطنية العليا للبريد وتكنولوجيات الإعلام والاتصال (الكاليتوس، ولاية الجزائر).",
+      "fr": "École nationale supérieure de la poste et des technologies de l'information et de la communication (Les Eucalyptus, wilaya d'Alger).",
+      "en": "National Higher School of Post and Information and Communication Technologies (Les Eucalyptus, Alger Province).",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المدرسة الوطنية لحفظ الممتلكات الثقافية (تيبازة)",
+      "fr": "École nationale de conservation des biens culturels (Tipaza)",
+      "en": "National School for the Conservation of Cultural Property (Tipaza)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد العالي لألداب واللغات “الغفران” غرداية",
+      "fr": "Institut supérieur des lettres et des langues « El Ghofrane » Ghardaïa",
+      "en": "Higher Institute of Literature and Languages “El Ghofrane” Ghardaïa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد العالي للتجارة والاقتصاد سطيف",
+      "fr": "Institut supérieur de commerce et d'économie Sétif",
+      "en": "Higher Institute of Commerce and Economics Sétif",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد العالي للتسيير دالي براهيم",
+      "fr": "Institut supérieur de gestion Dely Ibrahim",
+      "en": "Higher Institute of Management Dely Ibrahim",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد العالي للعلوم الانسانية والتطبيقية غرداية",
+      "fr": "Institut supérieur des sciences humaines et appliquées Ghardaïa",
+      "en": "Higher Institute of Humanities and Applied Sciences Ghardaïa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد العالي للعلوم برج الكيفان الجزائر",
+      "fr": "Institut supérieur des sciences Bordj El Kiffan Alger",
+      "en": "Higher Institute of Science Bordj El Kiffan Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد العالي للعلوم والتكنولوجيا - علوم تجريبية ابن رشد",
+      "fr": "Institut supérieur des sciences et de la technologie, sciences expérimentales Ibn Rochd",
+      "en": "Higher Institute of Science and Technology, Experimental Sciences Ibn Rochd",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني العالي للموسيقى (الجزائر)",
+      "fr": "Institut national supérieur de musique (Alger)",
+      "en": "National Higher Institute of Music (Alger)",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي الجزائر",
+      "fr": "Institut national de formation supérieure paramédicale Alger",
+      "en": "National Institute of Higher Paramedical Training Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بأدرار",
+      "fr": "Institut national de formation supérieure paramédicale à Adrar",
+      "en": "National Institute of Higher Paramedical Training in Adrar",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بالبليدة",
+      "fr": "Institut national de formation supérieure paramédicale à Blida",
+      "en": "National Institute of Higher Paramedical Training in Blida",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بالبويرة",
+      "fr": "Institut national de formation supérieure paramédicale à Bouira",
+      "en": "National Institute of Higher Paramedical Training in Bouira",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بالتبسة",
+      "fr": "Institut national de formation supérieure paramédicale à Tébessa",
+      "en": "National Institute of Higher Paramedical Training in Tébessa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بالمدية",
+      "fr": "Institut national de formation supérieure paramédicale à Médéa",
+      "en": "National Institute of Higher Paramedical Training in Médéa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بالمسيلة",
+      "fr": "Institut national de formation supérieure paramédicale à M'Sila",
+      "en": "National Institute of Higher Paramedical Training in M'Sila",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بباتنة",
+      "fr": "Institut national de formation supérieure paramédicale à Batna",
+      "en": "National Institute of Higher Paramedical Training in Batna",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي ببجاية",
+      "fr": "Institut national de formation supérieure paramédicale à Béjaïa",
+      "en": "National Institute of Higher Paramedical Training in Béjaïa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي ببسكرة",
+      "fr": "Institut national de formation supérieure paramédicale à Biskra",
+      "en": "National Institute of Higher Paramedical Training in Biskra",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي ببشار",
+      "fr": "Institut national de formation supérieure paramédicale à Béchar",
+      "en": "National Institute of Higher Paramedical Training in Béchar",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بتيارت",
+      "fr": "Institut national de formation supérieure paramédicale à Tiaret",
+      "en": "National Institute of Higher Paramedical Training in Tiaret",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بجيجل",
+      "fr": "Institut national de formation supérieure paramédicale à Jijel",
+      "en": "National Institute of Higher Paramedical Training in Jijel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بسطيف",
+      "fr": "Institut national de formation supérieure paramédicale à Sétif",
+      "en": "National Institute of Higher Paramedical Training in Sétif",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بسعيدة",
+      "fr": "Institut national de formation supérieure paramédicale à Saïda",
+      "en": "National Institute of Higher Paramedical Training in Saïda",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بسكيكدة",
+      "fr": "Institut national de formation supérieure paramédicale à Skikda",
+      "en": "National Institute of Higher Paramedical Training in Skikda",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بسيدي بلعباس",
+      "fr": "Institut national de formation supérieure paramédicale à Sidi Bel Abbès",
+      "en": "National Institute of Higher Paramedical Training in Sidi Bel Abbès",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بعين الدفلة",
+      "fr": "Institut national de formation supérieure paramédicale à Aïn Defla",
+      "en": "National Institute of Higher Paramedical Training in Aïn Defla",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بقسنطينة",
+      "fr": "Institut national de formation supérieure paramédicale à Constantine",
+      "en": "National Institute of Higher Paramedical Training in Constantine",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بمستغانم",
+      "fr": "Institut national de formation supérieure paramédicale à Mostaganem",
+      "en": "National Institute of Higher Paramedical Training in Mostaganem",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بمعسكر",
+      "fr": "Institut national de formation supérieure paramédicale à Mascara",
+      "en": "National Institute of Higher Paramedical Training in Mascara",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بورقلة",
+      "fr": "Institut national de formation supérieure paramédicale à Ouargla",
+      "en": "National Institute of Higher Paramedical Training in Ouargla",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي بوهران 1",
+      "fr": "Institut national de formation supérieure paramédicale à Oran 1",
+      "en": "National Institute of Higher Paramedical Training in Oran 1",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي للقابلات بالجزائر",
+      "fr": "Institut national de formation supérieure paramédicale des sages-femmes à Alger",
+      "en": "National Institute of Higher Paramedical Training for Midwives in Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني للتكوين العالي شبه الطبي للقابلات بعنابة",
+      "fr": "Institut national de formation supérieure paramédicale à Annaba",
+      "en": "National Institute of Higher Paramedical Training in Annaba",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المعهد الوطني لمهن فنون العرض والسمعي البصري",
+      "fr": "Institut national des métiers des arts du spectacle et de l'audiovisuel",
+      "en": "National Institute of Performing Arts and Audiovisual Professions",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مدرسة ادارة الأعمال المدينة الجديدة تيزي وزو",
+      "fr": "École d'administration des affaires Nouvelle Ville Tizi Ouzou",
+      "en": "Business Administration School New Town Tizi Ouzou",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مدرسة ادارة الأعمال بالجزائر(بيزناس سكول) حيدرة الجزائر",
+      "fr": "École d'administration des affaires à Alger (Business School) Hydra Alger",
+      "en": "Business Administration School in Alger (Business School) Hydra Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مدرسة التكوين في تقنيات التسيير دالي ابراهيم الجزائر",
+      "fr": "École de formation aux techniques de gestion Dely Ibrahim Alger",
+      "en": "Management Techniques Training School Dely Ibrahim Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "معهد إدارة الأعمال ( أنسيم سوب) حيدرة الجزائر",
+      "fr": "Institut d'administration des affaires ( Ansem Sup) Hydra Alger",
+      "en": "Business Administration Institute ( Ansem Sup) Hydra Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "معهد البصريات اولاد فايت. الجزائر",
+      "fr": "Institut d'optique Ouled Fayet. Alger",
+      "en": "Optics Institute Ouled Fayet. Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "معهد البصريات برج بوعريريج",
+      "fr": "Institut d'optique Bordj Bou Arreridj",
+      "en": "Optics Institute Bordj Bou Arreridj",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "معهد التكنولوجيا ( نوميديا) سيدي عبد الله .الجزائر",
+      "fr": "Institut de technologie ( Numidia) Sidi Abdellah .Alger",
+      "en": "Institute of Technology ( Numidia) Sidi Abdellah .Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "معهد التكوين في التأمينات والتسيير بن عكنون.الجزائر",
+      "fr": "Institut de formation en assurances et gestion Ben Aknoun.Alger",
+      "en": "Insurance and Management Training Institute Ben Aknoun.Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "معهد المناجمنت سعيد حمدين بالجزائر",
+      "fr": "Institut de management Said Hamdine à Alger",
+      "en": "Management Institute Said Hamdine in Alger",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "معهد المناجمنت والتطوير الشراقة.الجزائر",
+      "fr": "Institut de management et de développement Cheraga.Alger",
+      "en": "Management and Development Institute Cheraga.Alger",
       "review": "checked"
     }
   ]

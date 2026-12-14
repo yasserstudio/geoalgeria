@@ -79,6 +79,8 @@ Téléchargé depuis le GeoJSON de la DGPC (`dgpc.dz/dgpc2/unite.geojson`). Les 
 >
 > Le `cod_wilaya` d'origine de la DGPC est pré-réforme 2026 et n'est conservé que dans `refs.dgpc_wilaya`. Utilisez `wilaya_code` (le code post-réforme dérivé de la géométrie) pour tout rattachement wilaya.
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Source & licence
 
 Enregistrements DGPC © **Direction Générale de la Protection Civile (DGPC)** : contenu officiel public, redistribué ici pour référence, sans licence ouverte déclarée. Preuves de coordonnées révisées © **contributeurs OpenStreetMap**, ODbL 1.0. Le rattachement wilaya/commune utilise le jeu de données de base geoalgeria. Code du paquet sous licence MIT (voir [LICENSE](LICENSE)).

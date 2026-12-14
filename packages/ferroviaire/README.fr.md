@@ -68,6 +68,8 @@ Les sigles comme SNTF, IGMO ou USTO restent en majuscules.
 
 Noms en arabe. Une gare au nom latin sans arabe sur Wikidata ni OpenStreetMap porte notre traduction relue dans `name_ar`, marquée `"translation"` dans `name_ar_source` (ADR 0007).
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Source & licence
 
 Composite de **Wikidata** (CC0) et **OpenStreetMap** (© contributeurs OpenStreetMap,

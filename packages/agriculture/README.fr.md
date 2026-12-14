@@ -89,6 +89,8 @@ Extraites de l'annuaire du MADR (`madr.gov.dz/contact/دليل-الهاتف/`, a
 
 > Les noms, la wilaya, l'adresse et le tél./fax sont **officiels** (annuaire du MADR). L'annuaire ne contient **aucune coordonnée** : chaque enregistrement est placé au centroïde de la commune nommée dans son adresse, ou – à défaut – au centroïde du chef-lieu de wilaya (voir `geo_method`; `geo_precision` vaut `"approximate"`). Ce sont des emplacements approximatifs de la *wilaya/commune*, pas des points de bâtiments relevés. Exception : 6 institutions placées par une correction vérifiée sur leur propre objet OpenStreetMap (`geo_method: "osm_point"`, `geo_precision: "exact"`).
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Source & licence
 
 Données du **Ministère de l'Agriculture et du Développement Rural (MADR)** – un listing factuel du secteur public, redistribué à titre de référence. Le rattachement wilaya/commune utilise le jeu de données de base geoalgeria. Code du paquet sous MIT (voir [LICENSE](LICENSE)).

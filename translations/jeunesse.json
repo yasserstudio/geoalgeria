@@ -12,6 +12,19 @@
       "ours": [
         "ar"
       ]
+    },
+    {
+      "field": "name",
+      "source": [
+        "name",
+        "name_ar"
+      ],
+      "lang": "ar",
+      "script": "arabic",
+      "fill": {
+        "fr": "name_fr",
+        "en": "name_en"
+      }
     }
   ],
   "entries": [
@@ -76,6 +89,454 @@
       "text": "Bloc d'accueil",
       "ar": "كتلة استقبال",
       "en": "Reception block",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشهيد مسالي علي خراطة",
+      "fr": "Chahid Messali Ali Kherrata",
+      "en": "Chahid Messali Ali Kherrata",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مركز الترفيه العلمي",
+      "fr": "Centre de loisirs scientifiques",
+      "en": "Science Leisure Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشهيد بوزورين محفوظ",
+      "fr": "Chahid Bouzourine Mahfoud",
+      "en": "Chahid Bouzourine Mahfoud",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشهيد المهدي هجالة يخلف",
+      "fr": "Chahid El Mehdi Hedjala Yekhlef",
+      "en": "Chahid El Mehdi Hedjala Yekhlef",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشهيد معون بوجمعة",
+      "fr": "Chahid Maoun Boudjemaa",
+      "en": "Chahid Maoun Boudjemaa",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشهيد مسعودي مولود",
+      "fr": "Chahid Messaoudi Mouloud",
+      "en": "Chahid Messaoudi Mouloud",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بيت الشباب تاظروك",
+      "fr": "Auberge de jeunes Tazrouk",
+      "en": "Tazrouk Youth Hostel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بيت الشباب هرويلي احمد",
+      "fr": "Auberge de jeunes Harouili Ahmed",
+      "en": "Harouili Ahmed Youth Hostel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مخيم الشباب ادريان محمد اق اغالي",
+      "fr": "Camp de jeunes Idriane Mohamed Ag Aghali",
+      "en": "Idriane Mohamed Ag Aghali Youth Camp",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركز العلمي الترفيهي داوي محمد",
+      "fr": "Centre de loisirs scientifiques Daoui Mohamed",
+      "en": "Daoui Mohamed Science Leisure Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي المجاور تافسيت",
+      "fr": "Complexe sportif de proximité Tafsit",
+      "en": "Tafsit Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي المجاور عين امقل",
+      "fr": "Complexe sportif de proximité Ain Amguel",
+      "en": "Ain Amguel Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي الجواري اق الخير انكوف",
+      "fr": "Complexe sportif de proximité Ag El Kheir Inkouf",
+      "en": "Ag El Kheir Inkouf Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "دار الشباب بوكا لاقو تاظروك",
+      "fr": "Maison de jeunes Bouka Lagou Tazrouk",
+      "en": "Bouka Lagou Tazrouk Youth Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "دار الشباب عين امقل",
+      "fr": "Maison de jeunes Ain Amguel",
+      "en": "Ain Amguel Youth Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "القاعة المتعددة النشاطات اوتول",
+      "fr": "Salle multi-activités Outoul",
+      "en": "Outoul Multi-activity Hall",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بيت الشباب بكارية",
+      "fr": "Auberge de jeunes Bekkaria",
+      "en": "Bekkaria Youth Hostel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي الجواري الشهيد ديرم محمد الصالح صفصاف الوسرى",
+      "fr": "Complexe sportif de proximité Chahid Derem Mohamed Salah Safsaf El Ouesra",
+      "en": "Chahid Derem Mohamed Salah Safsaf El Ouesra Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي الجواري المجاهد نصر الله الكامل بئر مقدم",
+      "fr": "Complexe sportif de proximité Moudjahid Nasrallah El Kamel Bir Mokkadem",
+      "en": "Moudjahid Nasrallah El Kamel Bir Mokkadem Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي الجواري الشهيد حاجي محمد بن عبيد العقلة",
+      "fr": "Complexe sportif de proximité Chahid Hadji Mohamed Ben Obeid El Ogla",
+      "en": "Chahid Hadji Mohamed Ben Obeid El Ogla Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي الجواري الشريعة",
+      "fr": "Complexe sportif de proximité Cheria",
+      "en": "Cheria Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "دار الشباب الشهيد قوسم محمد بئر مقدم",
+      "fr": "Maison de jeunes Chahid Gouasem Mohamed Bir Mokkadem",
+      "en": "Chahid Gouasem Mohamed Bir Mokkadem Youth Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "دار الشباب بجن",
+      "fr": "Maison de jeunes Bedjene",
+      "en": "Bedjene Youth Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "دار الشباب بكارية",
+      "fr": "Maison de jeunes Bekkaria",
+      "en": "Bekkaria Youth Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "القاعة المتعددة الخدمات عويشات الطاهر بن محمد",
+      "fr": "Salle multiservices Aouichat Tahar Ben Mohamed",
+      "en": "Aouichat Tahar Ben Mohamed Multi-service Hall",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "القاعة المتعددة الخدمات سطح قنتيس",
+      "fr": "Salle multiservices Stah Guentis",
+      "en": "Stah Guentis Multi-service Hall",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "القاعة المتعددة الخدمات الشهيد مراح مراح بئر حزام المزرعة",
+      "fr": "Salle multiservices Chahid Merrah Merrah Bir Hazam El Mezeraa",
+      "en": "Chahid Merrah Merrah Bir Hazam El Mezeraa Multi-service Hall",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "سيدي شاكر",
+      "fr": "Sidi Chaker",
+      "en": "Sidi Chaker",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "متشكانة",
+      "fr": "Metchekana",
+      "en": "Metchekana",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المجاهد المتوفي ديلمي عبد القادر",
+      "fr": "Moudjahid Dilmi Abdelkader",
+      "en": "Moudjahid Dilmi Abdelkader",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المجاهد بن احمد ابراهيم",
+      "fr": "Moudjahid Ben Ahmed Brahim",
+      "en": "Moudjahid Ben Ahmed Brahim",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي الجواري الشهيد قعمز عطية",
+      "fr": "Complexe sportif de proximité Chahid Guemaz Attia",
+      "en": "Chahid Guemaz Attia Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي الجواري جغدالي الهاادي",
+      "fr": "Complexe sportif de proximité Djeghdali El Hadi",
+      "en": "Djeghdali El Hadi Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشهيد خلالف محمد الطاهر",
+      "fr": "Chahid Khellaf Mohamed Tahar",
+      "en": "Chahid Khellaf Mohamed Tahar",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "العلامة مبارك إبراهيمي ابن محمد المدعو مبارك الميلي",
+      "fr": "Allama Mobarek Brahimi Ben Mohamed dit Mobarek El Mili",
+      "en": "Allama Mobarek Brahimi Ben Mohamed, known as Mobarek El Mili",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي الجواري الشهيد صدوقي بن فريحة",
+      "fr": "Complexe sportif de proximité Chahid Saddouki Ben Freiha",
+      "en": "Chahid Saddouki Ben Freiha Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "القاعة المتعددة النشاطات عين بوزيان",
+      "fr": "Salle multi-activités Ain Bouziane",
+      "en": "Ain Bouziane Multi-activity Hall",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بيت الشباب الشهيدين الاخوين خالفي احمد و مختار",
+      "fr": "Auberge de jeunes des deux Chahids les frères Khalfi Ahmed et Mokhtar",
+      "en": "Chahids Brothers Khalfi Ahmed and Mokhtar Youth Hostel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بيت الشباب الشهيد فراح ميسوم قصر البخاري",
+      "fr": "Auberge de jeunes Chahid Ferrah Missoum Ksar El Boukhari",
+      "en": "Chahid Ferrah Missoum Ksar El Boukhari Youth Hostel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "دار الشباب الشهيد عثماني مسعود",
+      "fr": "Maison de jeunes Chahid Othmani Messaoud",
+      "en": "Chahid Othmani Messaoud Youth Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "دار الشباب الشهيد دحام عمرو",
+      "fr": "Maison de jeunes Chahid Dahham Amrou",
+      "en": "Chahid Dahham Amrou Youth Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "القاعة المتعددة الخدمات الشهيد زعاف ابراهيم",
+      "fr": "Salle multiservices Chahid Zaaf Brahim",
+      "en": "Chahid Zaaf Brahim Multi-service Hall",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "القاعة المتعددة الخدمات الشهيد لخضاري عيسى بعطة",
+      "fr": "Salle multiservices Chahid Lakhdari Aissa Baata",
+      "en": "Chahid Lakhdari Aissa Baata Multi-service Hall",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "القاعة المتعددة الخدمات المجاهد المتوفي بن هبيلة بلعيفة بوغار",
+      "fr": "Salle multiservices Moudjahid Ben Hebila Belaifa Boghar",
+      "en": "Moudjahid Ben Hebila Belaifa Boghar Multi-service Hall",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "القاعة المتعددة الخدمات الشهيد طهراوية الطاهر اولاد عنتر",
+      "fr": "Salle multiservices Chahid Tahraoui Tahar Ouled Antar",
+      "en": "Chahid Tahraoui Tahar Ouled Antar Multi-service Hall",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مخيم الشباب بقوزة",
+      "fr": "Camp de jeunes à Gouza",
+      "en": "Youth Camp at Gouza",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي الجواري المجاهد احمدي خليفة المقرن",
+      "fr": "Complexe sportif de proximité Moudjahid Ahmedi Khelifa Magrane",
+      "en": "Moudjahid Ahmedi Khelifa Magrane Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "دار الشباب بن عمارة بشير المقرن",
+      "fr": "Maison de jeunes Ben Amara Bachir Magrane",
+      "en": "Ben Amara Bachir Magrane Youth Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشهيد رومني الطيب",
+      "fr": "Chahid Roumani Tayeb",
+      "en": "Chahid Roumani Tayeb",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المجاهد المتوفي عبد القادر عيساني",
+      "fr": "Moudjahid Abdelkader Aissani",
+      "en": "Moudjahid Abdelkader Aissani",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المجاهد متوفي عبد القادر المكرطار",
+      "fr": "Moudjahid Abdelkader El Mekertar",
+      "en": "Moudjahid Abdelkader El Mekertar",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المجاهد المتوفي خالد شوار",
+      "fr": "Moudjahid Khaled Chouar",
+      "en": "Moudjahid Khaled Chouar",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشهيد موسى زيتوني",
+      "fr": "Chahid Moussa Zitouni",
+      "en": "Chahid Moussa Zitouni",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المجاهد المتوفي شريفي محمد",
+      "fr": "Moudjahid Cherifi Mohamed",
+      "en": "Moudjahid Cherifi Mohamed",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المجاهد المتوفي أحمد شعير",
+      "fr": "Moudjahid Ahmed Chaïr",
+      "en": "Moudjahid Ahmed Chaïr",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "هاشم عبد القادر",
+      "fr": "Hachem Abdelkader",
+      "en": "Hachem Abdelkader",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "القاعة متعددة الخدمات فقارة العرب",
+      "fr": "Salle multiservices Foggaret El Arab",
+      "en": "Foggaret El Arab Multi-service Hall",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "بيت الشباب 20 اوت 1956",
+      "fr": "Auberge de jeunes 20 Août 1956",
+      "en": "20 August 1956 Youth Hostel",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "مخيم الشباب تين زواتين",
+      "fr": "Camp de jeunes Tin Zouatine",
+      "en": "Tin Zouatine Youth Camp",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي الجواري زناني بوعمامة",
+      "fr": "Complexe sportif de proximité Zenani Bouamama",
+      "en": "Zenani Bouamama Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المركب الرياضي الجواري لخضر بن طوبال",
+      "fr": "Complexe sportif de proximité Lakhdar Bentobbal",
+      "en": "Lakhdar Bentobbal Local Sports Complex",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "دار الشباب عين قزام",
+      "fr": "Maison de jeunes Ain Guezzam",
+      "en": "Ain Guezzam Youth Centre",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "الشهيد روابح عبد الرحمان بن قدور",
+      "fr": "Chahid Rouabah Abderrahmane Ben Kaddour",
+      "en": "Chahid Rouabah Abderrahmane Ben Kaddour",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المجاهد هرويني محمد بن عبد القادر",
+      "fr": "Moudjahid Harouini Mohamed Ben Abdelkader",
+      "en": "Moudjahid Harouini Mohamed Ben Abdelkader",
       "review": "checked"
     }
   ]

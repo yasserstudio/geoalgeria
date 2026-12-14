@@ -136,6 +136,8 @@ financial or legal advice. To report an error or request a correction/removal,
 
 Full terms: see the project [**DISCLAIMER**](https://github.com/yasserstudio/geoalgeria/blob/main/DISCLAIMER.md).
 
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+
 ## Licence
 
 **Code** (loaders, types): [MIT](LICENSE). **Data**: public factual data

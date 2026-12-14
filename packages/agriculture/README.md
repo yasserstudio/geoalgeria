@@ -106,6 +106,8 @@ Extracted from the MADR directory (`madr.gov.dz/contact/دليل-الهاتف/`,
 
 > Names, wilaya, address and phone/fax are **official** (from the MADR directory). The directory carries **no coordinates**: each record is placed at the centroid of the commune named in its address, or, when the address has no recognizable commune, at the centroid of the wilaya chief town (see `geo_method`; `geo_precision` is `"approximate"`). These are approximate locations for the *wilaya/commune*, not surveyed building points. The exception: 6 institutions a reviewed correction placed on their own OpenStreetMap object (`geo_method: "osm_point"`, `geo_precision: "exact"`). Some source rows have minor typos that have been normalized.
 
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+
 ## Source & licence
 
 Data from the **Ministry of Agriculture, Rural Development and Fisheries (MADR)**, a factual public-sector listing, redistributed for reference. Wilaya/commune linkage uses the geoalgeria base dataset. Package code under MIT (see [LICENSE](LICENSE)).

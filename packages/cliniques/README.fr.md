@@ -242,6 +242,8 @@ Pour les wilayas, daïras et communes, utilisez le paquet principal
 vous transformez un `commune_code` en polygone ou centroïde. Utilisez
 `@geoalgeria/cliniques` quand vous ne voulez *que* les structures de soins.
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Source & méthode
 
 Lancez `npm run fetch` pour régénérer toutes les sorties. Le script :

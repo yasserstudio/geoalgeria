@@ -42,6 +42,14 @@ export interface Establishment {
   name: string;
   /** Official name (French), or `null` when the source omits it. */
   name_fr: string | null;
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   /** Wilaya code, zero-padded 2-digit string ("01".."69"). */
   wilaya_code: string;
   /** Commune (ONS) code. Currently null for every establishment (the source

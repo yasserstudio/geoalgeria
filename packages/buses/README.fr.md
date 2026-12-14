@@ -78,6 +78,8 @@ majuscules.
 
 Noms en arabe. Quand une ligne, un tracé, un terminus ou un arrêt a un nom latin sans arabe publié, `name_ar`, `terminus1_ar` et `terminus2_ar` portent notre traduction relue, marquée `"translation"` dans le champ `_source` correspondant (ADR 0007). Un nom arabe de la source est `"publisher"` ou sans marque.
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Source & licence
 
 Les attributs ETUSA issus de **fr.wikipedia** sont sous **CC BY-SA 4.0**. Les tracés,

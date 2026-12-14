@@ -16,7 +16,8 @@
 // record: a value with no `_source` is the publisher's and is never changed, except in
 // a language a translation table declares `ours` (our own fetch script wrote it), or
 // `ours_if_entry` on a record the table has a checked entry for (#496); a table field
-// with `script: "latin"` skips a record whose source text is Arabic or mixed; a
+// with `script: "latin"` skips a record whose source text is Arabic or mixed, and one
+// with `script: "arabic"` skips a record that has a Latin name we did not write; a
 // value we derived is derived again on every pass, so a corrected Communes name
 // follows on the next emit and a publisher value arriving in a later fetch replaces
 // ours; a translation follows its table's checked entry, and is removed when there is
@@ -29,6 +30,7 @@ import { canonicalCommunes, padCommuneCode } from "./commune-index.mjs";
 import { caseLatin } from "../../packages/schema/index.js";
 import { PLACE_NAME_FILES, placeNameArabic } from "./place-name-ar.mjs";
 import { ARABIC_LETTER, LATIN_LETTER } from "./name-script.mjs";
+import { withoutEmDash } from "./no-em-dash.mjs";
 
 const TRANSLATIONS = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "translations");
 
@@ -129,7 +131,12 @@ export function translationTable(pkg) {
  * ordinal as its French abbreviation ("1 ER" to "1er", "1ERE" to "1re", #586), the
  * one change it makes beyond case.
  */
-export const textMatchKey = (text) => (typeof text === "string" ? caseLatin(text).toLowerCase() : text);
+// A name dash is folded too: the writer translates before foldNameDashes, the
+// validator reads the published text, and one entry serves both (#611).
+// A field's value as its publisher wrote it: our translation does not count (#611).
+export const publisherValue = (record, field) => (record[`${field}_source`] === "translation" ? undefined : record[field]);
+
+export const textMatchKey = (text) => (typeof text === "string" ? caseLatin(withoutEmDash(text)).toLowerCase() : text);
 
 // Checked entries of a table, by field and id, and by field and source text ignoring case.
 const indexes = new WeakMap();
@@ -153,7 +160,7 @@ function tableIndex(table) {
  * outdated), then an entry keyed by the source text itself. Both compare ignoring case.
  */
 function entryFor(table, spec, record) {
-  const text = record[spec.source];
+  const text = sourceText(spec, record);
   const index = tableIndex(table);
   const byId = index.byId.get(`${spec.field}\u0000${record.id}`);
   if (byId && textMatchKey(byId.text) === textMatchKey(text)) return byId;
@@ -176,6 +183,14 @@ function without(record, field) {
   return rest;
 }
 
+/**
+ * The field holding a table field's source text on one record: `source` names one
+ * field, or a list read in order, the first set one winning (jeunesse has its Arabic
+ * name in `name` on some records and only in `name_ar` on others, #611).
+ */
+const sourceField = (spec, record) => [spec.source].flat().find((field) => !missing(record[field])) ?? [spec.source].flat()[0];
+const sourceText = (spec, record) => record[sourceField(spec, record)];
+
 /** The table's fields that apply to one file: a field naming a `file` applies to that file only. */
 const fieldsFor = (table, file) => (table?.fields ?? []).filter((spec) => !spec.file || spec.file === file);
 
@@ -183,12 +198,20 @@ const fieldsFor = (table, file) => (table?.fields ?? []).filter((spec) => !spec.
  * Whether a table field covers one record's source text. A field with
  * `script: "latin"` covers Latin-only text: `name` and `address` mix scripts (most
  * mosques and most pharmacy addresses are already Arabic), and the table
- * translates only the Latin ones (#496).
+ * translates only the Latin ones (#496). A field with `script: "arabic"` covers an
+ * Arabic-only name: Arabic source text with no Latin letter, on a record whose `name`
+ * and fill fields hold no Latin value except our own translation (#611).
  */
 function covers(spec, record) {
-  const text = record[spec.source];
+  const text = sourceText(spec, record);
   if (spec.script == null) return true;
   if (spec.script === "latin") return LATIN_LETTER.test(text) && !ARABIC_LETTER.test(text);
+  if (spec.script === "arabic") {
+    if (!ARABIC_LETTER.test(text) || LATIN_LETTER.test(text)) return false;
+    // Arabic-only means no Latin name on the record that we did not write (#611).
+    const latin = (field) => record[`${field}_source`] !== "translation" && LATIN_LETTER.test(record[field] ?? "");
+    return !latin("name") && !Object.values(spec.fill).some(latin);
+  }
   throw new Error(`translation table field ${spec.field}: unknown script ${JSON.stringify(spec.script)}`);
 }
 
@@ -196,7 +219,7 @@ function covers(spec, record) {
 function translatedFields(record, table, file) {
   let out = record;
   for (const spec of fieldsFor(table, file)) {
-    if (missing(out[spec.source])) continue;
+    if (missing(sourceText(spec, out))) continue;
     if (!covers(spec, out)) {
       // Source text the field no longer covers (now Arabic or mixed): our translation of
       // the old text is stale, so it goes; a publisher value stays.
@@ -204,7 +227,7 @@ function translatedFields(record, table, file) {
       continue;
     }
     const entry = entryFor(table, spec, out);
-    let anchor = spec.source;
+    let anchor = sourceField(spec, out);
     for (const lang of LANGUAGES) {
       const field = spec.fill[lang];
       if (!field) continue;
@@ -212,7 +235,7 @@ function translatedFields(record, table, file) {
       // `ours_if_entry`: an unmarked value is ours only where our fetch misfiled the
       // source text itself (a Wikidata English label copied into name_fr, #496) and the
       // table has a checked entry; a different value, such as OSM's name:fr, is kept.
-      const misfiled = textMatchKey(out[field]) === textMatchKey(out[spec.source]) && !missing(entry?.[lang]);
+      const misfiled = textMatchKey(out[field]) === textMatchKey(sourceText(spec, out)) && !missing(entry?.[lang]);
       const unmarkedIsOurs = spec.ours?.includes(lang) || (spec.ours_if_entry?.includes(lang) && misfiled);
       if (isOurs(out, field, unmarkedIsOurs)) {
         const translated = entry?.[lang];
@@ -271,7 +294,7 @@ export function languageProblems(record, { enabled, sources = [], translations =
   // A value marked translation must be the table's checked entry, so published data a
   // table change has not been re-emitted into fails.
   for (const spec of fieldsFor(translations, file)) {
-    if (missing(record[spec.source])) continue;
+    if (missing(sourceText(spec, record))) continue;
     if (!covers(spec, record)) {
       for (const field of Object.values(spec.fill))
         if (record[`${field}_source`] === "translation")

@@ -203,6 +203,8 @@ complet des divisions de wilayas auquel `wilaya_code` fait référence ici. Util
 `@geoalgeria/enseignement-superieur` quand vous avez *uniquement* besoin des données
 d'établissements d'enseignement supérieur.
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Source
 
 L'identité des établissements provient du **MESRS**, via la page publique du réseau

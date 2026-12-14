@@ -12,6 +12,16 @@
       "ours": [
         "ar"
       ]
+    },
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "ar",
+      "script": "arabic",
+      "fill": {
+        "fr": "name_fr",
+        "en": "name_en"
+      }
     }
   ],
   "entries": [
@@ -48,6 +58,216 @@
       "text": "Hôpital",
       "ar": "مستشفى",
       "en": "Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الإستشفائية المتخصصة الماتن",
+      "fr": "EHS El Maten",
+      "en": "El Maten Specialised Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الإستشفائية في طب النساء، التوليد، طب و جراحة الأطفال",
+      "fr": "Établissement hospitalier de gynécologie, obstétrique, médecine et chirurgie pédiatriques",
+      "en": "Hospital Establishment for Gynaecology, Obstetrics, Paediatric Medicine and Surgery",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية للصحة الجوارية حمام السخنة",
+      "fr": "EPSP Hamam Soukhna",
+      "en": "Hamam Soukhna Local Public Health Facility",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الإستشفائية سكيكدة",
+      "fr": "Établissement hospitalier de Skikda",
+      "en": "Skikda Hospital Establishment",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية الإستشفائية الحروش",
+      "fr": "EPH El Arrouch",
+      "en": "El Arrouch Public Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية الإستشفائية سكيكدة",
+      "fr": "EPH Skikda",
+      "en": "Skikda Public Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الإستشفائية المختصصة في طب النساء و التوليد و الاطفال مستشفى البوني",
+      "fr": "EHS de gynécologie-obstétrique et pédiatrie hôpital d'El Bouni",
+      "en": "Specialised Hospital for Gynaecology, Obstetrics and Paediatrics, El Bouni Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية للصحة الجوارية قالمة",
+      "fr": "EPSP Guelma",
+      "en": "Guelma Local Public Health Facility",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية للصحة الجوارية البرواقية",
+      "fr": "EPSP Berrouaghia",
+      "en": "Berrouaghia Local Public Health Facility",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية للصحة الجوارية الشهبونية",
+      "fr": "EPSP Chahbounia",
+      "en": "Chahbounia Local Public Health Facility",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية للصحة الجوارية شلالة العذاورة",
+      "fr": "EPSP Chelalet El Adhaoura",
+      "en": "Chelalet El Adhaoura Local Public Health Facility",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الإستشفائية ورقلة",
+      "fr": "Établissement hospitalier d'Ouargla",
+      "en": "Ouargla Hospital Establishment",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية الإستشفائية ورقلة",
+      "fr": "EPH Ouargla",
+      "en": "Ouargla Public Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الاستشفائية المتخصصة في طب النساء و التوليد الصنوبر وهران",
+      "fr": "EHS de gynécologie-obstétrique Es Snouber Oran",
+      "en": "Es Snouber Specialised Hospital for Gynaecology and Obstetrics Oran",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الاستشفائية المتخصصة في طب النساء و التوليد حي اللوز وهران",
+      "fr": "EHS de gynécologie-obstétrique Hai El Louz Oran",
+      "en": "Hai El Louz Specialised Hospital for Gynaecology and Obstetrics Oran",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الاستشفائية المتخصصة في طب النساء و التوليد مطلع الفجر",
+      "fr": "EHS de gynécologie-obstétrique Matlaa El Fedjr",
+      "en": "Matlaa El Fedjr Specialised Hospital for Gynaecology and Obstetrics",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الاستشفائية المتخصصة في طب النساء و التوليد نوار فضيلة وهران",
+      "fr": "EHS de gynécologie-obstétrique Nouar Fadila Oran",
+      "en": "Nouar Fadila Specialised Hospital for Gynaecology and Obstetrics Oran",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الاستشفائية المتخصصة كناستل",
+      "fr": "EHS Canastel",
+      "en": "Canastel Specialised Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية الإستشفائية المحقن أرزيو",
+      "fr": "EPH El Mohgoun Arzew",
+      "en": "El Mohgoun Arzew Public Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية للصحة الجوارية الصديقية وهران",
+      "fr": "EPSP Es Seddikia Oran",
+      "en": "Es Seddikia Oran Local Public Health Facility",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية للصحة الجوارية واجهة البحر وهران",
+      "fr": "EPSP Front de Mer Oran",
+      "en": "Front de Mer Oran Local Public Health Facility",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الإستشفائية المتخصصة في الاستعجالات الطبية الجراحية أحمد بن عبيد",
+      "fr": "EHS des urgences médico-chirurgicales Ahmed Ben Obeid",
+      "en": "Ahmed Ben Obeid Specialised Hospital for Medical and Surgical Emergencies",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الإستشفائية المتخصصة للأم والطفل بن ناصر بشير بالوادي",
+      "fr": "EHS mère et enfant Ben Nacer Bachir à El-Oued",
+      "en": "Ben Nacer Bachir Specialised Mother and Child Hospital in El-Oued",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الإستشفائية لطب العيون الوادى",
+      "fr": "Établissement hospitalier d'ophtalmologie d'El-Oued",
+      "en": "El-Oued Ophthalmology Hospital Establishment",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية الإستشفائية الوادي",
+      "fr": "EPH El-Oued",
+      "en": "El-Oued Public Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الاستشفائية المتخصصة في جراحة الأعصاب شرشال",
+      "fr": "EHS de neurochirurgie de Cherchell",
+      "en": "Cherchell Specialised Neurosurgery Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة الإستشفائية المختصصة مستشفى الأمراض العقلية وادي العثمانية",
+      "fr": "EHS Hôpital des maladies mentales d'Oued Athmenia",
+      "en": "Oued Athmenia Specialised Hospital for Mental Illness",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية الإستشفائية وادي العثمانية",
+      "fr": "EPH Oued Athmenia",
+      "en": "Oued Athmenia Public Hospital",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المؤسسة العمومية متخصصة للأمراض العقلية عين الصفراء",
+      "fr": "Établissement public spécialisé pour les maladies mentales d'Ain Sefra",
+      "en": "Ain Sefra Public Specialised Establishment for Mental Illness",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المستشفى المختلط عمي موسى",
+      "fr": "Hôpital mixte d'Ammi Moussa",
+      "en": "Ammi Moussa Mixed Hospital",
       "review": "checked"
     }
   ]

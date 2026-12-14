@@ -60,6 +60,8 @@ const privates = es.institutionsBySector("private");      // المؤسسات ا
 تغطي **51 ولاية**. `wilaya_code` مرتبط بنموذج الولايات في
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) (نظام 69 ولاية).
 
+الأسماء بالفرنسية والإنجليزية. السجل الذي اسمه بالعربية فقط يحمل ترجمتنا المراجعة في `name_fr` و`name_en`، موسومة `"translation"` في `name_fr_source` و`name_en_source` (ADR 0007).
+
 ## الأسماء والإحداثيات – المصدر
 
 **هوية** كل سجل مصدرها 100% من الوزارة. `name` (الفرنسية) و`website` للشبكة العامة تأتي من قائمة

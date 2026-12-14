@@ -241,6 +241,8 @@ transforme le `commune_code` d'un établissement en polygone ou centroïde.
 Utilisez `@geoalgeria/sante` quand vous n'avez besoin *que* des établissements de
 santé.
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Source & méthode
 
 Lancez `npm run fetch` pour régénérer les sorties. Le script :

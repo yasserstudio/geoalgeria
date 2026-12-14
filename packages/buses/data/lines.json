@@ -1557,6 +1557,45 @@
     "last_confirmed": "2026-09-02"
   },
   {
+    "id": "etusa-100",
+    "name": "حافلة: ساحة الشهداء -> المطار",
+    "name_fr": "Bus : Place des Martyrs -> Aéroport",
+    "name_fr_source": "translation",
+    "name_en": "Bus: Place des Martyrs -> Airport",
+    "name_en_source": "translation",
+    "wilaya_code": "16",
+    "commune_code": null,
+    "commune": null,
+    "lat": null,
+    "lng": null,
+    "geo_precision": null,
+    "geo_method": null,
+    "source": "osm",
+    "operator_id": "etusa",
+    "operator": "ETUSA",
+    "network": "Alger",
+    "line": "100",
+    "terminus1": null,
+    "terminus2": null,
+    "stops": null,
+    "major_stops": null,
+    "service_hours": [],
+    "departure_schedules": [],
+    "route_diagram_url": null,
+    "communes_served": [],
+    "stations_served": [],
+    "shape_id": "shape-etusa-100",
+    "osm_relation_ids": [
+      7608188,
+      11273930
+    ],
+    "source_refs": [
+      "osm"
+    ],
+    "source_url": "https://www.openstreetmap.org/relation/7608188",
+    "last_confirmed": null
+  },
+  {
     "id": "etusa-1",
     "name": "Ligne 1: El Harrach ↔ Place Aïssat Idir, via Haï El Badr",
     "name_ar": "الخط 1: الحراش ↔ ساحة عيسات إيدير، عبر حي البدر",
@@ -4264,41 +4303,6 @@
       "osm"
     ],
     "source_url": "https://fr.wikipedia.org/wiki/Lignes_de_bus_ETUSA_de_1_à_99",
-    "last_confirmed": null
-  },
-  {
-    "id": "etusa-100",
-    "name": "حافلة: ساحة الشهداء -> المطار",
-    "wilaya_code": "16",
-    "commune_code": null,
-    "commune": null,
-    "lat": null,
-    "lng": null,
-    "geo_precision": null,
-    "geo_method": null,
-    "source": "osm",
-    "operator_id": "etusa",
-    "operator": "ETUSA",
-    "network": "Alger",
-    "line": "100",
-    "terminus1": null,
-    "terminus2": null,
-    "stops": null,
-    "major_stops": null,
-    "service_hours": [],
-    "departure_schedules": [],
-    "route_diagram_url": null,
-    "communes_served": [],
-    "stations_served": [],
-    "shape_id": "shape-etusa-100",
-    "osm_relation_ids": [
-      7608188,
-      11273930
-    ],
-    "source_refs": [
-      "osm"
-    ],
-    "source_url": "https://www.openstreetmap.org/relation/7608188",
     "last_confirmed": null
   },
   {

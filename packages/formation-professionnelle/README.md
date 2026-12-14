@@ -164,6 +164,8 @@ If you also need wilayas, dairas, and communes to join against, use the main
 69-wilaya division dataset. Use `@geoalgeria/formation-professionnelle` when you *only*
 need vocational training data.
 
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+
 ## Source
 
 Data comes from the **MFEP – Ministere de la Formation et de l'Enseignement Professionnels**,

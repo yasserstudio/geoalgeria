@@ -167,6 +167,8 @@ le package principal **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)*
 le jeu de données complet des 69 wilayas. Utilisez `@geoalgeria/formation-professionnelle`
 quand vous avez *uniquement* besoin des données de formation professionnelle.
 
+Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+
 ## Source
 
 Les données proviennent du **MFEP – Ministère de la Formation et de l'Enseignement

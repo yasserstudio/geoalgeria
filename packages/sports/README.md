@@ -180,6 +180,8 @@ If you also need wilayas, dairas, and communes to join against, use the main
 wilaya division dataset that `wilaya_code` here links to. Use `@geoalgeria/sports` when you
 *only* need sports infrastructure data.
 
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+
 ## Source
 
 Data comes from the **Ministry of Youth and Sports**, via the public GIS

@@ -37,6 +37,14 @@ export interface BusLine {
   name_ar?: string;
   /** Where `name_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #497). */
   name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   wilaya_code: string;
   commune_code: null;
   commune: null;
@@ -88,6 +96,14 @@ export interface BusStation {
   /** Where `name_ar` comes from (ADR 0007): "publisher" (the source's own) or
    *  "translation" (ours, #497). */
   name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   wilaya_code: string;
   commune_code: null;
   commune: null;
@@ -145,6 +161,17 @@ export interface BusShape {
   name_ar?: string;
   /** Where `name_ar` comes from (ADR 0007): "publisher" or "translation" (ours, #609). */
   name_ar_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in French: ours, translated from the Arabic-only `name` (#611).
+   *  Present only on records that carry such a translation. */
+  name_fr?: string;
+  /** Where `name_fr` comes from (ADR 0007): "translation" here (ours, from
+   *  translations/<package>.json, #611). Present with a translated `name_fr`. */
+  name_fr_source?: "publisher" | "derived" | "translation" | (string & {});
+  /** Name in English: ours, translated from the Arabic-only name (#611).
+   *  Present only on records that carry such a translation. */
+  name_en?: string;
+  /** Where `name_en` comes from (ADR 0007): "translation" (ours, #611). */
+  name_en_source?: "publisher" | "derived" | "translation" | (string & {});
   wilaya_code: string;
   terminus1: string | null;
   terminus1_fr?: string;

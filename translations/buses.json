@@ -28,6 +28,16 @@
       "fill": {
         "ar": "terminus2_ar"
       }
+    },
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "ar",
+      "script": "arabic",
+      "fill": {
+        "fr": "name_fr",
+        "en": "name_en"
+      }
     }
   ],
   "entries": [
@@ -4969,6 +4979,55 @@
       "field": "name",
       "text": "Reber bouzareah",
       "ar": "ريبر بوزريعة",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حافلة: ساحة الشهداء -> المطار",
+      "fr": "Bus : Place des Martyrs -> Aéroport",
+      "en": "Bus: Place des Martyrs -> Airport",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حافلة: ساحة الشهداء -> سطاوالي",
+      "fr": "Bus : Place des Martyrs -> Staoueli",
+      "en": "Bus: Place des Martyrs -> Staoueli",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "تافورة - وادي قريش",
+      "fr": "Tafourah - Oued Koriche",
+      "en": "Tafourah - Oued Koriche",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حافلة: بوزريعة -> ساحة الشهداء",
+      "fr": "Bus : Bouzareah -> Place des Martyrs",
+      "en": "Bus: Bouzareah -> Place des Martyrs",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حافلة: ساحة الشهداء -> شوفالي",
+      "fr": "Bus : Place des Martyrs -> Chevalley",
+      "en": "Bus: Place des Martyrs -> Chevalley",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "حافلة: ساحة أول مايو -> عين البنيان",
+      "fr": "Bus : Place du 1er Mai -> Ain Benian",
+      "en": "Bus: Place du 1er Mai -> Ain Benian",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "المحطة الجديدة للحافلات",
+      "fr": "Nouvelle gare routière",
+      "en": "New Bus Station",
       "review": "checked"
     }
   ]

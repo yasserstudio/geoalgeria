@@ -33,6 +33,7 @@ import https from "node:https";
 import http from "node:http";
 import tls from "node:tls";
 import { X509Certificate, createHash } from "node:crypto";
+import { publisherValue } from "../../../scripts/lib/language-pass.mjs";
 import { MIGRATIONS, TWIN_POSTS_NOTE, REPEAT_POSTS_NOTE, writePackageV2, resolveDates, carryOverIds, forwardRetiredId, readCommitted, readRetiredIds, readRetiredMigrations, readCacheFile } from "../../../scripts/lib/v2-transforms.mjs";
 // The FR/AR pairs the gap rule below cannot reach, asserted by hand with a
 // second source each (private tracker #287). Kept in its own module because the
@@ -1775,11 +1776,12 @@ function reemitCommitted() {
  */
 export function halfRecordCandidates(rows) {
   const groups = new Map();
+  // A French name we translated (#611) is not a French post: it leaves the record Arabic.
   for (const r of rows) {
-    if (r.name_fr && r.name_ar) continue;
+    if (publisherValue(r, "name_fr") && r.name_ar) continue;
     const key = `${r.wilaya_code}|${r.type}`;
     const g = groups.get(key) || groups.set(key, { fr: [], ar: [] }).get(key);
-    g[r.name_fr ? "fr" : "ar"].push(r);
+    g[publisherValue(r, "name_fr") ? "fr" : "ar"].push(r);
   }
   const out = [];
   for (const [key, { fr, ar }] of [...groups].sort((a, b) => (a[0] < b[0] ? -1 : 1))) {

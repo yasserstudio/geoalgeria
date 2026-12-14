@@ -233,6 +233,8 @@ For wilayas, dairas, and communes, use the main
 you turn an establishment's `commune_code` into a polygon or centroid. Use
 `@geoalgeria/sante` when you *only* need the health establishments.
 
+French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+
 ## Source & method
 
 Run `npm run fetch` to regenerate every output. It:

@@ -163,6 +163,8 @@ data/
 الكاملة للـ 69 ولاية. استخدم `@geoalgeria/formation-professionnelle` عندما تحتاج *فقط*
 بيانات التكوين المهني.
 
+الأسماء بالفرنسية والإنجليزية. السجل الذي اسمه بالعربية فقط يحمل ترجمتنا المراجعة في `name_fr` و`name_en`، موسومة `"translation"` في `name_fr_source` و`name_en_source` (ADR 0007).
+
 ## المصدر
 
 البيانات من **وزارة التكوين والتعليم المهنيين (MFEP)**، عبر [takwin.dz](https://takwin.dz).
