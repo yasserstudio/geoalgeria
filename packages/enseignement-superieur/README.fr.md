@@ -238,9 +238,11 @@ un nom qui lui soit propre.
 
 ## Licence et attribution
 
-Le code est sous [MIT](LICENSE). Les données des établissements sont © **MESRS**, redistribuées
-à titre de référence et pour alimenter [GeoAlgeria](https://geoalgeria.com). Les coordonnées
-sont © contributeurs OpenStreetMap (ODbL), dérivées via Nominatim, sauf quand
+Le code est sous [MIT](LICENSE). Les données des établissements sont un listing public
+factuel, tel que le **MESRS** le publie. GeoAlgeria ne revendique aucun droit sur ces faits.
+Réutilisez-les en citant le MESRS comme source et [GeoAlgeria](https://geoalgeria.com) pour la
+compilation. Le MESRS n'indique aucune licence ouverte, donc aucune n'est accordée ici. Les
+coordonnées sont © contributeurs OpenStreetMap (ODbL), dérivées via Nominatim, sauf quand
 `scripts/seeds/` indique une autre origine : Overture Maps Places (CDLA-Permissive-2.0,
 attribution : Overture Maps Foundation), la localisation qu'un établissement publie sur son
 propre site, ou une lecture du propriétaire du projet sur Google Maps, qui n'est pas une donnée

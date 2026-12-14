@@ -239,14 +239,16 @@ Data comes from three sources:
 
 ## Licence & attribution
 
-Code is [MIT](LICENSE). Underlying data:
+Code is [MIT](LICENSE). The data is licensed under the
+[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) as a whole, because the database is a
+derivative of OpenStreetMap. Its parts:
 
-- Thermal springs: public government data (ASAL).
-- OSM-sourced layers: © OpenStreetMap contributors, [ODbL](https://opendatacommons.org/licenses/odbl/).
+- OSM-sourced layers (attractions, historic sites, lodging and parks): © OpenStreetMap contributors, [ODbL](https://opendatacommons.org/licenses/odbl/).
 - Wikidata-sourced records: [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+- Thermal springs: a factual public listing as ASAL publishes it. ASAL states no open licence,
+  so the ODbL covers this compilation, not ASAL's own records. Credit ASAL as the source.
 
-Redistributed for reference and to power [GeoAlgeria](https://geoalgeria.com). Verify against
-original sources for authoritative, real-time information.
+Verify against original sources for authoritative, real-time information.
 
 [API docs & field reference →](https://geoalgeria.com/data/docs/tourisme) · [Browse all packages →](https://geoalgeria.com/data)
 

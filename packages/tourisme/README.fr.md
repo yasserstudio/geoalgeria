@@ -250,14 +250,17 @@ Les données proviennent de trois sources :
 
 ## Licence et attribution
 
-Le code est sous licence [MIT](LICENSE). Les données sous-jacentes :
+Le code est sous licence [MIT](LICENSE). Les données sont sous licence
+[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) dans leur ensemble, car la base est
+dérivée d'OpenStreetMap. Ses parties :
 
-- Sources thermales : données gouvernementales publiques (ASAL).
-- Couches issues d'OSM : © contributeurs OpenStreetMap, [ODbL](https://opendatacommons.org/licenses/odbl/).
-- Enregistrements issus de Wikidata : [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+- Couches issues d'OSM (attractions, sites historiques, hébergements et parcs) : © contributeurs OpenStreetMap, [ODbL](https://opendatacommons.org/licenses/odbl/).
+- Enregistrements issus de Wikidata : [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+- Sources thermales : un listing public factuel, tel que l'ASAL le publie. L'ASAL n'indique
+  aucune licence ouverte : l'ODbL couvre donc cette compilation, pas les enregistrements de
+  l'ASAL. Citez l'ASAL comme source.
 
-Redistribué à titre de référence et pour alimenter [GeoAlgeria](https://geoalgeria.com). Vérifiez
-auprès des sources originales pour des informations officielles et en temps réel.
+Vérifiez auprès des sources originales pour des informations officielles et en temps réel.
 
 [Documentation API et référence des champs →](https://geoalgeria.com/data/docs/tourisme) · [Parcourir tous les paquets →](https://geoalgeria.com/data)
 

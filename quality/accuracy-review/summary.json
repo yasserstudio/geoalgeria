@@ -268,7 +268,7 @@
     },
     {
       "path": "packages/sante/data/metadata.json",
-      "sha256": "e50ee24a16cf5a125d96eb3c3278a2882b8b5823d41c40036623171e17de1a30"
+      "sha256": "11d14a388f359b23ee3df3a8c39b53c77ae55e20e1b8b65d6d2bd6b38e94dad3"
     },
     {
       "path": "packages/sante/data/retired-ids.json",
@@ -320,7 +320,7 @@
     },
     {
       "path": "packages/tourisme/data/metadata.json",
-      "sha256": "ebf51779977a15ba78398c23287ef2e8f0dad03a4deed6afa2e489eea49bd157"
+      "sha256": "b7dfa48555505b149878f71db1e1b21333115509a47932b38401cb4209390e0b"
     },
     {
       "path": "packages/tourisme/data/parks.json",
@@ -2022,7 +2022,7 @@
             "evidence_type": "crowdsourced"
           }
         ],
-        "license": "Official registry (Ministry of Health); geocoding ODbL/CC0",
+        "license": "ODbL-1.0",
         "updated": "2026-12-12",
         "by_type": {
           "ehs": 103,
@@ -2297,7 +2297,7 @@
             "evidence_type": "official"
           }
         ],
-        "license": "Attractions, historic sites, lodging and parks from OpenStreetMap (ODbL 1.0, © OpenStreetMap contributors) and Wikidata (CC0); thermal springs are a factual public listing (ASAL). Per-source terms in citation.",
+        "license": "ODbL-1.0",
         "updated": "2026-06-21",
         "by_type": {
           "artwork": 204,

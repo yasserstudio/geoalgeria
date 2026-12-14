@@ -116,7 +116,7 @@ In the CSV, read columns by name, not by position.
 
 ## Source & licence
 
-Data from the **Ministry of Agriculture, Rural Development and Fisheries (MADR)**, a factual public-sector listing, redistributed for reference. Wilaya/commune linkage uses the geoalgeria base dataset. Package code under MIT (see [LICENSE](LICENSE)).
+Data from the **Ministry of Agriculture, Rural Development and Fisheries (MADR)**, a factual public listing as the ministry publishes it. GeoAlgeria claims no rights over these facts. Reuse them with credit to MADR as the source and to [GeoAlgeria](https://geoalgeria.com) for the compilation. MADR states no open licence, so none is granted here. Wilaya/commune linkage uses the geoalgeria base dataset. Package code under MIT (see [LICENSE](LICENSE)).
 
 ## Questions?
 

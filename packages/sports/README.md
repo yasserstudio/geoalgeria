@@ -198,8 +198,12 @@ The ministry layer leaves many facilities unnamed. Three of them take a reviewed
 
 ## Licence & attribution
 
-Code is [MIT](LICENSE). The underlying data is © **Ministry of Youth and Sports**,
-redistributed for reference and to power [GeoAlgeria](https://geoalgeria.com). Verify against
+Code is [MIT](LICENSE). The underlying data is a factual public listing as the **Ministry of
+Youth and Sports** publishes it. GeoAlgeria claims no rights over these facts. Reuse them with
+credit to the Ministry of Youth and Sports as the source and to
+[GeoAlgeria](https://geoalgeria.com) for the compilation. The ministry states no open licence,
+so none is granted here. Some facility names come from Overture Maps places (release
+2026-11-18.0) under CDLA-Permissive-2.0 (attribution: Overture Maps Foundation). Verify against
 the ministry for authoritative, real-time information.
 
 [API docs & field reference →](https://geoalgeria.com/data/docs/sports) · [Browse all packages →](https://geoalgeria.com/data)

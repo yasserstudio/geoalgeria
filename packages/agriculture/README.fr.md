@@ -109,7 +109,7 @@ Dans le CSV, lisez les colonnes par leur nom, pas par leur position.
 
 ## Source & licence
 
-Données du **Ministère de l'Agriculture et du Développement Rural (MADR)** : un listing factuel du secteur public, redistribué à titre de référence. Le rattachement wilaya/commune utilise le jeu de données de base geoalgeria. Code du paquet sous MIT (voir [LICENSE](LICENSE)).
+Données du **Ministère de l'Agriculture et du Développement Rural (MADR)** : un listing public factuel, tel que le ministère le publie. GeoAlgeria ne revendique aucun droit sur ces faits. Réutilisez-les en citant le MADR comme source et [GeoAlgeria](https://geoalgeria.com) pour la compilation. Le MADR n'indique aucune licence ouverte, donc aucune n'est accordée ici. Le rattachement wilaya/commune utilise le jeu de données de base geoalgeria. Code du paquet sous MIT (voir [LICENSE](LICENSE)).
 
 ## Questions ?
 

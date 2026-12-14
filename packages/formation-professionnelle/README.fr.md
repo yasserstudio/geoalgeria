@@ -181,8 +181,10 @@ types, contacts, capacités et coordonnées sont tels que publiés par le minist
 
 ## Licence et attribution
 
-Le code est sous licence [MIT](LICENSE). Les données sous-jacentes sont &copy; **MFEP**,
-redistribuées à titre de référence et pour alimenter [GeoAlgeria](https://geoalgeria.com).
+Le code est sous licence [MIT](LICENSE). Les données sous-jacentes sont un listing public
+factuel, tel que le **MFEP** le publie. GeoAlgeria ne revendique aucun droit sur ces faits.
+Réutilisez-les en citant le MFEP comme source et [GeoAlgeria](https://geoalgeria.com) pour la
+compilation. Le MFEP n'indique aucune licence ouverte, donc aucune n'est accordée ici.
 Vérifiez auprès du ministère pour des informations officielles et en temps réel.
 
 [Documentation API et référence des champs →](https://geoalgeria.com/data/docs/formation-professionnelle) · [Parcourir tous les paquets →](https://geoalgeria.com/data)

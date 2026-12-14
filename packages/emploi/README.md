@@ -146,9 +146,10 @@ agencies are corrected this way; the rest still appear under their mother wilaya
 
 ## Licence & attribution
 
-Code is [MIT](LICENSE). The underlying data is © **ANEM**, redistributed for
-reference and to power [GeoAlgeria](https://geoalgeria.com). Verify against ANEM
-for authoritative, real-time information.
+Code is [MIT](LICENSE). The underlying data is a factual public listing as **ANEM** publishes
+it. GeoAlgeria claims no rights over these facts. Reuse them with credit to ANEM as the source
+and to [GeoAlgeria](https://geoalgeria.com) for the compilation. ANEM states no open licence,
+so none is granted here. Verify against ANEM for authoritative, real-time information.
 
 The `manager` field is the agency head's name as published, verbatim, on ANEM's
 own public portal, it is not private data. Each rebuild reflects whatever ANEM

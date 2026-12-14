@@ -186,9 +186,11 @@ loudly if the establishment count collapses or an unknown type appears.
 
 ## Licence & attribution
 
-Code is [MIT](LICENSE). The underlying data is © **Ministry of Youth and Sports**,
-redistributed for reference and to power [GeoAlgeria](https://geoalgeria.com). Verify against
-the ministry for authoritative, real-time information.
+Code is [MIT](LICENSE). The underlying data is a factual public listing as the **Ministry of
+Youth and Sports** publishes it. GeoAlgeria claims no rights over these facts. Reuse them with
+credit to the Ministry of Youth and Sports as the source and to
+[GeoAlgeria](https://geoalgeria.com) for the compilation. The ministry states no open licence,
+so none is granted here. Verify against the ministry for authoritative, real-time information.
 
 [API docs & field reference →](https://geoalgeria.com/data/docs/jeunesse) · [Browse all packages →](https://geoalgeria.com/data)
 

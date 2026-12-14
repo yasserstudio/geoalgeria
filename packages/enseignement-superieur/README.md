@@ -234,8 +234,10 @@ OpenStreetMap-derived, see **Names and coordinates** above.
 
 ## Licence & attribution
 
-Code is [MIT](LICENSE). Institution data is © **MESRS**, redistributed for reference and to
-power [GeoAlgeria](https://geoalgeria.com). Coordinates are © OpenStreetMap contributors (ODbL), derived via
+Code is [MIT](LICENSE). Institution data is a factual public listing as **MESRS** publishes it.
+GeoAlgeria claims no rights over these facts. Reuse them with credit to MESRS as the source and
+to [GeoAlgeria](https://geoalgeria.com) for the compilation. MESRS states no open licence, so
+none is granted here. Coordinates are © OpenStreetMap contributors (ODbL), derived via
 Nominatim, except where `scripts/seeds/` records another origin: Overture Maps Places
 (CDLA-Permissive-2.0, attribution: Overture Maps Foundation), the location an institution
 publishes on its own website, or a reading by the project's owner off Google Maps, which is not

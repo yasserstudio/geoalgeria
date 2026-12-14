@@ -188,10 +188,12 @@ upstream never fails the build.
 
 ## Licence & attribution
 
-Code is [MIT](LICENSE). The ANAC records are © **ANAC**, redistributed for reference and
-to power [GeoAlgeria](https://geoalgeria.com); the IATA codes and the three supplementary
-airports come from OurAirports, which places its data in the public domain. Verify against
-ANAC for authoritative, real-time information.
+Code is [MIT](LICENSE). The ANAC records are a factual public listing as **ANAC** publishes it.
+GeoAlgeria claims no rights over these facts. Reuse them with credit to ANAC as the source and
+to [GeoAlgeria](https://geoalgeria.com) for the compilation. ANAC states no open licence, so
+none is granted here. The IATA codes and the three supplementary airports come from
+OurAirports, which places its data in the public domain. Verify against ANAC for
+authoritative, real-time information.
 
 [API docs & field reference →](https://geoalgeria.com/data/docs/aviation) · [Browse all packages →](https://geoalgeria.com/data)
 
