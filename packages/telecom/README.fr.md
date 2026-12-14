@@ -14,7 +14,7 @@
 
 **4 092 enregistrements de couverture 5G** à travers l'Algérie, publiés à partir des
 cartes de couverture des opérateurs, **Djezzy (999)**, **Mobilis (2 917)** et
-**Ooredoo (176)**, avec 4 069 coordonnées publiables et leur rattachement
+**Ooredoo (176)**, avec 4 068 coordonnées publiables et leur rattachement
 wilaya/commune. Distribué en JSON, CSV, GeoJSON et TypeScript. Fait partie de
 [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 

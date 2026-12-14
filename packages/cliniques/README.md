@@ -218,7 +218,7 @@ titles by `type` instead. `type` carries bilingual labels. `speciality`,
 `address`, `phone` and `opening_hours` come straight from OSM (`null` when the
 tags are absent, unless a road address fills it). `sector` is `"public"`/`"private"` only when signalled, else
 `null`. `geo_precision` is `"exact"` for a surveyed OSM node or the centre of the
-facility's own outline (ADR 0008), 1,912 in all; the other 2 are `"approximate"`
+facility's own outline (ADR 0008), 1,900 in all; the other 2 are `"approximate"`
 (an outline that could not be measured, a rounded point). `geo_method` records
 which. `wilaya_code` joins to GeoAlgeria's `wilaya_code`.
 

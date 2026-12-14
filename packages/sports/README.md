@@ -75,7 +75,7 @@ const pools = sports.facilitiesByType("P25");       // every 25 m pool
 | Parcours d'athlétisme | `PCA` | 1 |
 | **Total** | | **5,229** |
 
-Spanning **69 wilayas**, every facility geocoded, 5,106 to an `exact` point, the
+Spanning **69 wilayas**, every facility geocoded, 5,101 to an `exact` point, the
 remaining 128 `approximate`. `wilaya_code` is linked against the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) wilaya model.
 

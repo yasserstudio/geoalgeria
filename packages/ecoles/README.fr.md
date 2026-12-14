@@ -82,7 +82,7 @@ cycle, pour filtrer (ou isoler) les lieux particuliers qu'OSM classe sous
 
 | Type | Nombre | Signification | Cycle |
 | --- | --- | --- | --- |
-| `regular` | 11 671 | école / CEM / lycée / maternelle ordinaire | son cycle réel |
+| `regular` | 11 669 | école / CEM / lycée / maternelle ordinaire | son cycle réel |
 | `formation` | 88 | centre de formation professionnelle | `autre` |
 | `coranique` | 36 | école coranique | `autre` |
 | `langues` | 20 | école / institut de langues | `autre` |

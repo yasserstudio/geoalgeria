@@ -14,7 +14,7 @@
 
 **4,092 5G coverage records** across Algeria, published by the operators' own
 coverage maps, **Djezzy (999)**, **Mobilis (2,917)**, and **Ooredoo (176)**,
-with 4,069 publishable coordinates and wilaya/commune linkage. Shipped as JSON, CSV, GeoJSON,
+with 4,068 publishable coordinates and wilaya/commune linkage. Shipped as JSON, CSV, GeoJSON,
 and TypeScript. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash

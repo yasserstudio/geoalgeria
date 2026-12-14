@@ -73,7 +73,7 @@ const piscines = sports.facilitiesByType("P25");     // toutes les piscines 25 m
 | Parcours d'athlétisme | `PCA` | 1 |
 | **Total** | | **5 229** |
 
-Couvrant **69 wilayas**, chaque infrastructure géolocalisée – 5 106 sur un point
+Couvrant **69 wilayas**, chaque infrastructure géolocalisée – 5 101 sur un point
 `exact`, les 128 restantes `approximate`. `wilaya_code` est relié au modèle de
 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
 

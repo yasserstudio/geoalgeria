@@ -79,7 +79,7 @@ filter out (or in) the special-purpose places OSM files under `amenity=school`:
 
 | Kind | Count | Meaning | Cycle |
 | --- | --- | --- | --- |
-| `regular` | 11,671 | a standard école / CEM / lycée / maternelle | its real cycle |
+| `regular` | 11,669 | a standard école / CEM / lycée / maternelle | its real cycle |
 | `formation` | 88 | vocational / training centre | `autre` |
 | `coranique` | 36 | Quranic school | `autre` |
 | `langues` | 20 | language school / institute | `autre` |
