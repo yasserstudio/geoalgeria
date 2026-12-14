@@ -36,11 +36,11 @@ const flagships = boutiques.filter((b) => b.category === "A");
 
 ## What you can build
 
-- **Store locators** – coordinates on every one of the 128 boutiques, ready for
+- **Store locators**: coordinates on every one of the 128 boutiques, ready for
   distance sorting or a map.
-- **Coverage by wilaya** – each boutique is tagged with its commune and wilaya,
+- **Coverage by wilaya**: each boutique is tagged with its commune and wilaya,
   so you can count or rank Djezzy presence across the country's 63 covered wilayas.
-- **Operator comparisons** – join against
+- **Operator comparisons**: join against
   [`@geoalgeria/mobilis`](https://www.npmjs.com/package/@geoalgeria/mobilis) on
   `wilaya_code` to compare retail footprints operator by operator.
 
@@ -48,7 +48,7 @@ const flagships = boutiques.filter((b) => b.category === "A");
 
 | Dataset | Count | Coordinates | Notes |
 | --- | --- | --- | --- |
-| Boutiques | **128** | ✅ all 128 | category A/B/C, hours, 63 wilayas |
+| Boutiques | **128** | ✅ all 128 | category on 57, hours, 63 wilayas |
 
 ## Formats
 
@@ -121,6 +121,10 @@ carries a real Djezzy-published coordinate.
 **Casing.** Latin boutique names and addresses are written in normal case
 ("Adrar", "Tlemcen - El Qods"); the commune label and opening hours are kept as
 published.
+
+**Category, address and opening code.** `category` is one of `A+`, `A`, `B+`, `B`, `C` or `C-`, and is `null` on the 71 boutiques where Djezzy publishes none. `address` is `null` on 2 boutiques: the locator gives either no address or one that only names the boutique's own commune, which `commune` already says. `code_ouverture` is set on 55 boutiques and `null` on the rest. `hours` is set on all 128.
+
+**Arabic commune.** Every boutique carries `commune_ar`, the commune's Arabic name, with `commune_ar_source: "derived"`. In the CSV, read columns by name, not by position.
 
 ## Need the administrative divisions too?
 

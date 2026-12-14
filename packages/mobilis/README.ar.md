@@ -39,11 +39,11 @@ const inBabEzzouar = pdv.filter((p) => p.commune === "BAB EZZOUAR");
 
 ## ما يمكنك بناؤه
 
-- **محدد مواقع الوكالات** – إحداثيات لكل وكالة من الـ164، جاهزة للترتيب حسب
+- **محدد مواقع الوكالات**: إحداثيات لكل وكالة من الـ164، جاهزة للترتيب حسب
   المسافة أو العرض على الخريطة.
-- **التغطية حسب البلدية** – نقاط البيع مرتبطة ببلديتها، مما يتيح إحصاء أو
+- **التغطية حسب البلدية**: نقاط البيع مرتبطة ببلديتها، مما يتيح إحصاء أو
   ترتيب تواجد موبيليس حسب البلدية/الولاية.
-- **أدلة ثنائية اللغة** – اسم وعنوان الوكالة بالفرنسية والعربية.
+- **أدلة ثنائية اللغة**: اسم وعنوان الوكالة بالفرنسية والعربية.
 
 ## المحتوى
 
@@ -52,7 +52,7 @@ const inBabEzzouar = pdv.filter((p) => p.commune === "BAB EZZOUAR");
 | الوكالات (*Agence Mobilis*) | **164** | ✅ جميعها 164 | ثنائية اللغة FR/AR، 65/69 ولاية |
 | نقاط البيع المعتمدة | **12 180** | ❌ لا توجد | اسم FR + عنوان + بلدية |
 
-> نقاط البيع هي **دليل على مستوى البلدية** – المصدر لا يوفر إحداثيات لها.
+> نقاط البيع هي **دليل على مستوى البلدية**: المصدر لا يوفر إحداثيات لها.
 > لرسمها على الخريطة، يمكنك تجميعها حسب مراكز البلديات (ربط `commune_code` مع
 > بلديات [`geoalgeria`](https://www.npmjs.com/package/geoalgeria)) أو ترميز
 > العناوين جغرافيًا بنفسك.
@@ -67,7 +67,7 @@ import agences from "@geoalgeria/mobilis/data/agences.json" with { type: "json" 
 // https://cdn.jsdelivr.net/npm/@geoalgeria/mobilis/data/agences.json
 ```
 
-المحمّلات وهياكل السجلات **مُنمَّطة** بالكامل – تعريفات TypeScript مضمّنة في الحزمة:
+المحمّلات وهياكل السجلات **مُنمَّطة** بالكامل، وتعريفات TypeScript مضمّنة في الحزمة:
 
 ```ts
 import mobilis, { type Agence, type Pdv } from "@geoalgeria/mobilis";
@@ -104,8 +104,13 @@ data/
   "address": "Rue de l'indépendance, Adrar",
   "address_ar": "شارع الإستقلال، أدرار.",
   "wilaya_code": "01",
+  "commune_code": null,
+  "commune": null,
   "lat": 27.877829,
-  "lng": -0.274316
+  "lng": -0.274316,
+  "geo_precision": "exact",
+  "geo_method": "mobilis",
+  "source": "mobilis"
 }
 ```
 
@@ -124,7 +129,10 @@ data/
   "commune_ar_source": "derived",
   "wilaya_code": "01",
   "lat": null,
-  "lng": null
+  "lng": null,
+  "geo_precision": null,
+  "geo_method": null,
+  "source": "mobilis"
 }
 ```
 
@@ -142,18 +150,21 @@ data/
 (`commune_ar_source: "derived"`). لا تزال موبيليس تُدرج بعض البلديات تحت ولايتها قبل 2026:
 503 نقاط بيع صارت بلديتها في إحدى الولايات من 59 إلى 69 تحمل تلك الولاية في `wilaya_code`
 وقيمة موبيليس في `source_wilaya_code`.
+ويضيف `pdv.csv` الأعمدة `source_wilaya_code` و`commune_ar` و`commune_ar_source`.
+
+`address` هو `null` في 580 سجلًا (579 نقطة بيع ووكالة واحدة): العنوان الذي لم يذكر سوى بلدية السجل نفسها لا يقول شيئًا لا يقوله `commune`، فحُذف (#605). الوكالات `"exact"` في 163 و`"approximate"` في واحدة: `ag-25-009` (Proxishop Constantine) التي وقع دبوس موبيليس الخاص بها في ولاية أخرى، وهي الآن على مركز بلدية الخروب (`geo_method: "commune_centroid"`) بعد تصحيح مراجَع. وتحمل حقول المراجعة الاختيارية `review_status` (`"corrected"`) و`reviewed_at` و`reviewed_by` و`review_evidence` (قائمة روابط)، ولها `commune_code` و`commune` و`commune_ar` مثل نقطة البيع. وتتضمن أعمدة `agences.csv` حقول المراجعة الأربعة، فارغة في بقية السجلات.
 
 ## هل تحتاج التقسيمات الإدارية أيضًا؟
 
 للولايات والدوائر والبلديات، استخدم الحزمة الرئيسية
-**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – بها تحوّل
+**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)**: بها تحوّل
 `commune` نقطة البيع إلى مضلع أو مركز. استخدم `@geoalgeria/mobilis` إذا كنت
 تحتاج *فقط* شبكة موبيليس.
 
 ## المصدر
 
 البيانات مصدرها محدد مواقع المتاجر لـ**موبيليس**
-(<https://mobilis.dz/mapagence>). لا توجد واجهة برمجة موثقة – يستدعي المحدد
+(<https://mobilis.dz/mapagence>). لا توجد واجهة برمجة موثقة: يستدعي المحدد
 بضع نقاط نهاية JSON خلف ترويسة `X-Requested-With`، والموقع محمي بجدار حماية
 WAF. شغّل `npm run fetch` لإعادة توليد جميع المخرجات: يهيئ جلسة، يمر على
 الولايات الـ69 في المصدر لكلتا الفئتين، يحلل سلاسل الإحداثيات `"lat, lng"` (مع
@@ -170,7 +181,7 @@ WAF. شغّل `npm run fetch` لإعادة توليد جميع المخرجات:
 الكود مرخص بـ[MIT](LICENSE). البيانات الأساسية محفوظة الحقوق © **ATM Mobilis**،
 مُعاد توزيعها كمرجع ولتغذية [GeoAlgeria](https://geoalgeria.com). تحقق من
 موبيليس للحصول على معلومات رسمية ومحدّثة. قائمة نقاط البيع تتغير مع دخول
-وخروج الموزعين – كل إعادة بناء تعكس ما يعرضه المحدد في تلك اللحظة.
+وخروج الموزعين: كل إعادة بناء تعكس ما يعرضه المحدد في تلك اللحظة.
 
 [توثيق API ومرجع الحقول →](https://geoalgeria.com/data/docs/mobilis) · [تصفح جميع الحزم →](https://geoalgeria.com/data)
 

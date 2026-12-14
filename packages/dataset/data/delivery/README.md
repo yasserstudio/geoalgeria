@@ -8,7 +8,7 @@ This data is **community-maintained** and may not reflect real-time pricing. Alw
 
 ## Schema
 
-Each file ships as an unfilled template — one zone entry per wilaya, all provider-specific
+Each file ships as an unfilled template: one zone entry per wilaya, all provider-specific
 fields `null` until a contributor fills them in:
 
 ```json
@@ -16,7 +16,7 @@ fields `null` until a contributor fills them in:
   "provider": "yalidine",
   "provider_name": "Yalidine",
   "last_updated": null,
-  "notes": "Template — zones need to be filled by community contributors",
+  "notes": "Template: zones need to be filled by community contributors",
   "zones": [
     {
       "wilaya_code": 1,
@@ -46,4 +46,4 @@ If you work with these delivery companies and have zone/pricing data:
 2. Note the date you collected the data
 3. Submit a PR with your source (screenshot, API response, official docs)
 
-Zone assignments change — include `last_updated` so users know how fresh the data is.
+Zone assignments change, so include `last_updated` so users know how fresh the data is.

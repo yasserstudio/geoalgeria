@@ -50,12 +50,12 @@ Also referred to as: Algerian provinces (wilayas), districts (dairas), municipal
 
 ## Who's This For?
 
-- **E-commerce devs** – address forms, shipping zone config, postal code validation
-- **Backend engineers** – seed your DB with one SQL file
-- **Frontend devs** – cascading dropdowns (wilaya → daira → commune)
-- **GIS / data analysts** – GeoJSON with 1,541 point features
-- **Civic tech builders** – government apps, citizen portals
-- **Students & researchers** – clean, structured, well-documented data
+- **E-commerce devs**: address forms, shipping zone config, postal code validation
+- **Backend engineers**: seed your DB with one SQL file
+- **Frontend devs**: cascading dropdowns (wilaya → daira → commune)
+- **GIS / data analysts**: GeoJSON with 1,541 point features
+- **Civic tech builders**: government apps, citizen portals
+- **Students & researchers**: clean, structured, well-documented data
 
 ---
 
@@ -157,7 +157,7 @@ Download `data/geojson/communes.geojson` from this repo, standard GeoJSON, works
 | `data/algeria.json` | JSON | 69 wilayas + communes | Single-file usage |
 | `data/wilayas.json` | JSON | 69 | Wilaya list only |
 | `data/dairas.json` | JSON | 551 | Daira list with member communes, seat commune, kind, Arabic names and audit grades |
-| `data/name-history.json` | JSON | 212 | Former spellings of wilaya and commune names, with the text that replaced each |
+| `data/name-history.json` | JSON | 182 | Former spellings of wilaya and commune names (212 spellings on 3 wilayas and 179 communes), with the text that replaced each |
 | `data/phone-code-provenance.json` | JSON | 11 | Why wilayas 59–69 carry the `phone_code` they carry: the official texts searched and the reason for each `null` |
 | `data/wilaya-lineage.json` | JSON | 69 | Each wilaya's code on the 58-wilaya and 48-wilaya maps, with the article of each law that sets it; communes carry it as `wilaya_code_58` / `wilaya_code_48` |
 | `data/fires/burned-area.json` | JSON | 69 | Burned area: hectares per wilaya and month since 2001, from NASA MODIS MCD64A1 (ODbL) |
@@ -178,11 +178,13 @@ Download `data/geojson/communes.geojson` from this repo, standard GeoJSON, works
 | `data/delivery/*.json` | JSON | 69 per provider | Shipping zone calculation |
 | `data/poste/postoffices.json` | JSON | 3,907 | Post offices (real codes, coords) |
 | `data/poste/atms.json` | JSON | 2,022 | ATM locations |
-| `data/poste/csv/*`, `data/poste/geojson/*` | CSV/GeoJSON | – | Postal data for spreadsheets / maps |
+| `data/poste/csv/*`, `data/poste/geojson/*` | CSV/GeoJSON | 4 files | Postal data for spreadsheets / maps |
 
 > To map one wilaya, load only its file, for example Algiers: `https://cdn.jsdelivr.net/npm/geoalgeria/data/geojson/commune-boundaries/16.geojson`. Each file holds the national file's features for that wilaya, unchanged.
 
 > `data/poste/` is sourced from [Algérie Poste](https://baridimap.poste.dz). `commune_code` is normalized to join each commune's `code_commune`; `source_commune_code` preserves a differing provider-native value.
+
+**Postal mirror fields.** `data/poste/` follows [`@geoalgeria/poste`](https://www.npmjs.com/package/@geoalgeria/poste). Names and addresses are written in normal case ("Cite 20 Aout"), a French ordinal is joined to its number ("1er", "4e"), and "EP" stays in capitals. `address` is `string | null`: an address that only names the office's own commune is `null`, on 553 of the 3,907 post offices, and `address_ar` and `address_ar_source` are `null` there too (typed `string | null`). Every post office has a `name_ar`, and `name_ar_source` says where it comes from: `"publisher"` (3,890), `"derived"` (4) or `"translation"` (13). `address_ar_source` is `"derived"` (458) or `"translation"` (2,896). Two Blida offices, `1768` and `2386`, carry their own Arabic commune names (`commune_ar_source` `"derived"`, `review_status` `"corrected"`). Every ATM `address` is `null`. An ATM's `status` is Algérie Poste's live status code ("OPEN" on 1,672 of the 2,022 ATMs, otherwise a "CLOSED (...)" code or "UNKNOWN"). 678 ATMs whose name is only a commune carry that commune's Arabic as `name_ar`, with `name_ar_source` `"derived"`. In the CSV, `name_ar_source` follows `name_ar` and `address_ar_source` follows `address_ar`, so read columns by name. `data/poste/retired-ids.json` reserves 4 ids, among them ATM 13502, which stood inside a police directorate: the project publishes no police or military place.
 
 `code_commune` is the unique `WWCC` identifier from the [ONS 2021 Code Géographique National](https://www.ons.dz/IMG/pdf/code_geo_2021.pdf). Communes promoted into wilayas 59–69 retain their 2021 mother-wilaya prefix.
 
@@ -231,26 +233,26 @@ This dataset uses [Semantic Versioning](https://semver.org/). See [CHANGELOG.md]
 | [`@geoalgeria/banques`](https://www.npmjs.com/package/@geoalgeria/banques) | Licensed banks, institutions & branches (RIB/SWIFT) |
 | [`@geoalgeria/livraison`](https://www.npmjs.com/package/@geoalgeria/livraison) | Delivery carriers & geocoded stop-desks |
 | [`@geoalgeria/jeunesse`](https://www.npmjs.com/package/@geoalgeria/jeunesse) | Youth & sports institutions (Ministry of Youth and Sports) |
-| [`@geoalgeria/enseignement-superieur`](https://www.npmjs.com/package/@geoalgeria/enseignement-superieur) | Higher-education network – universities, grandes écoles, ENS, centres (MESRS) |
-| [`@geoalgeria/tourisme`](https://www.npmjs.com/package/@geoalgeria/tourisme) | Tourism infrastructure – hotels, attractions, historic sites, thermal springs, parks (ASAL, OSM, Wikidata) |
-| [`@geoalgeria/formation-professionnelle`](https://www.npmjs.com/package/@geoalgeria/formation-professionnelle) | Vocational training – CFPA, INSFP, IFEP, private centers (MFEP / takwin.dz) |
-| [`@geoalgeria/sports`](https://www.npmjs.com/package/@geoalgeria/sports) | Sports facilities – stadiums, pools, courts, tracks (Ministry of Youth and Sports) |
-| [`@geoalgeria/djezzy`](https://www.npmjs.com/package/@geoalgeria/djezzy) | Djezzy boutiques – geocoded retail stores with category & hours (djezzy.dz) |
-| [`@geoalgeria/mosquees`](https://www.npmjs.com/package/@geoalgeria/mosquees) | Mosques – Wikidata + OpenStreetMap composite, bilingual, all 69 wilayas |
-| [`@geoalgeria/sante`](https://www.npmjs.com/package/@geoalgeria/sante) | Public health establishments – EPH, EPSP, EHS, CHU (Ministry of Health), bilingual, geocoded via OSM + Wikidata |
+| [`@geoalgeria/enseignement-superieur`](https://www.npmjs.com/package/@geoalgeria/enseignement-superieur) | Higher-education network: universities, grandes écoles, ENS, centres (MESRS) |
+| [`@geoalgeria/tourisme`](https://www.npmjs.com/package/@geoalgeria/tourisme) | Tourism infrastructure: hotels, attractions, historic sites, thermal springs, parks (ASAL, OSM, Wikidata) |
+| [`@geoalgeria/formation-professionnelle`](https://www.npmjs.com/package/@geoalgeria/formation-professionnelle) | Vocational training: CFPA, INSFP, IFEP, private centers (MFEP / takwin.dz) |
+| [`@geoalgeria/sports`](https://www.npmjs.com/package/@geoalgeria/sports) | Sports facilities: stadiums, pools, courts, tracks (Ministry of Youth and Sports) |
+| [`@geoalgeria/djezzy`](https://www.npmjs.com/package/@geoalgeria/djezzy) | Djezzy boutiques: geocoded retail stores with category & hours (djezzy.dz) |
+| [`@geoalgeria/mosquees`](https://www.npmjs.com/package/@geoalgeria/mosquees) | Mosques: Wikidata + OpenStreetMap composite, bilingual, all 69 wilayas |
+| [`@geoalgeria/sante`](https://www.npmjs.com/package/@geoalgeria/sante) | Public health establishments: EPH, EPSP, EHS, CHU (Ministry of Health), bilingual, geocoded via OSM + Wikidata |
 | [`@geoalgeria/cliniques`](https://www.npmjs.com/package/@geoalgeria/cliniques) | Clinics & proximity-care facilities, 1,902 polycliniques, salles de soins, centres de santé, maternités & private clinics from OpenStreetMap, classified by type, bilingual, 66 wilayas |
-| [`@geoalgeria/culture`](https://www.npmjs.com/package/@geoalgeria/culture) | Cultural atlas – protected sites, museums, theatres, libraries + cultural establishments (Ministry of Culture), bilingual, fully geocoded |
-| [`@geoalgeria/agriculture`](https://www.npmjs.com/package/@geoalgeria/agriculture) | Agriculture-sector institutions – services directorates (DSA), forest conservations, research/training institutes, chambers of agriculture, public offices & groups (Ministry of Agriculture), bilingual, geocoded |
-| [`@geoalgeria/ecoles`](https://www.npmjs.com/package/@geoalgeria/ecoles) | Schools – 11,847 primaires, CEM, lycées & préscolaires classified by cycle, bilingual, all 69 wilayas (OpenStreetMap) |
-| [`@geoalgeria/gares-routieres`](https://www.npmjs.com/package/@geoalgeria/gares-routieres) | Intercity bus stations – 74 SOGRAL gares routières across 52 wilayas, geocoded with surfaces & commune/wilaya linkage |
-| [`@geoalgeria/ferroviaire`](https://www.npmjs.com/package/@geoalgeria/ferroviaire) | Rail & urban transit – 692 train/tram/metro/aerial-tramway/gondola nodes (SNTF/SETRAM/SEMA), Wikidata + OpenStreetMap composite, bilingual |
-| [`@geoalgeria/buses`](https://www.npmjs.com/package/@geoalgeria/buses) | Urban bus networks – 50 ETUSA (Alger) lines with termini, stop counts, communes & stations served (line-level v1) |
-| [`@geoalgeria/industrie-pharmaceutique`](https://www.npmjs.com/package/@geoalgeria/industrie-pharmaceutique) | Pharmaceutical manufacturers – 171 approved medicine & medical-device makers from the Ministry of Pharmaceutical Industry register, bilingual, geocoded |
+| [`@geoalgeria/culture`](https://www.npmjs.com/package/@geoalgeria/culture) | Cultural atlas: protected sites, museums, theatres, libraries + cultural establishments (Ministry of Culture), bilingual, fully geocoded |
+| [`@geoalgeria/agriculture`](https://www.npmjs.com/package/@geoalgeria/agriculture) | Agriculture-sector institutions: services directorates (DSA), forest conservations, research/training institutes, chambers of agriculture, public offices & groups (Ministry of Agriculture), bilingual, geocoded |
+| [`@geoalgeria/ecoles`](https://www.npmjs.com/package/@geoalgeria/ecoles) | Schools: 11,847 primaires, CEM, lycées & préscolaires classified by cycle, bilingual, all 69 wilayas (OpenStreetMap) |
+| [`@geoalgeria/gares-routieres`](https://www.npmjs.com/package/@geoalgeria/gares-routieres) | Intercity bus stations: 74 SOGRAL gares routières across 52 wilayas, geocoded with surfaces & commune/wilaya linkage |
+| [`@geoalgeria/ferroviaire`](https://www.npmjs.com/package/@geoalgeria/ferroviaire) | Rail & urban transit: 691 train/tram/metro/aerial-tramway/gondola nodes (SNTF/SETRAM/SEMA), Wikidata + OpenStreetMap composite, bilingual |
+| [`@geoalgeria/buses`](https://www.npmjs.com/package/@geoalgeria/buses) | Urban bus networks: 184 lines and 1,599 stations from 16 operators, with shapes, termini and communes served, French, English and Arabic names |
+| [`@geoalgeria/industrie-pharmaceutique`](https://www.npmjs.com/package/@geoalgeria/industrie-pharmaceutique) | Pharmaceutical manufacturers: 171 approved medicine & medical-device makers from the Ministry of Pharmaceutical Industry register, bilingual, geocoded |
 | [`@geoalgeria/pharmacies`](https://www.npmjs.com/package/@geoalgeria/pharmacies) | Pharmacies (officines), 3,808 geocoded across 67 wilayas from OpenStreetMap, bilingual where named |
-| [`@geoalgeria/ooredoo`](https://www.npmjs.com/package/@geoalgeria/ooredoo) | Ooredoo stores – 572 EO / City Shop / Espace Services with real coordinates; completes the telecom retail trio |
-| [`@geoalgeria/transport`](https://www.npmjs.com/package/@geoalgeria/transport) | Transport umbrella – installs aviation + ferroviaire + gares-routieres + buses in one step |
-| [`@geoalgeria/pharma`](https://www.npmjs.com/package/@geoalgeria/pharma) | Pharma umbrella – installs industrie-pharmaceutique + pharmacies in one step |
-| [`@geoalgeria/protection-civile`](https://www.npmjs.com/package/@geoalgeria/protection-civile) | Civil protection / fire & rescue units – 880 DGPC units across all wilayas with Arabic names, address/phone/fax & a status tier, geocoded, post-2026-reform wilaya linkage |
+| [`@geoalgeria/ooredoo`](https://www.npmjs.com/package/@geoalgeria/ooredoo) | Ooredoo stores: 572 EO / City Shop / Espace Services with real coordinates; completes the telecom retail trio |
+| [`@geoalgeria/transport`](https://www.npmjs.com/package/@geoalgeria/transport) | Transport umbrella: installs aviation + ferroviaire + gares-routieres + buses in one step |
+| [`@geoalgeria/pharma`](https://www.npmjs.com/package/@geoalgeria/pharma) | Pharma umbrella: installs industrie-pharmaceutique + pharmacies in one step |
+| [`@geoalgeria/protection-civile`](https://www.npmjs.com/package/@geoalgeria/protection-civile) | Civil protection / fire & rescue units: 880 DGPC units across all wilayas with Arabic names, address/phone/fax & a status tier, geocoded, post-2026-reform wilaya linkage |
 
 Full list and the monorepo: [github.com/yasserstudio/geoalgeria](https://github.com/yasserstudio/geoalgeria).
 

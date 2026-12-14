@@ -13,7 +13,7 @@
 </div>
 
 **657 établissements de santé publics** dans les **58 wilayas** dotées d'une
-direction de la santé – établissements publics hospitaliers (EPH), de santé de
+direction de la santé : établissements publics hospitaliers (EPH), de santé de
 proximité (EPSP), hospitaliers spécialisés (EHS) et centres hospitalo-universitaires
 (CHU) du **Ministère de la Santé (MSP)**, bilingues français/arabe, **587
 géolocalisés** (189 sur un point précis OpenStreetMap/Wikidata, 11 vérifiés à la
@@ -56,9 +56,9 @@ const mappable = all.filter((e) => e.lat != null);
 
 - **Localisateurs d'hôpitaux et de cliniques** : des coordonnées sur 589 des 659
   enregistrements, prêtes pour une carte ou une recherche de proximité.
-- **Annuaires de santé bilingues** – noms français et arabe, type officiel et
-  wilaya pour chaque établissement.
-- **Analyse de couverture & planification** – compter les établissements par type
+- **Annuaires de santé bilingues** : noms français et arabe, type officiel
+  (libellé en français, arabe et anglais) et wilaya pour chaque établissement.
+- **Analyse de couverture & planification** : compter les établissements par type
   par commune/wilaya sur tout le pays.
 
 ## Contenu
@@ -84,17 +84,17 @@ const mappable = all.filter((e) => e.lat != null);
 | --- | --- | --- |
 | `exact` | 202 | point précis : un établissement OSM ou Wikidata dans la commune, ou une position vérifiée à la main |
 | `approximate` | 387 | centroïde de la commune de l'établissement |
-| `null` | 70 | localité non rattachée à une commune – pas de coordonnées (`lat`/`lng` aussi `null`) |
+| `null` | 70 | localité non rattachée à une commune, donc pas de coordonnées (`lat`/`lng` aussi `null`) |
 
 **Par méthode d'obtention** (`geo_method`)
 
 | Valeur | Nombre | Signification |
 | --- | --- | --- |
-| `osm_point` | 188 | point précis d'un établissement OpenStreetMap dans la commune |
+| `osm_point` | 188 | point précis d'un établissement OpenStreetMap dans la commune (66 hôpitaux y ont été déplacés par une correction révisée) |
 | `wikidata_point` | 3 | point précis d'un établissement Wikidata dans la commune |
 | `commune_centroid` | 387 | centroïde de la commune de l'établissement (approximatif) |
 | `owner_verified` | 11 | position relevée sur la carte par le propriétaire du projet, via le registre de corrections révisées |
-| `null` | 70 | aucune méthode – l'enregistrement n'a pas de coordonnées |
+| `null` | 70 | aucune méthode, l'enregistrement n'a pas de coordonnées |
 
 > **Le registre est officiel ; les coordonnées sont au mieux.** Les noms, le type
 > et la wilaya proviennent du Ministère de la Santé. Le MSP ne publie pas de
@@ -111,7 +111,7 @@ import sante from "@geoalgeria/sante/data/sante.json" with { type: "json" };
 // https://cdn.jsdelivr.net/npm/@geoalgeria/sante/data/sante.json
 ```
 
-Les chargeurs et les enregistrements sont entièrement **typés** – les définitions TypeScript sont incluses :
+Les chargeurs et les enregistrements sont entièrement **typés** : les définitions TypeScript sont incluses :
 
 ```ts
 import sante, { type HealthEstablishment } from "@geoalgeria/sante";
@@ -164,7 +164,7 @@ data/
 ```
 
 `id` est une clé stable `{wilaya_code}-{type}-{seq}` synthétisée par GeoAlgeria
-(le MSP ne publie pas de code) – opaque, unique au sein de `sante.json`.
+(le MSP ne publie pas de code), opaque, unique au sein de `sante.json`.
 `name` est le nom français s'il existe, sinon l'arabe. `type` est déduit du
 titre ; `wilaya_code` de l'étiquette du MSP. `sector` vaut `"public"` pour tout
 le registre MSP, qui ne liste aucun établissement privé ; les structures privées
@@ -180,7 +180,9 @@ quand la coordonnée a été remplacée par un point précis. `geo_precision` va
 `wikidata_point`, `commune_centroid`, `owner_verified`, ou `null`).
 `lat`/`lng`/`geo_precision`/
 `geo_method` valent tous `null` ensemble pour les 70 enregistrements dont la
-localité n'a pu être rattachée à une commune.
+localité n'a pu être rattachée à une commune. `commune_ar` est le nom arabe de la commune rattachée, présent sur les 589 enregistrements qui ont un `commune_code`, et `commune_ar_source` vaut `"derived"` sur chacun d'eux. Chaque enregistrement porte son libellé de type en français (`type_label_fr`), en arabe (`type_label_ar`) et en anglais (`type_label_en`). Les libellés arabe et anglais sont nos traductions relues, marquées `"translation"` dans `type_label_ar_source` et `type_label_en_source` sur les 659 enregistrements.
+
+**Corrections révisées.** 77 enregistrements portent `review_status: "corrected"`, avec `reviewed_at`, `reviewed_by` et `review_evidence` (l'URL de preuve publique). 66 sont des hôpitaux publics et établissements de santé (EPH, CHU, EPSP) passés d'un centroïde de commune à leur propre objet OpenStreetMap (`geo_precision` `"exact"`, `geo_method` `"osm_point"`) ; 11 sont placés à la main (`geo_method` `"owner_verified"`). Chacun repose sur un seul objet ouvert à l'identité claire et compte comme une source, pas deux (ADR 0001). Un EPSP ne bouge que si l'objet OpenStreetMap est nommé comme cet EPSP, jamais sur l'une de ses polycliniques. Le registre est [`quality/overrides/sante.json`](https://github.com/yasserstudio/geoalgeria/blob/main/quality/overrides/sante.json).
 
 **Sites.** Le registre liste un établissement une seule fois, mais certains
 fonctionnent sur plusieurs emplacements. Quand une liste révisée (le seed des
@@ -236,12 +238,12 @@ les établissements, ignorez les enregistrements qui ont `site_of` ;
 ## Besoin des divisions administratives ?
 
 Pour les wilayas, dairas et communes, utilisez le paquet principal
-**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – c'est ce qui
+**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** : c'est ce qui
 transforme le `commune_code` d'un établissement en polygone ou centroïde.
 Utilisez `@geoalgeria/sante` quand vous n'avez besoin *que* des établissements de
 santé.
 
-Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+**Noms en français et en anglais.** 30 établissements que le registre nomme en arabe seulement portent notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007). Un nom sans marqueur est celui du registre. Le CSV a les colonnes `name_fr_source`, `name_en` et `name_en_source` : lisez les colonnes du CSV par leur nom, pas par leur position.
 
 ## Source & méthode
 

@@ -32,10 +32,10 @@ const inAdrar = offices.filter((o) => o.commune_code === "0101");
 
 ## What you can build
 
-- **Postal-code validation & lookup** – every office carries its real `postal_code`.
-- **Branch / ATM locators** – coordinates on (almost) every record, ready for distance sorting or a map.
-- **Fintech & logistics** – match addresses to the nearest post office or GAB.
-- **Maps** – drop-in GeoJSON point layers for the whole postal network.
+- **Postal-code validation & lookup**: every office carries its real `postal_code`.
+- **Branch / ATM locators**: coordinates on (almost) every record, ready for distance sorting or a map.
+- **Fintech & logistics**: match addresses to the nearest post office or GAB.
+- **Maps**: drop-in GeoJSON point layers for the whole postal network.
 
 ## What's inside
 
@@ -77,7 +77,7 @@ data/
 
 > GeoJSON includes only records that have coordinates, 13 offices and 1 ATM
 > report no `lat`/`lng` and are omitted there (but remain in JSON/CSV, with
-> `geo_precision`/`geo_method` both `null`). For 90 ATMs, GeoAlgeria supplies a
+> `geo_precision`/`geo_method` both `null`). For 92 ATMs, GeoAlgeria supplies a
 > `commune_code` only where the commune name, mother wilaya, and point agree.
 > Three ATMs that BaridiMap lists with no point carry their host post office's
 > own BaridiMap point, with `geo_method: "baridimap_host_office"`, and three
@@ -132,12 +132,13 @@ only repeats the commune's (`"derived"`, 4). `address_ar` is `name_ar` or
 (`address` and `address_ar`, 553 offices). Streets named after a person use the published Arabic
 form for national figures and our own spelling otherwise. Garbled text in
 BaridiMap addresses ("CitÃ©") is repaired to what was meant ("Cité").
+A record fixed by a reviewed correction (8 offices and 3 ATMs) also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence`; two offices in Blida, `1768` and `2386`, had swapped Arabic commune names and now carry the registry's name for their own commune (`"derived"`).
 
-**ATM** – same shape, keyed by `id`/`name`/`wilaya_code`/`postal_code` with
+**ATM**: same shape, keyed by `id`/`name`/`wilaya_code`/`postal_code` with
 `lat`/`lng`, plus a `status` field: Algérie Poste's own status code at the time of the
-fetch, as published (`"OPEN"`, `"CLOSED (OFFLINE)"`, `"CLOSED (COMMS PROBLEM)"`,
-`"UNKNOWN"`, other `"CLOSED (...)"` codes, or the undocumented value `"1"`). `commune_code` is populated for 90
-corroborated records and is otherwise `null`; `address` is always `null`.
+fetch, as published (`"OPEN"` for 1,672 of the 2,022 ATMs, then `"CLOSED (COMMS PROBLEM)"`, `"CLOSED (IN SUPERVISOR MODE)"`, `"CLOSED (BY ATNDNT)"`,
+`"CLOSED (FATAL HARDWARE ERROR)"`, `"CLOSED (OFFLINE)"`, `"CLOSED (IN SOFTWARE DISTRIBUTION)"` and `"UNKNOWN"`; a new code can appear at any refresh). `commune_code` is populated for 92
+corroborated records, which are also the only ATMs with `commune_ar_source`, and is otherwise `null`; `address` is always `null`.
 An ATM whose name is only a Commune of its wilaya, with at most a number
 ("Kouba 2"), has that Commune's Arabic as `name_ar` (`name_ar_source`
 `"derived"`, 678 ATMs); other ATMs have no `name_ar`, and none has `address_ar`.
@@ -157,7 +158,7 @@ from the live API; the same run mirrors the data into the `geoalgeria` package s
 the two never drift (this package is the canonical source). Re-fetch periodically.
 BaridiMap still files some records under the 58-wilaya scheme. GeoAlgeria
 reconciles each office through its canonical `commune_code`. It also reconciles
-90 ATMs where the exact French or Arabic commune name, mother-wilaya relationship, and
+92 ATMs where the exact French or Arabic commune name, mother-wilaya relationship, and
 sole polygon containment agree. `source_wilaya_code` preserves a differing
 provider value.
 `npm run fetch -- --cache` re-emits the committed records offline. Latin names

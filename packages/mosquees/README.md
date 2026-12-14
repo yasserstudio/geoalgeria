@@ -37,10 +37,10 @@ const named = all.filter((m) => m.name_fr);
 
 ## What you can build
 
-- **Mosque maps & locators** – coordinates on all 20,759 records, ready for a map
+- **Mosque maps & locators**: coordinates on all 20,759 records, ready for a map
   or distance sorting.
-- **Bilingual directories** – 15k+ Arabic names and 7k+ French names, side by side.
-- **Coverage analysis** – count or rank mosque density per commune/wilaya across
+- **Bilingual directories**: 15k+ Arabic names and 7k+ French names, side by side.
+- **Coverage analysis**: count or rank mosque density per commune/wilaya across
   the whole country.
 
 ## What's inside
@@ -56,6 +56,8 @@ const named = all.filter((m) => m.name_fr);
 | `wikidata` | 13,200 | from Wikidata only |
 | `wikidata+osm` | 5,897 | in both, matched within ~150 m (OSM lends a French name / denomination / `refs.osm`) |
 | `osm` | 1,662 | mapped in OpenStreetMap, not yet in Wikidata |
+
+**Precision.** 20,616 points are `"exact"` and 143 `"approximate"`. A point at the centre of its own OpenStreetMap outline counts as exact (ADR 0008), so 4,391 mosques moved from approximate to exact; `geo_method` (`wikidata`, `osm_node`, `osm_way`, `osm_relation`) still says where each point comes from.
 
 > **This is a composite, not an official registry.** Wikidata gives near-complete
 > national coverage (~19k geocoded mosques, close to the MARW figure of ~18,449);
@@ -133,7 +135,7 @@ GeoAlgeria's `wilaya_code`.
 **Casing.** Latin mosque names are written in normal case ("Mosquée de
 Beni-Haoua"); acronyms such as AADL or USTHB stay in capitals.
 
-**Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/mosquees.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull, or, where OpenStreetMap has none, the name of the matching place in Overture Maps (release 2026-11-18.0, CDLA-Permissive-2.0; 3 records in December 2026). A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
+**Reviewed corrections.** A record can take a reviewed correction from the project's correction ledger (`quality/overrides/mosquees.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull, or, where OpenStreetMap has none, the name of the matching place in Overture Maps (release 2026-11-18.0, CDLA-Permissive-2.0; 4 records in December 2026: 1 name from OpenStreetMap and 3 from Overture Maps). A corrected record also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
 
 ## Need the administrative divisions too?
 
@@ -164,6 +166,8 @@ Raw source pulls are cached under
 Package **code** is [MIT](LICENSE). The **data** is a composite:
 
 - **Wikidata** content is **CC0** (public domain).
+- **Overture Maps** names (3 mosques, release 2026-11-18.0) are licensed
+  **CDLA-Permissive-2.0**. Overture Maps is credited here and in [LICENSE](LICENSE).
 - **OpenStreetMap** content is **© OpenStreetMap contributors**, licensed under
   the **[ODbL 1.0](https://www.openstreetmap.org/copyright)**. If you use or
   redistribute this dataset, you must **attribute OpenStreetMap contributors**

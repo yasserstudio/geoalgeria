@@ -12,8 +12,8 @@
 
 </div>
 
-1 963 établissements de formation professionnelle à travers l'Algérie – **CFPA**, **INSFP**,
-**IFEP**, **IEP**, **DFEP** et centres privés agréés – chacun avec son nom officiel (arabe,
+1 963 établissements de formation professionnelle à travers l'Algérie : **CFPA**, **INSFP**,
+**IFEP**, **IEP**, **DFEP** et centres privés agréés, chacun avec son nom officiel (arabe,
 avec le français quand disponible), **type** d'établissement, **capacité**, informations
 d'**internat**, **coordonnées de contact** détaillées (téléphone, fax, email, site web,
 Facebook) et coordonnées GPS. Source : **Ministère de la Formation et de l'Enseignement
@@ -32,16 +32,16 @@ const byWilaya = fp.establishmentsByWilaya(16);     // établissements de la wil
 const cfpas = fp.establishmentsByType("cfpa");      // tous les CFPA
 const one = fp.establishmentById("00001");          // un seul enregistrement par id
 
-// 1 961 enregistrements ont lat/lng – tri par distance, carte ou centre le plus proche en quelques lignes.
+// 1 961 enregistrements ont lat/lng : tri par distance, carte ou centre le plus proche en quelques lignes.
 ```
 
 ## Ce que vous pouvez construire
 
-- **Recherche du centre de formation le plus proche** – 1 961 enregistrements géocodés, prêts pour le tri par distance.
-- **Annuaires de formation professionnelle** – noms bilingues, type, capacité et coordonnées de contact complètes.
-- **Cartes** – couche de points GeoJSON prête à l'emploi pour le réseau de formation professionnelle (99,9 % géocodés).
-- **Planification des capacités** – capacités théoriques et réelles, disponibilité d'internat et superficie.
-- **Analyse sectorielle** – 1 209 établissements publics contre 754 privés dans les 69 wilayas actuelles.
+- **Recherche du centre de formation le plus proche** : 1 961 enregistrements géocodés, prêts pour le tri par distance.
+- **Annuaires de formation professionnelle** : noms bilingues, type, capacité et coordonnées de contact complètes.
+- **Cartes** : couche de points GeoJSON prête à l'emploi pour le réseau de formation professionnelle (99,9 % géocodés).
+- **Planification des capacités** : capacités théoriques et réelles, disponibilité d'internat et superficie.
+- **Analyse sectorielle** : 1 209 établissements publics contre 754 privés dans les 69 wilayas actuelles.
 
 ## Contenu
 
@@ -66,7 +66,7 @@ déclarés, soit le même territoire sous le découpage actuel ; 37 autres se t
 que leur propre direction de la formation ne couvre pas, ce qui traduit un désaccord entre la
 coordonnée et la déclaration plutôt que la réforme, et c'est la coordonnée qui tranche pour
 ceux-là. 1 961 des 1 963 établissements sont géocodés
-(99,9 %) – `lat`/`lng` est `null` pour les 2 restants. Parmi les enregistrements géocodés,
+(99,9 %) ; `lat`/`lng` est `null` pour les 2 restants. Parmi les enregistrements géocodés,
 1 666 portent le point publié par takwin.dz en `geo_precision` `"exact"`, et 14 portent un
 point publié que le nombre lui-même dément, moins de trois décimales ou des degrés et des
 minutes entières sans les secondes ; ceux-là gardent `geo_method` `"takwin"` mais passent en
@@ -76,7 +76,7 @@ signalés dans `geo_method`.
 
 **Casse.** Les noms et adresses d'établissements en caractères latins sont
 écrits en casse normale (« DFEP Adrar ») ; les sigles comme DFEP ou INSFP restent
-en majuscules, et l'arabe reste tel que le ministère l'écrit.
+en majuscules, et l'arabe reste tel que le ministère l'écrit. Un ordinal français en capitales prend son abréviation française (« 1er », « 1re », « 4e »).
 
 ## Formats
 
@@ -88,7 +88,7 @@ import establishments from "@geoalgeria/formation-professionnelle/data/establish
 // https://cdn.jsdelivr.net/npm/@geoalgeria/formation-professionnelle/data/establishments.json
 ```
 
-Les chargeurs et les formes d'enregistrement sont entièrement **typés** – les définitions TypeScript sont incluses dans le package :
+Les chargeurs et les formes d'enregistrement sont entièrement **typés** : les définitions TypeScript sont incluses dans le package :
 
 ```ts
 import fp, { type Establishment } from "@geoalgeria/formation-professionnelle";
@@ -147,13 +147,13 @@ data/
 ```
 
 `id` est une chaîne opaque à séquence complétée par des zéros (ex. `"00001"`), unique dans
-`establishments.json` – ne pas la parser. Les noms sont bilingues – `name` est en arabe
-(toujours présent), `name_fr` est en français (peut être `null`). `type` est un slug
+`establishments.json`, ne pas la parser. Les noms sont bilingues : `name` est en arabe
+(toujours présent), `name_fr` est en français (`null` sur 2 enregistrements). `type` est un slug
 correspondant à l'un des dix types d'établissements listés ci-dessus. `secteur` est
 `"public"` ou `"prive"`. `wilaya_code` est complété à deux chiffres avec un zéro dans le
 schéma actuel à 69 wilayas, dérivé par rapprochement avec la commune source ; `commune_code` est actuellement toujours `null` pour cette source
 (aucun code ONS publié par takwin.dz). `lat`/`lng`, ainsi que `geo_precision`/`geo_method`,
-sont `null` pour les 12 enregistrements non encore géocodés ; quand ils sont présents,
+sont `null` pour les 2 enregistrements non géocodés ; quand ils sont présents,
 `geo_precision` vaut `"exact"` ou `"approximate"` et `geo_method` indique l'origine de la
 coordonnée : `takwin` pour un point publié, `commune` ou `wilaya` pour un centroïde
 remplaçant une coordonnée que le portail n'a jamais renseignée. `capacite` (théorique) et `capacite_reelle` (réalisée) sont des
@@ -163,16 +163,18 @@ nombres de places ; `internat` indique la disponibilité d'un internat avec un
 ## Besoin aussi des divisions administratives ?
 
 Si vous avez également besoin des wilayas, daïras et communes pour des jointures, utilisez
-le package principal **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – il fournit
+le package principal **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** : il fournit
 le jeu de données complet des 69 wilayas. Utilisez `@geoalgeria/formation-professionnelle`
 quand vous avez *uniquement* besoin des données de formation professionnelle.
 
-Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+**Noms en français et en anglais.** Les 8 enregistrements nommés en arabe seulement portent notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007). Un nom sans marqueur est celui de la source.
+
+**Libellés de type.** `type_label` est le libellé arabe tel que le MFEP le publie. Nous ajoutons `type_label_fr` et `type_label_en`, marqués `"translation"` dans `type_label_fr_source` et `type_label_en_source` ; chaque type a une seule formulation pour tous les enregistrements. Le CSV a les nouvelles colonnes : lisez les colonnes par nom, pas par position.
 
 ## Source
 
-Les données proviennent du **MFEP – Ministère de la Formation et de l'Enseignement
-Professionnels**, via [takwin.dz](https://takwin.dz). La source utilise le **schéma
+Les données proviennent du **MFEP (Ministère de la Formation et de l'Enseignement
+Professionnels)**, via [takwin.dz](https://takwin.dz). La source utilise le **schéma
 pré-réforme à 58 wilayas**. Le générateur associe les communes au découpage actuel à 69
 wilayas. Exécutez `npm run fetch` pour rejouer la capture source enregistrée. Les noms,
 types, contacts, capacités et coordonnées sont tels que publiés par le ministère.

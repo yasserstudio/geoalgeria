@@ -45,7 +45,7 @@ const urgences = all.filter((c) => c.emergency);
   enregistrements, prêts pour une carte ou un tri par distance.
 - **Des cartes de couverture de proximité**, comptez polycliniques et salles de
   soins par commune ou wilaya, les structures que les Algériens poussent en premier.
-- **Des annuaires bilingues**, des milliers de noms arabes et français côte à
+- **Des annuaires en trois langues**, des milliers de noms arabes et français, et des noms anglais là où nous les avons traduits, côte à
   côte, avec téléphone, horaires et spécialité quand la carte les porte.
 
 ## Ce qu'il y a dedans
@@ -96,7 +96,7 @@ algériens emploient aussi pour des structures de proximité (10 enregistrements
 portent les deux, par ex. « Polyclinique des consultations spécialisées » avec
 `name:ar=مستشفى بودغن`). Le mot simple « clinique »/عيادة/مصحة compte aussi comme
 mot de structure, un rang sous les trois types précis. Le reste est `clinique`,
-y compris les 304 points non nommés tagués `clinic`, que le tag suffit à
+y compris les 301 points non nommés tagués `clinic`, que le tag suffit à
 identifier comme structures de soins.
 
 **Ce qui a été exclu, et pourquoi.** L'extraction ramène 2 962 éléments OSM ;
@@ -140,7 +140,7 @@ La plupart des cliniques sont privées en pratique, mais la carte ne le dit pas.
 
 **Aussi sur chaque enregistrement :** `speciality` (depuis
 `healthcare:speciality`, sur 165), `address` (depuis les tags `addr:*`, sur 407, et une adresse de rue sur 299 autres),
-`phone` (sur 116), `opening_hours` (sur 168) et `emergency` (`true` sur les 69
+`phone` (sur 116), `opening_hours` (sur 168) et `emergency` (`true` sur les 68
 enregistrements tagués `emergency=yes`, jamais `false` : un silence de la carte
 n'est pas une affirmation d'absence d'urgences).
 
@@ -148,7 +148,7 @@ n'est pas une affirmation d'absence d'urgences).
 écrits en casse normale (« Clinique ORL ») ; les sigles comme EPH, EHS, CHU ou
 SEMEP restent en majuscules.
 
-**Adresses de rue.** Un enregistrement sans adresse dont le point exact se trouve à 25 m au plus d'une rue nommée d'OpenStreetMap (de la desserte à la route principale, jamais une voie express ni une autoroute) porte cette rue et sa commune dans `address`, par exemple « Rue Didouche Mourad, Alger Centre », avec `address_source: "derived_osm_road"`. C'est notre déduction à partir de la carte, pas une adresse donnée par l'exploitant ou un contributeur, et 299 enregistrements en portent une. Toute autre `address` n'a pas d'`address_source`. La table correspondante est `quality/road-addresses/` dans le dépôt.
+**Adresses de rue.** Un enregistrement sans adresse dont le point exact se trouve à 25 m au plus d'une rue nommée d'OpenStreetMap (de la desserte à la route principale, jamais une voie express ni une autoroute) porte cette rue et sa commune dans `address`, par exemple « Rue Didouche Mourad, Alger Centre », avec `address_source: "derived_osm_road"`. C'est notre déduction à partir de la carte, pas une adresse donnée par l'exploitant ou un contributeur, et 299 enregistrements en portent une. Toute autre `address` n'a pas d'`address_source`. Une `address` qui nomme seulement la commune où se trouve déjà l'enregistrement vaut `null` : elle n'apprend rien de plus que les champs de commune. La table correspondante est `quality/road-addresses/` dans le dépôt.
 
 ## Formats
 
@@ -217,7 +217,7 @@ data/
 `id` est une clé stable `{wilaya_code}-{seq}` synthétisée par GeoAlgeria, unique
 dans ce jeu de données ; l'élément OSM apparié est conservé dans `refs.osm`.
 `name` est le meilleur nom d'affichage disponible et vaut `null` pour les points
-non nommés. `type` porte des libellés bilingues. `speciality`, `address`, `phone`
+non nommés. `type` porte des libellés en français, en arabe et en anglais. `speciality`, `address`, `phone`
 et `opening_hours` viennent directement d'OSM (`null` si les tags sont absents, sauf adresse de rue).
 `sector` ne vaut `"public"`/`"private"` que sur signal explicite, sinon `null`.
 `geo_precision` vaut `"exact"` pour un nœud OSM relevé ou le centre du contour de
@@ -242,7 +242,11 @@ Pour les wilayas, daïras et communes, utilisez le paquet principal
 vous transformez un `commune_code` en polygone ou centroïde. Utilisez
 `@geoalgeria/cliniques` quand vous ne voulez *que* les structures de soins.
 
-Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+**Noms en français et en anglais.** 192 enregistrements nommés en arabe seulement portent notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007). Un nom sans marque est celui de la source.
+
+**Libellés de type et communes en trois langues.** Chaque enregistrement porte `type_label_fr`, `type_label_ar` et `type_label_en` ; les libellés arabes et anglais sont notre traduction, marquée `"translation"` dans `type_label_ar_source` et `type_label_en_source`. Chaque enregistrement porte aussi `commune_ar`, le nom arabe de la commune, avec `commune_ar_source: "derived"`.
+
+Dans le CSV, lisez les colonnes par leur nom, pas par leur position.
 
 ## Source & méthode
 

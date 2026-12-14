@@ -22,6 +22,7 @@ npm install @geoalgeria/transport
 import transport from "@geoalgeria/transport";
 
 transport.aviation.airports();          // civil airports (ANAC)
+transport.aviation.routes();            // Air Algérie's international nonstop legs
 transport.ferroviaire.stations();       // rail / tram / metro (SNTF / SETRAM / SEMA)
 transport.garesRoutieres.stations();    // intercity bus stations (SOGRAL)
 transport.buses.lines();                // urban & suburban bus networks (16 Operators)
@@ -34,7 +35,7 @@ import { ferroviaire } from "@geoalgeria/transport";
 
 | Namespace | Package | What |
 | --- | --- | --- |
-| `aviation` | [`@geoalgeria/aviation`](https://www.npmjs.com/package/@geoalgeria/aviation) | Civil airports (ANAC) |
+| `aviation` | [`@geoalgeria/aviation`](https://www.npmjs.com/package/@geoalgeria/aviation) | Civil airports (ANAC) and Air Algérie's international network: 178 nonstop legs, 21 planned |
 | `ferroviaire` | [`@geoalgeria/ferroviaire`](https://www.npmjs.com/package/@geoalgeria/ferroviaire) | Rail, tram & metro (SNTF / SETRAM / SEMA) |
 | `garesRoutieres` | [`@geoalgeria/gares-routieres`](https://www.npmjs.com/package/@geoalgeria/gares-routieres) | Intercity bus stations (SOGRAL) |
 | `buses` | [`@geoalgeria/buses`](https://www.npmjs.com/package/@geoalgeria/buses) | Urban & suburban bus networks (16 Operators) |

@@ -45,7 +45,7 @@ const urgences = all.filter((c) => c.emergency);
   or nearest-facility distance sorting.
 - **Proximity-care coverage maps**, count polycliniques and salles de soins per
   commune or wilaya, the structures Algerians actually walk into first.
-- **Bilingual directories**, thousands of Arabic and French names side by side,
+- **Directories in three languages**, thousands of Arabic and French names, and English names where we translated them, side by side,
   with phone, opening hours and speciality where the map carries them.
 
 ## What's inside
@@ -93,7 +93,7 @@ matched *before* the bare word "hôpital"/مستشفى, because Algerian mappers
 word for proximity structures too (10 records name themselves both ways, e.g.
 "Polyclinique des consultations spécialisées" tagged `name:ar=مستشفى بودغن`). The
 plain word "clinique"/عيادة/مصحة counts as a facility word too, one rank below
-the three specific types. Everything left over is `clinique`, including the 304
+the three specific types. Everything left over is `clinique`, including the 301
 unnamed clinic-tagged points, which the tag alone already identifies as care
 facilities.
 
@@ -138,14 +138,14 @@ practice, but the map does not say so, so the field does not pretend to know.
 
 **Also on each record:** `speciality` (from OSM `healthcare:speciality`, on 165
 records), `address` (from `addr:*` tags, on 407, and a road address on 299 more), `phone` (on 116),
-`opening_hours` (on 168) and `emergency` (`true` on the 69 records tagged
+`opening_hours` (on 168) and `emergency` (`true` on the 68 records tagged
 `emergency=yes`, never `false`: a silent map is not a claim that there is no
 emergency service).
 
 **Casing.** Latin care facility names and addresses are written in normal case
 ("Clinique ORL"); acronyms such as EPH, EHS, CHU or SEMEP stay in capitals.
 
-**Road addresses.** A record with no address whose exact point lies within 25 m of a named OpenStreetMap street (residential to primary, never a trunk road or motorway) carries that street and its commune as `address`, such as "Rue Didouche Mourad, Alger Centre", marked `address_source: "derived_osm_road"`. It is our inference from the map, not an address the operator or a mapper gave, and 299 records carry one. Any other `address` has no `address_source`. The table behind it is `quality/road-addresses/` in the repository.
+**Road addresses.** A record with no address whose exact point lies within 25 m of a named OpenStreetMap street (residential to primary, never a trunk road or motorway) carries that street and its commune as `address`, such as "Rue Didouche Mourad, Alger Centre", marked `address_source: "derived_osm_road"`. It is our inference from the map, not an address the operator or a mapper gave, and 299 records carry one. Any other `address` has no `address_source`. An `address` that only names the commune the record already sits in is `null`: it adds nothing the commune fields do not say. The table behind it is `quality/road-addresses/` in the repository.
 
 ## Formats
 
@@ -214,7 +214,7 @@ data/
 `id` is a stable `{wilaya_code}-{seq}` key synthesized by GeoAlgeria, unique
 within this dataset; the matched OSM element is kept as `refs.osm`. `name` is the
 best available display name and is `null` for unnamed points, which the app
-titles by `type` instead. `type` carries bilingual labels. `speciality`,
+titles by `type` instead. `type` carries labels in French, Arabic and English. `speciality`,
 `address`, `phone` and `opening_hours` come straight from OSM (`null` when the
 tags are absent, unless a road address fills it). `sector` is `"public"`/`"private"` only when signalled, else
 `null`. `geo_precision` is `"exact"` for a surveyed OSM node or the centre of the
@@ -238,7 +238,11 @@ For wilayas, dairas, and communes, use the main
 you turn a facility's `commune_code` into a polygon or centroid. Use
 `@geoalgeria/cliniques` when you *only* need the care facilities.
 
-French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+**French and English names.** 192 records named in Arabic only carry our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007). An unmarked name is the source's own.
+
+**Type labels and communes in three languages.** Every record carries `type_label_fr`, `type_label_ar` and `type_label_en`; the Arabic and English labels are our translation, marked `"translation"` in `type_label_ar_source` and `type_label_en_source`. Every record also carries `commune_ar`, the commune's Arabic name, with `commune_ar_source: "derived"`.
+
+In the CSV, read columns by name, not by position.
 
 ## Source & method
 

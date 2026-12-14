@@ -43,7 +43,7 @@ The 50 existing ETUSA Line ids are preserved (`etusa-1`, etc.). New ids use
 `{operator-id}-{ref}`. Official-only Lines remain queryable even when no reusable
 shape is available. Shapes are reconciled only where a reusable candidate matches a
 reviewed Line identity. Tiaret ref 33 is excluded because the current official page
-lists refs 26–32. Unresolved, taxi, cross/inter-wilaya, unmatched Sétif, ETUAD, and
+lists refs 26 to 32. Unresolved, taxi, cross/inter-wilaya, unmatched Sétif, ETUAD, and
 validation-only official geometry are not published as shapes.
 
 ## Files
@@ -84,19 +84,22 @@ otherwise the day it was read or supplied. It is `null` for the 77 Lines that on
 Wikipedia or OpenStreetMap name (ETUSA's and Mostaganem's). A null does not mean the Line
 stopped running, and an OSM refresh never moves the date.
 
-Unnamed OSM Stations keep `name`, `name_fr`, and `name_ar` as `null`. Twelve ETUSA
+Unnamed OSM Stations (81) keep `name`, `name_fr`, and `name_ar` as `null`. Twelve ETUSA
 Station nodes without a spatial Wilaya assignment are explicitly derived to Wilaya 16
 through the reviewed ETUSA Operator scope and marked `wilaya_method: "operator_scope"`.
 
 **Casing.** Latin Station names are written in normal case: "DOMAINE SI BOUALEM"
 becomes "Domaine Si Boualem". Operator acronyms such as ETUSA or ETUS and line
-codes such as "AD-1" stay in capitals.
+codes such as "AD-1" stay in capitals. A French ordinal is joined to its number
+and written the French way: "1ER" reads "1er", "1ERE" "1re", "4EME" "4e".
 
 **Reviewed corrections.** A Station can take a reviewed correction from the project's correction ledger (`quality/overrides/buses.json` in the monorepo), such as a name OpenStreetMap mappers added after our pull. A corrected Station also carries `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence` (the public links the correction rests on), and the CSV has those four columns.
 
-Arabic names. Where a Line, shape, Terminus or Station has a Latin name and no published Arabic, `name_ar`, `terminus1_ar` and `terminus2_ar` carry our reviewed translation, marked `"translation"` in the matching `_source` field (ADR 0007). An Arabic name from the source is `"publisher"` or unmarked.
+**Arabic names.** Where a Line, shape, Terminus or Station has a Latin name and no published Arabic, `name_ar`, `terminus1_ar` and `terminus2_ar` carry our reviewed translation, marked `"translation"` in the matching `name_ar_source`, `terminus1_ar_source` or `terminus2_ar_source` field (ADR 0007). That covers 889 Station names, 291 Line and Terminus names, and 68 shape names with 38 + 38 Termini. An Arabic name from the source is `"publisher"` or unmarked. Unnamed Stations keep `name_ar` as `null`.
 
-French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+**French and English names.** 8 records (1 Line, 1 Station, 6 shapes) named in Arabic only carry our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007). An unmarked name is the source's own.
+
+In the CSV files, read columns by name, not by position: the new `_source` and `name_en` columns sit after the field they describe.
 
 ## Sources and licences
 

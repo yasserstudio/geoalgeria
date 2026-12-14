@@ -30,15 +30,15 @@ const algiers = aviation.airportByIcao("DAAG");  // Houari Boumediene, iata "ALG
 const byIata = aviation.airportByIata("TLM");     // Tlemcen, depuis un flux de vols
 const inOran = aviation.airportsByWilaya(31);     // aéroports de la wilaya 31
 
-// Chaque enregistrement a lat/lng – tri par distance, carte ou aéroport le plus proche en quelques lignes.
+// Chaque enregistrement a lat/lng : tri par distance, carte ou aéroport le plus proche en quelques lignes.
 ```
 
 ## Ce que vous pouvez construire
 
-- **Recherche de l'aéroport le plus proche** – coordonnées sur chaque enregistrement, prêtes pour le tri par distance.
+- **Recherche de l'aéroport le plus proche**: coordonnées sur chaque enregistrement, prêtes pour le tri par distance.
 - **Résolution OACI/IATA ↔ aéroport** : associer l'un ou l'autre code, venu d'un flux de vols, d'un système de réservation ou d'un horaire, à un nom, des contacts et une localisation.
-- **Voyage et logistique** – associer une wilaya ou un point à son aéroport desservant.
-- **Cartes** – couche de points GeoJSON prête à l'emploi pour tout le réseau d'aéroports civils.
+- **Voyage et logistique**: associer une wilaya ou un point à son aéroport desservant.
+- **Cartes**: couche de points GeoJSON prête à l'emploi pour tout le réseau d'aéroports civils.
 
 ## Contenu
 
@@ -47,9 +47,12 @@ const inOran = aviation.airportsByWilaya(31);     // aéroports de la wilaya 31
 | Aéroports civils | **36** | nom officiel, codes OACI et IATA, adresse, téléphone, site web, coordonnées |
 | Liaisons sans escale | **178** | liaisons directionnelles avec exploitant, statut, niveau de preuve et liste de citations |
 | Liaisons planifiées | **21** | annoncées, pas encore exploitées ; une collection distincte, jamais un statut |
+| Extrémités de liaison | **83** | les deux extrémités de chaque liaison (13 aéroports algériens, 70 étrangers), nommées en trois langues |
 
 Couvrant **33 wilayas**, chaque aéroport est géocodé et porte un code IATA. `wilaya_code`
 est lié au modèle 69 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
+
+Les liaisons planifiées viennent de dépôts d'horaires d'Air Algérie. Alger-Bamako, dans les deux sens, est `verified` : la compagnie a annoncé la reprise le 8 décembre 2026, avec cinq vols par semaine à partir du 28 mars 2027. Athènes, Mascate (via Doha) et Varsovie (via Budapest) sont `listed`. Les liaisons Doha et Budapest qui touchent l'Algérie sont déjà exploitées, elles n'ont donc pas de ligne planifiée.
 
 Chaque extrémité de route (les deux bouts de chaque arc, aéroports étrangers compris)
 porte un nom en trois langues : `name` (français ; le libellé français de Wikidata pour
@@ -88,7 +91,7 @@ import airports from "@geoalgeria/aviation/data/airports.json" with { type: "jso
 // https://cdn.jsdelivr.net/npm/@geoalgeria/aviation/data/airports.json
 ```
 
-Les chargeurs et les formes d'enregistrement sont entièrement **typés** – les définitions TypeScript sont incluses dans le package :
+Les chargeurs et les formes d'enregistrement sont entièrement **typés** : les définitions TypeScript sont incluses dans le package :
 
 ```ts
 import aviation, { type Airport } from "@geoalgeria/aviation";
@@ -112,6 +115,10 @@ data/
 {
   "id": "daag",
   "name": "Aéroport d’Alger - Houari Boumediene",
+  "name_ar": "مطار الجزائر - هواري بومدين",
+  "name_ar_source": "translation",
+  "name_en": "Algiers - Houari Boumediene Airport",
+  "name_en_source": "translation",
   "wilaya_code": "16",
   "commune_code": null,
   "commune": null,
@@ -124,6 +131,8 @@ data/
   "icao": "DAAG",
   "iata": "ALG",
   "address": "Alger BP 164 Dar El Beida",
+  "address_ar": "الجزائر صندوق بريد 164 الدار البيضاء",
+  "address_ar_source": "translation",
   "phone": "+21323199230",
   "website": "https://www.aeroportalger.dz/"
 }
@@ -145,7 +154,7 @@ publie pas.
 ## Besoin aussi des divisions administratives ?
 
 Si vous avez également besoin des wilayas, dairas et communes pour des jointures, utilisez
-le package principal **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – il fournit
+le package principal **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)**, il fournit
 le jeu de données complet des 69 wilayas auquel `wilaya_code` fait référence ici. Utilisez
 `@geoalgeria/aviation` quand vous avez *uniquement* besoin des données aéroportuaires.
 
@@ -154,11 +163,11 @@ en casse normale : « Aéroport de JIJEL/FERHAT ABBAS » devient « Aéroport de
 Jijel/Ferhat Abbas », et les noms des extrémités des liaisons suivent. Les
 sigles comme ENNA ou AVA restent en majuscules.
 
-Noms d'aéroports en arabe et en anglais. L'ANAC publie ses 33 aéroports en français uniquement, et les 3 fiches OurAirports sont nommées ici en français : `name_ar`, `name_en` et `address_ar` sont donc notre traduction relue (`"translation"` dans `name_ar_source`, `name_en_source` et `address_ar_source`, ADR 0007).
+**Noms d'aéroports en arabe et en anglais.** L'ANAC publie ses 33 aéroports en français uniquement, et les 3 fiches OurAirports sont nommées ici en français : `name_ar`, `name_en` et, pour les 33 aéroports qui ont une adresse, `address_ar` sont donc notre traduction relue (`"translation"` dans `name_ar_source`, `name_en_source` et `address_ar_source`, ADR 0007). Dans le CSV, lisez les colonnes par leur nom, pas par leur position.
 
 ## Source
 
-Les données proviennent de l'**ANAC – Autorité Nationale de l'Aviation Civile**, via la carte
+Les données proviennent de l'**ANAC (Autorité Nationale de l'Aviation Civile)**, via la carte
 publique des aéroports (<https://www.anac.dz/en/carte-des-aeroports-3/>). Exécutez `npm run fetch`
 pour régénérer toutes les sorties à partir de la carte en direct ; le build suit l'iframe de la
 carte, donc une mise à jour de version par l'ANAC ne le casse pas, et il échoue bruyamment si le

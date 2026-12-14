@@ -14,7 +14,7 @@
 
 # Overview
 
-196 agriculture-sector institutions from the **Ministry of Agriculture, Rural Development and Fisheries (MADR)** institutional directory, agricultural-services directorates, forest conservations, technical & research institutes, training centres, chambers of agriculture, public offices and groups, bilingual (FR/AR), typed, with wilaya/commune linkage and coordinates.
+196 agriculture-sector institutions from the **Ministry of Agriculture, Rural Development and Fisheries (MADR)** institutional directory: agricultural-services directorates, forest conservations, technical & research institutes, training centres, chambers of agriculture, public offices and groups. Names and labels in Arabic, French and English, typed, with wilaya/commune linkage and coordinates.
 
 ## Installation
 
@@ -82,10 +82,10 @@ metadata().wilayas_covered; // 58
 
 ## Formats
 
-- `data/agriculture.json` – full array (typed by `types/index.d.ts`)
-- `data/csv/agriculture.csv` – flat CSV
-- `data/geojson/agriculture.geojson` – `FeatureCollection` (all records)
-- `data/metadata.json` – counts, sources, generated date
+- `data/agriculture.json`: full array (typed by `types/index.d.ts`)
+- `data/csv/agriculture.csv`: flat CSV
+- `data/geojson/agriculture.geojson`: `FeatureCollection` (all records)
+- `data/metadata.json`: counts, sources, generated date
 
 ```js
 import data from "@geoalgeria/agriculture/data/agriculture.json" with { type: "json" };
@@ -106,7 +106,13 @@ Extracted from the MADR directory (`madr.gov.dz/contact/دليل-الهاتف/`,
 
 > Names, wilaya, address and phone/fax are **official** (from the MADR directory). The directory carries **no coordinates**: each record is placed at the centroid of the commune named in its address, or, when the address has no recognizable commune, at the centroid of the wilaya chief town (see `geo_method`; `geo_precision` is `"approximate"`). These are approximate locations for the *wilaya/commune*, not surveyed building points. The exception: 6 institutions a reviewed correction placed on their own OpenStreetMap object (`geo_method: "osm_point"`, `geo_precision: "exact"`). Some source rows have minor typos that have been normalized.
 
-French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+**French and English names.** 38 records named in Arabic only carry our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007). An unmarked name is the source's own.
+
+**Type labels and communes in three languages.** Each record has `type_label_fr`, `type_label_ar` and `type_label_en`. The Arabic and English labels are ours, from a reviewed table, and are marked `"translation"` in `type_label_ar_source` and `type_label_en_source`. The 93 records with a commune also carry `commune_ar`, the commune's Arabic name, and `commune_ar_source: "derived"` (the name comes from the national commune registry for `commune_code`).
+
+**Reviewed corrections.** The 6 `osm_point` records also carry `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence`.
+
+In the CSV, read columns by name, not by position.
 
 ## Source & licence
 
