@@ -125,7 +125,7 @@ geoalgeria.commune(101)["postal_code"]    # '01000'
 | **Mobilis network** | 12,344 | 164 agencies + 12,180 points of sale. [`@geoalgeria/mobilis`](packages/mobilis) |
 | **5G coverage** | 4,092 | Djezzy + Mobilis + Ooredoo 5G sites. [`@geoalgeria/telecom`](packages/telecom) |
 | **Civil airports** | 36 | ANAC + OurAirports: names, ICAO + IATA codes, contacts, coordinates. [`@geoalgeria/aviation`](packages/aviation) |
-| **Nonstop routes** | 179 | Air Algérie's international network as directional legs, each with an operator, an evidence tier and a citation list. [`@geoalgeria/aviation`](packages/aviation) |
+| **Nonstop routes** | 178 | Air Algérie's international network as directional legs, each with an operator, an evidence tier and a citation list. [`@geoalgeria/aviation`](packages/aviation) |
 | **Banks & branches** | 1,704 | all 21 licensed banks + 8 institutions; branches with RIB/SWIFT codes, ownership, coordinates. [`@geoalgeria/banques`](packages/banques) |
 | **Delivery carriers** | 650 | 18-carrier registry + 650 geocoded stop-desks across 64 wilayas (Yalidine, Guepex, Anderson, Noest, Maystro, ZR Express, Swift Express, HHD Express). [`@geoalgeria/livraison`](packages/livraison) |
 | **Youth establishments** | 2,334 | maisons de jeunes, complexes sportifs de proximité, salles polyvalentes, auberges, cultural & science centers & more across 69 wilayas (Ministry of Youth and Sports). [`@geoalgeria/jeunesse`](packages/jeunesse) |
@@ -277,7 +277,7 @@ GeoAlgeria is free. The code is MIT and each package states its own data terms. 
 
 ## Licence & disclaimer
 
-**Code:** [MIT](LICENSE). **Data:** compiled from public official sources (the *Journal Officiel*, Algérie Poste, ANEM, ANAC, each operator's/institution's public site) and redistributed for reference.
+**Code:** [MIT](LICENSE). **Data:** three classes. Open data under the ODbL, for the packages built on OpenStreetMap. Factual public listings from ministries and agencies, which you reuse with credit to the source (no open licence is granted). Operator-owned records (Algérie Poste, SOGRAL, telecom operators, banks, delivery companies, DGPC), redistributed for reference under the operator's terms.
 
 Each package manifest declares its exact terms (an SPDX expression, or `SEE LICENSE IN LICENSE`) and its own `LICENSE` file carries the data terms in full.
 

@@ -1,5 +1,34 @@
 # @geoalgeria/transport
 
+## 2.0.7
+
+### Patch Changes
+
+- Updated dependencies [33db24a]
+- Updated dependencies [411c4c6]
+- Updated dependencies [d05c3c6]
+- Updated dependencies [411c4c6]
+- Updated dependencies [33db24a]
+- Updated dependencies [d05c3c6]
+- Updated dependencies [02a0344]
+- Updated dependencies [51a59c8]
+- Updated dependencies [9f36b7e]
+- Updated dependencies [efc3af2]
+- Updated dependencies [ef0c99b]
+- Updated dependencies [33db24a]
+- Updated dependencies [d05c3c6]
+- Updated dependencies [9f36b7e]
+- Updated dependencies [33db24a]
+- Updated dependencies [d05c3c6]
+- Updated dependencies [51a59c8]
+- Updated dependencies [f18dc1a]
+- Updated dependencies [d22e4ac]
+- Updated dependencies [615d16d]
+  - @geoalgeria/aviation@2.12.0
+  - @geoalgeria/buses@2.4.0
+  - @geoalgeria/ferroviaire@2.2.0
+  - @geoalgeria/gares-routieres@3.0.0
+
 ## 2.0.6
 
 ### Patch Changes

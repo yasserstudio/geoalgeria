@@ -1,6 +1,6 @@
 {
   "name": "@geoalgeria/tourisme",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "type": "module",
   "description": "Tourism infrastructure across Algeria's 69 wilayas: 4,300+ geocoded hotels, attractions, historic sites, thermal springs and protected areas. JSON, CSV, GeoJSON, TypeScript.",
   "main": "index.js",
@@ -41,7 +41,7 @@
     "open-data"
   ],
   "author": "Yasser's studio (https://yasser.studio)",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT AND ODbL-1.0",
   "publishConfig": {
     "access": "public"
   },

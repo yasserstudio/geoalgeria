@@ -41,9 +41,9 @@ const named = all.filter((e) => e.name_fr);
 
 - **Cartes & annuaires d'écoles**, coordonnées sur les 11 847 enregistrements,
   prêtes pour une carte ou un tri par école la plus proche.
-- **Répartitions par cycle** – filtrez primaire / moyen / secondaire /
+- **Répartitions par cycle**: filtrez primaire / moyen / secondaire /
   préscolaire, ou classez la densité scolaire par commune/wilaya.
-- **Annuaires bilingues** – des milliers de noms en arabe et en français, côte à côte.
+- **Annuaires en trois langues**: des milliers de noms en arabe et en français côte à côte, 561 avec un nom anglais, et des libellés de cycle et de type en français, arabe et anglais.
 
 ## Contenu
 
@@ -70,13 +70,13 @@ const named = all.filter((e) => e.name_fr);
 > ministère, pas une estimation de notre part. Les nombres évoluent au fil des
 > contributions à OpenStreetMap.
 
-**Le cycle est déduit.** Il provient d'`isced:level` et du nom français/arabe –
+**Le cycle est déduit.** Il provient d'`isced:level` et du nom français/arabe :
 un CEM se nomme toujours متوسطة/collège, un lycée ثانوية/lycée, une maternelle
 روضة/préscolaire. Une simple « école »/« مدرسة » sans mot de cycle est classée
 `primaire` par convention algérienne ; le reste est `autre`. 93 % des écoles
 *nommées* obtiennent un cycle précis.
 
-**Par type (`kind`)** – le `kind` est le type d'établissement, *orthogonal* au
+**Par type (`kind`)**: le `kind` est le type d'établissement, *orthogonal* au
 cycle, pour filtrer (ou isoler) les lieux particuliers qu'OSM classe sous
 `amenity=school` :
 
@@ -90,11 +90,11 @@ cycle, pour filtrer (ou isoler) les lieux particuliers qu'OSM classe sous
 | `conduite` | 4 | auto-école | `autre` |
 
 Les quatre types hors K-12 (`formation`/`coranique`/`langues`/`conduite`) portent
-le cycle `autre` – ce ne sont pas des écoles primaires même si leur nom contient
+le cycle `autre`, ce ne sont pas des écoles primaires même si leur nom contient
 « école » ; le `kind` les rend repérables au lieu de les noyer dans `autre`.
 
 **Aussi sur chaque enregistrement :** `isced_levels` (les niveaux `isced:level`
-d'OSM, normalisés en liste triée comme `"1;2"` – sur 2 048 enregistrements),
+d'OSM, normalisés en liste triée comme `"1;2"`, sur 2 048 enregistrements),
 `address` (depuis les tags OSM `addr:*`, sur 1 629, et une adresse de rue sur 556 autres) et `sector`
 (`public`/`private` là où la carte le signale).
 
@@ -108,7 +108,7 @@ import ecoles from "@geoalgeria/ecoles/data/ecoles.json" with { type: "json" };
 // https://cdn.jsdelivr.net/npm/@geoalgeria/ecoles/data/ecoles.json
 ```
 
-Les chargeurs et les formes d'enregistrement sont entièrement **typés** – les
+Les chargeurs et les formes d'enregistrement sont entièrement **typés**, les
 définitions TypeScript sont incluses dans le paquet :
 
 ```ts
@@ -171,8 +171,8 @@ data/
 dans ce jeu de données ; l'élément OSM correspondant est conservé dans
 `refs.osm`. `name` est `null` pour les points non nommés. `cycle` est le niveau
 et `kind` le type d'établissement (voir ci-dessus), chacun avec des libellés
-bilingues. `isced_levels` et `address` proviennent directement d'OSM (`null` si
-les tags sont absents, sauf adresse de rue). `sector` vaut `"public"`/`"private"` uniquement en
+en français, arabe et anglais. `isced_levels` et `address` proviennent directement d'OSM (`null` si
+les tags sont absents, sauf adresse de rue). Une `address` qui ne nomme que la commune de l'école vaut aussi `null` (991 enregistrements), car une commune seule ne situe pas une école. `sector` vaut `"public"`/`"private"` uniquement en
 présence d'un signal explicite, sinon `null`. `geo_precision` vaut `"exact"`
 pour un point OSM relevé ou le centre du contour de l'école elle-même (ADR 0008),
 et `"approximate"` pour les rares centres hors de leur contour ou arrondis ;
@@ -190,7 +190,7 @@ et `"approximate"` pour les rares centres hors de leur contour ou arrondis ;
 
 **Casse.** Les noms et adresses des écoles en caractères latins sont écrits en
 casse normale (« CEM Hakkoumi Kaddour ») ; les sigles comme CEM, CFPA ou INSFP
-restent en majuscules.
+restent en majuscules. Un ordinal français s'écrit collé à son nombre (« 1er », « 1re », « 4e »).
 
 **Adresses de rue.** Un enregistrement sans adresse dont le point exact se trouve à 25 m au plus d'une rue nommée d'OpenStreetMap (de la desserte à la route principale, jamais une voie express ni une autoroute) porte cette rue et sa commune dans `address`, par exemple « Rue Didouche Mourad, Alger Centre », avec `address_source: "derived_osm_road"`. C'est notre déduction à partir de la carte, pas une adresse donnée par l'exploitant ou un contributeur, et 556 enregistrements en portent une. Toute autre `address` n'a pas d'`address_source`. La table correspondante est `quality/road-addresses/` dans le dépôt.
 
@@ -199,11 +199,15 @@ restent en majuscules.
 ## Besoin aussi des divisions administratives ?
 
 Pour les wilayas, daïras et communes, utilisez le paquet principal
-**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – c'est ainsi que
+**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)**: c'est ainsi que
 vous transformez le `commune_code` d'une école en polygone ou centroïde. Utilisez
 `@geoalgeria/ecoles` lorsque vous ne voulez *que* les écoles.
 
-Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+**Noms en français et en anglais.** 561 enregistrements nommés en arabe seulement portent notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007). Un nom sans marque est celui de la source.
+
+**Libellés en trois langues.** Chaque enregistrement porte `cycle_label_fr/ar/en` et `kind_label_fr/ar/en`. Les libellés arabes et anglais sont notre traduction, marquée `"translation"` dans `cycle_label_ar_source`, `cycle_label_en_source`, `kind_label_ar_source` et `kind_label_en_source`. Chaque enregistrement porte aussi `commune_ar`, le nom arabe de la commune, avec `commune_ar_source: "derived"`. Dans le CSV, lisez les colonnes par leur nom, pas par leur position.
+
+**Identifiants retirés.** `data/retired-ids.json` réserve 18 identifiants qu'aucun enregistrement ne peut reprendre. Ils comprennent `16-00206` et `30-00088`, deux lieux de police retirés du paquet (le projet ne publie aucun lieu militaire ou de police).
 
 ## Source & méthode
 
@@ -222,7 +226,7 @@ L'extraction brute est conservée sous
 ## Licence & attribution
 
 Le **code** du paquet est sous [MIT](LICENSE). Les **données** proviennent
-d'**OpenStreetMap** – **© les contributeurs d'OpenStreetMap**, sous licence
+d'**OpenStreetMap**, **© les contributeurs d'OpenStreetMap**, sous licence
 **[ODbL 1.0](https://www.openstreetmap.org/copyright)**. Si vous utilisez ou
 redistribuez ce jeu de données, vous devez **attribuer les contributeurs
 d'OpenStreetMap** et conserver les bases dérivées sous une licence compatible.

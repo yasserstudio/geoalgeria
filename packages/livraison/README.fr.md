@@ -24,29 +24,29 @@ npm install @geoalgeria/livraison
 ```js
 import livraison from "@geoalgeria/livraison";
 
-const all = livraison.carriers();                    // 16 transporteurs
+const all = livraison.carriers();                    // 18 transporteurs
 const yalidine = livraison.carrierById("yalidine");  // un transporteur
 const inAlgiers = livraison.stopdesksByWilaya(16);    // bureaux de retrait dans la wilaya 16
 const guepexDesks = livraison.stopdesksByCarrier("guepex");
 const reach = livraison.coverageByCarrier("yalidine"); // wilayas desservies
 
-// Chaque bureau de retrait a des coordonnées lat/lng – tri par distance, carte ou bureau le plus proche en quelques lignes.
+// Chaque bureau de retrait a des coordonnées lat/lng : tri par distance, carte ou bureau le plus proche en quelques lignes.
 ```
 
 ## Ce que vous pouvez construire
 
-- **Bureau de retrait le plus proche** – coordonnées sur chaque bureau, prêtes pour le tri par distance.
-- **Sélecteur de point de dépôt au checkout** – lister les bureaux d'un transporteur dans la wilaya de l'acheteur.
-- **Comparaison de transporteurs** – registre indiquant qui opère, leur modèle (bureau de retrait vs domicile) et le support du paiement à la livraison.
-- **Cartes** – couche de points GeoJSON prête à l'emploi pour tout le réseau ouvert de bureaux de retrait.
+- **Bureau de retrait le plus proche** : coordonnées sur chaque bureau, prêtes pour le tri par distance.
+- **Sélecteur de point de dépôt au checkout** : lister les bureaux d'un transporteur dans la wilaya de l'acheteur.
+- **Comparaison de transporteurs** : registre indiquant qui opère, leur modèle (bureau de retrait vs domicile) et le support du paiement à la livraison.
+- **Cartes** : couche de points GeoJSON prête à l'emploi pour tout le réseau ouvert de bureaux de retrait.
 
 ## Contenu
 
 | Jeu de données | Nombre | Géocodé | Notes |
 | --- | --- | --- | --- |
-| Transporteurs (`carriers.json`) | **18** | – | registre : nom, site web, modèle, paiement à la livraison, périmètre, ouverture des données, API |
+| Transporteurs (`carriers.json`) | **18** | non | registre : nom, site web, modèle, paiement à la livraison, périmètre, ouverture des données, API |
 | Bureaux de retrait (`stopdesks.json`) | **650** | ✅ tous | id, opérateur, nom, `name_ar`, adresse, commune, `wilaya_code`, lat/lng |
-| Couverture (`coverage.json`) | **12** | – | présence par transporteur (wilaya/commune) |
+| Couverture (`coverage.json`) | **12** | non | présence par transporteur (wilaya/commune) |
 
 Les bureaux de retrait couvrent **64 wilayas**, tous géocodés. `wilaya_code` se joint au
 modèle 69 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
@@ -58,7 +58,7 @@ leurs emplacements d'agences ouvertement. Le **registre** couvre le paysage (les
 transporteurs et ce que chacun fait) ; la **couche géocodée** couvre les transporteurs qui
 publient leurs emplacements de manière ouverte :
 
-- l'**écosystème relais Yalidine + Guepex** – Yalidine, Guepex, et les opérateurs qui
+- l'**écosystème relais Yalidine + Guepex** : Yalidine, Guepex, et les opérateurs qui
   utilisent leur réseau partagé (EasyAndSpeed, WeCanServices, SpeedMail, Zimou Express) ;
 - **Anderson**, **Noest**, **Maystro**, **ZR Express**, **Swift Express** et
   **HHD Express**, six réseaux indépendants, chacun géocodé à partir du lien Google Maps
@@ -82,7 +82,7 @@ import carriers from "@geoalgeria/livraison/data/carriers.json" with { type: "js
 // https://cdn.jsdelivr.net/npm/@geoalgeria/livraison/data/stopdesks.json
 ```
 
-Les chargeurs et les formes d'enregistrement sont entièrement **typés** – les définitions TypeScript sont incluses dans le package :
+Les chargeurs et les formes d'enregistrement sont entièrement **typés** ; les définitions TypeScript sont incluses dans le package :
 
 ```ts
 import livraison, { type StopDesk } from "@geoalgeria/livraison";
@@ -112,6 +112,7 @@ data/
 {
   "id": "160101",
   "name": "Agence Sacré-Cœur",
+  "name_ar": null,
   "wilaya_code": "16",
   "commune_code": null,
   "commune": "Alger Centre",
@@ -128,6 +129,8 @@ data/
 
 `geo_precision` vaut `"exact"` pour 648 des 650 bureaux de retrait et `"approximate"` pour deux : ZR Express publie son centre de tri de Constantine et son bureau de Zouaghi sur une seule épingle, et une coordonnée partagée par deux bureaux n'est pas un point propre à chacun, donc les deux sont publiés comme approximatifs.
 
+`name_ar` est rempli sur les 77 bureaux ZR Express, qui publient un nom arabe, et vaut `null` sur les 573 autres. `address` vaut `null` sur 120 bureaux de retrait : Maystro et ZR Express (115 bureaux) n'en publient aucune, 3 autres n'en ont pas à la source, et 2 ne nommaient que leur propre commune, ce que `commune` dit déjà (#605).
+
 `metadata.json` porte aussi `carried_pins` : les bureaux qui publient une coordonnée non relue par le dernier rafraîchissement, chacun avec son identifiant, son nom et la date de l'exécution qui l'a réellement lue. `metadata.sources[].retrieved` date la liste du transporteur, ceci date l'épingle elle-même. La liste est vide quand tous les liens des transporteurs se résolvent, et se joint à `stopdesks.json` par l'identifiant.
 
 ```json
@@ -143,28 +146,28 @@ data/
   "api": "documented",
   "notes": "Largest COD network; publishes an open geocoded stop-desk table that also lists partner operators (federated relay). Documented developer API (centers/communes/wilayas) is merchant-key gated.",
   "in_stopdesks": true,
-  "stopdesk_count": 93,
-  "stopdesk_wilaya_count": 54
+  "stopdesk_count": 105,
+  "stopdesk_wilaya_count": 55
 }
 ```
 
 `operator` sur un bureau de retrait fait la jointure avec `carriers[].id`. `commune_code`
-est toujours `null` – les flux relais des transporteurs ne publient qu'un nom de commune,
+est toujours `null` : les flux relais des transporteurs ne publient qu'un nom de commune,
 jamais un code ONS. `wilaya_code` fait la jointure avec les wilayas de GeoAlgeria.
-`sources` liste les flux ouverts qui référencent le bureau – `["yalidine","guepex"]`
+`sources` liste les flux ouverts qui référencent le bureau : `["yalidine","guepex"]`
 quand les cartes relais concordent, ou `["anderson"]` pour une agence Anderson.
 
 ## Besoin aussi des divisions administratives ?
 
 Si vous avez également besoin des wilayas, daïras et communes pour effectuer des jointures,
 utilisez le package principal
-**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – il fournit le jeu de données
+**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** : il fournit le jeu de données
 complet des 69 wilayas auquel `wilaya_code` se rattache ici. Utilisez `@geoalgeria/livraison`
 quand vous avez *uniquement* besoin des données de livraison.
 
 **Casse.** Les noms et adresses des bureaux de retrait en caractères latins sont
 écrits en casse normale : « RUE BAHLOUL BRAHIM » devient « Rue Bahloul Brahim ».
-Les sigles comme APC, CNAS ou ONA restent en majuscules.
+Les sigles comme APC, CNAS ou ONA restent en majuscules. Un ordinal français s'écrit collé à son nombre (« 1er », « 1re », « 4e »).
 
 ## Sources
 

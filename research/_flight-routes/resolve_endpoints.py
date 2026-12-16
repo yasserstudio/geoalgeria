@@ -138,6 +138,21 @@ ENDPOINTS = [
              "Jordanian metal and no Air Algerie leg, but the announced Algiers-"
              "Kuwait-Amman-Algiers triangle makes AMM-ALG an Air Algerie leg, so the "
              "endpoint is in scope in that direction from 26 Oct 2026."},
+    {"city": "Athens", "iata": "ATH", "country": "GR",
+     "note": "Athens International Eleftherios Venizelos, the city's only commercial "
+             "airport. Not on the airline's destination page: added for the filed "
+             "weekly Algiers-Athens nonstop from 24 Dec 2026, planned on the Owner's "
+             "decision of 11 Dec 2026 (collection-rules.md section 41)."},
+    {"city": "Warsaw", "iata": "WAW", "country": "PL",
+     "note": "Warsaw Chopin, the capital's main airport (Modlin is the low-cost "
+             "field). Not on the airline's destination page: added for the two filed "
+             "weekly Budapest-Warsaw triangles from 28 and 30 Mar 2027, planned on "
+             "the Owner's decision of 11 Dec 2026 (collection-rules.md section 41)."},
+    {"city": "Muscat", "iata": "MCT", "country": "OM",
+     "note": "Muscat International, Oman's main civil airport. Not on the airline's "
+             "destination page: added for the filed weekly Algiers-Muscat-Doha-"
+             "Algiers triangle and its reverse from 17 and 19 Jun 2027, planned on "
+             "the Owner's decision of 11 Dec 2026 (collection-rules.md section 41)."},
     {"city": "Kuwait City", "iata": "KWI", "country": "KW",
      "note": "Kuwait International, the country's only civil airport, so the "
              "city-to-airport choice is not a judgement. Not on the airline's "

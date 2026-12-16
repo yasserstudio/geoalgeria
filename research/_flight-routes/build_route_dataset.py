@@ -1274,6 +1274,89 @@ PLANNED = [
      "days": ["mon", "wed", "fri"], "evidence": "listed",
      "source": "https://www.aeroroutes.com/eng/261119-ahns27del",
      "extra_sources": DEL_EXTRA_SOURCES},
+    # Bamako resumes, added 2026-12-11. Air Algérie last served Algiers-Bamako in
+    # October 2024, so the old `alg-bko` Wikipedia row (listed, unclear) had fallen
+    # out of section 2's 24-month window; these curated rows replace it, and
+    # `seen` keeps the table from adding it back.
+    #
+    # The announcement is the airline's own: on 8 Dec 2026 Air Algérie posted
+    # "Alger - Bamako - Alger" on its Facebook page with fares, and bookings are
+    # open from 2 Jan 2027 (TSA, 9 Dec, which read the fares on the booking site).
+    # The AeroRoutes filing of 2 Dec carries the operator, both legs, times and
+    # numbers for NS27, from 28 Mar 2027, five weekly on 737s: "AH5326 ALG2100 -
+    # 0035+1BKO 737 x25" and "AH5327 BKO0135 - 0650ALG 737 x36". That is what
+    # separates `verified` from `listed` (the Kuwait-Amman reading, 2026-10-26).
+    # x25 = not Tue or Fri; x36 = not Wed or Sat, which is the outbound's night
+    # turn arriving after midnight, so the two day sets agree with each other.
+    #
+    # `days` is the NS27 filing. The January to March schedule behind the 2 Jan
+    # start is not published; if the first flights run on other days, `days` goes
+    # null until a tracker history shows the pattern. Promotion: first Landed
+    # rotation, section 36.
+    {"from": "ALG", "to": "BKO", "flight": "AH 5326", "status": "unclear",
+     "days": ["mon", "wed", "thu", "sat", "sun"], "evidence": "verified",
+     "source": "https://www.aeroroutes.com/eng/261202-ahns27bko",
+     "extra_sources": ["https://www.tsa-algerie.com/air-algerie-ouvre-les-reservations-pour-alger-bamako-des-69-935-da/"]},
+    {"from": "BKO", "to": "ALG", "flight": "AH 5327", "status": "unclear",
+     "days": ["mon", "tue", "thu", "fri", "sun"], "evidence": "verified",
+     "source": "https://www.aeroroutes.com/eng/261202-ahns27bko",
+     "extra_sources": ["https://www.tsa-algerie.com/air-algerie-ouvre-les-reservations-pour-alger-bamako-des-69-935-da/"]},
+    # Muscat and Athens, added 2026-12-11 on the Owner's decision (collection-rules
+    # section 41), which knowingly bends section 10 as section 37 did for Delhi:
+    # each rests on an AeroRoutes schedule filing alone, with no airline
+    # announcement found. So every row is `listed`, never `verified`.
+    #
+    # Muscat (AeroRoutes, 8 Dec 2026, reservations not yet available): one weekly
+    # A330-200 rotation each way, as AH4080 on both lines.
+    #   Thu from 17 Jun 2027: "AH4080 ALG2300 - 0905+1MCT1035+1 - 1115+1DOH1245+1
+    #   - 1720+1ALG 332 4", so ALG-MCT Thursday, MCT-DOH and DOH-ALG Friday.
+    #   Sat from 19 Jun 2027: "AH4080 ALG2320 - 0725+1DOH0855+1 - 1125+1MCT1255+1
+    #   - 1735+1ALG 332 6", so ALG-DOH Saturday, DOH-MCT and MCT-ALG Sunday.
+    # Both Doha legs that touch Algeria already ship as operating rows (AH 4078 /
+    # AH 4079), so they add frequencies to existing pairs and get no planned row;
+    # the duplicate guard would refuse one. That leaves four rows. `flight` is the
+    # one number the filing prints, never a guessed AH 4081 (section 33).
+    {"from": "ALG", "to": "MCT", "flight": "AH 4080", "status": "unclear",
+     "days": ["thu"], "evidence": "listed",
+     "source": "https://www.aeroroutes.com/eng/261208-ahjun27mct"},
+    {"from": "MCT", "to": "DOH", "flight": "AH 4080", "status": "unclear",
+     "days": ["fri"], "evidence": "listed",
+     "source": "https://www.aeroroutes.com/eng/261208-ahjun27mct"},
+    {"from": "DOH", "to": "MCT", "flight": "AH 4080", "status": "unclear",
+     "days": ["sun"], "evidence": "listed",
+     "source": "https://www.aeroroutes.com/eng/261208-ahjun27mct"},
+    {"from": "MCT", "to": "ALG", "flight": "AH 4080", "status": "unclear",
+     "days": ["sun"], "evidence": "listed",
+     "source": "https://www.aeroroutes.com/eng/261208-ahjun27mct"},
+    # Athens (AeroRoutes, 18 Nov 2026): weekly 737-800 nonstop from 24 Dec 2026,
+    # "AH3040 ALG1605 - 2000ATH 73H 4" and "AH3041 ATH2100 - 2315ALG 73H 4",
+    # Thursday both ways. Promotion: first Landed rotation, section 36.
+    {"from": "ALG", "to": "ATH", "flight": "AH 3040", "status": "unclear",
+     "days": ["thu"], "evidence": "listed",
+     "source": "https://www.aeroroutes.com/eng/261118-ahdec26ath"},
+    {"from": "ATH", "to": "ALG", "flight": "AH 3041", "status": "unclear",
+     "days": ["thu"], "evidence": "listed",
+     "source": "https://www.aeroroutes.com/eng/261118-ahdec26ath"},
+    # Warsaw (AeroRoutes, 27 Nov 2026): two weekly triangles through Budapest, as
+    # AH2080 on both lines.
+    #   Sun from 28 Mar 2027, 737-700: "AH2080 ALG0935 - 1325BUD1420 - 1540WAW1640
+    #   - 1915ALG 73W 7", so ALG-BUD, BUD-WAW and WAW-ALG all Sunday.
+    #   Tue from 30 Mar 2027, 737-600: "AH2080 ALG0930 - 1400WAW1500 - 1620BUD1720
+    #   - 1920ALG 736 3", so ALG-WAW, WAW-BUD and BUD-ALG all Tuesday.
+    # ALG-BUD and BUD-ALG already ship as operating rows (AH 2028), so the two
+    # Budapest legs touching Algeria are extra frequencies and get no planned row.
+    {"from": "BUD", "to": "WAW", "flight": "AH 2080", "status": "unclear",
+     "days": ["sun"], "evidence": "listed",
+     "source": "https://www.aeroroutes.com/eng/261127-ahns27waw"},
+    {"from": "WAW", "to": "ALG", "flight": "AH 2080", "status": "unclear",
+     "days": ["sun"], "evidence": "listed",
+     "source": "https://www.aeroroutes.com/eng/261127-ahns27waw"},
+    {"from": "ALG", "to": "WAW", "flight": "AH 2080", "status": "unclear",
+     "days": ["tue"], "evidence": "listed",
+     "source": "https://www.aeroroutes.com/eng/261127-ahns27waw"},
+    {"from": "WAW", "to": "BUD", "flight": "AH 2080", "status": "unclear",
+     "days": ["tue"], "evidence": "listed",
+     "source": "https://www.aeroroutes.com/eng/261127-ahns27waw"},
 ]
 
 # Planned legs withdrawn before they ever operated. Kept as a record, not as

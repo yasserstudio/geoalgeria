@@ -14,7 +14,7 @@
 
 # Overview
 
-171 approved pharmaceutical **manufacturers** from the **Ministry of Pharmaceutical Industry (MIP)** fabrication register (`agrément de fabrication`, updated 28/06/2026), medicine makers (PP), medical-device makers (DM) and mixed producers, bilingual (FR/AR), typed by nature, with wilaya/commune linkage and coordinates.
+171 approved pharmaceutical **manufacturers** from the **Ministry of Pharmaceutical Industry (MIP)** fabrication register (`agrément de fabrication`, updated 28/06/2026), medicine makers (PP), medical-device makers (DM) and mixed producers, typed by nature with the label in French, Arabic and English, with wilaya/commune linkage and coordinates.
 
 ## Installation
 
@@ -62,8 +62,8 @@ metadata().wilayas_covered; // 25
 
 | Nature | Count | Meaning |
 | --- | --- | --- |
-| `pp` | 120 | Produits Pharmaceutiques – medicine manufacturers |
-| `dm` | 48 | Dispositifs Médicaux – medical-device manufacturers |
+| `pp` | 120 | Produits Pharmaceutiques: medicine manufacturers |
+| `dm` | 48 | Dispositifs Médicaux: medical-device manufacturers |
 | `mixte` | 3 | Both (PP + DM) |
 
 **By geocoding method** (`geo_method`). The register has no real coordinates, so 170 records sit on a
@@ -77,14 +77,28 @@ centroid (`geo_precision: "approximate"`); one reviewed correction places a make
 
 **Casing.** Latin manufacturer names are written in normal case ("EPE SPA
 Groupe Industriel Saidal Dar El Beida"); legal forms and acronyms such as SPA,
-SARL, EURL or EPE stay in capitals.
+SARL, EURL or EPE stay in capitals. `operateur` keeps the register's own
+spelling, as published.
+
+**Labels and communes.** `nature_label_fr`, `nature_label_ar` and `nature_label_en`
+give the nature in three languages. The Arabic and English labels are our reviewed
+translation, marked `"translation"` in `nature_label_ar_source` and
+`nature_label_en_source` (ADR 0007). 126 records carry `commune_code`, `commune` and
+`commune_ar` (the Arabic name, `commune_ar_source: "derived"`). The other 45 sit on
+their wilaya centroid, so `commune_code` and `commune` are `null` and `commune_ar` is
+absent.
+
+**Reviewed correction.** One record, `16-pp-36` (Linde Gas Algerie Reghaia), carries
+four optional fields that no other record has: `review_status` (`"corrected"`),
+`reviewed_at`, `reviewed_by` and `review_evidence` (a list of OpenStreetMap URLs). The
+CSV has the same four columns, empty elsewhere.
 
 ## Formats
 
-- `data/industrie-pharmaceutique.json` – full array (typed by `types/index.d.ts`)
-- `data/csv/industrie-pharmaceutique.csv` – flat CSV
-- `data/geojson/industrie-pharmaceutique.geojson` – `FeatureCollection` (all records)
-- `data/metadata.json` – counts, sources, generated date
+- `data/industrie-pharmaceutique.json`: full array (typed by `types/index.d.ts`)
+- `data/csv/industrie-pharmaceutique.csv`: flat CSV
+- `data/geojson/industrie-pharmaceutique.geojson`: `FeatureCollection` (all records)
+- `data/metadata.json`: counts, sources, generated date
 
 ```js
 import data from "@geoalgeria/industrie-pharmaceutique/data/industrie-pharmaceutique.json" with { type: "json" };
@@ -106,7 +120,7 @@ The operator names and PP/DM nature come from the current MIP fabrication regist
 
 ## Source & licence
 
-Data from the **Ministry of Pharmaceutical Industry (MIP)** fabrication register, a factual public-sector listing, redistributed for reference. Wilaya/commune linkage uses the geoalgeria base dataset. Package code under MIT (see [LICENSE](LICENSE)).
+Data from the **Ministry of Pharmaceutical Industry (MIP)** fabrication register, a factual public register as the ministry publishes it. GeoAlgeria claims no rights over these facts. Reuse them with credit to MIP as the source and to [GeoAlgeria](https://geoalgeria.com) for the compilation. MIP states no open licence, so none is granted here. Wilaya/commune linkage uses the geoalgeria base dataset. Package code under MIT (see [LICENSE](LICENSE)).
 
 ## Questions?
 

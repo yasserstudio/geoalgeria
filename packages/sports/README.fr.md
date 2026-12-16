@@ -12,9 +12,9 @@
 
 </div>
 
-5 229 infrastructures sportives à travers l'Algérie – **terrains de proximité**, stades,
+5 229 infrastructures sportives à travers l'Algérie : **terrains de proximité**, stades,
 piscines, salles spécialisées, pistes d'athlétisme, courts de tennis, centres équestres,
-bases nautiques et plus – chacune avec son nom, **type** d'infrastructure, adresse,
+bases nautiques et plus, chacune avec son nom, **type** d'infrastructure, adresse,
 commune / daïra / wilaya, capacité, état de fonctionnement, accessibilité PMR, surfaces
 bâtie et foncière, année de réception et coordonnées géographiques. Source : le **SIG du Ministère de
 la Jeunesse et des Sports (sig.mjs.gov.dz)**. Livré en JSON, CSV et GeoJSON. Fait partie de
@@ -34,10 +34,10 @@ const piscines = sports.facilitiesByType("P25");     // toutes les piscines 25 m
 
 ## Ce que vous pouvez construire
 
-- **Recherche « piscine / stade le plus proche »** – coordonnées sur chaque enregistrement.
-- **Applications sportives et civiques** – cartographier les stades, piscines et terrains par wilaya.
-- **Cartes** – couche GeoJSON de points prête à l'emploi pour tout le réseau sportif.
-- **Recherche et planification** – densité par type, analyse de capacité, audits d'état opérationnel.
+- **Recherche « piscine / stade le plus proche »** : coordonnées sur chaque enregistrement.
+- **Applications sportives et civiques** : cartographier les stades, piscines et terrains par wilaya.
+- **Cartes** : couche GeoJSON de points prête à l'emploi pour tout le réseau sportif.
+- **Recherche et planification** : densité par type, analyse de capacité, audits d'état opérationnel.
 
 ## Contenu
 
@@ -73,7 +73,7 @@ const piscines = sports.facilitiesByType("P25");     // toutes les piscines 25 m
 | Parcours d'athlétisme | `PCA` | 1 |
 | **Total** | | **5 229** |
 
-Couvrant **69 wilayas**, chaque infrastructure géolocalisée – 5 101 sur un point
+Couvrant **69 wilayas**, chaque infrastructure géolocalisée : 5 101 sur un point
 `exact`, les 128 restantes `approximate`. `wilaya_code` est relié au modèle de
 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
 
@@ -81,37 +81,126 @@ wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
 écrits en casse normale (« Ain Sidi Ali ») ; les sigles comme APC ou OPOW restent
 en majuscules, et l'arabe reste tel que le ministère l'écrit.
 
-`commune_code` est renseigné sur 5 054 infrastructures : 270 dont le libellé de commune et le point
-concordent, 14 corrections relues, et 4 770 dont le libellé désigne une seule commune de la wilaya
-(à une petite différence d'orthographe près) et dont le point est dans le contour de cette commune.
-Les 180 autres gardent `null` : leur libellé ne correspond à aucune commune, ou leur point est hors de
-la commune nommée (liste avec motif dans `quality/commune-by-name-review.json` du dépôt).
-`commune_ar` est le nom arabe de la commune pour ce code (`commune_ar_source: "derived"`).
-`type_label_ar` et `type_label_en` sont nos traductions du type (`_source: "translation"`), tirées de `translations/sports.json` dans le dépôt.
+## Formats
+
+Le package npm livre le **JSON** (importable directement) :
+
+```js
+import facilities from "@geoalgeria/sports/data/facilities.json" with { type: "json" };
+// ou via CDN, sans installation
+// https://cdn.jsdelivr.net/npm/@geoalgeria/sports/data/facilities.json
+```
+
+Les chargeurs et les formes d'enregistrement sont entièrement **typés** : les définitions TypeScript sont livrées dans le package :
+
+```ts
+import sports, { type Facility } from "@geoalgeria/sports";
+const toutes: Facility[] = sports.facilities();
+```
+
+Le **CSV et le GeoJSON** sont dans le dépôt sous [`data/`](data) et joints à chaque
+[version GitHub](https://github.com/yasserstudio/geoalgeria/releases) :
+
+```
+data/
+  facilities.json            # 5 229 infrastructures (tableau)
+  metadata.json              # sources, comptes, by_type, updated
+  csv/facilities.csv         # dépôt et version GitHub (pas dans l'archive npm)
+  geojson/facilities.geojson # entités Point (les 5 229 sont géolocalisées)
+```
+
+## Forme d'un enregistrement
+
+```json
+{
+  "id": "00006",
+  "name": "Bassin de natation T'sabit",
+  "wilaya_code": "01",
+  "commune_code": "0108",
+  "commune": "TSABIT",
+  "commune_ar": "تسابيت",
+  "commune_ar_source": "derived",
+  "lat": 28.3057,
+  "lng": -0.2446,
+  "geo_precision": "exact",
+  "geo_method": "sig_mjs",
+  "source": "mjs",
+  "refs": { "mjs": "379177ee-6904-423b-95c8-6e8e388adbce" },
+  "type": "BN",
+  "type_label_fr": "Bassin de natation",
+  "type_label_ar": "حوض سباحة",
+  "type_label_ar_source": "translation",
+  "type_label_en": "Swimming pool",
+  "type_label_en_source": "translation",
+  "daira": "TSABIT",
+  "address": "Tsabit. Adrar",
+  "capacity": 80,
+  "year": 2005,
+  "operational": false,
+  "pmr": false,
+  "surface_built_m2": 504,
+  "surface_land_m2": 504
+}
+```
+
+Les noms, communes et daïras sont en français (tels que publiés par le SIG du ministère).
+`name` vaut `null` pour 1 649 infrastructures que le ministère liste sans nom (leur
+`type_label_fr` les identifie quand même). Six infrastructures portent dans `name` un nom arabe
+du ministère ; pour ces six, `name_fr` et `name_en` contiennent notre traduction relue, en
+français et en anglais, marquée `"translation"` dans `name_fr_source` et `name_en_source`
+(ADR 0007). Un nom sans marqueur est celui du ministère. `address` vaut `null` pour 1 662
+infrastructures, dont toutes celles dont l'adresse du ministère ne nommait que leur propre
+commune. `wilaya_code` est sur deux chiffres ; `commune_code` est renseigné sur 5 049
+infrastructures : 270 dont le libellé exact de commune (actuel, ancien JORA ou officiel ONS 2021)
+et le point concordent, 14 corrections relues, et 4 765 dont le libellé désigne une seule commune
+de la wilaya (à une petite différence d'orthographe près) et dont le point est dans le contour de
+cette commune. Les 180 autres gardent `null` : leur libellé ne correspond à aucune commune, ou
+leur point est hors de la commune nommée (liste avec motif dans
+`quality/commune-by-name-review.json` du dépôt).
+`commune_ar` est le nom arabe de la commune pour ce code, sur les 5 049 enregistrements qui ont un `commune_code` (`commune_ar_source: "derived"`).
+`type_label_ar` et `type_label_en` sont nos traductions du type (`_source: "translation"`), tirées de `translations/sports.json` dans le dépôt. Les enregistrements rapprochés prennent la wilaya actuelle et gardent la valeur différente du ministère dans `source_wilaya_code` (271 enregistrements ; par exemple l'infrastructure `02802`, El Aouinet, passe de la wilaya 26 à la 67).
+`geo_precision` vaut `"exact"` ou `"approximate"` (toute infrastructure est géolocalisée, donc jamais `null` ici) ; `geo_method` vaut toujours `"sig_mjs"`. `source` vaut `"mjs"`, une clé de `metadata.sources[]` (voir *Source*, plus bas, pour l'URL du SIG en direct). Pour les noms arabes des wilayas et des communes, joignez `wilaya_code` au jeu de données [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
+
+## Identifiants et UUID du SIG
 
 `refs.mjs` est l'UUID propre à chaque fiche du SIG du ministère (`properties.id` de la
 couche `infrastructures_sportives`), présent sur chaque infrastructure depuis l'actualisation
-du 27 octobre 2026. L'`id` est reporté d'une version à l'autre sur cet UUID : une
+du 27 octobre 2026. L'`id` est reporté d'une version à l'autre sur cet UUID : une
 infrastructure renommée, réadressée ou déplacée par le ministère garde son id. Un id n'est
-jamais réutilisé : ceux qui ont quitté le package sont listés dans
+jamais réutilisé : ceux qui ont quitté le package sont listés dans
 [`data/retired-ids.json`](data/retired-ids.json), avec, pour une fiche saisie deux fois et
-désormais unique, l'id qui porte ses données. Le CSV porte `refs` en colonne JSON après `source`.
+désormais unique, l'id qui porte ses données. Ce fichier réserve 192 ids. Cinq d'entre eux
+appartiennent à des infrastructures situées dans un site de police ou de gendarmerie (`01531`,
+`01976`, `02154`, `02666`, `03776`) : le projet ne publie aucun lieu militaire ni de police,
+elles ont donc quitté le package, sans id de remplacement. Le CSV porte `refs` en colonne JSON après `source`.
 
-Noms en français et en anglais. Un enregistrement nommé en arabe seulement porte notre traduction relue dans `name_fr` et `name_en`, marquée `"translation"` dans `name_fr_source` et `name_en_source` (ADR 0007).
+## Besoin aussi des divisions administratives ?
+
+Pour joindre aussi les wilayas, daïras et communes, utilisez le package principal
+**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** : il livre le jeu complet des
+wilayas auquel `wilaya_code` renvoie ici. Utilisez `@geoalgeria/sports` quand vous n'avez
+besoin *que* des infrastructures sportives.
 
 ## Source
 
 Données du **Ministère de la Jeunesse et des Sports**, via le SIG public
-(<https://sig.mjs.gov.dz/dashboard/viewer>). Exécutez `npm run fetch` pour régénérer les
-données depuis le GIS en direct.
+(<https://sig.mjs.gov.dz/dashboard/viewer>). Le ministère tient un GeoServer dont la couche
+`infrastructures_sportives` est interrogeable publiquement en WMS. Exécutez `npm run fetch`
+pour régénérer toutes les sorties depuis le SIG en direct. Le build résout les noms de wilaya
+en codes à partir du jeu de données principal, ramène les types d'infrastructure à des codes
+courts stables, et échoue si le nombre d'infrastructures s'effondre ou si un type inconnu apparaît.
 
-La couche du ministère laisse beaucoup d'installations sans nom. Trois d'entre elles reçoivent un nom revu, celui du lieu correspondant dans Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0), et sept autres le nom d'installation qui ouvre leur propre adresse dans la couche du ministère, via le registre de corrections `quality/overrides/sports.json` du dépôt ; ces enregistrements portent `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence`.
+La couche du ministère laisse beaucoup d'infrastructures sans nom. Trois d'entre elles reçoivent un nom revu, celui du lieu correspondant dans Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0), et sept autres le nom d'infrastructure qui ouvre leur propre adresse dans la couche du ministère, via le registre de corrections `quality/overrides/sports.json` du dépôt ; ces enregistrements portent `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence`. Deux autres enregistrements avaient un nom provisoire qui n'était pas un nom, désormais vidé. Au total, 26 enregistrements portent `review_status: "corrected"` : ces 12 décisions sur les noms et 14 placements de commune. Le CSV a les colonnes `name_fr`, `name_fr_source`, `name_en` et `name_en_source` : lisez les colonnes du CSV par leur nom, pas par leur position.
 
 ## Licence et attribution
 
-Le code est [MIT](LICENSE). Les données sont © **Ministère de la Jeunesse et des Sports**,
-redistribuées à titre de référence pour [GeoAlgeria](https://geoalgeria.com). Vérifiez
-auprès du ministère pour les informations officielles en temps réel.
+Le code est [MIT](LICENSE). Les données sous-jacentes sont un listing public factuel, tel que
+le **Ministère de la Jeunesse et des Sports** le publie. GeoAlgeria ne revendique aucun droit
+sur ces faits. Réutilisez-les en citant le Ministère de la Jeunesse et des Sports comme source
+et [GeoAlgeria](https://geoalgeria.com) pour la compilation. Le ministère n'indique aucune
+licence ouverte, donc aucune n'est accordée ici. Certains noms d'infrastructures viennent
+d'Overture Maps (version 2026-11-18.0) sous CDLA-Permissive-2.0 (attribution : Overture Maps
+Foundation). Vérifiez auprès du ministère pour les informations officielles en temps réel.
 
 [Documentation API →](https://geoalgeria.com/data/docs/sports) · [Tous les packages →](https://geoalgeria.com/data)
 

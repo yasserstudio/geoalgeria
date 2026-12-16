@@ -31,15 +31,15 @@ const all = sports.facilities();                    // 5,229
 const inOran = sports.facilitiesByWilaya(31);       // facilities in wilaya 31
 const pools = sports.facilitiesByType("P25");       // every 25 m pool
 
-// Everything has lat/lng – distance-sort, map, or nearest-facility in a few lines.
+// Everything has lat/lng: distance-sort, map, or nearest-facility in a few lines.
 ```
 
 ## What you can build
 
-- **"Nearest pool / stadium" lookups** – coordinates on every record, ready for distance sorting.
-- **Sports & civic apps** – map stadiums, pools and courts per wilaya, filter by type or status.
-- **Maps** – drop-in GeoJSON point layer for the entire sports infrastructure network.
-- **Research & planning** – facility density by type, capacity analysis, operational status audits.
+- **"Nearest pool / stadium" lookups**: coordinates on every record, ready for distance sorting.
+- **Sports & civic apps**: map stadiums, pools and courts per wilaya, filter by type or status.
+- **Maps**: drop-in GeoJSON point layer for the entire sports infrastructure network.
+- **Research & planning**: facility density by type, capacity analysis, operational status audits.
 
 ## What's inside
 
@@ -146,17 +146,22 @@ data/
 ```
 
 Names, communes and daïras are French (as published by the ministry's GIS). `name`
-is `null` for 1,659 facilities the ministry lists with no name (their `type_label_fr`
-still identifies them). `wilaya_code` is zero-padded to two digits; `commune_code`
-is populated for 5,054 records: 270 whose exact current, former (JORA) or official 2021 ONS
-commune label and point agree, 14 reviewed corrections, and 4,770 more where the commune
+is `null` for 1,649 facilities the ministry lists with no name (their `type_label_fr`
+still identifies them). Six facilities carry an Arabic name from the ministry in `name`; for those
+six, `name_fr` and `name_en` hold our reviewed French and English names, marked `"translation"` in
+`name_fr_source` and `name_en_source` (ADR 0007). A name without a marker is the ministry's own.
+`address` is `null` on 1,662 facilities, among them every one whose ministry address only named
+the facility's own commune. `wilaya_code` is zero-padded to two digits; `commune_code`
+is populated for 5,049 records: 270 whose exact current, former (JORA) or official 2021 ONS
+commune label and point agree, 14 reviewed corrections, and 4,765 more where the commune
 label names exactly one commune in the wilaya (allowing a small spelling difference) and
 the point is inside that commune's outline. The other 180 keep `null`: their label matches
 no commune, or their point is outside the commune it names, so label and point disagree
 (listed with a reason in `quality/commune-by-name-review.json` in the repository).
-`commune_ar` is our Communes' Arabic name for the code (`commune_ar_source: "derived"`).
-`type_label_ar` and `type_label_en` are our translations of the type (`_source: "translation"`), from `translations/sports.json` in the repository. Reconciled records use the current Wilaya and preserve a
-differing ministry value in `source_wilaya_code`.
+`commune_ar` is our Arabic name for the commune of that code, on all 5,049 records with a `commune_code` (`commune_ar_source: "derived"`).
+`type_label_ar` and `type_label_en` are our translations of the type (`_source: "translation"`), from `translations/sports.json` in the repository. Reconciled records use the current wilaya and preserve a
+differing ministry value in `source_wilaya_code` (271 records; for example facility `02802`,
+El Aouinet, moves from wilaya 26 to 67).
 `geo_precision` is `"exact"` or `"approximate"` (every facility is geocoded, so
 neither is ever `null` here); `geo_method` is always `"sig_mjs"`. `source` is
 `"mjs"`, a key into `metadata.sources[]` (see *Source*, below, for the live GIS
@@ -171,7 +176,7 @@ URL). For Arabic wilaya and commune names, join `wilaya_code` against the
 re-addresses or re-places keeps its id. An id is never reused: one that left the package
 is listed in [`data/retired-ids.json`](data/retired-ids.json), and where its record was a
 second entry of a facility the GIS now holds once, `migrations` there names the id that
-carries its data now. The CSV carries `refs` as a JSON column after `source`.
+carries its data now. The file reserves 192 ids. Five of them belong to facilities that stand inside a police or gendarmerie site (`01531`, `01976`, `02154`, `02666`, `03776`): the project publishes no military or police location, so they left the package, with no forward id. The CSV carries `refs` as a JSON column after `source`.
 
 ## Need the administrative divisions too?
 
@@ -179,8 +184,6 @@ If you also need wilayas, dairas, and communes to join against, use the main
 **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** package, it ships the full
 wilaya division dataset that `wilaya_code` here links to. Use `@geoalgeria/sports` when you
 *only* need sports infrastructure data.
-
-French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
 
 ## Source
 
@@ -191,12 +194,16 @@ regenerate every output from the live GIS. The build resolves wilaya names to co
 the flagship dataset, normalises infrastructure types to stable short codes, and fails loudly
 if the facility count collapses or an unknown type appears.
 
-The ministry layer leaves many facilities unnamed. Three of them take a reviewed name from the matching place in Overture Maps (release 2026-11-18.0, CDLA-Permissive-2.0), and seven take the facility name that opens their own address in the ministry layer, through the correction ledger `quality/overrides/sports.json` in the repository; those records carry `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence`.
+The ministry layer leaves many facilities unnamed. Three of them take a reviewed name from the matching place in Overture Maps (release 2026-11-18.0, CDLA-Permissive-2.0), and seven take the facility name that opens their own address in the ministry layer, through the correction ledger `quality/overrides/sports.json` in the repository; those records carry `review_status`, `reviewed_at`, `reviewed_by` and `review_evidence`. Two more records had a placeholder name that was not a name, now cleared. In all, 26 records carry `review_status: "corrected"`: those 12 name decisions and 14 commune placements. The CSV has the columns `name_fr`, `name_fr_source`, `name_en` and `name_en_source`, so read CSV columns by name, not position.
 
 ## Licence & attribution
 
-Code is [MIT](LICENSE). The underlying data is © **Ministry of Youth and Sports**,
-redistributed for reference and to power [GeoAlgeria](https://geoalgeria.com). Verify against
+Code is [MIT](LICENSE). The underlying data is a factual public listing as the **Ministry of
+Youth and Sports** publishes it. GeoAlgeria claims no rights over these facts. Reuse them with
+credit to the Ministry of Youth and Sports as the source and to
+[GeoAlgeria](https://geoalgeria.com) for the compilation. The ministry states no open licence,
+so none is granted here. Some facility names come from Overture Maps places (release
+2026-11-18.0) under CDLA-Permissive-2.0 (attribution: Overture Maps Foundation). Verify against
 the ministry for authoritative, real-time information.
 
 [API docs & field reference →](https://geoalgeria.com/data/docs/sports) · [Browse all packages →](https://geoalgeria.com/data)

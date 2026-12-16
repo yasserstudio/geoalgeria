@@ -14,7 +14,7 @@
 
 <div dir="rtl">
 
-74 محطة برية للنقل بين الولايات عبر الجزائر – مع الأسماء الرسمية والعناوين والإحداثيات
+74 محطة برية للنقل بين الولايات عبر الجزائر، مع الأسماء الرسمية والعناوين والإحداثيات
 والمساحات والربط بالولاية/البلدية. المصدر **سوقرال (SOGRAL)**، المؤسسة العمومية المسيّرة
 للمحطات البرية، بصيغ JSON و CSV و GeoJSON. جزء من
 [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
@@ -32,11 +32,18 @@ npm install @geoalgeria/gares-routieres
 import gares from "@geoalgeria/gares-routieres";
 
 const all = gares.stations();                 // 74
-const alger = gares.stationById("16-01");
-const setif = gares.stationsByWilaya(19);
+const alger = gares.stationById("16-01");      // الجزائر، الأنفاليد الكبرى
+const setif = gares.stationsByWilaya(19);      // محطات الولاية 19
 ```
 
 <div dir="rtl">
+
+## ما يمكنك بناؤه
+
+- **البحث عن أقرب محطة**: إحداثيات في كل سجل.
+- **السفر والنقل**: ربط ولاية أو نقطة بالمحطة البرية التي تخدمها.
+- **الخرائط**: طبقة نقاط GeoJSON جاهزة للاستعمال.
+- **الطاقة الاستيعابية**: المساحة الإجمالية والمبنية لكل محطة.
 
 ## المحتوى
 
@@ -69,11 +76,103 @@ const setif = gares.stationsByWilaya(19);
 أحرف عادية: "CONSTANTINE - POLE D'ECHANGE" يصبح "Constantine - Pole d'Echange".
 وتبقى المختصرات مثل BBA أو ALN بأحرف كبيرة.
 
-الأسماء والعناوين بالعربية. تنشر SOGRAL بالفرنسية فقط، لذا فإن `name_ar` و`address_ar` ترجمتنا المراجَعة، موسومة `"translation"` في `name_ar_source` و`address_ar_source` (ADR 0007).
+**العناوين.** يكون `address` مساويًا `null` إذا لم يذكر سوى بلدية المحطة نفسها (محطتان: بوحجار وجانت)، لأنه لا يضيف شيئًا إلى `commune`. أما الـ72 الأخرى فتحتفظ بعنوان سوقرال كما نُشر، بشارعه أو حيّه.
+
+**الأسماء والعناوين بالعربية.** تنشر SOGRAL بالفرنسية فقط، لذا فإن `name_ar` (74 محطة) و`address_ar` (72، موجود حيثما وُجد `address`) ترجمتنا المراجَعة، موسومة `"translation"` في `name_ar_source` و`address_ar_source` (ADR 0007).
+
+## الصيغ
+
+تضم الحزمة **JSON** (يمكن استيراده مباشرة):
+
+</div>
+
+```js
+import stations from "@geoalgeria/gares-routieres/data/stations.json" with { type: "json" };
+// أو عبر CDN دون تثبيت:
+// https://cdn.jsdelivr.net/npm/@geoalgeria/gares-routieres/data/stations.json
+```
+
+<div dir="rtl">
+
+المحمّلات وأشكال السجلات **مُعرَّفة الأنواع** بالكامل:
+
+</div>
+
+```ts
+import gares, { type Station } from "@geoalgeria/gares-routieres";
+const stations: Station[] = gares.stations();
+```
+
+<div dir="rtl">
+
+**CSV و GeoJSON** في المستودع ضمن [`data/`](data) ومرفقان بكل
+[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases).
+
+</div>
+
+```
+data/
+  stations.json            # 74 محطة (مصفوفة)
+  metadata.json            # المصادر، الأعداد، الرخصة، التحديث
+  csv/stations.csv
+  geojson/stations.geojson # عناصر Point (الـ74 كلها مُحدّدة جغرافيًا)
+```
+
+<div dir="rtl">
+
+## شكل السجل
+
+</div>
+
+```json
+{
+  "id": "16-01",
+  "name": "Alger",
+  "name_ar": "الجزائر",
+  "name_ar_source": "translation",
+  "wilaya_code": "16",
+  "commune_code": "1617",
+  "commune": "Hussein Dey",
+  "commune_ar": "حسين داي",
+  "commune_ar_source": "derived",
+  "lat": 36.7425,
+  "lng": 3.108,
+  "geo_precision": "exact",
+  "geo_method": "exact",
+  "source": "sogral",
+  "refs": {
+    "sogral": "213-000016000",
+    "mahatati_agency": "1"
+  },
+  "official_name": "La gare routière des Grands Invalides de la guerre de libération nationale",
+  "address": "Avenue de l’ALN B.P n°412 - 16040 - Hussein Dey (Alger)",
+  "address_ar": "شارع جيش التحرير الوطني صندوق بريد رقم 412 - 16040 - حسين داي (الجزائر)",
+  "address_ar_source": "translation",
+  "surface_total_m2": 13000,
+  "surface_built_m2": 8000
+}
+```
+
+<div dir="rtl">
+
+`id` سلسلة معتمة على شكل `{wilaya_code}-{seq}` لكنها فريدة داخل `stations.json`،
+فلا تحلّلها. يأتي `wilaya_code` و`commune` من ربط بأقرب مركز في `geoalgeria` (الذي
+يوفّق أيضًا رموز سوقرال القديمة ذات الـ48 ولاية). 73 محطة من 74 دقتها
+`geo_precision: "exact"`، وواحدة `"approximate"` (إيليزي). رمز موقع سوقرال في
+`refs.sogral` معرّف **على مستوى المدينة** تتشاركه المحطات التوأم في المدينة الواحدة
+(عنابة وسيدي إبراهيم، ومحطات قسنطينة الثلاث)، فلا تعامله كمفتاح للمحطة.
+`refs.mahatati_agency` معرّف وكالة المغادرة في «محطتي» لكل محطة (يغيب فقط عند إن صالح
+لأنها ليست وكالة مغادرة).
+
+## تحتاج التقسيمات الإدارية أيضًا؟
+
+للولايات والدوائر والبلديات المطلوب الربط بها، استعمل الحزمة الرئيسية
+**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)**: تضم المجموعة الكاملة
+للولايات الـ69 التي يشير إليها `wilaya_code` هنا.
 
 ## المصدر
 
-البيانات من **سوقرال – EPE SOGRAL Spa**، اعتمادًا على نسخة سجل سوقرال التي جُلبت من
+البيانات من **سوقرال (EPE SOGRAL Spa)**، اعتمادًا على نسخة سجل سوقرال التي جُلبت من
 `live.sogral.com` بتاريخ 2026/07/01؛ وقد توقّف هذا الموقع عن العمل. أُعيد التحقق في
 2026/08/28 من قيم `refs.mahatati_agency` الـ73، وطابقت جميعها قائمة محطات المغادرة
 العلنية في [محطتي](https://mahatati.sogral.com/). تبقى إن صالح المحطة الوحيدة التي

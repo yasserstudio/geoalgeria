@@ -16,15 +16,15 @@
     },
     {
       "path": "packages/aviation/data/metadata.json",
-      "sha256": "ae4d11de6daf30c406142f8ffc6dca50cc1984fbbe360e76eaec51d3ca2986b9"
+      "sha256": "3a2485a6c4c16ccfe7b1c365624fd41f5dafb126bf44d999d287f6ac51131c61"
     },
     {
       "path": "packages/aviation/data/route-endpoints.json",
-      "sha256": "c03561b212f5598d274aab97033b23af2efef41ab7abcab84a03b27c77403305"
+      "sha256": "68c631a5f5552a31dd4a3079fa4429ef81abf1c37b8c872c6ab94b0bfcd38c3e"
     },
     {
       "path": "packages/aviation/data/routes.json",
-      "sha256": "58e3cff11f4e58a01f7eb45b1905bca324642fc8d05d0fbd9501404b7c26e941"
+      "sha256": "0078a36d4eb8693ca7697726f1b3818664e832e47e1df8c50aa92b4018c1a3e2"
     },
     {
       "path": "packages/banques/data/banks.json",
@@ -256,7 +256,7 @@
     },
     {
       "path": "packages/protection-civile/data/metadata.json",
-      "sha256": "f40b99b2d9416ea15816789b6ff2c52293a20b92a4d6354ca74140652ef71764"
+      "sha256": "d055c4bb051acfec28af81647a305f1fd309f722131aac3ff7f86f01ea430303"
     },
     {
       "path": "packages/protection-civile/data/protection-civile.json",
@@ -268,7 +268,7 @@
     },
     {
       "path": "packages/sante/data/metadata.json",
-      "sha256": "e50ee24a16cf5a125d96eb3c3278a2882b8b5823d41c40036623171e17de1a30"
+      "sha256": "11d14a388f359b23ee3df3a8c39b53c77ae55e20e1b8b65d6d2bd6b38e94dad3"
     },
     {
       "path": "packages/sante/data/retired-ids.json",
@@ -320,7 +320,7 @@
     },
     {
       "path": "packages/tourisme/data/metadata.json",
-      "sha256": "ebf51779977a15ba78398c23287ef2e8f0dad03a4deed6afa2e489eea49bd157"
+      "sha256": "b7dfa48555505b149878f71db1e1b21333115509a47932b38401cb4209390e0b"
     },
     {
       "path": "packages/tourisme/data/parks.json",
@@ -474,7 +474,7 @@
           "anac": 33,
           "ourairports": 3
         },
-        "routes": 188,
+        "routes": 199,
         "routes_as_of": "2026-10-09"
       }
     },
@@ -1916,7 +1916,7 @@
         },
         "estimated_universe": 880,
         "coverage_pct": 100,
-        "coverage_note": "The complete national Protection Civile (civil protection / fire & rescue) unit network published by the DGPC (dgpc.dz): 880 units across all wilayas, each with an Arabic name, address, coordinate and status tier, plus telephone/fax fields when the DGPC publishes a dialable value. Every unit carries a real DGPC coordinate; six coarse points have evidence-backed unit coordinates from OpenStreetMap, while unresolved coincident, polygon-centroid, or coarse points remain approximate. The DGPC's own cod_wilaya is pre-2026-reform (\"01\"..\"58\"); wilaya_code here is derived by point-in-polygon against the 69 post-reform wilaya boundaries and cross-checked against the DGPC code, so units in the new wilayas carry their correct code while a border unit misfiled by a simplified outline (geometry and DGPC disagree among pre-reform codes) resolves to the DGPC's official code. The DGPC code is preserved in refs.dgpc_wilaya. Commune is best-effort and read from the sources only: the DGPC's own Arabic commune name decides, exactly or across a spelling difference of up to two edits when exactly one commune of the wilaya is that close, then the commune whose OpenStreetMap outline contains the point, then the nearest commune centre. One unit (23-017), whose DGPC name and containing outline disagree, is re-placed by a reviewed decision in the package's correction ledger.",
+        "coverage_note": "The complete national Protection Civile (civil protection / fire & rescue) unit network published by the DGPC (dgpc.dz): 880 units across all wilayas, each with an Arabic name, address, coordinate and status tier, plus telephone/fax fields when the DGPC publishes a dialable value. Every unit carries a real DGPC coordinate; eight coarse points have evidence-backed unit coordinates from OpenStreetMap, while unresolved coincident, polygon-centroid, or coarse points remain approximate. The DGPC's own cod_wilaya is pre-2026-reform (\"01\"..\"58\"); wilaya_code here is derived by point-in-polygon against the 69 post-reform wilaya boundaries and cross-checked against the DGPC code, so units in the new wilayas carry their correct code while a border unit misfiled by a simplified outline (geometry and DGPC disagree among pre-reform codes) resolves to the DGPC's official code. The DGPC code is preserved in refs.dgpc_wilaya. Commune is best-effort and read from the sources only: the DGPC's own Arabic commune name decides, exactly or across a spelling difference of up to two edits when exactly one commune of the wilaya is that close, then the commune whose OpenStreetMap outline contains the point, then the nearest commune centre. One unit (23-017), whose DGPC name and containing outline disagree, is re-placed by a reviewed decision in the package's correction ledger.",
         "wilayas_covered": 69,
         "bbox": [
           -8.15059,
@@ -2022,7 +2022,7 @@
             "evidence_type": "crowdsourced"
           }
         ],
-        "license": "Official registry (Ministry of Health); geocoding ODbL/CC0",
+        "license": "ODbL-1.0",
         "updated": "2026-12-12",
         "by_type": {
           "ehs": 103,
@@ -2297,7 +2297,7 @@
             "evidence_type": "official"
           }
         ],
-        "license": "Attractions, historic sites, lodging and parks from OpenStreetMap (ODbL 1.0, © OpenStreetMap contributors) and Wikidata (CC0); thermal springs are a factual public listing (ASAL). Per-source terms in citation.",
+        "license": "ODbL-1.0",
         "updated": "2026-06-21",
         "by_type": {
           "artwork": 204,

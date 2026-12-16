@@ -24,10 +24,15 @@ SOFTWARE.
 
 ## Data
 
-Attractions, historic sites, lodging and parks from OpenStreetMap (ODbL 1.0, © OpenStreetMap contributors) and Wikidata (CC0); thermal springs are a factual public listing (ASAL). Per-source terms in citation.
+The data is licensed under the Open Data Commons Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
 
-Underlying data:
+The database is a derivative of OpenStreetMap, so it is offered under the ODbL as a whole.
+Its parts:
 
-- Thermal springs: public government data (ASAL).
-- OSM-sourced layers: © OpenStreetMap contributors, ODbL (https://opendatacommons.org/licenses/odbl/).
+- Attractions, historic sites, lodging and parks: © OpenStreetMap contributors, ODbL 1.0
+  (https://www.openstreetmap.org/copyright).
 - Wikidata-sourced records: CC0 (https://creativecommons.org/publicdomain/zero/1.0/).
+- Thermal springs: a factual public listing as ASAL publishes it. ASAL states no open
+  licence, so the ODbL covers this compilation, not ASAL's own records; credit ASAL as the
+  source.

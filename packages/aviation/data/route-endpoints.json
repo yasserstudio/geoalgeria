@@ -63,6 +63,15 @@
     "country": "JO"
   },
   {
+    "iata": "ATH",
+    "name": "Aéroport international d'Athènes Elefthérios-Venizélos",
+    "name_en": "Athens International Airport \"Eleftherios Venizelos\"",
+    "name_ar": "مطار أثينا الدولي",
+    "lat": 37.936401,
+    "lng": 23.9445,
+    "country": "GR"
+  },
+  {
     "iata": "AYT",
     "name": "Aéroport d'Antalya",
     "name_en": "Antalya Airport",
@@ -459,6 +468,15 @@
     "country": "GB"
   },
   {
+    "iata": "MCT",
+    "name": "Aéroport international de Mascate",
+    "name_en": "Muscat International Airport",
+    "name_ar": "مطار مسقط الدولي",
+    "lat": 23.600218,
+    "lng": 58.285268,
+    "country": "OM"
+  },
+  {
     "iata": "MED",
     "name": "Aéroport international Prince Mohammad Bin Abdulaziz",
     "name_en": "Prince Mohammad Bin Abdulaziz International Airport",
@@ -652,8 +670,8 @@
     "name": "Aéroport de Moscou-Chérémétiévo",
     "name_en": "Sheremetyevo International Airport",
     "name_ar": "مطار شيريميتييفو الدولي",
-    "lat": 55.976858,
-    "lng": 37.41121,
+    "lat": 55.977486,
+    "lng": 37.386677,
     "country": "RU"
   },
   {
@@ -709,6 +727,15 @@
     "lat": 39.489162,
     "lng": -0.480961,
     "country": "ES"
+  },
+  {
+    "iata": "WAW",
+    "name": "Aéroport de Varsovie-Chopin",
+    "name_en": "Warsaw Chopin Airport",
+    "name_ar": "مطار وارسو فريدريك شوبان",
+    "lat": 52.165699,
+    "lng": 20.9671,
+    "country": "PL"
   },
   {
     "iata": "YUL",

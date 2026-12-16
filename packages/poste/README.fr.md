@@ -32,10 +32,10 @@ const inAdrar = offices.filter((o) => o.commune_code === "0101");
 
 ## Ce que vous pouvez construire
 
-- **Validation et recherche de codes postaux** – chaque bureau porte son vrai `postal_code`.
-- **Localisateurs de bureaux / DAB** – coordonnées sur (presque) chaque enregistrement, prêtes pour le tri par distance ou l'affichage sur carte.
-- **Fintech et logistique** – faites correspondre les adresses au bureau de poste ou au GAB le plus proche.
-- **Cartes** – couches de points GeoJSON prêtes à l'emploi pour l'ensemble du réseau postal.
+- **Validation et recherche de codes postaux** : chaque bureau porte son vrai `postal_code`.
+- **Localisateurs de bureaux / DAB** : coordonnées sur (presque) chaque enregistrement, prêtes pour le tri par distance ou l'affichage sur carte.
+- **Fintech et logistique** : faites correspondre les adresses au bureau de poste ou au GAB le plus proche.
+- **Cartes** : couches de points GeoJSON prêtes à l'emploi pour l'ensemble du réseau postal.
 
 ## Contenu
 
@@ -54,7 +54,7 @@ import offices from "@geoalgeria/poste/data/postoffices.json" with { type: "json
 // https://cdn.jsdelivr.net/npm/@geoalgeria/poste/data/postoffices.json
 ```
 
-Les chargeurs et les structures d'enregistrements sont entièrement **typés** – les définitions TypeScript sont incluses dans le paquet :
+Les chargeurs et les structures d'enregistrements sont entièrement **typés** : les définitions TypeScript sont incluses dans le paquet :
 
 ```ts
 import poste, { type PostOffice, type Atm } from "@geoalgeria/poste";
@@ -77,7 +77,7 @@ data/
 
 > Le GeoJSON n'inclut que les enregistrements ayant des coordonnées : 13
 > bureaux et 1 DAB ne rapportent pas de `lat`/`lng` et en sont absents (mais
-> restent dans JSON/CSV, avec `geo_precision`/`geo_method` à `null`). Pour 90
+> restent dans JSON/CSV, avec `geo_precision`/`geo_method` à `null`). Pour 92
 > DAB, GeoAlgeria renseigne `commune_code` uniquement lorsque le nom de commune,
 > la wilaya mère et le point concordent. Trois DAB que BaridiMap publie sans
 > point portent celui de leur bureau de poste, avec
@@ -134,12 +134,13 @@ seulement la commune du bureau vaut `null` (`address` et `address_ar`,
 rues qui portent le nom d'une personne suivent la graphie arabe publiée pour les
 figures nationales, et notre propre graphie sinon. Le texte mal encodé des adresses
 BaridiMap (« CitÃ© ») est rétabli (« Cité »).
+Un enregistrement corrigé par une révision (8 bureaux et 3 DAB) porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` ; deux bureaux de Blida, `1768` et `2386`, avaient échangé leurs noms arabes de commune et portent maintenant le nom du registre pour leur propre commune (`"derived"`).
 
-**DAB** – même structure, identifié par `id`/`name`/`wilaya_code`/`postal_code`
+**DAB** : même structure, identifié par `id`/`name`/`wilaya_code`/`postal_code`
 avec `lat`/`lng`, plus un champ `status` : le code d'état d'Algérie Poste au moment de la
-collecte, tel que publié (`"OPEN"`, `"CLOSED (OFFLINE)"`, `"CLOSED (COMMS PROBLEM)"`,
-`"UNKNOWN"`, d'autres codes `"CLOSED (...)"`, ou la valeur non documentée `"1"`) ; `commune_code` est renseigné pour 90
-enregistrements corroborés et vaut sinon `null` ; `address` vaut toujours `null`.
+collecte, tel que publié (`"OPEN"` pour 1 672 des 2 022 DAB, puis `"CLOSED (COMMS PROBLEM)"`, `"CLOSED (IN SUPERVISOR MODE)"`, `"CLOSED (BY ATNDNT)"`,
+`"CLOSED (FATAL HARDWARE ERROR)"`, `"CLOSED (OFFLINE)"`, `"CLOSED (IN SOFTWARE DISTRIBUTION)"` et `"UNKNOWN"` ; un nouveau code peut apparaître à chaque collecte) ; `commune_code` est renseigné pour 92
+enregistrements corroborés, qui sont aussi les seuls DAB avec `commune_ar_source`, et vaut sinon `null` ; `address` vaut toujours `null`.
 Un DAB dont le nom est seulement une commune de sa wilaya, avec au plus un
 numéro (« Kouba 2 »), porte le nom arabe de cette commune dans `name_ar`
 (`name_ar_source` `"derived"`, 678 DAB) ; les autres DAB n'ont pas de `name_ar`,
@@ -148,7 +149,7 @@ et aucun n'a d'`address_ar`.
 ## Besoin des divisions administratives ?
 
 Si vous avez aussi besoin des wilayas, dairas et communes, utilisez le paquet
-principal **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – il
+principal **[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)**, il
 intègre ces données postales et expose `postOffices` / `atms` aux côtés du jeu
 de données complet des divisions. Utilisez `@geoalgeria/poste` quand vous
 n'avez besoin *que* des données postales/bancaires.
@@ -161,7 +162,7 @@ les sorties à partir de l'API en direct ; la même exécution reflète les don
 dans le paquet `geoalgeria` pour que les deux ne divergent jamais (ce paquet est
 la source canonique). Relancez périodiquement. BaridiMap classe encore certains
 enregistrements selon le schéma à 58 wilayas. GeoAlgeria rattache les bureaux via
-leur `commune_code` canonique et 90 DAB lorsque le nom français ou arabe exact de la
+leur `commune_code` canonique et 92 DAB lorsque le nom français ou arabe exact de la
 commune, la relation avec la wilaya mère et l'unique polygone contenant le point
 concordent. `source_wilaya_code` conserve la valeur fournisseur différente.
 `npm run fetch -- --cache` réémet hors ligne les enregistrements versionnés. Les

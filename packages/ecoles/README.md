@@ -40,9 +40,9 @@ const named = all.filter((e) => e.name_fr);
 
 - **School maps & locators**, coordinates on all 11,847 records, ready for a map
   or nearest-school distance sorting.
-- **Cycle breakdowns** – filter primaire / moyen / secondaire / préscolaire, or
+- **Cycle breakdowns**: filter primaire / moyen / secondaire / préscolaire, or
   rank school density per commune/wilaya across the country.
-- **Bilingual directories** – thousands of Arabic and French names, side by side.
+- **Directories in three languages**: thousands of Arabic and French names side by side, 561 with an English name, and cycle and kind labels in French, Arabic and English.
 
 ## What's inside
 
@@ -74,7 +74,7 @@ CEM always names itself متوسطة/collège, a lycée ثانوية/lycée, a m
 `primaire` by Algerian convention (a standalone school is a primary school);
 anything unresolved is `autre`. 93% of *named* schools resolve to a specific cycle.
 
-**By kind** – `kind` is the establishment type, *orthogonal* to cycle, so you can
+**By kind**: `kind` is the establishment type, *orthogonal* to cycle, so you can
 filter out (or in) the special-purpose places OSM files under `amenity=school`:
 
 | Kind | Count | Meaning | Cycle |
@@ -165,8 +165,8 @@ data/
 within this dataset; the matched OSM element is kept as `refs.osm`. `name` is the
 best available display name and is `null` for unnamed points. `cycle` is the
 education level and `kind` the establishment type (see above), each with
-bilingual labels. `isced_levels` and `address` come straight from OSM (`null`
-when the tags are absent, unless a road address fills it). `sector` is `"public"`/`"private"` only when the map
+labels in French, Arabic and English. `isced_levels` and `address` come straight from OSM (`null`
+when the tags are absent, unless a road address fills it). An `address` that only names the school's own commune is `null` too (991 records), because a commune alone does not locate a school. `sector` is `"public"`/`"private"` only when the map
 carries an explicit signal, else `null`. `geo_precision` is `"exact"` for a
 surveyed OSM node or the centre of the school's own outline (ADR 0008), and
 `"approximate"` for the few centres that sit off their outline or are rounded;
@@ -182,7 +182,7 @@ surveyed OSM node or the centre of the school's own outline (ADR 0008), and
 > that boundary.
 
 **Casing.** Latin school names and addresses are written in normal case ("CEM
-Hakkoumi Kaddour"); acronyms such as CEM, CFPA or INSFP stay in capitals.
+Hakkoumi Kaddour"); acronyms such as CEM, CFPA or INSFP stay in capitals. A French ordinal is written joined to its number ("1er", "1re", "4e").
 
 **Road addresses.** A record with no address whose exact point lies within 25 m of a named OpenStreetMap street (residential to primary, never a trunk road or motorway) carries that street and its commune as `address`, such as "Rue Didouche Mourad, Alger Centre", marked `address_source: "derived_osm_road"`. It is our inference from the map, not an address the operator or a mapper gave, and 556 records carry one. Any other `address` has no `address_source`. The table behind it is `quality/road-addresses/` in the repository.
 
@@ -195,7 +195,11 @@ For wilayas, dairas, and communes, use the main
 you turn a school's `commune_code` into a polygon or centroid. Use
 `@geoalgeria/ecoles` when you *only* need the schools.
 
-French and English names. A record named in Arabic only carries our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007).
+**French and English names.** 561 records named in Arabic only carry our reviewed translation in `name_fr` and `name_en`, marked `"translation"` in `name_fr_source` and `name_en_source` (ADR 0007). An unmarked name is the source's own.
+
+**Labels in three languages.** Every record carries `cycle_label_fr/ar/en` and `kind_label_fr/ar/en`. The Arabic and English labels are our translation, marked `"translation"` in `cycle_label_ar_source`, `cycle_label_en_source`, `kind_label_ar_source` and `kind_label_en_source`. Every record also carries `commune_ar`, the commune's Arabic name, with `commune_ar_source: "derived"`. In the CSV, read columns by name, not by position.
+
+**Retired ids.** `data/retired-ids.json` reserves 18 ids that no record may take again. They include `16-00206` and `30-00088`, two police places removed from the package (the project publishes no military or police location).
 
 ## Source & method
 

@@ -30,24 +30,25 @@ const algiers = aviation.airportByIcao("DAAG");  // Houari Boumediene, iata "ALG
 const byIata = aviation.airportByIata("TLM");     // Tlemcen, from a flight feed
 const inOran = aviation.airportsByWilaya(31);     // airports in wilaya 31
 
-// Everything has lat/lng – distance-sort, map, or nearest-airport in a few lines.
+// Everything has lat/lng: distance-sort, map, or nearest-airport in a few lines.
 ```
 
 ## What you can build
 
-- **Nearest-airport lookups** – coordinates on every record, ready for distance sorting.
-- **ICAO/IATA ↔ airport resolution** – map either code from a flight feed, booking system, or
+- **Nearest-airport lookups**: coordinates on every record, ready for distance sorting.
+- **ICAO/IATA ↔ airport resolution**: map either code from a flight feed, booking system, or
   timetable to a name, contacts, and a location.
-- **Travel & logistics** – match a wilaya or a point to its serving airport.
-- **Maps** – drop-in GeoJSON point layer for the whole civil-airport network.
+- **Travel & logistics**: match a wilaya or a point to its serving airport.
+- **Maps**: drop-in GeoJSON point layer for the whole civil-airport network.
 
 ## What's inside
 
 | Dataset | Count | Notes |
 | --- | --- | --- |
 | Civil airports | **36** | official name, ICAO + IATA codes, address, phone, website, coordinates |
-| Nonstop routes | **179** | directional legs with operator, status, evidence tier and a citation list |
-| Planned routes | **9** | announced, not yet flying; a separate collection, never a status |
+| Nonstop routes | **178** | directional legs with operator, status, evidence tier and a citation list |
+| Planned routes | **21** | announced, not yet flying; a separate collection, never a status |
+| Route endpoints | **83** | both ends of every route (13 Algerian, 70 foreign airports), named in three languages |
 
 Spanning **33 wilayas**, every airport geocoded and every one carrying an IATA code.
 `wilaya_code` is linked against the
@@ -114,6 +115,10 @@ data/
 {
   "id": "daag",
   "name": "Aéroport d’Alger - Houari Boumediene",
+  "name_ar": "مطار الجزائر - هواري بومدين",
+  "name_ar_source": "translation",
+  "name_en": "Algiers - Houari Boumediene Airport",
+  "name_en_source": "translation",
   "wilaya_code": "16",
   "commune_code": null,
   "commune": null,
@@ -126,6 +131,8 @@ data/
   "icao": "DAAG",
   "iata": "ALG",
   "address": "Alger BP 164 Dar El Beida",
+  "address_ar": "الجزائر صندوق بريد 164 الدار البيضاء",
+  "address_ar_source": "translation",
   "phone": "+21323199230",
   "website": "https://www.aeroportalger.dz/"
 }
@@ -153,11 +160,11 @@ when you *only* need airport data.
 "Aéroport de JIJEL/FERHAT ABBAS" becomes "Aéroport de Jijel/Ferhat Abbas", and
 the route endpoint names follow. Acronyms such as ENNA or AVA stay in capitals.
 
-Arabic and English airport names. ANAC publishes its 33 airports in French only, and the 3 OurAirports records are named in French here too, so `name_ar`, `name_en` and `address_ar` are our reviewed translation (`"translation"` in `name_ar_source`, `name_en_source` and `address_ar_source`, ADR 0007).
+**Arabic and English airport names.** ANAC publishes its 33 airports in French only, and the 3 OurAirports records are named in French here too, so `name_ar`, `name_en` and, for the 33 airports with an address, `address_ar` are our reviewed translation (`"translation"` in `name_ar_source`, `name_en_source` and `address_ar_source`, ADR 0007). In the CSV, read columns by name, not by position.
 
 ## Source
 
-Data comes from **ANAC – Autorité Nationale de l'Aviation Civile**, via the public
+Data comes from **ANAC (Autorité Nationale de l'Aviation Civile)**, via the public
 airports map (<https://www.anac.dz/en/carte-des-aeroports-3/>). Run `npm run fetch` to
 regenerate every output from the live map; the build follows the map's iframe so an ANAC
 version bump doesn't break it, and it fails loudly if the airport count or ICAO format
@@ -181,10 +188,12 @@ upstream never fails the build.
 
 ## Licence & attribution
 
-Code is [MIT](LICENSE). The ANAC records are © **ANAC**, redistributed for reference and
-to power [GeoAlgeria](https://geoalgeria.com); the IATA codes and the three supplementary
-airports come from OurAirports, which places its data in the public domain. Verify against
-ANAC for authoritative, real-time information.
+Code is [MIT](LICENSE). The ANAC records are a factual public listing as **ANAC** publishes it.
+GeoAlgeria claims no rights over these facts. Reuse them with credit to ANAC as the source and
+to [GeoAlgeria](https://geoalgeria.com) for the compilation. ANAC states no open licence, so
+none is granted here. The IATA codes and the three supplementary airports come from
+OurAirports, which places its data in the public domain. Verify against ANAC for
+authoritative, real-time information.
 
 [API docs & field reference →](https://geoalgeria.com/data/docs/aviation) · [Browse all packages →](https://geoalgeria.com/data)
 

@@ -42,9 +42,9 @@ const sites: CoverageSite[] = telecom.coverage("5G");
 
 ## What you can build
 
-- **5G coverage checkers** – "is there 5G near me / in my wilaya?"
-- **Operator comparison** – Djezzy / Mobilis / Ooredoo footprint per wilaya/commune.
-- **Maps** – drop-in GeoJSON point layers for the 5G rollout.
+- **5G coverage checkers**: "is there 5G near me / in my wilaya?"
+- **Operator comparison**: Djezzy / Mobilis / Ooredoo footprint per wilaya/commune.
+- **Maps**: drop-in GeoJSON point layers for the 5G rollout.
 
 ## What's inside
 
@@ -69,7 +69,11 @@ Eighteen Djezzy records and six Mobilis records remain in the dataset without
 coordinates because the operator's own wilaya and commune labels contradict its
 published points. Their review
 receipts are included, while the false points are withheld from JSON map fields
-and GeoJSON until replacement coordinates can be verified.
+and GeoJSON until replacement coordinates can be verified. In all, 33 records carry
+`review_status: "corrected"`, with `reviewed_at`, `reviewed_by` and `review_evidence`: those 24
+withheld points, the eight wilaya corrections, and one Djezzy name, `djezzy-286cf94803`, repaired
+to "Cité Houaoura" after a byte was lost upstream. The corrections are listed in
+`quality/overrides/telecom.json` in the repository.
 
 ## Organization (future-proof)
 
@@ -128,6 +132,15 @@ no commune at all; Mobilis and Ooredoo publish a commune name but no street
 address). For Ooredoo,
 `name` is the covered commune and points are `approximate`
 (`operator_commune_point`), one point per covered commune, not a cell site.
+`name_ar` and `name_ar_source` (always `"derived"`, from our communes) give the Arabic name of a
+site whose name is only a commune of its wilaya, with at most a trailing number ("Dar El Beida_1"
+gets "الدار البيضاء 1"): 2,679 Mobilis, 154 Ooredoo and 59 Djezzy points, 2,892 in all. Other
+records leave both fields out. `address` is `null` where it only named a place the record already
+sits in (268 Djezzy records, such as "Oran" or "Setif"). Nine Djezzy names that the operator
+publishes double-encoded ("CitÃ© Mimouni") are decoded to the real characters ("Cité Mimouni"),
+and the validator refuses any published string that still holds garbled text. The CSV files
+carry `name_ar`, `name_ar_source`, `commune_ar_source` and the review columns, so read CSV columns
+by name, not position.
 
 **Casing.** Latin site names and addresses are written in normal case
 ("Ain Benian"); acronyms such as AADL or ZI stay in capitals, and the commune
@@ -150,7 +163,11 @@ Everything is normalized into one schema with `wilaya_code` resolved to GeoAlger
 codes. Operators file under the 58-wilaya scheme; Mobilis points are moved to a
 current daughter wilaya only when an exact current or official ONS 2021 French or Arabic commune match and polygon containment
 agree. Writes are all-or-nothing, so a
-failed operator never overwrites good committed data with a partial set.
+failed operator never overwrites good committed data with a partial set. Two Djezzy sites are
+retired and reserved in [`data/retired-ids.json`](data/retired-ids.json): `djezzy-e5a11f8ee5` (a
+military hospital) and `djezzy-978cf32ab9` (a gendarmerie command, El Khroub). The project
+publishes no military or police location, so the generator skips both on every pull. A site whose
+label only names a neighbourhood ("Cite Police Sahraoui_1") stays.
 
 ## Licence & attribution
 

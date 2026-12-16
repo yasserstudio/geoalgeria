@@ -39,11 +39,11 @@ const inBabEzzouar = pdv.filter((p) => p.commune === "BAB EZZOUAR");
 
 ## Ce que vous pouvez construire
 
-- **Localisateurs d'agences** – coordonnées de chacune des 164 agences, prêtes
+- **Localisateurs d'agences** : coordonnées de chacune des 164 agences, prêtes
   pour un tri par distance ou un affichage sur carte.
-- **Couverture par commune** – les points de vente sont associés à leur commune,
+- **Couverture par commune** : les points de vente sont associés à leur commune,
   ce qui permet de compter ou classer la présence de Mobilis par commune/wilaya.
-- **Annuaires bilingues** – nom et adresse des agences en français et en arabe.
+- **Annuaires bilingues** : nom et adresse des agences en français et en arabe.
 
 ## Contenu
 
@@ -52,11 +52,14 @@ const inBabEzzouar = pdv.filter((p) => p.commune === "BAB EZZOUAR");
 | Agences (*Agence Mobilis*) | **164** | ✅ les 164 | bilingue FR/AR, 65/69 wilayas |
 | Points de vente agréés | **12 180** | ❌ aucune | nom FR + adresse + commune |
 
-> Les points de vente constituent un **annuaire au niveau communal** – la source
-> ne fournit pas de coordonnées pour eux. Pour les cartographier, agrégez-les
-> aux centroïdes des communes (jointure de `commune_code` avec les communes de
-> [`geoalgeria`](https://www.npmjs.com/package/geoalgeria)) ou géocodez les
-> adresses vous-même.
+> Les points de vente constituent un **annuaire au niveau communal** : Mobilis
+> ne publie aucune coordonnée pour eux, ni sur son localisateur de magasins ni
+> dans les données qui l'alimentent. Pour les cartographier, agrégez-les aux
+> centroïdes des communes (jointure de `commune_code` avec les communes de
+> [`geoalgeria`](https://www.npmjs.com/package/geoalgeria)). Géocoder les
+> adresses ne les place pas : les cartes ouvertes ne contiennent presque aucune
+> de ces adresses de rue, et la recherche des noms de boutiques n'en retrouve
+> qu'une poignée sur les 12 180 (deux essais faits en 2026).
 
 ## Formats
 
@@ -68,7 +71,7 @@ import agences from "@geoalgeria/mobilis/data/agences.json" with { type: "json" 
 // https://cdn.jsdelivr.net/npm/@geoalgeria/mobilis/data/agences.json
 ```
 
-Les chargeurs et les structures d'enregistrement sont entièrement **typés** – les définitions TypeScript sont incluses dans le package :
+Les chargeurs et les structures d'enregistrement sont entièrement **typés** ; les définitions TypeScript sont incluses dans le package :
 
 ```ts
 import mobilis, { type Agence, type Pdv } from "@geoalgeria/mobilis";
@@ -105,8 +108,13 @@ data/
   "address": "Rue de l'indépendance, Adrar",
   "address_ar": "شارع الإستقلال، أدرار.",
   "wilaya_code": "01",
+  "commune_code": null,
+  "commune": null,
   "lat": 27.877829,
-  "lng": -0.274316
+  "lng": -0.274316,
+  "geo_precision": "exact",
+  "geo_method": "mobilis",
+  "source": "mobilis"
 }
 ```
 
@@ -125,7 +133,10 @@ data/
   "commune_ar_source": "derived",
   "wilaya_code": "01",
   "lat": null,
-  "lng": null
+  "lng": null,
+  "geo_precision": null,
+  "geo_method": null,
+  "source": "mobilis"
 }
 ```
 
@@ -145,11 +156,22 @@ de cette commune dans nos Communes (`commune_ar_source: "derived"`). Mobilis cla
 certaines communes sous leur wilaya d'avant 2026 : 503 points de vente dont la commune
 relève désormais d'une des wilayas 59 à 69 portent cette wilaya dans `wilaya_code` et la
 valeur de Mobilis dans `source_wilaya_code`.
+`pdv.csv` gagne `source_wilaya_code`, `commune_ar` et `commune_ar_source`.
+
+`address` vaut `null` sur 580 enregistrements (579 points de vente et 1 agence) : une adresse
+qui ne nommait que la commune de l'enregistrement ne dit rien que `commune` ne dise déjà, elle
+est donc omise (#605). Les agences sont `"exact"` pour 163 et `"approximate"` pour 1 : `ag-25-009`,
+Proxishop Constantine, dont l'épingle Mobilis tombait dans une autre wilaya, repose désormais
+sur le centroïde de la commune d'El Khroub (`geo_method: "commune_centroid"`) après une
+correction relue. Elle porte les champs de revue facultatifs `review_status` (`"corrected"`),
+`reviewed_at`, `reviewed_by` et `review_evidence` (une liste d'URL), et a un `commune_code`,
+une `commune` et un `commune_ar` comme un point de vente. Les colonnes de `agences.csv`
+incluent les quatre champs de revue, vides ailleurs.
 
 ## Besoin des divisions administratives ?
 
 Pour les wilayas, daïras et communes, utilisez le package principal
-**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** – c'est ainsi que
+**[`geoalgeria`](https://www.npmjs.com/package/geoalgeria)** : c'est ainsi que
 vous transformez la `commune` d'un point de vente en polygone ou centroïde.
 Utilisez `@geoalgeria/mobilis` si vous avez *uniquement* besoin du réseau
 Mobilis.
@@ -157,7 +179,7 @@ Mobilis.
 ## Source
 
 Les données proviennent du localisateur de magasins de **Mobilis**
-(<https://mobilis.dz/mapagence>). Il n'existe pas d'API documentée – le
+(<https://mobilis.dz/mapagence>). Il n'existe pas d'API documentée : le
 localisateur appelle quelques endpoints JSON derrière un en-tête
 `X-Requested-With`, et le site est protégé par un WAF. Exécutez `npm run fetch`
 pour régénérer toutes les sorties : il initialise une session, parcourt les 69
@@ -178,7 +200,7 @@ Le code est sous licence [MIT](LICENSE). Les données sous-jacentes sont
 © **ATM Mobilis**, redistribuées à titre de référence et pour alimenter
 [GeoAlgeria](https://geoalgeria.com). Vérifiez auprès de Mobilis pour des
 informations officielles et en temps réel. La liste des points de vente évolue
-au fil des arrivées et départs de revendeurs – chaque reconstruction reflète ce
+au fil des arrivées et départs de revendeurs : chaque reconstruction reflète ce
 que le localisateur affiche à ce moment-là.
 
 [Documentation API et référence des champs →](https://geoalgeria.com/data/docs/mobilis) · [Parcourir tous les paquets →](https://geoalgeria.com/data)
