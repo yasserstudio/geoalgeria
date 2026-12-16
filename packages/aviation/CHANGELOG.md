@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.12.0
+
+### Minor Changes
+
+- 33db24a: The 36 airports now carry `name_ar`, `name_en` and, where ANAC gives an address, `address_ar`. ANAC (33 airports) publishes in French only and the 3 OurAirports records are named in French here, so each is our reviewed translation, marked `"translation"` in the new `name_ar_source`, `name_en_source` and `address_ar_source` fields (ADR 0007). `Airport` types the six fields; the CSV gains their columns after `name` and before `icao`, so CSV readers should read columns by name, not position. Ids, names and points are unchanged.
+- 411c4c6: Add Algiers to Bamako to `plannedRoutes()` in both directions (`alg-bko`, `bko-alg`). Air Algérie announced the resumption on 8 December 2026, after a stop since October 2024, with bookings open from 2 January 2027. Its schedule filing (AeroRoutes, 2 Dec 2026) gives five flights a week on the 737 from 28 March 2027: `AH 5326` leaves Algiers on Monday, Wednesday, Thursday, Saturday and Sunday, and `AH 5327` leaves Bamako on Monday, Tuesday, Thursday, Friday and Sunday. Both rows are `verified`. The old `alg-bko` row in `routes()` is gone, so the operating network is 178 legs.
+- d05c3c6: Words written in ALL CAPS in airport names and addresses are now in normal case ("Aéroport de JIJEL/FERHAT ABBAS" becomes "Aéroport de Jijel/Ferhat Abbas"): 44 airport values change (20 `name`, 24 `address`), in JSON, CSV and GeoJSON, and 8 route endpoint `name` values change, with the `from_name`/`to_name` copied from them in the routes GeoJSON. Minor rather than patch because a reader that matches these values exactly, case included, sees new strings. Keep-list acronyms such as ENNA or AVA, codes, numbers and every Arabic field stay as published; ids are unchanged. "OR Tambo" (Johannesburg) reads "Or Tambo": "OR" stays off the keep-list because it is also a French word. The package gains a `build` script that re-emits the airports from their committed records.
+- 411c4c6: Add Muscat, Athens and Warsaw to `plannedRoutes()`, with Muscat International (MCT), Athens International (ATH) and Warsaw Chopin (WAW) added to `route-endpoints.json`. Each comes from an Air Algérie schedule filing reported by AeroRoutes, so every row is `listed`. Athens: `AH 3040` and `AH 3041`, weekly on Thursday from 24 December 2026 (`alg-ath`, `ath-alg`). Muscat: one weekly A330-200 rotation each way from June 2027, Algiers - Muscat - Doha - Algiers on Thursday and the reverse on Saturday, as `AH 4080` (`alg-mct`, `mct-doh`, `doh-mct`, `mct-alg`). Warsaw: two weekly triangles through Budapest from 28 and 30 March 2027, as `AH 2080` (`bud-waw`, `waw-alg`, `alg-waw`, `waw-bud`). The Doha and Budapest legs that touch Algeria already operate, so they get no planned row. The planned network is now 21 legs.
+
+### Patch Changes
+
+- f18dc1a: Clearer data terms.
+  
+  - `sante` and `tourisme` are now licensed under the ODbL 1.0 as a whole (`MIT AND ODbL-1.0`), because both are derivative databases of OpenStreetMap. The Ministry of Health registry and the ASAL thermal springs inside them stay factual public listings: credit the ministry or ASAL as the source.
+  - The ministry and agency registers (`agriculture`, `aviation`, `emploi`, `enseignement-superieur`, `formation-professionnelle`, `industrie-pharmaceutique`, `jeunesse`, `sports`) no longer say their records are "© the ministry, redistributed for reference". They are factual public listings: GeoAlgeria claims no rights over the facts, reuse them with credit to the source and to GeoAlgeria. The source states no open licence, so none is granted.
+  - No data changed.
+
 ## 2.11.0
 
 ### Minor Changes
