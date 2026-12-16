@@ -5,8 +5,9 @@ source publishes a language, that is what ships. When it does not, the value com
 from the table here, and the record says so with `<field>_source: "translation"`.
 
 One file per package, `translations/<package>.json`, plus one shared
-`glossary.json`. The writer (`scripts/lib/v2-transforms.mjs`, or for pharmacies its
-own `packages/pharmacies/scripts/fetch.mjs`) applies the table on every re-emit, and the validator (`scripts/validate-packages.mjs`) refuses a record
+`glossary.json`. The writer (`scripts/lib/v2-transforms.mjs`, or a package's own
+`fetch.mjs` for the files it writes itself: pharmacies, and buses `shapes.json` and
+`operators.json`) applies the table on every re-emit, and the validator (`scripts/validate-packages.mjs`) refuses a record
 whose table field is missing a language or its `_source`.
 
 ## Table format
@@ -35,8 +36,10 @@ whose table field is missing a language or its `_source`.
 }
 ```
 
-A field may name a `file` (such as `"postoffices.json"`): it then applies to that
-file of the package only, and the package's other files are left alone.
+A field may name a `file` (such as `"postoffices.json"`), or a list of them: it then
+applies to those files of the package only, and the package's other files are left
+alone. Two fields can so fill the same label from different source text: buses Lines
+translate their Latin `name`, Operators their French `name_fr` (#610).
 
 `draft` (optional): `true` while the table is being written and reviewed. The
 writer ignores a draft table, so the values it has no checked entry for yet are not
