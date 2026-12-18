@@ -1152,3 +1152,15 @@ another carrier goes in `MISCITED` (section 8). Suspended legs still ship on
 their suspension page. The legs this first removed are in
 `verification-2026-12-18.md`, handed to the July test (#663).
 
+
+## 43. The July test settles every table row (2026-12-18)
+
+A Wikipedia table row reaches `routes()` only through a curated record. Every
+row is curated, suspended (`SUSPENDED`), carried by another Airline
+(`OPERATED_BY_OTHERS`), or failed (`FAILED_JULY_TEST`, with its reason). The
+build fails if a row would ship as `unclear`, so a new table row must go
+through the section 2 test before it ships. A failed entry that no table row
+reaches also fails the build. A flight number that alternates airports (AH 1286
+Tlemcen to CDG or Orly), or a leg served by two numbers, ships with null `days`.
+Planned routes keep `unclear` until they fly (section 10). The first pass is in
+`verification-2026-12-18-july-test.md`.

@@ -1,5 +1,40 @@
 [
   {
+    "id": "aae-cdg",
+    "from": "AAE",
+    "to": "CDG",
+    "carrier": "AH",
+    "flight": "AH 1544",
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1544/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1544/"
+    ],
+    "great_circle_km": 1420
+  },
+  {
+    "id": "aae-ist",
+    "from": "AAE",
+    "to": "IST",
+    "carrier": "AH",
+    "flight": "AH 3020",
+    "status": "active",
+    "days": [
+      "wed",
+      "sun"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah3020/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah3020/"
+    ],
+    "great_circle_km": 1867
+  },
+  {
     "id": "aae-jed",
     "from": "AAE",
     "to": "JED",
@@ -33,6 +68,48 @@
       "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"
     ],
     "great_circle_km": 1016
+  },
+  {
+    "id": "aae-mrs",
+    "from": "AAE",
+    "to": "MRS",
+    "carrier": "AH",
+    "flight": "AH 1150",
+    "status": "active",
+    "days": [
+      "sun",
+      "mon",
+      "tue",
+      "thu",
+      "fri"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1150/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1150/"
+    ],
+    "great_circle_km": 768
+  },
+  {
+    "id": "aae-ory",
+    "from": "AAE",
+    "to": "ORY",
+    "carrier": "AH",
+    "flight": "AH 1144",
+    "status": "active",
+    "days": [
+      "wed",
+      "fri"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1144/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1144/",
+      "https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals"
+    ],
+    "great_circle_km": 1396
   },
   {
     "id": "abv-alg",
@@ -108,14 +185,18 @@
     "from": "ALG",
     "to": "ABJ",
     "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
-    "days": null,
+    "flight": "AH 5318",
+    "status": "active",
+    "days": [
+      "mon",
+      "wed",
+      "fri"
+    ],
     "evidence": "listed",
     "planned": false,
-    "source": "https://www.air-journal.fr/2018-08-19-air-algerie-senvole-vers-le-cameroun-et-le-gabon-5203190.html",
+    "source": "https://ph.trip.com/flights/status-ah5318/",
     "sources": [
-      "https://www.air-journal.fr/2018-08-19-air-algerie-senvole-vers-le-cameroun-et-le-gabon-5203190.html"
+      "https://ph.trip.com/flights/status-ah5318/"
     ],
     "great_circle_km": 3571
   },
@@ -138,22 +219,6 @@
     "great_circle_km": 3106
   },
   {
-    "id": "alg-add",
-    "from": "ALG",
-    "to": "ADD",
-    "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
-    "days": null,
-    "evidence": "listed",
-    "planned": false,
-    "source": "https://al24news.dz/fr/transport-aerien-lancement-du-premier-vol-de-la-ligne-directe-alger-addis-abeba/",
-    "sources": [
-      "https://al24news.dz/fr/transport-aerien-lancement-du-premier-vol-de-la-ligne-directe-alger-addis-abeba/"
-    ],
-    "great_circle_km": 4726
-  },
-  {
     "id": "alg-alc",
     "from": "ALG",
     "to": "ALC",
@@ -168,22 +233,6 @@
       "https://www.airalgerie.dz/decouvrir/nos-destinations/"
     ],
     "great_circle_km": 376
-  },
-  {
-    "id": "alg-ayt",
-    "from": "ALG",
-    "to": "AYT",
-    "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
-    "days": null,
-    "evidence": "listed",
-    "planned": false,
-    "source": "https://www.visa-algerie.com/air-algerie-lance-une-promo-vers-une-magnifique-destination-populaire-3-raisons-de-reserver/",
-    "sources": [
-      "https://www.visa-algerie.com/air-algerie-lance-une-promo-vers-une-magnifique-destination-populaire-3-raisons-de-reserver/"
-    ],
-    "great_circle_km": 2448
   },
   {
     "id": "alg-bcn",
@@ -506,13 +555,14 @@
     "to": "FRA",
     "carrier": "AH",
     "flight": null,
-    "status": "unclear",
+    "status": "active",
     "days": null,
     "evidence": "listed",
     "planned": false,
-    "source": "https://www.air-journal.fr/2025-08-29-air-algerie-etend-son-reseau-a-linternational-desservant-addis-abeba-et-guangzhou-5265040.html",
+    "source": "https://www.air-journal.fr/2026-09-16-air-algerie-ouvre-alger-berlin-une-liaison-directe-attendue-depuis-2014-5277525.html",
     "sources": [
-      "https://www.air-journal.fr/2025-08-29-air-algerie-etend-son-reseau-a-linternational-desservant-addis-abeba-et-guangzhou-5265040.html"
+      "https://www.air-journal.fr/2026-09-16-air-algerie-ouvre-alger-berlin-une-liaison-directe-attendue-depuis-2014-5277525.html",
+      "https://observalgerie.com/2026/05/02/voyage/air-algerie-attention-a-ce-changement-a-laeroport-de-francfort/"
     ],
     "great_circle_km": 1543
   },
@@ -543,13 +593,14 @@
     "to": "HRG",
     "carrier": "AH",
     "flight": null,
-    "status": "unclear",
+    "status": "seasonal",
     "days": null,
     "evidence": "verified",
     "planned": false,
-    "source": "https://www.observalgerie.com/",
+    "source": "https://observalgerie.com/2026/07/26/voyage/air-algerie-le-1er-vol-charter-alger-hurghada-effectue/",
     "sources": [
-      "https://www.observalgerie.com/"
+      "https://observalgerie.com/2026/07/26/voyage/air-algerie-le-1er-vol-charter-alger-hurghada-effectue/",
+      "https://www.aeroroutes.com/eng/250722-ah3q25eg"
     ],
     "great_circle_km": 3058
   },
@@ -574,13 +625,16 @@
     "from": "ALG",
     "to": "JED",
     "carrier": "AH",
-    "flight": "AH 486",
-    "status": "unclear",
-    "days": null,
+    "flight": "AH 484",
+    "status": "active",
+    "days": [
+      "tue"
+    ],
     "evidence": "verified",
     "planned": false,
-    "source": "https://www.flightradar24.com/data/flights/ah486",
+    "source": "https://ph.trip.com/flights/status-ah484/",
     "sources": [
+      "https://ph.trip.com/flights/status-ah484/",
       "https://www.flightradar24.com/data/flights/ah486"
     ],
     "great_circle_km": 3838
@@ -817,22 +871,6 @@
     "great_circle_km": 2976
   },
   {
-    "id": "alg-nim",
-    "from": "ALG",
-    "to": "NIM",
-    "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
-    "days": null,
-    "evidence": "listed",
-    "planned": false,
-    "source": "https://news.radioalgerie.dz/fr/node/72797",
-    "sources": [
-      "https://news.radioalgerie.dz/fr/node/72797"
-    ],
-    "great_circle_km": 2584
-  },
-  {
     "id": "alg-nkc",
     "from": "ALG",
     "to": "NKC",
@@ -863,22 +901,6 @@
       "https://www.nantes.aeroport.fr/fr/air-algerie"
     ],
     "great_circle_km": 1228
-  },
-  {
-    "id": "alg-opo",
-    "from": "ALG",
-    "to": "OPO",
-    "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
-    "days": null,
-    "evidence": "listed",
-    "planned": false,
-    "source": "https://www.dzairdaily.com/une-nouvelle-ville-deurope-bientot-desservie-par-air-algerie/",
-    "sources": [
-      "https://www.dzairdaily.com/une-nouvelle-ville-deurope-bientot-desservie-par-air-algerie/"
-    ],
-    "great_circle_km": 1144
   },
   {
     "id": "alg-ory",
@@ -1140,14 +1162,15 @@
     "from": "BJA",
     "to": "CDG",
     "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
+    "flight": "AH 1114",
+    "status": "active",
     "days": null,
     "evidence": "listed",
     "planned": false,
-    "source": "https://www.parisaeroport.fr/en/passengers/flights/airlines/ah",
+    "source": "https://ph.trip.com/flights/status-ah1114/",
     "sources": [
-      "https://www.parisaeroport.fr/en/passengers/flights/airlines/ah"
+      "https://ph.trip.com/flights/status-ah1114/",
+      "https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals"
     ],
     "great_circle_km": 1382
   },
@@ -1168,6 +1191,47 @@
     "great_circle_km": 1002
   },
   {
+    "id": "bja-mrs",
+    "from": "BJA",
+    "to": "MRS",
+    "carrier": "AH",
+    "flight": "AH 1196",
+    "status": "active",
+    "days": [
+      "thu",
+      "sun"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1196/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1196/"
+    ],
+    "great_circle_km": 748
+  },
+  {
+    "id": "bja-ory",
+    "from": "BJA",
+    "to": "ORY",
+    "carrier": "AH",
+    "flight": "AH 1112",
+    "status": "active",
+    "days": [
+      "thu",
+      "fri",
+      "sat",
+      "sun"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1112/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1112/",
+      "https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals"
+    ],
+    "great_circle_km": 1354
+  },
+  {
     "id": "blj-lys",
     "from": "BLJ",
     "to": "LYS",
@@ -1182,6 +1246,24 @@
       "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"
     ],
     "great_circle_km": 1113
+  },
+  {
+    "id": "blj-mrs",
+    "from": "BLJ",
+    "to": "MRS",
+    "carrier": "AH",
+    "flight": "AH 1106",
+    "status": "active",
+    "days": [
+      "mon"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1106/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1106/"
+    ],
+    "great_circle_km": 859
   },
   {
     "id": "blj-ory",
@@ -1248,6 +1330,24 @@
     "great_circle_km": 1582
   },
   {
+    "id": "bsk-cdg",
+    "from": "BSK",
+    "to": "CDG",
+    "carrier": "AH",
+    "flight": "AH 1124",
+    "status": "active",
+    "days": [
+      "sat"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1124/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1124/"
+    ],
+    "great_circle_km": 1602
+  },
+  {
     "id": "bsk-lys",
     "from": "BSK",
     "to": "LYS",
@@ -1262,22 +1362,6 @@
       "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"
     ],
     "great_circle_km": 1217
-  },
-  {
-    "id": "bsk-ory",
-    "from": "BSK",
-    "to": "ORY",
-    "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
-    "days": null,
-    "evidence": "listed",
-    "planned": false,
-    "source": "https://web.archive.org/web/20110221154249/http://www.airalgerie.dz/",
-    "sources": [
-      "https://web.archive.org/web/20110221154249/http://www.airalgerie.dz/"
-    ],
-    "great_circle_km": 1574
   },
   {
     "id": "bud-alg",
@@ -1430,6 +1514,25 @@
     "great_circle_km": 1511
   },
   {
+    "id": "cfk-cdg",
+    "from": "CFK",
+    "to": "CDG",
+    "carrier": "AH",
+    "flight": "AH 1148",
+    "status": "active",
+    "days": [
+      "wed",
+      "sat"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1148/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1148/"
+    ],
+    "great_circle_km": 1426
+  },
+  {
     "id": "cfk-mrs",
     "from": "CFK",
     "to": "MRS",
@@ -1472,6 +1575,27 @@
     "great_circle_km": 3459
   },
   {
+    "id": "czl-cdg",
+    "from": "CZL",
+    "to": "CDG",
+    "carrier": "AH",
+    "flight": "AH 1528",
+    "status": "active",
+    "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1528/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1528/"
+    ],
+    "great_circle_km": 1453
+  },
+  {
     "id": "czl-etz",
     "from": "CZL",
     "to": "ETZ",
@@ -1511,20 +1635,22 @@
     "great_circle_km": 1989
   },
   {
-    "id": "czl-lil",
+    "id": "czl-jed",
     "from": "CZL",
-    "to": "LIL",
+    "to": "JED",
     "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
-    "days": null,
+    "flight": "AH 468",
+    "status": "active",
+    "days": [
+      "wed"
+    ],
     "evidence": "listed",
     "planned": false,
-    "source": "https://www.routesonline.com/news/38/airlineroute/285075/air-algerie-adds-constantine-lille-from-late-oct-2019/",
+    "source": "https://ph.trip.com/flights/status-ah468/",
     "sources": [
-      "https://www.routesonline.com/news/38/airlineroute/285075/air-algerie-adds-constantine-lille-from-late-oct-2019/"
+      "https://ph.trip.com/flights/status-ah468/"
     ],
-    "great_circle_km": 1613
+    "great_circle_km": 3533
   },
   {
     "id": "czl-lys",
@@ -1543,20 +1669,63 @@
     "great_circle_km": 1058
   },
   {
+    "id": "czl-med",
+    "from": "CZL",
+    "to": "MED",
+    "carrier": "AH",
+    "flight": "AH 326",
+    "status": "active",
+    "days": [
+      "thu"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah326/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah326/"
+    ],
+    "great_circle_km": 3409
+  },
+  {
     "id": "czl-mir",
     "from": "CZL",
     "to": "MIR",
     "carrier": "AH",
     "flight": null,
-    "status": "unclear",
+    "status": "seasonal",
     "days": null,
     "evidence": "listed",
     "planned": false,
-    "source": "https://www.aaco.org/media-center/news/aaco-members/air-algerie-commences-constantine-monastir-and-algiers-luanda-services-in-june-2026",
+    "source": "https://www.lapresse.tn/2026/06/26/ete-2026-air-algerie-lance-des-vols-vers-une-perle-touristique-tunisienne/",
     "sources": [
+      "https://www.lapresse.tn/2026/06/26/ete-2026-air-algerie-lance-des-vols-vers-une-perle-touristique-tunisienne/",
       "https://www.aaco.org/media-center/news/aaco-members/air-algerie-commences-constantine-monastir-and-algiers-luanda-services-in-june-2026"
     ],
     "great_circle_km": 376
+  },
+  {
+    "id": "czl-mrs",
+    "from": "CZL",
+    "to": "MRS",
+    "carrier": "AH",
+    "flight": "AH 1426",
+    "status": "active",
+    "days": [
+      "sun",
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1426/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1426/"
+    ],
+    "great_circle_km": 805
   },
   {
     "id": "czl-nce",
@@ -1578,6 +1747,26 @@
       "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport"
     ],
     "great_circle_km": 822
+  },
+  {
+    "id": "czl-ory",
+    "from": "CZL",
+    "to": "ORY",
+    "carrier": "AH",
+    "flight": "AH 1122",
+    "status": "active",
+    "days": [
+      "fri",
+      "sat",
+      "sun"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1122/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1122/"
+    ],
+    "great_circle_km": 1427
   },
   {
     "id": "czl-ssh",
@@ -1664,6 +1853,24 @@
       "https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai"
     ],
     "great_circle_km": 5069
+  },
+  {
+    "id": "elu-cdg",
+    "from": "ELU",
+    "to": "CDG",
+    "carrier": "AH",
+    "flight": "AH 1162",
+    "status": "active",
+    "days": [
+      "mon"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1162/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1162/"
+    ],
+    "great_circle_km": 1759
   },
   {
     "id": "etz-alg",
@@ -2293,6 +2500,25 @@
     "great_circle_km": 296
   },
   {
+    "id": "orn-bcn",
+    "from": "ORN",
+    "to": "BCN",
+    "carrier": "AH",
+    "flight": "AH 2018",
+    "status": "active",
+    "days": [
+      "thu",
+      "sun"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah2018/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah2018/"
+    ],
+    "great_circle_km": 673
+  },
+  {
     "id": "orn-bod",
     "from": "ORN",
     "to": "BOD",
@@ -2417,12 +2643,36 @@
     "great_circle_km": 967
   },
   {
+    "id": "orn-mrs",
+    "from": "ORN",
+    "to": "MRS",
+    "carrier": "AH",
+    "flight": "AH 1068",
+    "status": "active",
+    "days": [
+      "sun",
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://ph.trip.com/flights/status-ah1068/",
+    "sources": [
+      "https://ph.trip.com/flights/status-ah1068/"
+    ],
+    "great_circle_km": 1002
+  },
+  {
     "id": "orn-ssh",
     "from": "ORN",
     "to": "SSH",
     "carrier": "AH",
     "flight": null,
-    "status": "unclear",
+    "status": "seasonal",
     "days": null,
     "evidence": "listed",
     "planned": false,
@@ -2633,22 +2883,6 @@
     "great_circle_km": 1445
   },
   {
-    "id": "qsf-lil",
-    "from": "QSF",
-    "to": "LIL",
-    "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
-    "days": null,
-    "evidence": "listed",
-    "planned": false,
-    "source": "https://www.air-journal.fr/2025-01-06-asl-airlines-france-lance-une-ligne-entre-lille-et-toulon-5260220.html",
-    "sources": [
-      "https://www.air-journal.fr/2025-01-06-asl-airlines-france-lance-une-ligne-entre-lille-et-toulon-5260220.html"
-    ],
-    "great_circle_km": 1610
-  },
-  {
     "id": "qsf-lys",
     "from": "QSF",
     "to": "LYS",
@@ -2742,20 +2976,20 @@
     "great_circle_km": 1365
   },
   {
-    "id": "tlm-lil",
+    "id": "tlm-cdg",
     "from": "TLM",
-    "to": "LIL",
+    "to": "CDG",
     "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
+    "flight": "AH 1286",
+    "status": "active",
     "days": null,
     "evidence": "listed",
     "planned": false,
-    "source": "https://www.air-journal.fr/2025-01-06-asl-airlines-france-lance-une-ligne-entre-lille-et-toulon-5260220.html",
+    "source": "https://www.trip.com/flights/status-ah1286/",
     "sources": [
-      "https://www.air-journal.fr/2025-01-06-asl-airlines-france-lance-une-ligne-entre-lille-et-toulon-5260220.html"
+      "https://www.trip.com/flights/status-ah1286/"
     ],
-    "great_circle_km": 1768
+    "great_circle_km": 1590
   },
   {
     "id": "tlm-lys",
@@ -2790,6 +3024,22 @@
       "https://www.marseille.aeroport.fr/vols-et-destinations/destinations/toutes-les-destinations/afrique/algerie/tlemcen"
     ],
     "great_circle_km": 1098
+  },
+  {
+    "id": "tlm-ory",
+    "from": "TLM",
+    "to": "ORY",
+    "carrier": "AH",
+    "flight": "AH 1286",
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.trip.com/flights/status-ah1286/",
+    "sources": [
+      "https://www.trip.com/flights/status-ah1286/"
+    ],
+    "great_circle_km": 1557
   },
   {
     "id": "tls-czl",

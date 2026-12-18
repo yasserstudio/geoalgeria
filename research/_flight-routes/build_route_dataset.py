@@ -431,8 +431,12 @@ VERIFIED = [
      "source": "https://www.aeroroutes.com/eng/260102-ahapr26bud"},
     {"from": "BUD", "to": "ALG", "flight": "AH 2028", "status": "active",
      "source": "https://www.aeroroutes.com/eng/260102-ahapr26bud"},
-    {"from": "ALG", "to": "HRG", "status": "unclear",
-     "source": "https://www.observalgerie.com/"},
+    # Hurghada is a summer charter. The bare observalgerie.com homepage named no
+    # route; the July test (#663) cites the report of the first 2026 charter, with
+    # the 2025 summer charter filing behind it.
+    {"from": "ALG", "to": "HRG", "status": "seasonal",
+     "source": "https://observalgerie.com/2026/07/26/voyage/air-algerie-le-1er-vol-charter-alger-hurghada-effectue/",
+     "extra_sources": ["https://www.aeroroutes.com/eng/250722-ah3q25eg"]},
     {"from": "ORN", "to": "IST", "flight": "AH 3024", "status": "active",
      "source": "https://www.aeroroutes.com/"},
     # The African long-haul block, AH 53xx, on Air Algérie's own metal: neither
@@ -933,12 +937,16 @@ VERIFIED = [
     {"from": "AAE", "to": "JED", "flight": "AH 486", "status": "active",
      "days": ["mon", "wed"],
      "source": AAE_JED_FR24},
-    # Algiers to Jeddah on the same number: one Landed rotation, Sat 21 Nov 2026
-    # (7T-VKJ). Air Algerie metal on the pair retires the OPERATED_BY_OTHERS entry
-    # (section 39, Owner decision 2026-11-28). One rotation is no weekly pattern,
-    # so `unclear` with null days until the history repeats.
-    {"from": "ALG", "to": "JED", "flight": "AH 486", "status": "unclear",
-     "source": AAE_JED_FR24},
+    # Algiers to Jeddah. AH 486 landed here once, Sat 21 Nov 2026 (7T-VKJ), which
+    # retired the OPERATED_BY_OTHERS entry (section 39, Owner decision
+    # 2026-11-28). The July test (#663) found the weekly flight: AH 484, landed
+    # ALG to JED on Tue 24 Nov, 1, 8 and 15 Dec 2026 on its tracker history, while
+    # AH 486's history from 30 Nov is Annaba to Jeddah only. The 21 Nov rotation
+    # was a one-off on Annaba's number.
+    {"from": "ALG", "to": "JED", "flight": "AH 484", "status": "active",
+     "days": ["tue"],
+     "source": "https://ph.trip.com/flights/status-ah484/",
+     "extra_sources": [AAE_JED_FR24]},
     # Algiers to Bordeaux, the outbound BOD-ALG has long had.
     {"from": "ALG", "to": "BOD", "flight": "AH 1190", "status": "active",
      "days": ["sat", "sun"],
@@ -1094,6 +1102,96 @@ LISTED = [
      "source": "https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai"},
     {"from": "DXB", "to": "ALG", "status": "suspended", "evidence": "listed",
      "source": "https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai"},
+    # The July test (#663, collection-rules.md section 43). Each leg below landed
+    # on dated rows of its flight's tracker history between 23 Nov and 18 Dec
+    # 2026 (section 36), read 2026-12-18. `days` are the weekdays observed, never
+    # mirrored; a leg served by two numbers, or a number that alternates
+    # airports, gets null days. The Paris rows the Owner also saw on Paris
+    # Aéroport's arrivals board that day carry it as a second source. They stay
+    # `listed`: a tracker confirms operator and direction but this pass did not
+    # read block times.
+    {"from": "AAE", "to": "CDG", "flight": "AH 1544", "status": "active", "evidence": "listed",
+     "days": None,
+     "source": "https://ph.trip.com/flights/status-ah1544/"},
+    {"from": "AAE", "to": "ORY", "flight": "AH 1144", "status": "active", "evidence": "listed",
+     "days": ["wed", "fri"],
+     "source": "https://ph.trip.com/flights/status-ah1144/",
+     "extra_sources": ["https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals"]},
+    {"from": "AAE", "to": "MRS", "flight": "AH 1150", "status": "active", "evidence": "listed",
+     "days": ["sun", "mon", "tue", "thu", "fri"],
+     "source": "https://ph.trip.com/flights/status-ah1150/"},
+    {"from": "AAE", "to": "IST", "flight": "AH 3020", "status": "active", "evidence": "listed",
+     "days": ["wed", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah3020/"},
+    {"from": "BJA", "to": "ORY", "flight": "AH 1112", "status": "active", "evidence": "listed",
+     "days": ["thu", "fri", "sat", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah1112/",
+     "extra_sources": ["https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals"]},
+    {"from": "BJA", "to": "CDG", "flight": "AH 1114", "status": "active", "evidence": "listed",
+     "days": None,
+     "source": "https://ph.trip.com/flights/status-ah1114/",
+     "extra_sources": ["https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals"]},
+    {"from": "BJA", "to": "MRS", "flight": "AH 1196", "status": "active", "evidence": "listed",
+     "days": ["thu", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah1196/"},
+    {"from": "BLJ", "to": "MRS", "flight": "AH 1106", "status": "active", "evidence": "listed",
+     "days": ["mon"],
+     "source": "https://ph.trip.com/flights/status-ah1106/"},
+    # Biskra's Paris outbound lands at Charles de Gaulle; the table's BSK-ORY row
+    # failed the test (FAILED_JULY_TEST). ORY-BSK AH 1125 comes home to Orly.
+    {"from": "BSK", "to": "CDG", "flight": "AH 1124", "status": "active", "evidence": "listed",
+     "days": ["sat"],
+     "source": "https://ph.trip.com/flights/status-ah1124/"},
+    {"from": "CFK", "to": "CDG", "flight": "AH 1148", "status": "active", "evidence": "listed",
+     "days": ["wed", "sat"],
+     "source": "https://ph.trip.com/flights/status-ah1148/"},
+    {"from": "CZL", "to": "CDG", "flight": "AH 1528", "status": "active", "evidence": "listed",
+     "days": ["mon", "tue", "wed", "thu"],
+     "source": "https://ph.trip.com/flights/status-ah1528/"},
+    {"from": "CZL", "to": "ORY", "flight": "AH 1122", "status": "active", "evidence": "listed",
+     "days": ["fri", "sat", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah1122/"},
+    {"from": "CZL", "to": "MRS", "flight": "AH 1426", "status": "active", "evidence": "listed",
+     "days": ["sun", "mon", "tue", "wed", "thu", "fri", "sat"],
+     "source": "https://ph.trip.com/flights/status-ah1426/"},
+    {"from": "CZL", "to": "JED", "flight": "AH 468", "status": "active", "evidence": "listed",
+     "days": ["wed"],
+     "source": "https://ph.trip.com/flights/status-ah468/"},
+    {"from": "CZL", "to": "MED", "flight": "AH 326", "status": "active", "evidence": "listed",
+     "days": ["thu"],
+     "source": "https://ph.trip.com/flights/status-ah326/"},
+    {"from": "ELU", "to": "CDG", "flight": "AH 1162", "status": "active", "evidence": "listed",
+     "days": ["mon"],
+     "source": "https://ph.trip.com/flights/status-ah1162/"},
+    {"from": "ORN", "to": "MRS", "flight": "AH 1068", "status": "active", "evidence": "listed",
+     "days": ["sun", "mon", "tue", "wed", "thu", "fri", "sat"],
+     "source": "https://ph.trip.com/flights/status-ah1068/"},
+    {"from": "ORN", "to": "BCN", "flight": "AH 2018", "status": "active", "evidence": "listed",
+     "days": ["thu", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah2018/"},
+    {"from": "TLM", "to": "CDG", "flight": "AH 1286", "status": "active", "evidence": "listed",
+     "days": None,
+     "source": "https://www.trip.com/flights/status-ah1286/"},
+    {"from": "TLM", "to": "ORY", "flight": "AH 1286", "status": "active", "evidence": "listed",
+     "days": None,
+     "source": "https://www.trip.com/flights/status-ah1286/"},
+    {"from": "ALG", "to": "ABJ", "flight": "AH 5318", "status": "active", "evidence": "listed",
+     "days": ["mon", "wed", "fri"],
+     "source": "https://ph.trip.com/flights/status-ah5318/"},
+    # Frankfurt: Reported (section 9). Air-journal on 16 Sep 2026 names "les quatre
+    # fréquences hebdomadaires déjà opérées par Air Algérie vers Francfort", and
+    # Observ Algérie on 2 May 2026 reports the airline's terminal move there.
+    {"from": "ALG", "to": "FRA", "status": "active", "evidence": "listed",
+     "source": "https://www.air-journal.fr/2026-09-16-air-algerie-ouvre-alger-berlin-une-liaison-directe-attendue-depuis-2014-5277525.html",
+     "extra_sources": ["https://observalgerie.com/2026/05/02/voyage/air-algerie-attention-a-ce-changement-a-laeroport-de-francfort/"]},
+    # Monastir: summer 2026, first flight 22 Jun, two a week to 9 Oct (La Presse,
+    # 26 Jun 2026), and the Arab Air Carriers' Organization's launch notice.
+    {"from": "CZL", "to": "MIR", "status": "seasonal", "evidence": "listed",
+     "source": "https://www.lapresse.tn/2026/06/26/ete-2026-air-algerie-lance-des-vols-vers-une-perle-touristique-tunisienne/",
+     "extra_sources": ["https://www.aaco.org/media-center/news/aaco-members/air-algerie-commences-constantine-monastir-and-algiers-luanda-services-in-june-2026"]},
+    # Sharm el-Sheikh from Oran: the summer charter filing.
+    {"from": "ORN", "to": "SSH", "status": "seasonal", "evidence": "listed",
+     "source": "https://www.aeroroutes.com/eng/250722-ah3q25eg"},
 ]
 
 
@@ -1437,11 +1535,10 @@ WITHDRAWN = set()
 #            d'ouvrir des vols vers Delhi et Shanghai des l'hiver prochain" on its
 #            Beirut row. It is about Delhi and Shanghai, not Beirut. Removed
 #            2026-11-21; the row's `source` stays the APS suspension notice.
+#   AAE-CDG  The table cited an air-journal piece about ASL Airlines France (#661).
+#            The entry went 2026-12-18 when the July test (#663) put Air Algérie's
+#            own AH 1544 on the leg, which shadows the table row.
 MISCITED = {
-    # The table's Air Algérie row cites an air-journal piece about ASL Airlines
-    # France, another carrier. Paris Aéroport's board (2026-12-18) shows ASL on
-    # CDG-Annaba and Air Algérie at Orly (#661).
-    ("AAE", "CDG"): "https://www.air-journal.fr/2026-01-23-asl-airlines-france-plus-de-50-vols-par-semaine-vers-lalgerie-a-lete-2026-lancement-du-paiement-en-10-fois-5272491.html",
     ("ALG", "BEY"): "https://algerie-eco.com/2026/06/20/air-algerie-prevoit-douvrir-des-vols-vers-delhi-et-shanghai-des-lhiver-prochain/",
 }
 
@@ -1460,6 +1557,20 @@ MISCITED = {
 #            when one appears it cannot land on Tripoli International beside the
 #            Mitiga rows and have the map draw both.
 AIRPORT_CORRECTED = {("BLJ", "CDG"), ("ALG", "TIP")}
+
+# Pairs the July test (#663, collection-rules.md section 43) removed: the table
+# lists them with a citation, but nothing shows the leg flying in about the last
+# 24 months or a published forward schedule (section 2). The reason is the
+# record; the dated note is verification-2026-12-18-july-test.md. A key no table
+# row carries fails the build, so a stale entry cannot sit here.
+FAILED_JULY_TEST = {
+    ("ALG", "ADD"): "filed as Algiers-N'Djamena-Addis Ababa (AeroRoutes 6 Dec 2025), not a nonstop; ALG-NDJ ships",
+    ("ALG", "AYT"): "one promo post, no schedule and no flight seen (Insufficient, section 9)",
+    ("ALG", "NIM"): "no report of the leg flying since the 2023 announcement, and no schedule",
+    ("ALG", "OPO"): "announced as coming soon; no launch, flight or schedule found",
+    ("BSK", "ORY"): "cited to a 2011 airline page; Biskra's Paris outbound AH 1124 lands at CDG",
+    ("CZL", "LIL"): "cited to a 2019 launch; no landed outbound found, LIL-CZL alone is no evidence",
+}
 
 # Legs a citable, dated source says are not operating on AS_OF. The map is
 # structural (section 2), so a suspension DIMS the arc and never deletes it: the
@@ -1526,6 +1637,11 @@ OPERATED_BY_OTHERS = {
     # ALG-AMM stays out. The exclusion was never about the endpoint, it was about a
     # leg, which is why it survives the triangle rather than being repealed by it.
     ("ALG", "AMM"),   # RJ 0518, Royal Jordanian
+    # Lille to Sétif and Tlemcen: the table's Air Algérie rows cite air-journal's
+    # 6 Jan 2025 piece on ASL Airlines France, and ASL's own site sells the
+    # Lille-Sétif nonstop. No Air Algérie flight on either pair (#663).
+    ("QSF", "LIL"),   # ASL Airlines France
+    ("TLM", "LIL"),   # ASL Airlines France
     # ALG-FCO was here, on a 14 Aug country-form probe that returned ONE Algeria to
     # Italy flight, ITA Airways, and no Air Algérie leg from any Algerian airport.
     # Removed 2026-10-09. It was a false negative, and the instructive part is
@@ -1653,6 +1769,7 @@ def main():
         add_curated_route(record, planned_routes, record["evidence"])
 
     miscited_used = set()
+    failed_used = set()
     for r in wiki:
         if r["carrier"] != "Air Algérie":
             continue
@@ -1670,6 +1787,9 @@ def main():
         # A withdrawal removes the pair for good, so the Wikipedia table must not
         # put it back as a `listed` row the way it would any other absent pair.
         if key in WITHDRAWN or key in AIRPORT_CORRECTED:
+            skipped["withdrawn"].append(key); continue
+        if key in FAILED_JULY_TEST:
+            failed_used.add(key)
             skipped["withdrawn"].append(key); continue
         if frm not in ep or to not in ep:
             skipped["no_endpoint"].append(key); continue
@@ -1709,6 +1829,18 @@ def main():
     for key in MISCITED.keys() - miscited_used:
         raise SystemExit(f"{key[0]}-{key[1]}: MISCITED names a url no table row "
                          f"cites; drop the entry")
+    for key in FAILED_JULY_TEST.keys() - failed_used:
+        raise SystemExit(f"{key[0]}-{key[1]}: FAILED_JULY_TEST names a pair no table "
+                         f"row reaches; drop the entry")
+    # The July test settles every table row: a leg is curated, failed, or
+    # suspended. A new table row lands here and must go through the test before
+    # it ships, rather than reaching the map as `unclear` (#663).
+    # A suspended table row is settled too: the override below sets its status.
+    untested = [f"{r['from']}-{r['to']}" for r in routes
+                if r["status"] == "unclear" and (r["from"], r["to"]) not in SUSPENDED]
+    if untested:
+        raise SystemExit(f"{' '.join(untested)}: unclear; put the leg through the July "
+                         f"test (collection-rules.md section 43)")
 
     # Suspensions are applied last, over whichever collection carries the pair, so
     # a citable "this is not flying" only has to name the leg. A key that matches

@@ -27,15 +27,6 @@
     "country": "NG"
   },
   {
-    "iata": "ADD",
-    "name": "Aéroport international de Bole",
-    "name_en": "Addis Ababa Bole International Airport",
-    "name_ar": "مطار أديس أبابا بولي الدولي",
-    "lat": 8.97789,
-    "lng": 38.799301,
-    "country": "ET"
-  },
-  {
     "iata": "ALC",
     "name": "Aéroport d'Alicante",
     "name_en": "Alicante Airport",
@@ -70,15 +61,6 @@
     "lat": 37.936401,
     "lng": 23.9445,
     "country": "GR"
-  },
-  {
-    "iata": "AYT",
-    "name": "Aéroport d'Antalya",
-    "name_en": "Antalya Airport",
-    "name_ar": "مطار أنطاليا",
-    "lat": 36.898701,
-    "lng": 30.800501,
-    "country": "TR"
   },
   {
     "iata": "BCN",
@@ -288,6 +270,15 @@
     "country": "AE"
   },
   {
+    "iata": "ELU",
+    "name": "Aéroport d’El Oued/Guemar",
+    "name_en": "Guemar Airport",
+    "name_ar": "مطار الوادي - قمار",
+    "lat": 33.507414582460555,
+    "lng": 6.784868996915831,
+    "country": "DZ"
+  },
+  {
     "iata": "ETZ",
     "name": "Aéroport de Metz-Nancy-Lorraine",
     "name_en": "Metz-Nancy-Lorraine Airport",
@@ -450,6 +441,15 @@
     "country": "OM"
   },
   {
+    "iata": "MED",
+    "name": "Aéroport international Prince Mohammad Bin Abdulaziz",
+    "name_en": "Prince Mohammad Bin Abdulaziz International Airport",
+    "name_ar": "مطار الأمير محمد بن عبد العزيز الدولي",
+    "lat": 24.5534,
+    "lng": 39.705101,
+    "country": "SA"
+  },
+  {
     "iata": "MIR",
     "name": "Aéroport international de Monastir Habib-Bourguiba",
     "name_en": "Monastir Habib Bourguiba International Airport",
@@ -513,15 +513,6 @@
     "country": "TD"
   },
   {
-    "iata": "NIM",
-    "name": "Aéroport international Diori-Hamani",
-    "name_en": "Diori Hamani International Airport",
-    "name_ar": "مطار ديوري حماني",
-    "lat": 13.4815,
-    "lng": 2.18361,
-    "country": "NE"
-  },
-  {
     "iata": "NKC",
     "name": "Aéroport international de Nouakchott-Oumtounsy",
     "name_en": "Nouakchott - Oumtounsy International Airport",
@@ -538,15 +529,6 @@
     "lat": 47.153198,
     "lng": -1.61073,
     "country": "FR"
-  },
-  {
-    "iata": "OPO",
-    "name": "Aéroport de Porto",
-    "name_en": "Francisco de Sá Carneiro Airport",
-    "name_ar": "مطار بورتو الدولي",
-    "lat": 41.2481002808,
-    "lng": -8.68138980865,
-    "country": "PT"
   },
   {
     "iata": "ORN",
