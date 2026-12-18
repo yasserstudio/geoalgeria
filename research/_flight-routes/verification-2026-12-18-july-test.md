@@ -17,15 +17,15 @@ Sources, read 2026-12-18:
   `paris-arrivals-2026-12-18.receipt.md`.
 - Press and filings named per leg.
 
-## Kept (26)
+## Kept (25)
 
 | Leg | Flight | Status | Days seen | Evidence |
 |---|---|---|---|---|
 | AAE-CDG | AH 1544 | active | null (AH 1144 adds Sundays) | tracker, 7 landed 3-17 Dec |
-| AAE-ORY | AH 1144 | active | wed fri | tracker + Paris board |
-| AAE-MRS | AH 1150 | active | sun mon tue thu fri | tracker |
+| AAE-ORY | AH 1144 | active | null (seen wed fri; AH 1144 alternates with CDG) | tracker + Paris board |
+| AAE-MRS | AH 1150 | active | mon tue thu fri sun | tracker |
 | AAE-IST | AH 3020 | active | wed sun | tracker |
-| BJA-ORY | AH 1112 | active | thu fri sat sun | tracker + Paris board |
+| BJA-ORY | AH 1112 | active | null (seen thu-sun; AH 1112 alternates with CDG) | tracker + Paris board |
 | BJA-CDG | AH 1114 | active | null (AH 1112 adds mon wed) | tracker + Paris board |
 | BJA-MRS | AH 1196 | active | thu sun | tracker |
 | BLJ-MRS | AH 1106 | active | mon | tracker |
@@ -34,7 +34,7 @@ Sources, read 2026-12-18:
 | CZL-CDG | AH 1528 | active | mon tue wed thu | tracker |
 | CZL-ORY | AH 1122 | active | fri sat sun | tracker |
 | CZL-MRS | AH 1426 | active | daily | tracker |
-| CZL-JED | AH 468 | active | wed | tracker (AH 464 the same day) |
+| CZL-JED | AH 468 | active | null (seen wed; AH 464 also serves it) | tracker (AH 464 the same day) |
 | CZL-MED | AH 326 | active | thu | tracker |
 | ELU-CDG | AH 1162 | active | mon | tracker |
 | ORN-MRS | AH 1068 | active | daily | tracker |
@@ -46,7 +46,6 @@ Sources, read 2026-12-18:
 | ALG-FRA | none | active | none | air-journal 16 Sep 2026 + Observ Algérie 2 May 2026 (Reported) |
 | ALG-HRG | none | seasonal | none | Observ Algérie 26 Jul 2026 first charter + AeroRoutes 2025 filing |
 | CZL-MIR | none | seasonal | none | La Presse 26 Jun 2026 (22 Jun to 9 Oct) + AACO notice |
-| ORN-SSH | none | seasonal | none | AeroRoutes 22 Jul 2025 charter filing |
 
 The tracker legs stay `listed`: the tracker confirms operator and direction,
 and this pass did not record block times.
@@ -59,7 +58,7 @@ on AH 484 with the 21 Nov history behind it.
 **AAE-CDG.** #661 removed it as an ASL leg on a miscited article. AH 1544 is Air
 Algérie metal, so the `MISCITED` entry goes with it.
 
-## Removed (11)
+## Removed (12)
 
 | Leg | Reason |
 |---|---|
@@ -69,11 +68,12 @@ Algérie metal, so the `MISCITED` entry goes with it.
 | ALG-OPO | Announced as "bientôt". No launch, flight or schedule found. |
 | BSK-ORY | Cited to a 2011 airline page. Biskra's Paris outbound AH 1124 lands at CDG. |
 | CZL-LIL | Cited to the 2019 launch. No landed outbound found; LIL-CZL alone is no evidence for this direction. |
-| QSF-LIL | ASL Airlines France flies it (aslairlines.fr Lille-Sétif page). Now in `OPERATED_BY_OTHERS`. |
-| TLM-LIL | Same air-journal ASL citation as QSF-LIL. Now in `OPERATED_BY_OTHERS`. The ASL Lille-Tlemcen page was not opened. |
+| QSF-LIL | ASL Airlines France flies it (aslairlines.fr Lille-Sétif page). Now in `OPERATED_BY_OTHERS`. A fare calendar the Owner checked on 18 Dec 2026 shows no direct Lille-Sétif flight for the rest of December 2026, from any carrier, Air Algérie included. That is a silence about one month, not a negative (section 7), and it does not put an Air Algérie flight on the pair. |
+| TLM-LIL | Same air-journal ASL citation as QSF-LIL. Now in `OPERATED_BY_OTHERS`. A fare search the Owner ran on 18 Dec 2026 shows Lille to Tlemcen as an ASL Airlines France nonstop (07:00 to 09:55). That is the other direction, but it is the same carrier on the pair. |
 | DJG-CDG | One outlet (visa-algerie, Oct 2024). Insufficient. Stays out as lead only. |
 | GJL-MRS | One outlet for summer 2025, and a 2024 report that the line was dropped. Stays out as lead only. |
 | ALG-SSH | One 2025 charter filing, nothing for 2026. Stays out as lead only. |
+| ORN-SSH | The same single 2025 AeroRoutes filing as ALG-SSH, one aggregator only (Insufficient, section 9). Now in `FAILED_JULY_TEST`. Kept in the first commit of this pass; the review caught it. |
 
 The six table rows with a citation are in `FAILED_JULY_TEST` in
 `build_route_dataset.py`, each with its reason. The last three have no citation
@@ -81,7 +81,7 @@ in the table, so the build already leaves them out.
 
 ## Result
 
-- 177 operating legs, up from 166, between 77 airports (11 Algerian, 66
+- 176 operating legs, up from 166, between 77 airports (11 Algerian, 66
   foreign). Gone: ADD, AYT, NIM, OPO. New: El Oued (ELU), Medina (MED).
 - No operating Route is `unclear`. The build now fails if a table row would ship
   as `unclear`. Planned routes keep `unclear` until they fly (section 10).

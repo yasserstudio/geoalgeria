@@ -27,12 +27,12 @@ const KEPT = {
   "tlm-cdg": ["active", "AH 1286"], "tlm-ory": ["active", "AH 1286"],
   "alg-abj": ["active", "AH 5318"], "alg-jed": ["active", "AH 484"],
   "alg-fra": ["active", null],
-  "alg-hrg": ["seasonal", null], "orn-ssh": ["seasonal", null], "czl-mir": ["seasonal", null],
+  "alg-hrg": ["seasonal", null], "czl-mir": ["seasonal", null],
 };
 
 const REMOVED = [
   "alg-add", "alg-ayt", "alg-nim", "alg-opo", "bsk-ory", "czl-lil",
-  "qsf-lil", "tlm-lil", "djg-cdg", "gjl-mrs", "alg-ssh",
+  "qsf-lil", "tlm-lil", "djg-cdg", "gjl-mrs", "alg-ssh", "orn-ssh",
 ];
 
 test("no operating Route is left unclear", () => {
@@ -66,4 +66,9 @@ test("AH 486 is Annaba's Jeddah number; Algiers flies AH 484 on Tuesdays", () =>
 test("Tlemcen's AH 1286 alternates CDG and Orly, so neither leg claims weekdays", () => {
   assert.equal(byId.get("tlm-cdg").days, null);
   assert.equal(byId.get("tlm-ory").days, null);
+});
+
+test("a leg two numbers serve, or a number that alternates airports, claims no weekdays", () => {
+  // AH 1144 and AH 1112 switch between CDG and Orly; Constantine-Jeddah has AH 464 too.
+  for (const id of ["aae-ory", "bja-ory", "czl-jed"]) assert.equal(byId.get(id).days, null, id);
 });

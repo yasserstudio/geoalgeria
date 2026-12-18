@@ -77,11 +77,11 @@
     "flight": "AH 1150",
     "status": "active",
     "days": [
-      "sun",
       "mon",
       "tue",
       "thu",
-      "fri"
+      "fri",
+      "sun"
     ],
     "evidence": "listed",
     "planned": false,
@@ -98,10 +98,7 @@
     "carrier": "AH",
     "flight": "AH 1144",
     "status": "active",
-    "days": [
-      "wed",
-      "fri"
-    ],
+    "days": null,
     "evidence": "listed",
     "planned": false,
     "source": "https://ph.trip.com/flights/status-ah1144/",
@@ -1216,12 +1213,7 @@
     "carrier": "AH",
     "flight": "AH 1112",
     "status": "active",
-    "days": [
-      "thu",
-      "fri",
-      "sat",
-      "sun"
-    ],
+    "days": null,
     "evidence": "listed",
     "planned": false,
     "source": "https://ph.trip.com/flights/status-ah1112/",
@@ -1641,9 +1633,7 @@
     "carrier": "AH",
     "flight": "AH 468",
     "status": "active",
-    "days": [
-      "wed"
-    ],
+    "days": null,
     "evidence": "listed",
     "planned": false,
     "source": "https://ph.trip.com/flights/status-ah468/",
@@ -1711,13 +1701,13 @@
     "flight": "AH 1426",
     "status": "active",
     "days": [
-      "sun",
       "mon",
       "tue",
       "wed",
       "thu",
       "fri",
-      "sat"
+      "sat",
+      "sun"
     ],
     "evidence": "listed",
     "planned": false,
@@ -2650,13 +2640,13 @@
     "flight": "AH 1068",
     "status": "active",
     "days": [
-      "sun",
       "mon",
       "tue",
       "wed",
       "thu",
       "fri",
-      "sat"
+      "sat",
+      "sun"
     ],
     "evidence": "listed",
     "planned": false,
@@ -2665,22 +2655,6 @@
       "https://ph.trip.com/flights/status-ah1068/"
     ],
     "great_circle_km": 1002
-  },
-  {
-    "id": "orn-ssh",
-    "from": "ORN",
-    "to": "SSH",
-    "carrier": "AH",
-    "flight": null,
-    "status": "seasonal",
-    "days": null,
-    "evidence": "listed",
-    "planned": false,
-    "source": "https://www.aeroroutes.com/eng/250722-ah3q25eg",
-    "sources": [
-      "https://www.aeroroutes.com/eng/250722-ah3q25eg"
-    ],
-    "great_circle_km": 3396
   },
   {
     "id": "ory-aae",

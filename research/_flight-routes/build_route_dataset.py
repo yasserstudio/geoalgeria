@@ -1114,17 +1114,17 @@ LISTED = [
      "days": None,
      "source": "https://ph.trip.com/flights/status-ah1544/"},
     {"from": "AAE", "to": "ORY", "flight": "AH 1144", "status": "active", "evidence": "listed",
-     "days": ["wed", "fri"],
+     "days": None,
      "source": "https://ph.trip.com/flights/status-ah1144/",
      "extra_sources": ["https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals"]},
     {"from": "AAE", "to": "MRS", "flight": "AH 1150", "status": "active", "evidence": "listed",
-     "days": ["sun", "mon", "tue", "thu", "fri"],
+     "days": ["mon", "tue", "thu", "fri", "sun"],
      "source": "https://ph.trip.com/flights/status-ah1150/"},
     {"from": "AAE", "to": "IST", "flight": "AH 3020", "status": "active", "evidence": "listed",
      "days": ["wed", "sun"],
      "source": "https://ph.trip.com/flights/status-ah3020/"},
     {"from": "BJA", "to": "ORY", "flight": "AH 1112", "status": "active", "evidence": "listed",
-     "days": ["thu", "fri", "sat", "sun"],
+     "days": None,
      "source": "https://ph.trip.com/flights/status-ah1112/",
      "extra_sources": ["https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals"]},
     {"from": "BJA", "to": "CDG", "flight": "AH 1114", "status": "active", "evidence": "listed",
@@ -1152,10 +1152,10 @@ LISTED = [
      "days": ["fri", "sat", "sun"],
      "source": "https://ph.trip.com/flights/status-ah1122/"},
     {"from": "CZL", "to": "MRS", "flight": "AH 1426", "status": "active", "evidence": "listed",
-     "days": ["sun", "mon", "tue", "wed", "thu", "fri", "sat"],
+     "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
      "source": "https://ph.trip.com/flights/status-ah1426/"},
     {"from": "CZL", "to": "JED", "flight": "AH 468", "status": "active", "evidence": "listed",
-     "days": ["wed"],
+     "days": None,
      "source": "https://ph.trip.com/flights/status-ah468/"},
     {"from": "CZL", "to": "MED", "flight": "AH 326", "status": "active", "evidence": "listed",
      "days": ["thu"],
@@ -1164,7 +1164,7 @@ LISTED = [
      "days": ["mon"],
      "source": "https://ph.trip.com/flights/status-ah1162/"},
     {"from": "ORN", "to": "MRS", "flight": "AH 1068", "status": "active", "evidence": "listed",
-     "days": ["sun", "mon", "tue", "wed", "thu", "fri", "sat"],
+     "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
      "source": "https://ph.trip.com/flights/status-ah1068/"},
     {"from": "ORN", "to": "BCN", "flight": "AH 2018", "status": "active", "evidence": "listed",
      "days": ["thu", "sun"],
@@ -1189,9 +1189,6 @@ LISTED = [
     {"from": "CZL", "to": "MIR", "status": "seasonal", "evidence": "listed",
      "source": "https://www.lapresse.tn/2026/06/26/ete-2026-air-algerie-lance-des-vols-vers-une-perle-touristique-tunisienne/",
      "extra_sources": ["https://www.aaco.org/media-center/news/aaco-members/air-algerie-commences-constantine-monastir-and-algiers-luanda-services-in-june-2026"]},
-    # Sharm el-Sheikh from Oran: the summer charter filing.
-    {"from": "ORN", "to": "SSH", "status": "seasonal", "evidence": "listed",
-     "source": "https://www.aeroroutes.com/eng/250722-ah3q25eg"},
 ]
 
 
@@ -1564,6 +1561,7 @@ AIRPORT_CORRECTED = {("BLJ", "CDG"), ("ALG", "TIP")}
 # record; the dated note is verification-2026-12-18-july-test.md. A key no table
 # row carries fails the build, so a stale entry cannot sit here.
 FAILED_JULY_TEST = {
+    ("ORN", "SSH"): "one 2025 charter filing on one aggregator (AeroRoutes), the same filing that fails ALG-SSH (Insufficient, section 9)",
     ("ALG", "ADD"): "filed as Algiers-N'Djamena-Addis Ababa (AeroRoutes 6 Dec 2025), not a nonstop; ALG-NDJ ships",
     ("ALG", "AYT"): "one promo post, no schedule and no flight seen (Insufficient, section 9)",
     ("ALG", "NIM"): "no report of the leg flying since the 2023 announcement, and no schedule",

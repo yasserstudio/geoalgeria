@@ -1106,11 +1106,11 @@
         "flight": "AH 1150",
         "status": "active",
         "days": [
-          "sun",
           "mon",
           "tue",
           "thu",
-          "fri"
+          "fri",
+          "sun"
         ],
         "evidence": "listed",
         "planned": false,
@@ -1333,10 +1333,7 @@
         "carrier": "AH",
         "flight": "AH 1144",
         "status": "active",
-        "days": [
-          "wed",
-          "fri"
-        ],
+        "days": null,
         "evidence": "listed",
         "planned": false,
         "source": "https://ph.trip.com/flights/status-ah1144/",
@@ -15429,12 +15426,7 @@
         "carrier": "AH",
         "flight": "AH 1112",
         "status": "active",
-        "days": [
-          "thu",
-          "fri",
-          "sat",
-          "sun"
-        ],
+        "days": null,
         "evidence": "listed",
         "planned": false,
         "source": "https://ph.trip.com/flights/status-ah1112/",
@@ -20798,9 +20790,7 @@
         "carrier": "AH",
         "flight": "AH 468",
         "status": "active",
-        "days": [
-          "wed"
-        ],
+        "days": null,
         "evidence": "listed",
         "planned": false,
         "source": "https://ph.trip.com/flights/status-ah468/",
@@ -21692,13 +21682,13 @@
         "flight": "AH 1426",
         "status": "active",
         "days": [
-          "sun",
           "mon",
           "tue",
           "wed",
           "thu",
           "fri",
-          "sat"
+          "sat",
+          "sun"
         ],
         "evidence": "listed",
         "planned": false,
@@ -33755,13 +33745,13 @@
         "flight": "AH 1068",
         "status": "active",
         "days": [
-          "sun",
           "mon",
           "tue",
           "wed",
           "thu",
           "fri",
-          "sat"
+          "sat",
+          "sun"
         ],
         "evidence": "listed",
         "planned": false,
@@ -33772,228 +33762,6 @@
         "great_circle_km": 1002,
         "from_name": "Aéroport d’Oran - Ahmed Benbella",
         "to_name": "Aéroport Marseille-Provence"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -0.61091,
-            35.61833
-          ],
-          [
-            0.16893,
-            35.56583
-          ],
-          [
-            0.94769,
-            35.50831
-          ],
-          [
-            1.72529,
-            35.4458
-          ],
-          [
-            2.50164,
-            35.3783
-          ],
-          [
-            3.27664,
-            35.30585
-          ],
-          [
-            4.05021,
-            35.22847
-          ],
-          [
-            4.82225,
-            35.14617
-          ],
-          [
-            5.59269,
-            35.05899
-          ],
-          [
-            6.36144,
-            34.96694
-          ],
-          [
-            7.12842,
-            34.87007
-          ],
-          [
-            7.89355,
-            34.76838
-          ],
-          [
-            8.65676,
-            34.66193
-          ],
-          [
-            9.41796,
-            34.55073
-          ],
-          [
-            10.17708,
-            34.43482
-          ],
-          [
-            10.93406,
-            34.31423
-          ],
-          [
-            11.68883,
-            34.189
-          ],
-          [
-            12.44132,
-            34.05916
-          ],
-          [
-            13.19147,
-            33.92475
-          ],
-          [
-            13.93921,
-            33.78581
-          ],
-          [
-            14.68449,
-            33.64237
-          ],
-          [
-            15.42726,
-            33.49447
-          ],
-          [
-            16.16745,
-            33.34216
-          ],
-          [
-            16.90502,
-            33.18547
-          ],
-          [
-            17.63992,
-            33.02445
-          ],
-          [
-            18.37211,
-            32.85914
-          ],
-          [
-            19.10154,
-            32.68958
-          ],
-          [
-            19.82816,
-            32.51582
-          ],
-          [
-            20.55195,
-            32.33789
-          ],
-          [
-            21.27287,
-            32.15585
-          ],
-          [
-            21.99088,
-            31.96974
-          ],
-          [
-            22.70596,
-            31.7796
-          ],
-          [
-            23.41807,
-            31.58549
-          ],
-          [
-            24.12718,
-            31.38744
-          ],
-          [
-            24.83329,
-            31.1855
-          ],
-          [
-            25.53636,
-            30.97973
-          ],
-          [
-            26.23638,
-            30.77017
-          ],
-          [
-            26.93333,
-            30.55686
-          ],
-          [
-            27.62719,
-            30.33986
-          ],
-          [
-            28.31796,
-            30.11921
-          ],
-          [
-            29.00562,
-            29.89496
-          ],
-          [
-            29.69018,
-            29.66717
-          ],
-          [
-            30.37161,
-            29.43587
-          ],
-          [
-            31.04993,
-            29.20112
-          ],
-          [
-            31.72512,
-            28.96296
-          ],
-          [
-            32.39719,
-            28.72145
-          ],
-          [
-            33.06615,
-            28.47663
-          ],
-          [
-            33.73199,
-            28.22856
-          ],
-          [
-            34.39472,
-            27.97727
-          ]
-        ]
-      },
-      "properties": {
-        "id": "orn-ssh",
-        "from": "ORN",
-        "to": "SSH",
-        "carrier": "AH",
-        "flight": null,
-        "status": "seasonal",
-        "days": null,
-        "evidence": "listed",
-        "planned": false,
-        "source": "https://www.aeroroutes.com/eng/250722-ah3q25eg",
-        "sources": [
-          "https://www.aeroroutes.com/eng/250722-ah3q25eg"
-        ],
-        "great_circle_km": 3396,
-        "from_name": "Aéroport d’Oran - Ahmed Benbella",
-        "to_name": "Aéroport international de Charm el-Cheikh"
       }
     },
     {
