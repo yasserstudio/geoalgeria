@@ -89,3 +89,21 @@ export function newestChange({ notes, rules = "" }) {
   ];
   return changes.sort((a, b) => a.date.localeCompare(b.date)).at(-1) ?? null;
 }
+
+/**
+ * Sites that find Routes but cannot vouch for one (collection-rules sections 5
+ * and 19, #661): Wikipedia, Soar and AeroDataBox. They stay leads, in the
+ * research notes or lower in `sources`; a Route's own `source` must be a page
+ * that can, an Airline, airport, regulator or reported schedule.
+ */
+const LEAD_ONLY = ["wikipedia.org", "flysoar.ai", "aerodatabox.com", "aerodatabox.p.rapidapi.com"];
+
+/** @returns {string[]} */
+export function leadSourceProblems(routes) {
+  return routes.flatMap((r) => {
+    let host;
+    try { host = new URL(r.source).hostname; } catch { return [`${r.id}: source ${r.source} is not a url`]; }
+    const lead = LEAD_ONLY.some((d) => host === d || host.endsWith(`.${d}`));
+    return lead ? [`${r.id}: source ${r.source} is a lead, not a source`] : [];
+  });
+}

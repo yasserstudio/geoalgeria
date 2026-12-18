@@ -46,7 +46,7 @@ const inOran = aviation.airportsByWilaya(31);     // airports in wilaya 31
 | Dataset | Count | Notes |
 | --- | --- | --- |
 | Civil airports | **36** | official name, ICAO + IATA codes, address, phone, website, coordinates |
-| Nonstop routes | **178** | directional legs with operator, status, evidence tier and a citation list |
+| Nonstop routes | **158** | directional legs with operator, status, evidence tier and a citation list |
 | Planned routes | **21** | announced, not yet flying; a separate collection, never a status |
 | Airlines | **2** | the Airlines that fly the routes, with IATA and ICAO codes, named in three languages |
 | Route endpoints | **83** | both ends of every route (13 Algerian, 70 foreign airports), named in three languages |

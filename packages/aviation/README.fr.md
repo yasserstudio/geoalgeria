@@ -45,7 +45,7 @@ const inOran = aviation.airportsByWilaya(31);     // aéroports de la wilaya 31
 | Jeu de données | Nombre | Notes |
 | --- | --- | --- |
 | Aéroports civils | **36** | nom officiel, codes OACI et IATA, adresse, téléphone, site web, coordonnées |
-| Liaisons sans escale | **178** | liaisons directionnelles avec exploitant, statut, niveau de preuve et liste de citations |
+| Liaisons sans escale | **158** | liaisons directionnelles avec exploitant, statut, niveau de preuve et liste de citations |
 | Liaisons planifiées | **21** | annoncées, pas encore exploitées ; une collection distincte, jamais un statut |
 | Compagnies aériennes | **2** | les compagnies aériennes qui exploitent les liaisons, avec leurs codes IATA et OACI, nommées en trois langues |
 | Extrémités de liaison | **83** | les deux extrémités de chaque liaison (13 aéroports algériens, 70 étrangers), nommées en trois langues |

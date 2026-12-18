@@ -3,7 +3,7 @@
 // fixtures prove the gate refuses what it exists to refuse.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { airlineProblems, routesAsOfProblems } from "../scripts/lib/aviation-gate.mjs";
+import { airlineProblems, leadSourceProblems, routesAsOfProblems } from "../scripts/lib/aviation-gate.mjs";
 
 const AH = {
   iata: "AH", icao: "DAH",
@@ -68,4 +68,20 @@ test("a Route id outside the Airline id scheme is refused", () => {
 test("an Airline's country and website are checked", () => {
   assert.match(airlineProblems({ airlines: [{ ...AH, country: "Algeria" }], routes: [] }).join(), /country/);
   assert.match(airlineProblems({ airlines: [{ ...AH, website: "airalgerie.dz" }], routes: [] }).join(), /website/);
+});
+
+test("a Route citing a lead-only site as its source is refused (#661)", () => {
+  const at = (source) => ({ ...leg("AAE", "CDG", "AH"), source, sources: [source] });
+  for (const url of [
+    "https://en.wikipedia.org/wiki/Rabah_Bitat_Airport",
+    "https://fr.m.wikipedia.org/wiki/A%C3%A9roport_d%27Annaba",
+    "https://mcp.flysoar.ai/routes/aae-cdg",
+    "https://aerodatabox.p.rapidapi.com/flights/airports/iata/AAE",
+  ]) assert.match(leadSourceProblems([at(url)]).join(), /aae-cdg: source .* is a lead, not a source/);
+  // A lead may stay further down the citation list; only the shipped `source` is barred.
+  const ok = { ...at("https://www.parisaeroport.fr/en/passengers/flights/airlines/ah"),
+    sources: ["https://www.parisaeroport.fr/en/passengers/flights/airlines/ah", "https://en.wikipedia.org/wiki/Rabah_Bitat_Airport"] };
+  assert.deepEqual(leadSourceProblems([ok]), []);
+  // Look-alike hosts are not leads.
+  assert.deepEqual(leadSourceProblems([at("https://notwikipedia.org.example.com/x")]), []);
 });

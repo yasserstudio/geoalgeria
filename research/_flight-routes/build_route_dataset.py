@@ -943,6 +943,12 @@ VERIFIED = [
 # happened to carry the same row, and where it did, the weaker citation won. Each
 # row here carries its own `evidence`, the same way `PLANNED` does.
 LISTED = [
+    # Bordeaux. The airport's own Air Algérie carrier page lists Alger and Oran as
+    # the destinations served (checked 2026-12-18, #661). Official tier, no day or
+    # flight number, so `listed`. It replaces the Wikipedia article this leg used to
+    # cite; flightconnections (AH 1192) and air-journal (June 2026) agree.
+    {"from": "ORN", "to": "BOD", "status": "active", "evidence": "listed",
+     "source": "https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie"},
     # Lyon. The airport's own Air Algérie carrier page lists Algiers, Annaba,
     # Batna, Béjaïa, Biskra, Constantine, Oran, Sétif and Tlemcen as the cities it
     # serves. It names the carrier and the airport, so it is Official tier and the
@@ -1560,7 +1566,7 @@ def main():
     dz = {a["iata"] for a in airports if a.get("iata")}
 
     routes, planned_routes = [], []
-    skipped = {"no_endpoint": [], "codeshare": [], "domestic": [], "withdrawn": []}
+    skipped = {"no_endpoint": [], "codeshare": [], "domestic": [], "withdrawn": [], "lead_only": []}
     seen = set()
 
     def route_id(frm, to, carrier):
@@ -1622,13 +1628,20 @@ def main():
             skipped["withdrawn"].append(key); continue
         if frm not in ep or to not in ep:
             skipped["no_endpoint"].append(key); continue
-        seen.add((frm, to, "AH"))
         source_urls = list(r["source_urls"])
         if key in MISCITED:
             if MISCITED[key] not in source_urls:
                 raise SystemExit(f"{frm}-{to}: MISCITED names a url the table row "
                                  f"does not cite; drop the entry")
             source_urls.remove(MISCITED[key])
+        # A row the table cites nothing for would ship with the article itself as
+        # its source, and Wikipedia is a lead, never a source (#661). The leg stays
+        # out until a curated collection carries it on a page that can vouch for it;
+        # the July test (#663) is where such legs are settled. A suspended leg is
+        # the exception: it ships on the citable suspension, applied below.
+        if not source_urls and key not in SUSPENDED:
+            skipped["lead_only"].append(key); continue
+        seen.add((frm, to, "AH"))
         # "begins"/"resumes" means announced but not yet flying, which the locked
         # scope says is a SEPARATE collection rather than a status: a planned
         # route must never be drawn like an operating one, and must never count
@@ -1643,9 +1656,8 @@ def main():
             "from": frm, "to": to, "carrier": "AH",
             "flight": None, "status": status, "days": None,
             "evidence": "listed",
-            "source": source_urls[0] if source_urls else
-                      "https://en.wikipedia.org/wiki/" + r["from_article"].replace(" ", "_"),
-            "source_is_the_table": not source_urls,
+            "source": source_urls[0] if source_urls else None,
+            "source_is_the_table": False,
             "listed_at": r["from_article"],
         })
 
@@ -1701,7 +1713,9 @@ def main():
     print(f"  listed routes with no citation: {unsourced}")
     print(f"  skipped: {len(skipped['codeshare'])} codeshare-only, "
           f"{len(skipped['domestic'])} domestic, {len(skipped['no_endpoint'])} without an endpoint, "
-          f"{len(skipped['withdrawn'])} withdrawn or corrected")
+          f"{len(skipped['withdrawn'])} withdrawn or corrected, "
+          f"{len(skipped['lead_only'])} with only Wikipedia behind them: "
+          f"{' '.join(f'{a}-{b}' for a, b in sorted(skipped['lead_only']))}")
     print(f"  planned (announced, not yet flying): {len(planned_routes)}"
           + (f" -> {', '.join(r['id'] for r in planned_routes)}" if planned_routes else ""))
     print(f"  longest arc: {max(r['great_circle_km'] for r in routes)} km")

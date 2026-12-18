@@ -20,15 +20,15 @@
     },
     {
       "path": "packages/aviation/data/metadata.json",
-      "sha256": "5ce56e609b87d73f79ba9ec8d0f2d41bb54cd51a5ca000e1e821afefe32685af"
+      "sha256": "53746104bc7de1c792f19c01939cd33e9117f7f5fa20272e1b1100c4fc1dc9a3"
     },
     {
       "path": "packages/aviation/data/route-endpoints.json",
-      "sha256": "68c631a5f5552a31dd4a3079fa4429ef81abf1c37b8c872c6ab94b0bfcd38c3e"
+      "sha256": "43c9bea8970eb92d6195e28a8971874235063d0fa11052ef2fba3fa07d332a1b"
     },
     {
       "path": "packages/aviation/data/routes.json",
-      "sha256": "0078a36d4eb8693ca7697726f1b3818664e832e47e1df8c50aa92b4018c1a3e2"
+      "sha256": "46f2084342d6a4b957fd552d7b42c68f5ff655642334351dda9268092a2e682a"
     },
     {
       "path": "packages/banques/data/banks.json",
@@ -478,8 +478,8 @@
           "anac": 33,
           "ourairports": 3
         },
-        "routes": 199,
-        "routes_as_of": "2026-12-11"
+        "routes": 179,
+        "routes_as_of": "2026-12-18"
       }
     },
     {

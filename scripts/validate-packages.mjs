@@ -74,7 +74,7 @@ import { rules as normalizeRules } from "../packages/normalize/index.js";
 import { corpus as normalizeCorpus } from "../packages/normalize/fixtures/corpus.js";
 import { languageProblems, translationTable } from "./lib/language-pass.mjs";
 import { postOfficeArabicProblems } from "./lib/poste-arabic.mjs";
-import { airlineProblems, routesAsOfProblems } from "./lib/aviation-gate.mjs";
+import { airlineProblems, leadSourceProblems, routesAsOfProblems } from "./lib/aviation-gate.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const errors = [];
@@ -1358,6 +1358,7 @@ function validateRouteEndpoints() {
     fail(`aviation/airlines.json: cannot read: ${e.message}`);
   }
   for (const p of airlineProblems({ airlines, routes })) fail(`aviation/airlines.json: ${p}`);
+  for (const p of leadSourceProblems(routes)) fail(`${label}: ${p}`);
   console.log(`  OK: ${label}, ${eps.length} endpoints, fully named (fr/en/ar), all route terminals resolve; ${airlines.length} airlines, every carrier resolves`);
 }
 

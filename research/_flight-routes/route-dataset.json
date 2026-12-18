@@ -10,30 +10,13 @@
       "status": "unclear",
       "days": null,
       "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Rabah_Bitat_Airport",
-      "source_is_the_table": true,
+      "source": "https://www.air-journal.fr/2026-01-23-asl-airlines-france-plus-de-50-vols-par-semaine-vers-lalgerie-a-lete-2026-lancement-du-paiement-en-10-fois-5272491.html",
+      "source_is_the_table": false,
       "listed_at": "Rabah Bitat Airport",
       "sources": [
-        "https://en.wikipedia.org/wiki/Rabah_Bitat_Airport"
+        "https://www.air-journal.fr/2026-01-23-asl-airlines-france-plus-de-50-vols-par-semaine-vers-lalgerie-a-lete-2026-lancement-du-paiement-en-10-fois-5272491.html"
       ],
       "great_circle_km": 1420
-    },
-    {
-      "id": "aae-ist",
-      "from": "AAE",
-      "to": "IST",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Rabah_Bitat_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Rabah Bitat Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Rabah_Bitat_Airport"
-      ],
-      "great_circle_km": 1867
     },
     {
       "id": "aae-jed",
@@ -67,40 +50,6 @@
         "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"
       ],
       "great_circle_km": 1016
-    },
-    {
-      "id": "aae-mrs",
-      "from": "AAE",
-      "to": "MRS",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Rabah_Bitat_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Rabah Bitat Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Rabah_Bitat_Airport"
-      ],
-      "great_circle_km": 768
-    },
-    {
-      "id": "aae-ory",
-      "from": "AAE",
-      "to": "ORY",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Rabah_Bitat_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Rabah Bitat Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Rabah_Bitat_Airport"
-      ],
-      "great_circle_km": 1396
     },
     {
       "id": "abv-alg",
@@ -295,8 +244,7 @@
       "source_is_the_table": false,
       "listed_at": "Houari Boumediene Airport",
       "sources": [
-        "https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai",
-        "https://en.wikipedia.org/wiki/Houari_Boumediene_Airport"
+        "https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai"
       ],
       "great_circle_km": 2934
     },
@@ -1011,23 +959,6 @@
       "great_circle_km": 1699
     },
     {
-      "id": "alg-ssh",
-      "from": "ALG",
-      "to": "SSH",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Houari_Boumediene_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Houari Boumediene Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Houari_Boumediene_Airport"
-      ],
-      "great_circle_km": 3070
-    },
-    {
       "id": "alg-stn",
       "from": "ALG",
       "to": "STN",
@@ -1209,40 +1140,6 @@
       "great_circle_km": 1002
     },
     {
-      "id": "bja-mrs",
-      "from": "BJA",
-      "to": "MRS",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Abane_Ramdane_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Abane Ramdane Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Abane_Ramdane_Airport"
-      ],
-      "great_circle_km": 748
-    },
-    {
-      "id": "bja-ory",
-      "from": "BJA",
-      "to": "ORY",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Abane_Ramdane_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Abane Ramdane Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Abane_Ramdane_Airport"
-      ],
-      "great_circle_km": 1354
-    },
-    {
       "id": "blj-lys",
       "from": "BLJ",
       "to": "LYS",
@@ -1256,23 +1153,6 @@
         "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"
       ],
       "great_circle_km": 1113
-    },
-    {
-      "id": "blj-mrs",
-      "from": "BLJ",
-      "to": "MRS",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Mostépha_Ben_Boulaid_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Mostépha Ben Boulaid Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Mostépha_Ben_Boulaid_Airport"
-      ],
-      "great_circle_km": 859
     },
     {
       "id": "blj-ory",
@@ -1463,23 +1343,6 @@
       "great_circle_km": 1511
     },
     {
-      "id": "cfk-cdg",
-      "from": "CFK",
-      "to": "CDG",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Chlef_International_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Chlef International Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Chlef_International_Airport"
-      ],
-      "great_circle_km": 1426
-    },
-    {
       "id": "cfk-mrs",
       "from": "CFK",
       "to": "MRS",
@@ -1520,23 +1383,6 @@
       "great_circle_km": 3459
     },
     {
-      "id": "czl-cdg",
-      "from": "CZL",
-      "to": "CDG",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Mohamed Boudiaf International Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport"
-      ],
-      "great_circle_km": 1453
-    },
-    {
       "id": "czl-etz",
       "from": "CZL",
       "to": "ETZ",
@@ -1574,23 +1420,6 @@
       "great_circle_km": 1989
     },
     {
-      "id": "czl-jed",
-      "from": "CZL",
-      "to": "JED",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Mohamed Boudiaf International Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport"
-      ],
-      "great_circle_km": 3533
-    },
-    {
       "id": "czl-lil",
       "from": "CZL",
       "to": "LIL",
@@ -1623,23 +1452,6 @@
       "great_circle_km": 1058
     },
     {
-      "id": "czl-med",
-      "from": "CZL",
-      "to": "MED",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Mohamed Boudiaf International Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport"
-      ],
-      "great_circle_km": 3409
-    },
-    {
       "id": "czl-mir",
       "from": "CZL",
       "to": "MIR",
@@ -1655,23 +1467,6 @@
         "https://www.aaco.org/media-center/news/aaco-members/air-algerie-commences-constantine-monastir-and-algiers-luanda-services-in-june-2026"
       ],
       "great_circle_km": 376
-    },
-    {
-      "id": "czl-mrs",
-      "from": "CZL",
-      "to": "MRS",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Mohamed Boudiaf International Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport"
-      ],
-      "great_circle_km": 805
     },
     {
       "id": "czl-nce",
@@ -1692,23 +1487,6 @@
         "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport"
       ],
       "great_circle_km": 822
-    },
-    {
-      "id": "czl-ory",
-      "from": "CZL",
-      "to": "ORY",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Mohamed Boudiaf International Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport"
-      ],
-      "great_circle_km": 1427
     },
     {
       "id": "czl-ssh",
@@ -1741,23 +1519,6 @@
         "https://www.toulouse.aeroport.fr/vols-et-destinations/constantine"
       ],
       "great_circle_km": 931
-    },
-    {
-      "id": "djg-cdg",
-      "from": "DJG",
-      "to": "CDG",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Djanet_Inedbirene_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Djanet Inedbirene Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Djanet_Inedbirene_Airport"
-      ],
-      "great_circle_km": 2814
     },
     {
       "id": "dla-alg",
@@ -1808,23 +1569,6 @@
         "https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai"
       ],
       "great_circle_km": 5069
-    },
-    {
-      "id": "elu-cdg",
-      "from": "ELU",
-      "to": "CDG",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Guemar_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Guemar Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Guemar_Airport"
-      ],
-      "great_circle_km": 1759
     },
     {
       "id": "etz-alg",
@@ -1900,23 +1644,6 @@
         "https://www.airalgerie.dz/decouvrir/nos-destinations/"
       ],
       "great_circle_km": 1543
-    },
-    {
-      "id": "gjl-mrs",
-      "from": "GJL",
-      "to": "MRS",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Jijel_Ferhat_Abbas_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Jijel Ferhat Abbas Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Jijel_Ferhat_Abbas_Airport"
-      ],
-      "great_circle_km": 741
     },
     {
       "id": "gva-alg",
@@ -2427,36 +2154,17 @@
       "great_circle_km": 296
     },
     {
-      "id": "orn-bcn",
-      "from": "ORN",
-      "to": "BCN",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Ahmed Ben Bella Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella_Airport"
-      ],
-      "great_circle_km": 673
-    },
-    {
       "id": "orn-bod",
       "from": "ORN",
       "to": "BOD",
       "carrier": "AH",
       "flight": null,
-      "status": "unclear",
+      "status": "active",
       "days": null,
       "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Ahmed Ben Bella Airport",
+      "source": "https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie",
       "sources": [
-        "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella_Airport"
+        "https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie"
       ],
       "great_circle_km": 1024
     },
@@ -2561,23 +2269,6 @@
         "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"
       ],
       "great_circle_km": 967
-    },
-    {
-      "id": "orn-mrs",
-      "from": "ORN",
-      "to": "MRS",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Ahmed Ben Bella Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella_Airport"
-      ],
-      "great_circle_km": 1002
     },
     {
       "id": "orn-ssh",
@@ -2799,23 +2490,6 @@
       "great_circle_km": 1365
     },
     {
-      "id": "tlm-cdg",
-      "from": "TLM",
-      "to": "CDG",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Zenata_–_Messali_El_Hadj_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Zenata – Messali El Hadj Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Zenata_–_Messali_El_Hadj_Airport"
-      ],
-      "great_circle_km": 1590
-    },
-    {
       "id": "tlm-lil",
       "from": "TLM",
       "to": "LIL",
@@ -2863,23 +2537,6 @@
         "https://www.marseille.aeroport.fr/vols-et-destinations/destinations/toutes-les-destinations/afrique/algerie/tlemcen"
       ],
       "great_circle_km": 1098
-    },
-    {
-      "id": "tlm-ory",
-      "from": "TLM",
-      "to": "ORY",
-      "carrier": "AH",
-      "flight": null,
-      "status": "unclear",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://en.wikipedia.org/wiki/Zenata_–_Messali_El_Hadj_Airport",
-      "source_is_the_table": true,
-      "listed_at": "Zenata – Messali El Hadj Airport",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Zenata_–_Messali_El_Hadj_Airport"
-      ],
-      "great_circle_km": 1557
     },
     {
       "id": "tls-czl",
@@ -3577,15 +3234,6 @@
       "country": "TN"
     },
     {
-      "iata": "DJG",
-      "name": "Aéroport de Djanet / Tiska-Djanet",
-      "name_en": "Djanet Inedbirene Airport",
-      "name_ar": "مطار جانت تيسكا",
-      "lat": 24.28966075585949,
-      "lng": 9.46571858129957,
-      "country": "DZ"
-    },
-    {
       "iata": "DLA",
       "name": "Aéroport international de Douala",
       "name_en": "Douala International Airport",
@@ -3622,15 +3270,6 @@
       "country": "AE"
     },
     {
-      "iata": "ELU",
-      "name": "Aéroport d’El Oued/Guemar",
-      "name_en": "Guemar Airport",
-      "name_ar": "مطار الوادي - قمار",
-      "lat": 33.507414582460555,
-      "lng": 6.784868996915831,
-      "country": "DZ"
-    },
-    {
       "iata": "ETZ",
       "name": "Aéroport de Metz-Nancy-Lorraine",
       "name_en": "Metz-Nancy-Lorraine Airport",
@@ -3656,15 +3295,6 @@
       "lat": 50.026706,
       "lng": 8.55835,
       "country": "DE"
-    },
-    {
-      "iata": "GJL",
-      "name": "Aéroport de Jijel/Ferhat Abbas",
-      "name_en": "Jijel Ferhat Abbas Airport",
-      "name_ar": "مطار جيجل - فرحات عباس",
-      "lat": 36.79340595973765,
-      "lng": 5.877778649666695,
-      "country": "DZ"
     },
     {
       "iata": "GVA",
@@ -3800,15 +3430,6 @@
       "lat": 23.600218,
       "lng": 58.285268,
       "country": "OM"
-    },
-    {
-      "iata": "MED",
-      "name": "Aéroport international Prince Mohammad Bin Abdulaziz",
-      "name_en": "Prince Mohammad Bin Abdulaziz International Airport",
-      "name_ar": "مطار الأمير محمد بن عبد العزيز الدولي",
-      "lat": 24.5534,
-      "lng": 39.705101,
-      "country": "SA"
     },
     {
       "iata": "MIR",
