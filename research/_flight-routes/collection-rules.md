@@ -973,6 +973,17 @@ records the url and not the observations is not reviewable and is not allowed.
 tails are much harder to mistake for a scheduled row the tracker greyed out, and the
 registration is the one field that proves a real airframe was on it.
 
+**Amendment, 2026-12-18 (Owner decision, #672): a tracker that shows no
+registrations.** trip.com's flight-status histories give each row's date, actual
+departure and landing times and an aircraft type code, but no registration. A leg
+read off such a page counts under this section when the dated note records at least
+three `Arrived` rows for it, each with its own departure and landing times. Those
+times differ from day to day and from the schedule, which a greyed scheduled row
+would not do, so they answer the question the registration answers above. One or two
+rows without a registration are not enough. Where a tracker does show registrations,
+the note still records them. First applied in `verification-2026-12-18-july-test.md`
+("Tracker receipts").
+
 **What the other row shapes mean.** A history page carries more than Landed rows, and
 each of the rest is read as nothing: a **scheduled** row is an announcement, a
 **CANCELED** row is not a statement that the leg does not operate, and a row whose

@@ -129,4 +129,6 @@ brackets.
 **No registrations.** Section 36 asks for them, and trip.com does not show
 them. What stands in for them here is the run of separate dated landings, at
 least three per leg, with their own times and, for AH 5318 and AH 484, changing
-aircraft types. Whether that is enough is an Owner decision, recorded in #672.
+aircraft types. The Owner accepted that on 18 Dec 2026 (#672), and section 36 now
+says so: at least three dated `Arrived` rows with their own times, where the
+tracker shows no registration.
