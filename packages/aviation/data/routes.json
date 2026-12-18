@@ -1,21 +1,5 @@
 [
   {
-    "id": "aae-cdg",
-    "from": "AAE",
-    "to": "CDG",
-    "carrier": "AH",
-    "flight": null,
-    "status": "unclear",
-    "days": null,
-    "evidence": "listed",
-    "planned": false,
-    "source": "https://www.air-journal.fr/2026-01-23-asl-airlines-france-plus-de-50-vols-par-semaine-vers-lalgerie-a-lete-2026-lancement-du-paiement-en-10-fois-5272491.html",
-    "sources": [
-      "https://www.air-journal.fr/2026-01-23-asl-airlines-france-plus-de-50-vols-par-semaine-vers-lalgerie-a-lete-2026-lancement-du-paiement-en-10-fois-5272491.html"
-    ],
-    "great_circle_km": 1420
-  },
-  {
     "id": "aae-jed",
     "from": "AAE",
     "to": "JED",
@@ -1231,6 +1215,22 @@
     "great_circle_km": 962
   },
   {
+    "id": "bod-orn",
+    "from": "BOD",
+    "to": "ORN",
+    "carrier": "AH",
+    "flight": null,
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie",
+    "sources": [
+      "https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie"
+    ],
+    "great_circle_km": 1024
+  },
+  {
     "id": "bru-alg",
     "from": "BRU",
     "to": "ALG",
@@ -1363,6 +1363,38 @@
       "https://www.parisaeroport.fr/"
     ],
     "great_circle_km": 1370
+  },
+  {
+    "id": "cdg-bja",
+    "from": "CDG",
+    "to": "BJA",
+    "carrier": "AH",
+    "flight": "AH 1115",
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures",
+    "sources": [
+      "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"
+    ],
+    "great_circle_km": 1382
+  },
+  {
+    "id": "cdg-cfk",
+    "from": "CDG",
+    "to": "CFK",
+    "carrier": "AH",
+    "flight": "AH 1149",
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures",
+    "sources": [
+      "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"
+    ],
+    "great_circle_km": 1426
   },
   {
     "id": "cdg-czl",
@@ -2393,6 +2425,22 @@
     "great_circle_km": 3396
   },
   {
+    "id": "ory-aae",
+    "from": "ORY",
+    "to": "AAE",
+    "carrier": "AH",
+    "flight": "AH 1145",
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures",
+    "sources": [
+      "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"
+    ],
+    "great_circle_km": 1396
+  },
+  {
     "id": "ory-alg",
     "from": "ORY",
     "to": "ALG",
@@ -2407,6 +2455,22 @@
       "https://www.airalgerie.dz/decouvrir/nos-destinations/"
     ],
     "great_circle_km": 1339
+  },
+  {
+    "id": "ory-bja",
+    "from": "ORY",
+    "to": "BJA",
+    "carrier": "AH",
+    "flight": "AH 1113",
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures",
+    "sources": [
+      "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"
+    ],
+    "great_circle_km": 1354
   },
   {
     "id": "ory-blj",
@@ -2425,6 +2489,38 @@
     "great_circle_km": 1478
   },
   {
+    "id": "ory-bsk",
+    "from": "ORY",
+    "to": "BSK",
+    "carrier": "AH",
+    "flight": "AH 1125",
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures",
+    "sources": [
+      "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"
+    ],
+    "great_circle_km": 1574
+  },
+  {
+    "id": "ory-czl",
+    "from": "ORY",
+    "to": "CZL",
+    "carrier": "AH",
+    "flight": "AH 1123",
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures",
+    "sources": [
+      "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"
+    ],
+    "great_circle_km": 1427
+  },
+  {
     "id": "ory-orn",
     "from": "ORY",
     "to": "ORN",
@@ -2439,6 +2535,38 @@
       "https://www.airalgerie.dz/decouvrir/nos-destinations/"
     ],
     "great_circle_km": 1478
+  },
+  {
+    "id": "ory-qsf",
+    "from": "ORY",
+    "to": "QSF",
+    "carrier": "AH",
+    "flight": "AH 1109",
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures",
+    "sources": [
+      "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"
+    ],
+    "great_circle_km": 1417
+  },
+  {
+    "id": "ory-tlm",
+    "from": "ORY",
+    "to": "TLM",
+    "carrier": "AH",
+    "flight": "AH 1287",
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures",
+    "sources": [
+      "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"
+    ],
+    "great_circle_km": 1557
   },
   {
     "id": "pek-alg",

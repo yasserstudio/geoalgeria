@@ -943,11 +943,36 @@ VERIFIED = [
 # happened to carry the same row, and where it did, the weaker citation won. Each
 # row here carries its own `evidence`, the same way `PLANNED` does.
 LISTED = [
+    # Paris. Paris Aéroport's own departures board, read by hand by the Owner on
+    # 2026-12-18 (boards for 18, 19 and 20 Dec) (#661; the site blocks automated reading, section 15). Each row
+    # names Air Algérie, the Paris airport and the flight number for that
+    # direction, so Official tier; one day's board gives no weekly pattern, so
+    # `listed`. The return legs are not inferred (section 10).
+    {"from": "ORY", "to": "AAE", "flight": "AH 1145", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "CDG", "to": "CFK", "flight": "AH 1149", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "ORY", "to": "CZL", "flight": "AH 1123", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "ORY", "to": "BSK", "flight": "AH 1125", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "ORY", "to": "BJA", "flight": "AH 1113", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "ORY", "to": "TLM", "flight": "AH 1287", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "CDG", "to": "BJA", "flight": "AH 1115", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "ORY", "to": "QSF", "flight": "AH 1109", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
     # Bordeaux. The airport's own Air Algérie carrier page lists Alger and Oran as
     # the destinations served (checked 2026-12-18, #661). Official tier, no day or
     # flight number, so `listed`. It replaces the Wikipedia article this leg used to
     # cite; flightconnections (AH 1192) and air-journal (June 2026) agree.
     {"from": "ORN", "to": "BOD", "status": "active", "evidence": "listed",
+     "source": "https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie"},
+    # The same page lists what flies out of Bordeaux, so it states BOD-ORN as
+    # directly as ORN-BOD (the Lyon pattern below).
+    {"from": "BOD", "to": "ORN", "status": "active", "evidence": "listed",
      "source": "https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie"},
     # Lyon. The airport's own Air Algérie carrier page lists Algiers, Annaba,
     # Batna, Béjaïa, Biskra, Constantine, Oran, Sétif and Tlemcen as the cities it
@@ -1398,6 +1423,10 @@ WITHDRAWN = set()
 #            Beirut row. It is about Delhi and Shanghai, not Beirut. Removed
 #            2026-11-21; the row's `source` stays the APS suspension notice.
 MISCITED = {
+    # The table's Air Algérie row cites an air-journal piece about ASL Airlines
+    # France, another carrier. Paris Aéroport's board (2026-12-18) shows ASL on
+    # CDG-Annaba and Air Algérie at Orly (#661).
+    ("AAE", "CDG"): "https://www.air-journal.fr/2026-01-23-asl-airlines-france-plus-de-50-vols-par-semaine-vers-lalgerie-a-lete-2026-lancement-du-paiement-en-10-fois-5272491.html",
     ("ALG", "BEY"): "https://algerie-eco.com/2026/06/20/air-algerie-prevoit-douvrir-des-vols-vers-delhi-et-shanghai-des-lhiver-prochain/",
 }
 
@@ -1608,6 +1637,7 @@ def main():
     for record in PLANNED:
         add_curated_route(record, planned_routes, record["evidence"])
 
+    miscited_used = set()
     for r in wiki:
         if r["carrier"] != "Air Algérie":
             continue
@@ -1629,11 +1659,11 @@ def main():
         if frm not in ep or to not in ep:
             skipped["no_endpoint"].append(key); continue
         source_urls = list(r["source_urls"])
-        if key in MISCITED:
-            if MISCITED[key] not in source_urls:
-                raise SystemExit(f"{frm}-{to}: MISCITED names a url the table row "
-                                 f"does not cite; drop the entry")
+        # The table can hold one pair twice, so a MISCITED url is matched per row
+        # and checked once over the whole table, after the loop.
+        if key in MISCITED and MISCITED[key] in source_urls:
             source_urls.remove(MISCITED[key])
+            miscited_used.add(key)
         # A row the table cites nothing for would ship with the article itself as
         # its source, and Wikipedia is a lead, never a source (#661). The leg stays
         # out until a curated collection carries it on a page that can vouch for it;
@@ -1660,6 +1690,10 @@ def main():
             "source_is_the_table": False,
             "listed_at": r["from_article"],
         })
+
+    for key in MISCITED.keys() - miscited_used:
+        raise SystemExit(f"{key[0]}-{key[1]}: MISCITED names a url no table row "
+                         f"cites; drop the entry")
 
     # Suspensions are applied last, over whichever collection carries the pair, so
     # a citable "this is not flying" only has to name the leg. A key that matches
@@ -1714,8 +1748,8 @@ def main():
     print(f"  skipped: {len(skipped['codeshare'])} codeshare-only, "
           f"{len(skipped['domestic'])} domestic, {len(skipped['no_endpoint'])} without an endpoint, "
           f"{len(skipped['withdrawn'])} withdrawn or corrected, "
-          f"{len(skipped['lead_only'])} with only Wikipedia behind them: "
-          f"{' '.join(f'{a}-{b}' for a, b in sorted(skipped['lead_only']))}")
+          f"{len(set(skipped['lead_only']) - {(f, t) for f, t, _ in seen})} with only Wikipedia behind them: "
+          f"{' '.join(f'{a}-{b}' for a, b in sorted(set(skipped['lead_only']) - {(f, t) for f, t, _ in seen}))}")
     print(f"  planned (announced, not yet flying): {len(planned_routes)}"
           + (f" -> {', '.join(r['id'] for r in planned_routes)}" if planned_routes else ""))
     print(f"  longest arc: {max(r['great_circle_km'] for r in routes)} km")

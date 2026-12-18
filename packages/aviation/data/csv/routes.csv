@@ -1,5 +1,4 @@
 id,from,to,carrier,flight,status,days,evidence,planned,source,sources,great_circle_km
-aae-cdg,AAE,CDG,AH,,unclear,,listed,false,https://www.air-journal.fr/2026-01-23-asl-airlines-france-plus-de-50-vols-par-semaine-vers-lalgerie-a-lete-2026-lancement-du-paiement-en-10-fois-5272491.html,https://www.air-journal.fr/2026-01-23-asl-airlines-france-plus-de-50-vols-par-semaine-vers-lalgerie-a-lete-2026-lancement-du-paiement-en-10-fois-5272491.html,1420
 aae-jed,AAE,JED,AH,AH 486,active,mon wed,verified,false,https://www.flightradar24.com/data/flights/ah486,https://www.flightradar24.com/data/flights/ah486,3452
 aae-lys,AAE,LYS,AH,,active,,listed,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1016
 abv-alg,ABV,ALG,AH,AH 5354,active,fri,verified,false,https://www.algerie360.com/air-algerie-accelere-son-envol-en-afrique-avec-40-vols-hebdomadaires-a-lhorizon-2026/,https://www.algerie360.com/air-algerie-accelere-son-envol-en-afrique-avec-40-vols-hebdomadaires-a-lhorizon-2026/,3106
@@ -70,6 +69,7 @@ bja-lys,BJA,LYS,AH,,active,,listed,false,https://www.lyonaeroports.com/en/flight
 blj-lys,BLJ,LYS,AH,,active,,listed,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1113
 blj-ory,BLJ,ORY,AH,AH 1120,active,,verified,false,https://www.flightsfrom.com/BLJ-ORY,https://www.flightsfrom.com/BLJ-ORY,1478
 bod-alg,BOD,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,962
+bod-orn,BOD,ORN,AH,,active,,listed,false,https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie,https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie,1024
 bru-alg,BRU,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,1582
 bsk-lys,BSK,LYS,AH,,active,,listed,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1217
 bsk-ory,BSK,ORY,AH,,unclear,,listed,false,https://web.archive.org/web/20110221154249/http://www.airalgerie.dz/,https://web.archive.org/web/20110221154249/http://www.airalgerie.dz/,1574
@@ -78,6 +78,8 @@ bzv-alg,BZV,ALG,AH,AH 5391,active,tue thu sun,verified,false,https://www.flightr
 cai-alg,CAI,ALG,AH,AH 4039,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,2706
 can-alg,CAN,ALG,AH,AH 3181,active,,verified,false,https://www.aeroroutes.com/eng/260620-ahnw26cankul,https://www.aeroroutes.com/eng/260620-ahnw26cankul,10106
 cdg-alg,CDG,ALG,AH,AH 1013,active,,verified,false,https://www.parisaeroport.fr/,https://www.parisaeroport.fr/,1370
+cdg-bja,CDG,BJA,AH,AH 1115,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1382
+cdg-cfk,CDG,CFK,AH,AH 1149,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1426
 cdg-czl,CDG,CZL,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,1453
 cdg-orn,CDG,ORN,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,1511
 cfk-mrs,CFK,MRS,AH,AH 1136,active,wed sat,verified,false,https://www.flightradar24.com/data/flights/ah1136,https://www.flightradar24.com/data/flights/ah1136 https://en.wikipedia.org/wiki/Chlef_International_Airport,869
@@ -138,9 +140,15 @@ orn-lil,ORN,LIL,AH,AH 1078,active,mon wed sat,verified,false,https://www.flightr
 orn-lys,ORN,LYS,AH,,active,,listed,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1222
 orn-mpl,ORN,MPL,AH,,active,,listed,false,https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines,https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines,967
 orn-ssh,ORN,SSH,AH,,unclear,,listed,false,https://www.aeroroutes.com/eng/250722-ah3q25eg,https://www.aeroroutes.com/eng/250722-ah3q25eg,3396
+ory-aae,ORY,AAE,AH,AH 1145,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1396
 ory-alg,ORY,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,1339
+ory-bja,ORY,BJA,AH,AH 1113,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1354
 ory-blj,ORY,BLJ,AH,AH 1121,active,,verified,false,https://www.flightsfrom.com/ORY-BLJ,https://www.flightsfrom.com/ORY-BLJ,1478
+ory-bsk,ORY,BSK,AH,AH 1125,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1574
+ory-czl,ORY,CZL,AH,AH 1123,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1427
 ory-orn,ORY,ORN,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,1478
+ory-qsf,ORY,QSF,AH,AH 1109,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1417
+ory-tlm,ORY,TLM,AH,AH 1287,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1557
 pek-alg,PEK,ALG,AH,AH 3061,active,,verified,false,https://www.aeroroutes.com/eng/260416-ahmay26pek,https://www.aeroroutes.com/eng/260416-ahmay26pek,9105
 pvg-alg,PVG,ALG,AH,AH 3083,active,tue thu sun,verified,false,https://www.flightradar24.com/data/flights/ah3083,https://www.flightradar24.com/data/flights/ah3083 https://www.visa-algerie.com/air-algerie-ouvre-une-nouvelle-ligne-vers-la-chine-dates-horaires-et-prix/ https://www.algerie360.com/air-algerie-nouvelles-destinations-conakry-shanghai-tripoli/,10131
 qsf-cdg,QSF,CDG,AH,AH 1108,active,mon,verified,false,https://www.flightradar24.com/data/flights/ah1108,https://www.flightradar24.com/data/flights/ah1108,1445

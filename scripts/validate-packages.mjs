@@ -1358,7 +1358,7 @@ function validateRouteEndpoints() {
     fail(`aviation/airlines.json: cannot read: ${e.message}`);
   }
   for (const p of airlineProblems({ airlines, routes })) fail(`aviation/airlines.json: ${p}`);
-  for (const p of leadSourceProblems(routes)) fail(`${label}: ${p}`);
+  for (const p of leadSourceProblems(routes)) fail(`aviation/routes.json: ${p}`);
   console.log(`  OK: ${label}, ${eps.length} endpoints, fully named (fr/en/ar), all route terminals resolve; ${airlines.length} airlines, every carrier resolves`);
 }
 

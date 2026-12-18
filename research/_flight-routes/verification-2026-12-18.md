@@ -16,6 +16,36 @@ Paris and Marseille are still closed to automated reading (2026-10-09 note).
 | Leg | Source | Tier | Note |
 | --- | --- | --- | --- |
 | ORN-BOD | bordeaux.aeroport.fr, Air Algérie carrier page | Official | "Destinations desservies: Alger, Oran". `active`, `listed`. flightconnections (AH 1192) and air-journal (June 2026) agree |
+| BOD-ORN | the same page | Official | the page lists what flies out of Bordeaux; added with ORN-BOD (review of 00471eb6) |
+
+## Paris Aéroport departures board, read by the Owner
+
+parisaeroport.fr/en/passengers/flights/all-flights-departures, filtered by city,
+read by hand on 2026-12-18 (boards for 18, 19 and 20 Dec, by city and by
+airline) and pasted into the session.
+It names the operator, the Paris airport and the flight number for one direction.
+
+| Leg | Flight | Effect |
+| --- | --- | --- |
+| ORY-AAE | AH 1145 | added, `active`, `listed` |
+| CDG-CFK | AH 1149 | added, `active`, `listed` |
+| ORY-CZL | AH 1123 | added, `active`, `listed` |
+| ORY-QSF | AH 1109 | added, `active`, `listed` |
+| ORY-BSK | AH 1125 | added, `active`, `listed` |
+| ORY-BJA | AH 1113 | added, `active`, `listed` |
+| CDG-BJA | AH 1115 | added, `active`, `listed` |
+| ORY-TLM | AH 1287 | added, `active`, `listed` |
+| CDG-ORN, ORY-ORN | AH 1083, AH 1085 (CDG); AH 1061 (ORY) | already carried; agrees |
+| CDG-ALG, ORY-ALG | AH 1215, 1013, 1231, 1003, 1001 (CDG); AH 1005, 1007, 1009, 1011 (ORY) | already carried; agrees |
+| CDG-AAE | ASL 5O 321, not Air Algérie | confirms AAE-CDG below is not an Air Algérie leg |
+
+Not changed: `cdg-czl` stays as verified. The board showed only Orly for
+Constantine that day, and one day's silence is not a negative (section 7). The
+return legs (Algeria to Paris) need the board's Arrivals tab.
+
+`aae-cdg` survived the first commit of this pass on a second table row citing an
+air-journal article about ASL Airlines France. That citation is now MISCITED, and
+the leg leaves with the others.
 
 ## Out of `routes()`, handed to the July test (#663)
 

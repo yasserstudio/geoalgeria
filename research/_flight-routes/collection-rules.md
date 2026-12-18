@@ -1141,3 +1141,14 @@ existing route, and section 35's duplicate guard refuses a second row for a pair
 `verified`. The first Landed rotation promotes it under section 36. A withdrawal
 removes it under section 32.
 
+## 42. Wikipedia, Soar and AeroDataBox are never a Route's `source` (2026-12-18)
+
+They are leads (sections 9 and 15). `validate-packages` refuses a Route whose
+`source` is on wikipedia.org, flysoar.ai or aerodatabox (`leadSourceProblems` in
+`scripts/lib/aviation-gate.mjs`); a lead may still sit lower in `sources`. The
+Wikipedia merge ships a row only when its table cites a page of its own; a row
+with no citation is reported as `lead_only` and dropped, and a citation about
+another carrier goes in `MISCITED` (section 8). Suspended legs still ship on
+their suspension page. The legs this first removed are in
+`verification-2026-12-18.md`, handed to the July test (#663).
+
