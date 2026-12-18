@@ -1,0 +1,50 @@
+// The publish gate for @geoalgeria/aviation's Airlines and its route stamp
+// (ADR 0009, #660, #612). The shipped data passing proves little on its own; these
+// fixtures prove the gate refuses what it exists to refuse.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { airlineProblems, routesAsOfProblems } from "../scripts/lib/aviation-gate.mjs";
+
+const AH = {
+  iata: "AH", icao: "DAH",
+  name_en: "Air Algérie", name_en_source: "publisher",
+  name_fr: "Air Algérie", name_fr_source: "publisher",
+  name_ar: "الخطوط الجوية الجزائرية", name_ar_source: "publisher",
+  country: "DZ", website: "https://airalgerie.dz", sources: ["https://airalgerie.dz"],
+};
+const TK = { ...AH, iata: "TK", icao: "THY", name_en: "Turkish Airlines", name_fr: "Turkish Airlines", name_ar: "الخطوط الجوية التركية", country: "TR", website: null };
+const leg = (from, to, carrier, id = `${from}-${to}`.toLowerCase()) => ({ id, from, to, carrier });
+
+test("a clean set has no problems, domestic legs included", () => {
+  const routes = [leg("ALG", "IST", "AH"), leg("ALG", "IST", "TK", "alg-ist-tk"), leg("ALG", "TMR", "AH")];
+  assert.deepEqual(airlineProblems({ airlines: [AH, TK], routes }), []);
+});
+
+test("a Route whose carrier is not an Airline is refused", () => {
+  const p = airlineProblems({ airlines: [AH], routes: [leg("ALG", "IST", "TK", "alg-ist-tk")] });
+  assert.match(p.join(), /alg-ist-tk: carrier TK/);
+});
+
+test("a codeshare copy, the same leg twice for one Airline, is refused", () => {
+  const p = airlineProblems({ airlines: [AH], routes: [leg("ALG", "CDG", "AH"), leg("ALG", "CDG", "AH", "alg-cdg-2")] });
+  assert.match(p.join(), /ALG>CDG\/AH/);
+});
+
+test("two Routes sharing an id are refused", () => {
+  const p = airlineProblems({ airlines: [AH, TK], routes: [leg("ALG", "IST", "AH"), leg("ALG", "IST", "TK", "alg-ist")] });
+  assert.match(p.join(), /id alg-ist/);
+});
+
+test("an Airline missing a name, its origin, or Arabic script is refused", () => {
+  const { name_fr, ...noFr } = AH;
+  assert.match(airlineProblems({ airlines: [noFr], routes: [] }).join(), /AH: no name_fr/);
+  assert.match(airlineProblems({ airlines: [{ ...AH, name_ar_source: "guess" }], routes: [] }).join(), /name_ar_source/);
+  assert.match(airlineProblems({ airlines: [{ ...AH, name_ar: "Air Algerie" }], routes: [] }).join(), /not Arabic/);
+});
+
+test("a routes_as_of older than the newest verification note is refused (#612)", () => {
+  const notes = ["verification-2026-10-09.md", "verification-2026-11-28.md", "README.md"];
+  assert.match(routesAsOfProblems({ asOf: "2026-10-09", notes }).join(), /older than verification-2026-11-28/);
+  assert.deepEqual(routesAsOfProblems({ asOf: "2026-11-28", notes }), []);
+  assert.match(routesAsOfProblems({ asOf: "9 Oct", notes }).join(), /not a YYYY-MM-DD/);
+});

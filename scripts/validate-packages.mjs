@@ -74,6 +74,7 @@ import { rules as normalizeRules } from "../packages/normalize/index.js";
 import { corpus as normalizeCorpus } from "../packages/normalize/fixtures/corpus.js";
 import { languageProblems, translationTable } from "./lib/language-pass.mjs";
 import { postOfficeArabicProblems } from "./lib/poste-arabic.mjs";
+import { airlineProblems, routesAsOfProblems } from "./lib/aviation-gate.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const errors = [];
@@ -1343,9 +1344,19 @@ function validateRouteEndpoints() {
   if (iatas.size !== eps.length) fail(`${label}: duplicate iata`);
   const unresolved = routes.flatMap((r) => [r.from, r.to]).filter((c) => !iatas.has(c));
   if (unresolved.length) fail(`${label}: routes reference absent endpoint(s) ${[...new Set(unresolved)].join(", ")}`);
-  if (meta.routes && !/^\d{4}-\d{2}-\d{2}$/.test(meta.routes_as_of ?? ""))
-    fail(`aviation/metadata.json: routes present but routes_as_of is not a YYYY-MM-DD date`);
-  console.log(`  OK: ${label}, ${eps.length} endpoints, fully named (fr/en/ar), all route terminals resolve`);
+  if (meta.routes) {
+    const notes = readdirSync(join(ROOT, "research", "_flight-routes"));
+    for (const p of routesAsOfProblems({ asOf: meta.routes_as_of, notes })) fail(`aviation/metadata.json: ${p}`);
+  }
+  // Airlines (ADR 0009): every carrier resolves, one Route per leg and Airline.
+  let airlines = [];
+  try {
+    airlines = readJson(join(dataDir, "airlines.json"));
+  } catch (e) {
+    fail(`aviation/airlines.json: cannot read: ${e.message}`);
+  }
+  for (const p of airlineProblems({ airlines, routes })) fail(`aviation/airlines.json: ${p}`);
+  console.log(`  OK: ${label}, ${eps.length} endpoints, fully named (fr/en/ar), all route terminals resolve; ${airlines.length} airlines, every carrier resolves`);
 }
 
 // ADR 0005: an OSM Direction ships the geometric verdict the committed QA report
@@ -1686,7 +1697,7 @@ function validateRetiredIds(pkgs) {
 // GeoRecords; validate.py owns it).
 const TYPED = {
   agriculture: { "agriculture.json": "AgricultureInstitution" },
-  aviation: { "airports.json": "Airport", "routes.json": "Route" },
+  aviation: { "airports.json": "Airport", "routes.json": "Route", "airlines.json": "Airline" },
   banques: { "banks.json": "Institution", "institutions.json": "Institution", "branches.json": "Branch" },
   buses: {
     "lines.json": "BusLine", "stations.json": "BusStation",

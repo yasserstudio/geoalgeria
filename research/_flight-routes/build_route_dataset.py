@@ -1563,21 +1563,29 @@ def main():
     skipped = {"no_endpoint": [], "codeshare": [], "domestic": [], "withdrawn": []}
     seen = set()
 
+    def route_id(frm, to, carrier):
+        # Air Algérie ids keep their published from-to form; any other Airline
+        # flying the same leg gets its IATA code appended (ADR 0009, #660).
+        base = f"{frm.lower()}-{to.lower()}"
+        return base if carrier == "AH" else f"{base}-{carrier.lower()}"
+
     def add_curated_route(record, destination, evidence):
+        carrier = record.get("carrier", "AH")
         key = (record["from"], record["to"])
         if record["from"] not in ep or record["to"] not in ep:
             skipped["no_endpoint"].append(key)
             return
+        key = (*key, carrier)
         # Three curated collections can now name the same leg, and a leg in two of
         # them would emit two rows with one id, which build-routes.mjs rejects far
         # from the cause. Fail here, where the duplicate is.
         if key in seen:
-            raise SystemExit(f"{key[0]}-{key[1]}: named by more than one curated "
+            raise SystemExit(f"{key[0]}-{key[1]}/{carrier}: named by more than one curated "
                              f"collection; keep it in exactly one")
         seen.add(key)
         destination.append({
-            "id": f"{record['from'].lower()}-{record['to'].lower()}",
-            "from": record["from"], "to": record["to"], "carrier": "AH",
+            "id": route_id(record["from"], record["to"], carrier),
+            "from": record["from"], "to": record["to"], "carrier": carrier,
             "flight": record.get("flight"), "status": record["status"], "days": record.get("days"),
             "evidence": evidence, "source": record["source"],
             # Kept for the citation pass at the end of main(), which runs after
@@ -1604,7 +1612,7 @@ def main():
         if to in dz:
             skipped["domestic"].append((frm, to)); continue
         key = (frm, to)
-        if key in seen:
+        if (frm, to, "AH") in seen:
             continue
         if key in CODESHARE_ONLY or key in OPERATED_BY_OTHERS:
             skipped["codeshare"].append(key); continue
@@ -1614,7 +1622,7 @@ def main():
             skipped["withdrawn"].append(key); continue
         if frm not in ep or to not in ep:
             skipped["no_endpoint"].append(key); continue
-        seen.add(key)
+        seen.add((frm, to, "AH"))
         source_urls = list(r["source_urls"])
         if key in MISCITED:
             if MISCITED[key] not in source_urls:
@@ -1631,7 +1639,7 @@ def main():
         if "seasonal" in r["notes"]:
             status = "seasonal"
         (planned_routes if planned else routes).append({
-            "id": f"{frm.lower()}-{to.lower()}",
+            "id": route_id(frm, to, "AH"),
             "from": frm, "to": to, "carrier": "AH",
             "flight": None, "status": status, "days": None,
             "evidence": "listed",

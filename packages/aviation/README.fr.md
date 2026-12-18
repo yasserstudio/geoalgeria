@@ -47,6 +47,7 @@ const inOran = aviation.airportsByWilaya(31);     // aéroports de la wilaya 31
 | Aéroports civils | **36** | nom officiel, codes OACI et IATA, adresse, téléphone, site web, coordonnées |
 | Liaisons sans escale | **178** | liaisons directionnelles avec exploitant, statut, niveau de preuve et liste de citations |
 | Liaisons planifiées | **21** | annoncées, pas encore exploitées ; une collection distincte, jamais un statut |
+| Compagnies aériennes | **2** | les compagnies aériennes qui exploitent les liaisons, avec leurs codes IATA et OACI, nommées en trois langues |
 | Extrémités de liaison | **83** | les deux extrémités de chaque liaison (13 aéroports algériens, 70 étrangers), nommées en trois langues |
 
 Couvrant **33 wilayas**, chaque aéroport est géocodé et porte un code IATA. `wilaya_code`
@@ -60,6 +61,10 @@ les aéroports étrangers, le style ANAC pour les algériens), plus `name_en` et
 appariés sur Wikidata par code IATA et vérifiés contre la coordonnée livrée. Les routes changent au fil
 des saisons, donc `metadata.routes_as_of` date la dernière vérification du réseau contre
 les horaires : un instantané daté, pas un fait permanent.
+
+Le `carrier` de chaque liaison est le code IATA d'une compagnie aérienne de `airlines()`. Chaque
+compagnie aérienne a son code OACI, son nom en anglais, en français et en arabe, et l'origine
+de chaque nom ; `airlineByIata("AH")` en renvoie une.
 
 Chaque liaison livre ses citations sous forme de simples liens. `source` est la citation
 principale et `sources` réunit tous les liens derrière la ligne, car une même ligne peut
@@ -104,6 +109,7 @@ Les formats **CSV et GeoJSON** sont dans le dépôt sous [`data/`](data) et incl
 ```
 data/
   airports.json            # 36 aéroports (tableau)
+  airlines.json            # 2 compagnies aériennes (tableau)
   metadata.json            # sources, comptages, licence, updated
   csv/airports.csv         # dépôt + bundle Release (pas dans le tarball npm)
   geojson/airports.geojson # Entités Point (les 36 sont géocodés)

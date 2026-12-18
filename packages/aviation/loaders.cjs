@@ -10,6 +10,7 @@
 // (issues #276 and #290).
 
 const LOADERS = {
+  "airlines.json": () => require("./data/airlines.json"),
   "airports.json": () => require("./data/airports.json"),
   "metadata.json": () => require("./data/metadata.json"),
   "route-endpoints.json": () => require("./data/route-endpoints.json"),
@@ -25,7 +26,7 @@ const LOADERS = {
  * holds one parse of the file, and a bundler inlines it as a single shared
  * object, so handing that out directly would be shared mutable state.
  *
- * @param {string} file  file name under `data/`, e.g. "airports.json"
+ * @param {string} file  file name under `data/`, e.g. "airlines.json"
  * @returns {any} the parsed JSON
  */
 module.exports = function load(file) {

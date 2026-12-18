@@ -24,6 +24,12 @@
   "distribution": [
     {
       "@type": "DataDownload",
+      "name": "airlines (JSON)",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/aviation/data/airlines.json"
+    },
+    {
+      "@type": "DataDownload",
       "name": "airports (JSON)",
       "encodingFormat": "application/json",
       "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/aviation/data/airports.json"

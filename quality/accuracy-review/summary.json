@@ -11,12 +11,16 @@
       "sha256": "6c5e0e23bf45eadc7dd48fcb302a7e5facd2cfd76b58c8ca8a5675193f0fa548"
     },
     {
+      "path": "packages/aviation/data/airlines.json",
+      "sha256": "d1a553e40d152b6d2b77885c11812c3ec3661fee5f7fa22dc8ed68c16b3d1202"
+    },
+    {
       "path": "packages/aviation/data/airports.json",
       "sha256": "67c8097584c1c119fad35a7640926734cdebefc91fb12c8ae53f5d24f147345b"
     },
     {
       "path": "packages/aviation/data/metadata.json",
-      "sha256": "3a2485a6c4c16ccfe7b1c365624fd41f5dafb126bf44d999d287f6ac51131c61"
+      "sha256": "b1a761849d4b64a0fb9095848bed4130486f55736acaa9d8ad73c2f150fe7ee7"
     },
     {
       "path": "packages/aviation/data/route-endpoints.json",
@@ -475,7 +479,7 @@
           "ourairports": 3
         },
         "routes": 199,
-        "routes_as_of": "2026-10-09"
+        "routes_as_of": "2026-11-28"
       }
     },
     {
@@ -2757,6 +2761,10 @@
     }
   ],
   "excluded": [
+    {
+      "path": "packages/aviation/data/airlines.json",
+      "reason": "Not a geospatial record array"
+    },
     {
       "path": "packages/aviation/data/route-endpoints.json",
       "reason": "Route endpoints include international airports outside this audit"
