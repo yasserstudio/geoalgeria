@@ -320,7 +320,7 @@ VERIFIED = [
     # Dec 2026) names "Air Algerie" (ICAO DAH) as operator, the AH number as the
     # main flight number, not a codeshare, and no intermediate stop. Algeria to
     # Lyon durations are observed takeoff to landing; Lyon to Algeria durations
-    # are the airport's own destination pages. All ratios 0.78 to 1.07. Days stay
+    # are the airport's own destination pages. All ratios 0.78 to 1.06. Days stay
     # null: the board covered a holiday fortnight. Receipts in
     # verification-2026-12-18-boards.md.
     {"from": "AAE", "to": "LYS", "flight": "AH 1156", "status": "active",
@@ -364,7 +364,7 @@ VERIFIED = [
      "days": ["mon", "tue", "wed", "fri"],
      "source": "https://www.lorraineaeroport.com/vols-destinations/alger/"},
     # The Constantine page: Air Algérie, 2h15, departure on Wednesday. Flight
-    # number unpublished, as on ETZ-ORN above. CZL-ETZ stays `listed` below.
+    # number unpublished, as on ORN-ETZ above. CZL-ETZ stays `listed` below.
     {"from": "ETZ", "to": "CZL", "status": "active", "days": ["wed"],
      "source": "https://www.lorraineaeroport.com/vols-destinations/constantine/"},
     # Montpellier (#662). The airport's own board, read for 18 to 31 Dec 2026,
@@ -386,10 +386,12 @@ VERIFIED = [
     # (ratio 1.05) and day codes 2 and 6, so its Tuesday was right all along.
     {"from": "ALG", "to": "RTM", "flight": "AH 2084", "status": "active",
      "days": ["tue", "sat"],
-     "source": "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/"},
+     "source": "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/",
+     "extra_sources": ["https://www.aeroroutes.com/eng/250901-ahnw25rtm"]},
     {"from": "RTM", "to": "ALG", "flight": "AH 2085", "status": "active",
      "days": ["tue", "sat"],
-     "source": "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/"},
+     "source": "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/",
+     "extra_sources": ["https://www.aeroroutes.com/eng/250901-ahnw25rtm"]},
     {"from": "ALG", "to": "CDG", "flight": "AH 1002", "status": "active",
      "source": "https://www.parisaeroport.fr/"},
     {"from": "CDG", "to": "ALG", "flight": "AH 1013", "status": "active",

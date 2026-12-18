@@ -26,7 +26,7 @@ const VERIFIED = {
 };
 const STILL_LISTED = ["czl-etz", "alg-fco", "fco-alg"];
 
-test("every leg the board pass walked ships verified, with its own flight number", () => {
+test("every leg the board pass walked ships verified, with its flight number where one is published", () => {
   for (const [id, flight] of Object.entries(VERIFIED)) {
     const r = byId.get(id);
     assert.ok(r, `${id} missing`);
