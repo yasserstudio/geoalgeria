@@ -59,7 +59,6 @@ alg-stn,ALG,STN,AH,AH 2056,active,wed thu sat sun,verified,false,https://mediace
 alg-sxb,ALG,SXB,AH,AH 1452,active,tue sat,verified,false,https://www.flightradar24.com/data/flights/ah1452,https://www.flightradar24.com/data/flights/ah1452 https://www.strasbourg.aeroport.fr/passagers/nouveau-alger-avec-air-algerie-2/,1365
 alg-tun,ALG,TUN,AH,AH 4002,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,625
 alg-vie,ALG,VIE,AH,,active,,verified,false,https://www.aeroroutes.com/eng/250728-ahnw25bud,https://www.aeroroutes.com/eng/250728-ahnw25bud,1672
-alg-vlc,ALG,VLC,AH,,seasonal,,listed,false,https://algerie-eco.com/2026/04/01/air-algerie-reouverture-de-la-ligne-alger-budapest-via-vienne/,https://algerie-eco.com/2026/04/01/air-algerie-reouverture-de-la-ligne-alger-budapest-via-vienne/,448
 alg-yul,ALG,YUL,AH,,active,,verified,false,https://www.aeroroutes.com/eng/260430-ahns26yul,https://www.aeroroutes.com/eng/260430-ahns26yul,6275
 bcn-alg,BCN,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,520
 ber-alg,BER,ALG,AH,AH 2073,active,mon,verified,false,https://www.visa-algerie.com/air-algerie-la-nouvelle-ligne-vers-leurope-maintenue-sans-escale-en-hiver/,https://www.visa-algerie.com/air-algerie-la-nouvelle-ligne-vers-leurope-maintenue-sans-escale-en-hiver/,1919
@@ -92,6 +91,7 @@ czl-cdg,CZL,CDG,AH,AH 1528,active,mon tue wed thu,listed,false,https://ph.trip.c
 czl-etz,CZL,ETZ,AH,,active,,listed,false,https://lorraineaeroport.com/vols-destinations/,https://lorraineaeroport.com/vols-destinations/,1412
 czl-ist,CZL,IST,AH,AH 3022,active,mon tue thu fri sat,verified,false,https://www.flightradar24.com/data/flights/ah3022,https://www.flightradar24.com/data/flights/ah3022 https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport,1989
 czl-jed,CZL,JED,AH,AH 468,active,,listed,false,https://ph.trip.com/flights/status-ah468/,https://ph.trip.com/flights/status-ah468/,3533
+czl-lil,CZL,LIL,AH,AH 1180,active,wed,listed,false,https://us.trip.com/flights/status-ah1180/,https://us.trip.com/flights/status-ah1180/,1613
 czl-lys,CZL,LYS,AH,AH 1460,active,,verified,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1058
 czl-med,CZL,MED,AH,AH 326,active,thu,listed,false,https://ph.trip.com/flights/status-ah326/,https://ph.trip.com/flights/status-ah326/,3409
 czl-mir,CZL,MIR,AH,,seasonal,,listed,false,https://www.lapresse.tn/2026/06/26/ete-2026-air-algerie-lance-des-vols-vers-une-perle-touristique-tunisienne/,https://www.lapresse.tn/2026/06/26/ete-2026-air-algerie-lance-des-vols-vers-une-perle-touristique-tunisienne/ https://www.aaco.org/media-center/news/aaco-members/air-algerie-commences-constantine-monastir-and-algiers-luanda-services-in-june-2026,376
@@ -117,6 +117,7 @@ kul-alg,KUL,ALG,AH,AH 3157,active,,verified,false,https://www.aeroroutes.com/eng
 lbv-alg,LBV,ALG,AH,,active,,verified,false,https://www.aeroroutes.com/eng/260629-ahnw26,https://www.aeroroutes.com/eng/260629-ahnw26,4080
 lhr-alg,LHR,ALG,AH,,active,,verified,false,https://www.aps.dz/en/economy/trade-services/mm0cvuxi-air-algerie-expands-its-uk-presence-with-heathrow-stansted-routes,https://www.aps.dz/en/economy/trade-services/mm0cvuxi-air-algerie-expands-its-uk-presence-with-heathrow-stansted-routes,1668
 lil-alg,LIL,ALG,AH,AH 1075,active,mon tue wed sat,verified,false,https://www.flightradar24.com/data/flights/ah1075,https://www.flightradar24.com/data/flights/ah1075,1542
+lil-czl,LIL,CZL,AH,AH 1181,active,wed,listed,false,https://ph.trip.com/flights/status-ah1181/,https://ph.trip.com/flights/status-ah1181/,1613
 los-abv,LOS,ABV,AH,AH 5354,active,fri,verified,false,https://www.flightradar24.com/data/flights/ah5354,https://www.flightradar24.com/data/flights/ah5354 https://www.aeroroutes.com/eng/260820-ahnw26af,511
 los-alg,LOS,ALG,AH,AH 5354,active,tue,verified,false,https://www.flightradar24.com/data/flights/ah5354,https://www.flightradar24.com/data/flights/ah5354 https://www.visa-algerie.com/air-algerie-les-ventes-sont-ouvertes-pour-quatre-nouvelles-lignes-internationales/ https://www.algerie360.com/air-algerie-nouvelles-destinations-conakry-shanghai-tripoli/,3349
 lys-aae,LYS,AAE,AH,AH 1157,active,,verified,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1016

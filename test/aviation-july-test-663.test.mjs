@@ -28,10 +28,11 @@ const KEPT = {
   "alg-abj": ["active", "AH 5318"], "alg-jed": ["active", "AH 484"],
   "alg-fra": ["active", null],
   "alg-hrg": ["seasonal", null], "czl-mir": ["seasonal", null],
+  "czl-lil": ["active", "AH 1180"], "lil-czl": ["active", "AH 1181"],
 };
 
 const REMOVED = [
-  "alg-add", "alg-ayt", "alg-nim", "alg-opo", "bsk-ory", "czl-lil",
+  "alg-add", "alg-ayt", "alg-nim", "alg-opo", "bsk-ory", "alg-vlc",
   "qsf-lil", "tlm-lil", "djg-cdg", "gjl-mrs", "alg-ssh", "orn-ssh",
 ];
 
@@ -71,4 +72,15 @@ test("Tlemcen's AH 1286 alternates CDG and Orly, so neither leg claims weekdays"
 test("a leg two numbers serve, or a number that alternates airports, claims no weekdays", () => {
   // AH 1144 and AH 1112 switch between CDG and Orly; Constantine-Jeddah has AH 464 too.
   for (const id of ["aae-ory", "bja-ory", "czl-jed"]) assert.equal(byId.get(id).days, null, id);
+});
+
+test("no Wikipedia table row ships untested, in either collection (#672)", () => {
+  // The generator keeps \`listed_at\` only on a row that came straight from the
+  // table. Such a row may ship only as a suspension (section 43); ALG-VLC once
+  // shipped \`seasonal\` this way on an article about Budapest via Vienna.
+  const ds = JSON.parse(readFileSync(join(ROOT, "research", "_flight-routes", "route-dataset.json"), "utf-8"));
+  const untested = [...ds.routes, ...ds.planned]
+    .filter((r) => "listed_at" in r && r.status !== "suspended")
+    .map((r) => `${r.from}-${r.to}`);
+  assert.deepEqual(untested, []);
 });

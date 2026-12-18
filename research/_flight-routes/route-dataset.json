@@ -1019,23 +1019,6 @@
       "great_circle_km": 1672
     },
     {
-      "id": "alg-vlc",
-      "from": "ALG",
-      "to": "VLC",
-      "carrier": "AH",
-      "flight": null,
-      "status": "seasonal",
-      "days": null,
-      "evidence": "listed",
-      "source": "https://algerie-eco.com/2026/04/01/air-algerie-reouverture-de-la-ligne-alger-budapest-via-vienne/",
-      "source_is_the_table": false,
-      "listed_at": "Houari Boumediene Airport",
-      "sources": [
-        "https://algerie-eco.com/2026/04/01/air-algerie-reouverture-de-la-ligne-alger-budapest-via-vienne/"
-      ],
-      "great_circle_km": 448
-    },
-    {
       "id": "alg-yul",
       "from": "ALG",
       "to": "YUL",
@@ -1559,6 +1542,23 @@
       "great_circle_km": 3533
     },
     {
+      "id": "czl-lil",
+      "from": "CZL",
+      "to": "LIL",
+      "carrier": "AH",
+      "flight": "AH 1180",
+      "status": "active",
+      "days": [
+        "wed"
+      ],
+      "evidence": "listed",
+      "source": "https://us.trip.com/flights/status-ah1180/",
+      "sources": [
+        "https://us.trip.com/flights/status-ah1180/"
+      ],
+      "great_circle_km": 1613
+    },
+    {
       "id": "czl-lys",
       "from": "CZL",
       "to": "LYS",
@@ -1978,6 +1978,23 @@
         "https://www.flightradar24.com/data/flights/ah1075"
       ],
       "great_circle_km": 1542
+    },
+    {
+      "id": "lil-czl",
+      "from": "LIL",
+      "to": "CZL",
+      "carrier": "AH",
+      "flight": "AH 1181",
+      "status": "active",
+      "days": [
+        "wed"
+      ],
+      "evidence": "listed",
+      "source": "https://ph.trip.com/flights/status-ah1181/",
+      "sources": [
+        "https://ph.trip.com/flights/status-ah1181/"
+      ],
+      "great_circle_km": 1613
     },
     {
       "id": "los-abv",
@@ -3961,15 +3978,6 @@
       "lat": 48.110298,
       "lng": 16.5697,
       "country": "AT"
-    },
-    {
-      "iata": "VLC",
-      "name": "Aéroport de Valence",
-      "name_en": "Valencia Airport",
-      "name_ar": "مطار بلنسية",
-      "lat": 39.489162,
-      "lng": -0.480961,
-      "country": "ES"
     },
     {
       "iata": "WAW",

@@ -47,8 +47,8 @@ Sources, read 2026-12-18:
 | ALG-HRG | none | seasonal | none | Observ Algérie 26 Jul 2026 first charter + AeroRoutes 2025 filing |
 | CZL-MIR | none | seasonal | none | La Presse 26 Jun 2026 (22 Jun to 9 Oct) + AACO notice |
 
-The tracker legs stay `listed`: the tracker confirms operator and direction,
-and this pass did not record block times.
+The tracker legs stay `listed`: the tracker confirms operator and direction.
+ALG-JED is the exception: its scheduled block is in the receipts below.
 
 **ALG-JED.** It shipped on AH 486's single Algiers rotation of 21 Nov 2026
 (section 39). AH 486's history from 30 Nov is Annaba to Jeddah only, and AH 484
@@ -67,7 +67,7 @@ Algérie metal, so the `MISCITED` entry goes with it.
 | ALG-NIM | No report of the leg flying since its announcement, and no schedule. |
 | ALG-OPO | Announced as "bientôt". No launch, flight or schedule found. |
 | BSK-ORY | Cited to a 2011 airline page. Biskra's Paris outbound AH 1124 lands at CDG. |
-| CZL-LIL | Cited to the 2019 launch. No landed outbound found; LIL-CZL alone is no evidence for this direction. |
+| CZL-LIL | Cited to the 2019 launch. No landed outbound found; LIL-CZL alone is no evidence for this direction. Back in #672: AH 1180 found, see Follow-ups. |
 | QSF-LIL | ASL Airlines France flies it (aslairlines.fr Lille-Sétif page). Now in `OPERATED_BY_OTHERS`. A fare calendar the Owner checked on 18 Dec 2026 shows no direct Lille-Sétif flight for the rest of December 2026, from any carrier, Air Algérie included. That is a silence about one month, not a negative (section 7), and it does not put an Air Algérie flight on the pair. |
 | TLM-LIL | Same air-journal ASL citation as QSF-LIL. Now in `OPERATED_BY_OTHERS`. A fare search the Owner ran on 18 Dec 2026 shows Lille to Tlemcen as an ASL Airlines France nonstop (07:00 to 09:55). That is the other direction, but it is the same carrier on the pair. |
 | DJG-CDG | One outlet (visa-algerie, Oct 2024). Insufficient. Stays out as lead only. |
@@ -84,14 +84,28 @@ in the table, so the build already leaves them out.
 - 176 operating legs, up from 166, between 77 airports (11 Algerian, 66
   foreign). Gone: ADD, AYT, NIM, OPO. New: El Oued (ELU), Medina (MED).
 - No operating Route is `unclear`. The build now fails if a table row would ship
-  as `unclear`. Planned routes keep `unclear` until they fly (section 10).
+  on its own, whatever its status (widened under #672, see Follow-ups). Planned routes keep `unclear` until they fly (section 10).
 
 ## Follow-ups
 
 - N'Djamena to Addis Ababa: the leg of AH 5370 beyond N'Djamena is not carried.
-- ALG-VLC ships `seasonal` on a table citation about Budapest via Vienna. Check
-  whether it is miscited.
-- LIL-CZL: its flight number and history were not read in this pass.
+- ALG-VLC: failed in #672. The table's citation was about Budapest via Vienna,
+  and the row slipped past the guard as `seasonal`. Its own sources, Algérie Eco
+  and Observ Algérie (both 9 Jun 2026), announce Thursdays and Sundays from
+  14 Jun; Algérie 360 and Maghreb Emergent (9 Jun) say the same. No report that
+  it flew, and trip.com's AH 2008 and AH 2009 pages show no history. The 2024
+  run ended 13 Sep 2024, over 24 months ago. The Owner's fare search of 18 Dec
+  shows only Volotea selling the nonstop, for 1 May 2027
+  (`algiers-valencia-2026-12-18.receipt.md`); Volotea is out of scope. The guard now fires on every table
+  row that would ship on its own, in `routes()` and `plannedRoutes()` (section 43).
+- ALG-JED: stays `verified`. The receipts below record AH 484's scheduled block
+  time, 4h 54m.
+- CZL-MED: AH 330's trip.com page is a 404, so whether it also serves the leg is
+  still unread. `days` stays `thu`, as AH 326 shows.
+- CZL-LIL and LIL-CZL: back in #672, `listed`, Wednesdays. AH 1180 and AH 1181,
+  receipts below. The Owner's fare search of 18 Dec shows LIL-CZL on sale for
+  6 Jan 2027 at 11:40 (`lille-constantine-2026-12-18.receipt.md`), earlier than
+  the 12:02 to 12:53 departures in the history.
 
 ## Tracker receipts (section 36)
 
@@ -132,3 +146,12 @@ least three per leg, with their own times and, for AH 5318 and AH 484, changing
 aircraft types. The Owner accepted that on 18 Dec 2026 (#672), and section 36 now
 says so: at least three dated `Arrived` rows with their own times, where the
 tracker shows no registration.
+
+### Added in #672: Constantine and Lille
+
+- AH 1180 CZL-LIL (us.trip.com; the ph page is a 404), all 738, all `Arrived`:
+  Wed 25 Nov 08:45-10:53, Wed 2 Dec 08:55-11:23, Wed 9 Dec 09:00-11:30,
+  Wed 16 Dec 08:28-10:32.
+- AH 1181 LIL-CZL (ph.trip.com), all 738, all `Arrived`: Wed 25 Nov
+  12:17-15:04, Wed 2 Dec 12:53-15:15, Wed 9 Dec 12:53-14:53, Wed 16 Dec
+  12:02-14:35.

@@ -942,7 +942,9 @@ VERIFIED = [
     # 2026-11-28). The July test (#663) found the weekly flight: AH 484, landed
     # ALG to JED on Tue 24 Nov, 1, 8 and 15 Dec 2026 on its tracker history, while
     # AH 486's history from 30 Nov is Annaba to Jeddah only. The 21 Nov rotation
-    # was a one-off on Annaba's number.
+    # was a one-off on Annaba's number. It stays `verified`: the July-test note's
+    # receipts (#672) record AH 484's four landings and its scheduled block,
+    # 17:05 to 23:59 local, 4h 54m, the schedule shown on the tracker page.
     {"from": "ALG", "to": "JED", "flight": "AH 484", "status": "active",
      "days": ["tue"],
      "source": "https://ph.trip.com/flights/status-ah484/",
@@ -1178,6 +1180,18 @@ LISTED = [
     {"from": "ALG", "to": "ABJ", "flight": "AH 5318", "status": "active", "evidence": "listed",
      "days": ["mon", "wed", "fri"],
      "source": "https://ph.trip.com/flights/status-ah5318/"},
+    # Constantine and Lille, weekly on Wednesdays, both ways: AH 1180 landed CZL
+    # to LIL and AH 1181 LIL to CZL on 25 Nov, 2, 9 and 16 Dec 2026 (trip.com
+    # histories, #672; AH 1180's history is on us.trip.com, the ph page is a
+    # 404). The Owner's fare search of 18 Dec shows the leg on sale for 6 Jan
+    # 2027 (lille-constantine-2026-12-18.receipt.md). This retires CZL-LIL's
+    # FAILED_JULY_TEST entry, which had no landed outbound.
+    {"from": "CZL", "to": "LIL", "flight": "AH 1180", "status": "active", "evidence": "listed",
+     "days": ["wed"],
+     "source": "https://us.trip.com/flights/status-ah1180/"},
+    {"from": "LIL", "to": "CZL", "flight": "AH 1181", "status": "active", "evidence": "listed",
+     "days": ["wed"],
+     "source": "https://ph.trip.com/flights/status-ah1181/"},
     # Frankfurt: Reported (section 9). Air-journal on 16 Sep 2026 names "les quatre
     # fréquences hebdomadaires déjà opérées par Air Algérie vers Francfort", and
     # Observ Algérie on 2 May 2026 reports the airline's terminal move there.
@@ -1566,8 +1580,8 @@ FAILED_JULY_TEST = {
     ("ALG", "AYT"): "one promo post, no schedule and no flight seen (Insufficient, section 9)",
     ("ALG", "NIM"): "no report of the leg flying since the 2023 announcement, and no schedule",
     ("ALG", "OPO"): "announced as coming soon; no launch, flight or schedule found",
+    ("ALG", "VLC"): "announced 9 Jun 2026 for Thursdays and Sundays from 14 Jun (Algérie Eco, Observ Algérie); no report of it flying and no tracker history, and the 2024 run ended 13 Sep 2024, over 24 months ago (#672)",
     ("BSK", "ORY"): "cited to a 2011 airline page; Biskra's Paris outbound AH 1124 lands at CDG",
-    ("CZL", "LIL"): "cited to a 2019 launch; no landed outbound found, LIL-CZL alone is no evidence",
 }
 
 # Legs a citable, dated source says are not operating on AS_OF. The map is
@@ -1831,14 +1845,19 @@ def main():
         raise SystemExit(f"{key[0]}-{key[1]}: FAILED_JULY_TEST names a pair no table "
                          f"row reaches; drop the entry")
     # The July test settles every table row: a leg is curated, failed, or
-    # suspended. A new table row lands here and must go through the test before
-    # it ships, rather than reaching the map as `unclear` (#663).
-    # A suspended table row is settled too: the override below sets its status.
-    untested = [f"{r['from']}-{r['to']}" for r in routes
-                if r["status"] == "unclear" and (r["from"], r["to"]) not in SUSPENDED]
+    # suspended. A table row that reaches `routes` any other way has not been
+    # tested, whatever status the table's notes gave it (ALG-VLC shipped
+    # `seasonal` on a Budapest article, #672), so it must go through the test
+    # before it ships. That holds for `planned_routes` too: a table row noted
+    # "resumes" is no more tested than one noted "seasonal". A suspended table row is settled too: the override below
+    # sets its status. Curated rows are not checked here: sections 9 and 39 let a
+    # curated leg ship `unclear` on its own evidence.
+    untested = [f"{r['from']}-{r['to']}" for r in routes + planned_routes
+                if "listed_at" in r and (r["from"], r["to"]) not in SUSPENDED]
     if untested:
-        raise SystemExit(f"{' '.join(untested)}: unclear; put the leg through the July "
-                         f"test (collection-rules.md section 43)")
+        raise SystemExit(f"{' '.join(untested)}: a Wikipedia table row with no July "
+                         f"test; curate it, fail it or suspend it "
+                         f"(collection-rules.md section 43)")
 
     # Suspensions are applied last, over whichever collection carries the pair, so
     # a citable "this is not flying" only has to name the leg. A key that matches

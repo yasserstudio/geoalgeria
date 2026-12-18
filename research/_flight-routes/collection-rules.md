@@ -1166,12 +1166,30 @@ their suspension page. The legs this first removed are in
 
 ## 43. The July test settles every table row (2026-12-18)
 
-A Wikipedia table row reaches `routes()` only through a curated record. Every
-row is curated, suspended (`SUSPENDED`), carried by another Airline
-(`OPERATED_BY_OTHERS`), or failed (`FAILED_JULY_TEST`, with its reason). The
-build fails if a row would ship as `unclear`, so a new table row must go
+A Wikipedia table row that is not suspended reaches `routes()` or
+`plannedRoutes()` only through a curated record. Every other row ends in one of
+these outcomes:
+
+- suspended (`SUSPENDED`), and ships with that status;
+- carried by another Airline (`OPERATED_BY_OTHERS`) or sold only as a codeshare
+  (`CODESHARE_ONLY`);
+- withdrawn (`WITHDRAWN`) or moved to another airport (`AIRPORT_CORRECTED`);
+- failed (`FAILED_JULY_TEST`, with its reason);
+- left out as a lead only, when the table cites nothing for it (section 42).
+
+The build fails if a table row would ship on its own in either collection,
+whatever status or note the table gives it (`unclear`, `seasonal`, "resumes"),
+so a new table row must go
 through the section 2 test before it ships. A failed entry that no table row
 reaches also fails the build. A flight number that alternates airports (AH 1286
 Tlemcen to CDG or Orly), or a leg served by two numbers, ships with null `days`.
 Planned routes keep `unclear` until they fly (section 10). The first pass is in
 `verification-2026-12-18-july-test.md`.
+
+This section is about table rows only. It does not change section 9 or section
+39: a curated record may still ship `unclear` on its own evidence, and the guard
+does not check curated records. Amended 2026-12-18 (#672): the guard first fired
+only on `unclear` rows in `routes()`, and ALG-VLC shipped `seasonal` on an
+article about Budapest via Vienna. Curated on its own sources, it then failed
+the test: two announcements made before the first flight, and no report that
+it flew (section 40).
