@@ -315,6 +315,81 @@ VERIFIED = [
      "source": "https://www.lorraineaeroport.com/vols-destinations/oran/"},
     {"from": "ETZ", "to": "ORN", "flight": "AH 1185", "status": "seasonal",
      "source": "https://www.lorraineaeroport.com/vols-destinations/oran/"},
+    # Lyon, the five cities the 2026-12-18 board pass (#662) walked end to end.
+    # The airport's own flight board (its public flights JSON, read for 10 to 24
+    # Dec 2026) names "Air Algerie" (ICAO DAH) as operator, the AH number as the
+    # main flight number, not a codeshare, and no intermediate stop. Algeria to
+    # Lyon durations are observed takeoff to landing; Lyon to Algeria durations
+    # are the airport's own destination pages. All ratios 0.78 to 1.07. Days stay
+    # null: the board covered a holiday fortnight. Receipts in
+    # verification-2026-12-18-boards.md.
+    {"from": "AAE", "to": "LYS", "flight": "AH 1156", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "LYS", "to": "AAE", "flight": "AH 1157", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "QSF", "to": "LYS", "flight": "AH 1154", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "LYS", "to": "QSF", "flight": "AH 1155", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "BJA", "to": "LYS", "flight": "AH 1138", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "LYS", "to": "BJA", "flight": "AH 1139", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "BLJ", "to": "LYS", "flight": "AH 1038", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "LYS", "to": "BLJ", "flight": "AH 1039", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "BSK", "to": "LYS", "flight": "AH 1258", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "LYS", "to": "BSK", "flight": "AH 1259", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    # The same board shows the three Lyon arrivals whose return was already
+    # verified: AH 1032 and AH 1036 from Algiers (88 to 104 min), AH 1460 from
+    # Constantine (92 to 100 min, one 156 min outlier) and AH 1080 from Oran
+    # (104 to 119 min). The first Algiers number is the row's.
+    {"from": "ALG", "to": "LYS", "flight": "AH 1032", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "CZL", "to": "LYS", "flight": "AH 1460", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "ORN", "to": "LYS", "flight": "AH 1080", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    # Metz-Nancy-Lorraine (#662). The airport's own Alger page: "Vol régulier Air
+    # Algérie", 2h05, departures Monday, Tuesday, Wednesday and Friday for the
+    # 13 Sep 2026 to 27 Mar 2027 season. Its live board on 18 Dec 2026 showed
+    # AH 1216 in from Alger (landed 15:15) and AH 1217 out to Alger (16:05), both
+    # B738. ALG-ETZ days stay null: the page publishes departure days only.
+    {"from": "ALG", "to": "ETZ", "flight": "AH 1216", "status": "active",
+     "source": "https://www.lorraineaeroport.com/vols-destinations/alger/"},
+    {"from": "ETZ", "to": "ALG", "flight": "AH 1217", "status": "active",
+     "days": ["mon", "tue", "wed", "fri"],
+     "source": "https://www.lorraineaeroport.com/vols-destinations/alger/"},
+    # The Constantine page: Air Algérie, 2h15, departure on Wednesday. Flight
+    # number unpublished, as on ETZ-ORN above. CZL-ETZ stays `listed` below.
+    {"from": "ETZ", "to": "CZL", "status": "active", "days": ["wed"],
+     "source": "https://www.lorraineaeroport.com/vols-destinations/constantine/"},
+    # Montpellier (#662). The airport's own board, read for 18 to 31 Dec 2026,
+    # shows AH 1070 in from Algiers, AH 1071 out to Algiers, AH 1072 in from Oran
+    # and AH 1073 out to Oran; its Algiers and Oran pages give 1h30 each (ratios
+    # 1.03 and 0.88). The carrier page below names Air Algérie on both cities.
+    {"from": "ALG", "to": "MPL", "flight": "AH 1070", "status": "active",
+     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
+    {"from": "MPL", "to": "ALG", "flight": "AH 1071", "status": "active",
+     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
+    {"from": "ORN", "to": "MPL", "flight": "AH 1072", "status": "active",
+     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
+    {"from": "MPL", "to": "ORN", "flight": "AH 1073", "status": "active",
+     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
+    # Rotterdam (#662). The airport's own flight data names Air Algerie (DAH):
+    # AH 2084 in from Algiers on block 10:07 UTC on 15 Dec 2026, AH 2085 out to
+    # Algiers off block 11:07 UTC the same day, and both scheduled every Tuesday
+    # and Saturday to 16 Jan 2027. The NW25 filing gives a 2h45 block both ways
+    # (ratio 1.05) and day codes 2 and 6, so its Tuesday was right all along.
+    {"from": "ALG", "to": "RTM", "flight": "AH 2084", "status": "active",
+     "days": ["tue", "sat"],
+     "source": "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/"},
+    {"from": "RTM", "to": "ALG", "flight": "AH 2085", "status": "active",
+     "days": ["tue", "sat"],
+     "source": "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/"},
     {"from": "ALG", "to": "CDG", "flight": "AH 1002", "status": "active",
      "source": "https://www.parisaeroport.fr/"},
     {"from": "CDG", "to": "ALG", "flight": "AH 1013", "status": "active",
@@ -974,64 +1049,12 @@ LISTED = [
     # directly as ORN-BOD (the Lyon pattern below).
     {"from": "BOD", "to": "ORN", "status": "active", "evidence": "listed",
      "source": "https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie"},
-    # Lyon. The airport's own Air Algérie carrier page lists Algiers, Annaba,
-    # Batna, Béjaïa, Biskra, Constantine, Oran, Sétif and Tlemcen as the cities it
-    # serves. It names the carrier and the airport, so it is Official tier and the
-    # service is current, which is what `active` records; it gives no per-direction
-    # day, time or flight number, which is what caps the evidence at `listed`. The
-    # Algiers, Constantine, Oran and Tlemcen legs out of Lyon are already verified
-    # above on schedule checks and are not duplicated here.
-    {"from": "AAE", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "ALG", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "BJA", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "BLJ", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "BSK", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "CZL", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "ORN", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "QSF", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "LYS", "to": "AAE", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "LYS", "to": "BJA", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "LYS", "to": "BLJ", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "LYS", "to": "BSK", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "LYS", "to": "QSF", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    # Metz-Nancy-Lorraine. The airport's own destinations page lists Alger (2h05)
-    # and Constantine (2h15) and names Air Algérie as the carrier that has served
-    # the airport "for more than 20 years". Same shape as Lyon: Official tier,
-    # current service, no per-destination day or time, so `listed`. ORN-ETZ and
-    # ETZ-ORN stay verified and seasonal on the operator's own Oran subpage, which
-    # publishes that route's schedule.
-    {"from": "ALG", "to": "ETZ", "status": "active", "evidence": "listed",
-     "source": "https://lorraineaeroport.com/vols-destinations/"},
-    {"from": "ETZ", "to": "ALG", "status": "active", "evidence": "listed",
-     "source": "https://lorraineaeroport.com/vols-destinations/"},
+    # Constantine to Metz-Nancy-Lorraine. The airport's destinations page lists
+    # Constantine (2h15) under Air Algérie, and ETZ-CZL is verified above on its
+    # Wednesday departure. This direction stays `listed`: the live board shows
+    # one day only and no CZL arrival was on it on 18 Dec 2026 (#662).
     {"from": "CZL", "to": "ETZ", "status": "active", "evidence": "listed",
      "source": "https://lorraineaeroport.com/vols-destinations/"},
-    {"from": "ETZ", "to": "CZL", "status": "active", "evidence": "listed",
-     "source": "https://lorraineaeroport.com/vols-destinations/"},
-    # Montpellier. The airport's own Airlines page states that Air Algérie serves
-    # Algiers and Oran year-round, which is where `active` comes from, and gives no
-    # days or flight numbers.
-    {"from": "ALG", "to": "MPL", "status": "active", "evidence": "listed",
-     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
-    {"from": "MPL", "to": "ALG", "status": "active", "evidence": "listed",
-     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
-    {"from": "ORN", "to": "MPL", "status": "active", "evidence": "listed",
-     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
-    {"from": "MPL", "to": "ORN", "status": "active", "evidence": "listed",
-     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
     # Nantes. The airport's own Air Algérie page says Algiers is its only Algerian
     # destination. NTE-ALG is already verified above.
     {"from": "ALG", "to": "NTE", "status": "active", "evidence": "listed",
@@ -1044,23 +1067,13 @@ LISTED = [
     # list, so it names the route and nothing per-leg, which is `listed` exactly.
     # A wet-lease is an aircraft arrangement and not an operator change: the AH
     # flight number was never hosted by another carrier, which is the test
-    # collection-rules.md section 16 actually applies.
+    # collection-rules.md section 16 actually applies. Still `listed` after the
+    # 2026-12-18 board pass (#662): Rome airport's own flight board refuses
+    # automated reads (HTTP 403) and no other per-leg Official source was found.
     {"from": "ALG", "to": "FCO", "status": "active", "evidence": "listed",
      "source": "https://www.aeroroutes.com/eng/260706-ahns26320"},
     {"from": "FCO", "to": "ALG", "status": "active", "evidence": "listed",
      "source": "https://www.aeroroutes.com/eng/260706-ahns26320"},
-    # Rotterdam, both directions, on the NW25 launch filing: 28 Oct 2025, a
-    # 737-600, 2x weekly WEDNESDAY and Saturday. The Wednesday matters, because a
-    # flight-data feed had Tuesday for the same pair and the filing is the source
-    # that ships. Corroborated at Official tier, direction only, by the Algerian
-    # embassy in The Hague's own launch release, which carries no flight number and
-    # so is not the row's citation.
-    {"from": "ALG", "to": "RTM", "flight": "AH 2084", "status": "active",
-     "days": ["wed", "sat"], "evidence": "listed",
-     "source": "https://www.aeroroutes.com/eng/250901-ahnw25rtm"},
-    {"from": "RTM", "to": "ALG", "flight": "AH 2085", "status": "active",
-     "days": ["wed", "sat"], "evidence": "listed",
-     "source": "https://www.aeroroutes.com/eng/250901-ahnw25rtm"},
     # Heathrow outbound. LHR-ALG has been verified since the APS report of the UK
     # expansion; this is the other direction, and its own evidence is the 20 Jul
     # 2026 post on the 737 MAX 8's first revenue service, "AH2054 ALG-LHR" with a

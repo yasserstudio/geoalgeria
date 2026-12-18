@@ -23,10 +23,10 @@
     "from": "AAE",
     "to": "LYS",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1156",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -473,14 +473,14 @@
     "from": "ALG",
     "to": "ETZ",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1216",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
-    "source": "https://lorraineaeroport.com/vols-destinations/",
+    "source": "https://www.lorraineaeroport.com/vols-destinations/alger/",
     "sources": [
-      "https://lorraineaeroport.com/vols-destinations/"
+      "https://www.lorraineaeroport.com/vols-destinations/alger/"
     ],
     "great_circle_km": 1388
   },
@@ -696,10 +696,10 @@
     "from": "ALG",
     "to": "LYS",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1032",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -753,10 +753,10 @@
     "from": "ALG",
     "to": "MPL",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1070",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines",
     "sources": [
@@ -968,14 +968,14 @@
     "flight": "AH 2084",
     "status": "active",
     "days": [
-      "wed",
+      "tue",
       "sat"
     ],
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
-    "source": "https://www.aeroroutes.com/eng/250901-ahnw25rtm",
+    "source": "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/",
     "sources": [
-      "https://www.aeroroutes.com/eng/250901-ahnw25rtm"
+      "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/"
     ],
     "great_circle_km": 1699
   },
@@ -1155,10 +1155,10 @@
     "from": "BJA",
     "to": "LYS",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1138",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -1171,10 +1171,10 @@
     "from": "BLJ",
     "to": "LYS",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1038",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -1251,10 +1251,10 @@
     "from": "BSK",
     "to": "LYS",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1258",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -1530,10 +1530,10 @@
     "from": "CZL",
     "to": "LYS",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1460",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -1669,14 +1669,19 @@
     "from": "ETZ",
     "to": "ALG",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1217",
     "status": "active",
-    "days": null,
-    "evidence": "listed",
+    "days": [
+      "mon",
+      "tue",
+      "wed",
+      "fri"
+    ],
+    "evidence": "verified",
     "planned": false,
-    "source": "https://lorraineaeroport.com/vols-destinations/",
+    "source": "https://www.lorraineaeroport.com/vols-destinations/alger/",
     "sources": [
-      "https://lorraineaeroport.com/vols-destinations/"
+      "https://www.lorraineaeroport.com/vols-destinations/alger/"
     ],
     "great_circle_km": 1388
   },
@@ -1687,12 +1692,14 @@
     "carrier": "AH",
     "flight": null,
     "status": "active",
-    "days": null,
-    "evidence": "listed",
+    "days": [
+      "wed"
+    ],
+    "evidence": "verified",
     "planned": false,
-    "source": "https://lorraineaeroport.com/vols-destinations/",
+    "source": "https://www.lorraineaeroport.com/vols-destinations/constantine/",
     "sources": [
-      "https://lorraineaeroport.com/vols-destinations/"
+      "https://www.lorraineaeroport.com/vols-destinations/constantine/"
     ],
     "great_circle_km": 1412
   },
@@ -1926,10 +1933,10 @@
     "from": "LYS",
     "to": "AAE",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1157",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -1958,10 +1965,10 @@
     "from": "LYS",
     "to": "BJA",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1139",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -1974,10 +1981,10 @@
     "from": "LYS",
     "to": "BLJ",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1039",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -1990,10 +1997,10 @@
     "from": "LYS",
     "to": "BSK",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1259",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -2038,10 +2045,10 @@
     "from": "LYS",
     "to": "QSF",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1155",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -2110,10 +2117,10 @@
     "from": "MPL",
     "to": "ALG",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1071",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines",
     "sources": [
@@ -2126,10 +2133,10 @@
     "from": "MPL",
     "to": "ORN",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1073",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines",
     "sources": [
@@ -2381,10 +2388,10 @@
     "from": "ORN",
     "to": "LYS",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1080",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -2397,10 +2404,10 @@
     "from": "ORN",
     "to": "MPL",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1072",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines",
     "sources": [
@@ -2645,10 +2652,10 @@
     "from": "QSF",
     "to": "LYS",
     "carrier": "AH",
-    "flight": null,
+    "flight": "AH 1154",
     "status": "active",
     "days": null,
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie",
     "sources": [
@@ -2685,14 +2692,14 @@
     "flight": "AH 2085",
     "status": "active",
     "days": [
-      "wed",
+      "tue",
       "sat"
     ],
-    "evidence": "listed",
+    "evidence": "verified",
     "planned": false,
-    "source": "https://www.aeroroutes.com/eng/250901-ahnw25rtm",
+    "source": "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/",
     "sources": [
-      "https://www.aeroroutes.com/eng/250901-ahnw25rtm"
+      "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/"
     ],
     "great_circle_km": 1699
   },
