@@ -22,6 +22,9 @@ export function airlineProblems({ airlines, routes }) {
     codes.add(a.iata);
     if (!/^[A-Z0-9]{2}$/.test(a.iata ?? "")) problems.push(`airline ${a.iata}: iata is not a 2-character code`);
     if (!/^[A-Z]{3}$/.test(a.icao ?? "")) problems.push(`${a.iata}: icao is not a 3-letter code`);
+    if (!/^[A-Z]{2}$/.test(a.country ?? "")) problems.push(`${a.iata}: country is not an ISO 3166-1 alpha-2 code`);
+    if (a.website !== null && !/^https:\/\/\S+$/.test(a.website ?? ""))
+      problems.push(`${a.iata}: website is neither null nor an https url`);
     for (const l of LANGS) {
       if (!a[`name_${l}`]) problems.push(`${a.iata}: no name_${l}`);
       if (!NAME_SOURCES.has(a[`name_${l}_source`]))
@@ -38,29 +41,51 @@ export function airlineProblems({ airlines, routes }) {
     if (legs.has(key)) problems.push(`${key}: recorded twice for one Airline`);
     legs.add(key);
     if (ids.has(r.id)) problems.push(`id ${r.id}: shared by two Routes`);
+    if (r.id !== routeId(r.from, r.to, r.carrier))
+      problems.push(`id ${r.id}: should be ${routeId(r.from, r.to, r.carrier)}`);
     ids.add(r.id);
   }
   return problems;
 }
 
 /**
- * The route stamp may not be older than the newest verification note behind
- * the data (#612): a pass that changed Routes and left the date behind is the
- * bug this catches. `notes` are file names in research/_flight-routes.
+ * A Route's id: `{from}-{to}` for Air Algérie, whose published ids predate other
+ * Airlines, and `{from}-{to}-{carrier}` for every other Airline, so a second
+ * Airline on a leg never takes or renames an existing id (ADR 0009).
+ */
+export function routeId(from, to, carrier) {
+  const base = `${from}-${to}`.toLowerCase();
+  return carrier === "AH" ? base : `${base}-${carrier.toLowerCase()}`;
+}
+
+/**
+ * The route stamp may not be older than the newest dated change to the network
+ * (#612): a pass that changed Routes and left the date behind is the bug this
+ * catches. A change is dated either by a `verification-YYYY-MM-DD.md` note or by
+ * a dated section of collection-rules.md (`## 40. ... (2026-12-11)`), which is
+ * where a decision with no schedule sweep behind it is written down.
+ * @param {{asOf: string, notes: string[], rules: string}} input
+ *   `notes`: file names in research/_flight-routes; `rules`: collection-rules.md
  * @returns {string[]}
  */
-export function routesAsOfProblems({ asOf, notes }) {
+export function routesAsOfProblems({ asOf, notes, rules = "" }) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(asOf ?? "")) return [`routes_as_of ${asOf} is not a YYYY-MM-DD date`];
-  const newest = newestVerification(notes);
-  if (newest && asOf < newest) return [`routes_as_of ${asOf} is older than verification-${newest}.md`];
+  const newest = newestChange({ notes, rules });
+  if (newest && asOf < newest.date) return [`routes_as_of ${asOf} is older than ${newest.where}`];
   return [];
 }
 
-/** Date of the newest `verification-YYYY-MM-DD.md` note, or null. */
-export function newestVerification(notes) {
-  const dates = notes
-    .map((n) => /^verification-(\d{4}-\d{2}-\d{2})\.md$/.exec(n)?.[1])
-    .filter(Boolean)
-    .sort();
-  return dates.at(-1) ?? null;
+/** The newest dated network change, `{date, where}`, or null. */
+export function newestChange({ notes, rules = "" }) {
+  const changes = [
+    ...notes.flatMap((n) => {
+      const date = /^verification-(\d{4}-\d{2}-\d{2})\.md$/.exec(n)?.[1];
+      return date ? [{ date, where: n }] : [];
+    }),
+    ...rules.split("\n").flatMap((line) => {
+      const m = /^## (\d+)\..*\((?:[^()]*, )?(\d{4}-\d{2}-\d{2})\)\s*$/.exec(line);
+      return m ? [{ date: m[2], where: `collection-rules.md section ${m[1]}` }] : [];
+    }),
+  ];
+  return changes.sort((a, b) => a.date.localeCompare(b.date)).at(-1) ?? null;
 }

@@ -48,3 +48,24 @@ test("a routes_as_of older than the newest verification note is refused (#612)",
   assert.deepEqual(routesAsOfProblems({ asOf: "2026-11-28", notes }), []);
   assert.match(routesAsOfProblems({ asOf: "9 Oct", notes }).join(), /not a YYYY-MM-DD/);
 });
+
+test("a Route change written only in collection-rules.md also moves the stamp (#612)", () => {
+  const notes = ["verification-2026-11-28.md"];
+  const rules = [
+    "## 39. One Landed rotation retires an entry (Owner decision, 2026-11-28)",
+    "## 40. Bamako resumes, and a resumption is planned until it flies (2026-12-11)",
+    "Body text mentioning (2027-01-01) is not a heading.",
+  ].join("\n");
+  assert.match(routesAsOfProblems({ asOf: "2026-11-28", notes, rules }).join(), /older than collection-rules.md section 40/);
+  assert.deepEqual(routesAsOfProblems({ asOf: "2026-12-11", notes, rules }), []);
+});
+
+test("a Route id outside the Airline id scheme is refused", () => {
+  const p = airlineProblems({ airlines: [AH, TK], routes: [leg("ALG", "IST", "TK", "alg-ist")] });
+  assert.match(p.join(), /id alg-ist: should be alg-ist-tk/);
+});
+
+test("an Airline's country and website are checked", () => {
+  assert.match(airlineProblems({ airlines: [{ ...AH, country: "Algeria" }], routes: [] }).join(), /country/);
+  assert.match(airlineProblems({ airlines: [{ ...AH, website: "airalgerie.dz" }], routes: [] }).join(), /website/);
+});

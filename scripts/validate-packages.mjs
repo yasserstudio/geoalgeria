@@ -1345,8 +1345,10 @@ function validateRouteEndpoints() {
   const unresolved = routes.flatMap((r) => [r.from, r.to]).filter((c) => !iatas.has(c));
   if (unresolved.length) fail(`${label}: routes reference absent endpoint(s) ${[...new Set(unresolved)].join(", ")}`);
   if (meta.routes) {
-    const notes = readdirSync(join(ROOT, "research", "_flight-routes"));
-    for (const p of routesAsOfProblems({ asOf: meta.routes_as_of, notes })) fail(`aviation/metadata.json: ${p}`);
+    const research = join(ROOT, "research", "_flight-routes");
+    const notes = readdirSync(research);
+    const rules = readFileSync(join(research, "collection-rules.md"), "utf-8");
+    for (const p of routesAsOfProblems({ asOf: meta.routes_as_of, notes, rules })) fail(`aviation/metadata.json: ${p}`);
   }
   // Airlines (ADR 0009): every carrier resolves, one Route per leg and Airline.
   let airlines = [];

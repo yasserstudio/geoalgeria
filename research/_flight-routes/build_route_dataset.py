@@ -1651,9 +1651,11 @@ def main():
 
     # Suspensions are applied last, over whichever collection carries the pair, so
     # a citable "this is not flying" only has to name the leg. A key that matches
-    # nothing is a stale override, not a silent no-op: fail instead.
+    # nothing is a stale override, not a silent no-op: fail instead. A key names an
+    # Air Algérie leg; another Airline's suspension would need its own keyed entry.
     for key, url in SUSPENDED.items():
-        hits = [r for r in routes + planned_routes if (r["from"], r["to"]) == key]
+        hits = [r for r in routes + planned_routes
+                if (r["from"], r["to"]) == key and r["carrier"] == "AH"]
         if not hits:
             raise SystemExit(f"{key[0]}-{key[1]}: SUSPENDED names a leg the dataset "
                              f"does not carry; drop the override or add the leg")

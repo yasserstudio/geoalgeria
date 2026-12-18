@@ -64,7 +64,10 @@ les horaires : un instantané daté, pas un fait permanent.
 
 Le `carrier` de chaque liaison est le code IATA d'une compagnie aérienne de `airlines()`. Chaque
 compagnie aérienne a son code OACI, son nom en anglais, en français et en arabe, et l'origine
-de chaque nom ; `airlineByIata("AH")` en renvoie une.
+de chaque nom ; `airlineByIata("AH")` en renvoie une. Les liaisons sont ouvertes à toutes les compagnies aériennes
+qui desservent l'Algérie, liaisons intérieures comprises. Cette version contient les liaisons
+internationales d'Air Algérie ; les autres compagnies aériennes sont ajoutées au fur et à mesure
+que leurs liaisons sont vérifiées.
 
 Chaque liaison livre ses citations sous forme de simples liens. `source` est la citation
 principale et `sources` réunit tous les liens derrière la ligne, car une même ligne peut

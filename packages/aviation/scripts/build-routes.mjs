@@ -33,7 +33,7 @@ import { dirname, join } from "node:path";
 import { toCSV } from "../../schema/index.js";
 import { foldNameDashes } from "../../../scripts/lib/no-em-dash.mjs";
 import { caseRecord } from "../../../scripts/lib/casing.mjs";
-import { airlineProblems, newestVerification } from "../../../scripts/lib/aviation-gate.mjs";
+import { airlineProblems, newestChange } from "../../../scripts/lib/aviation-gate.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA = join(__dirname, "..", "data");
@@ -70,11 +70,14 @@ function greatCircle([lng1, lat1], [lng2, lat2], steps = 48) {
 
 function main() {
   const { routes, planned, endpoints: rawEndpoints, as_of: checkedAsOf } = JSON.parse(readFileSync(SRC, "utf-8"));
-  // The stamp is the newer of the dataset's own date and the newest dated
-  // verification note beside it (#612): a pass that changes Routes writes its
-  // note, so the package date can no longer be left behind by hand.
-  const newestNote = newestVerification(readdirSync(RESEARCH));
-  const asOf = [checkedAsOf, newestNote].filter(Boolean).sort().at(-1);
+  // The stamp is the newer of the dataset's own date and the newest dated change
+  // beside it, a verification note or a dated collection-rules section (#612), so
+  // a pass that changes Routes can no longer leave the package date behind.
+  const newest = newestChange({
+    notes: readdirSync(RESEARCH),
+    rules: readFileSync(join(RESEARCH, "collection-rules.md"), "utf-8"),
+  });
+  const asOf = [checkedAsOf, newest?.date].filter(Boolean).sort().at(-1);
   // Validated BEFORE any write, same discipline as writePackageV2: a dataset
   // regenerated without a validity stamp must abort with the directory
   // untouched, not after four files are already on disk.
@@ -191,8 +194,8 @@ function main() {
 
   // Routes churn seasonally, so the package carries a validity stamp instead of
   // reading as evergreen: `as_of` is the date the network was last checked
-  // against schedules: the research dataset's date or its newest verification
-  // note, whichever is later (see main's head).
+  // or changed: the research dataset's date or its newest dated change, whichever
+  // is later (see main's head).
   // Patched into metadata.json here (fetch.mjs preserves it), because the shared
   // writer that owns metadata.json runs from a live ANAC pull this script must
   // not trigger.
