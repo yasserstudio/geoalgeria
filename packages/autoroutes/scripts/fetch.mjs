@@ -74,19 +74,52 @@ const args = process.argv.slice(2);
 const flag = (name) => args.includes(name);
 const option = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
 
+/**
+ * Join an area's outer ways into closed rings by shared end nodes: OSM splits a
+ * multipolygon's outline across many ways, and a point-in-ring test on one open
+ * piece only sees the sliver between it and its chord. `open` counts the chains
+ * that never close (a member missing from the pull); they are left out.
+ */
+export function closeRings(pieces) {
+  const key = (p) => `${p[0]},${p[1]}`;
+  const left = pieces.filter((p) => p.length >= 2).map((p) => [...p]);
+  const rings = [];
+  let open = 0;
+  while (left.length) {
+    let ring = left.shift();
+    while (key(ring[0]) !== key(ring.at(-1))) {
+      const end = key(ring.at(-1));
+      const i = left.findIndex((p) => key(p[0]) === end || key(p.at(-1)) === end);
+      if (i < 0) break;
+      const [next] = left.splice(i, 1);
+      ring = ring.concat((key(next[0]) === end ? next : next.reverse()).slice(1));
+    }
+    if (ring.length >= 4 && key(ring[0]) === key(ring.at(-1))) rings.push(ring);
+    else open++;
+  }
+  return { rings, open };
+}
+
 /** The trimmed projection the build reads: way ids, the tags it uses, coordinates. */
 export function project(overpass) {
   const pick = (tags = {}) => Object.fromEntries(TAGS.filter((k) => k in tags).map((k) => [k, tags[k]]));
   const coords = (g = []) => g.map((p) => [Math.round(p.lon * 1e7) / 1e7, Math.round(p.lat * 1e7) / 1e7]);
   const motorways = [];
   const military = [];
+  const bare = [];
   for (const e of overpass.elements ?? []) {
     if (e.tags?.highway === "motorway" && e.type === "way") motorways.push({ id: e.id, tags: pick(e.tags), coords: coords(e.geometry) });
     else if (e.tags?.landuse === "military") {
-      const rings = e.type === "way" ? [coords(e.geometry)] : (e.members ?? []).filter((m) => m.type === "way" && m.role !== "inner").map((m) => coords(m.geometry));
-      military.push({ type: e.type, id: e.id, rings: rings.filter((r) => r.length >= 4) });
+      // A pull without `out geom` keeps the areas but not their outlines, and the exclusion then passes every way.
+      const pieces = e.type === "way" ? [e.geometry] : (e.members ?? []).filter((m) => m.type === "way" && m.role !== "inner").map((m) => m.geometry);
+      if (!pieces.length || pieces.some((g) => !g?.length)) bare.push(`${e.type}/${e.id}`);
+      else {
+        const { rings, open } = closeRings(pieces.map(coords));
+        military.push({ type: e.type, id: e.id, rings, ...(open ? { open_pieces: open } : {}) });
+      }
     }
   }
+  if (bare.length) throw new Error(`Military areas without geometry (query lost \`out geom\`?): ${bare.slice(0, 5).join(", ")}${bare.length > 5 ? ` and ${bare.length - 5} more` : ""}`);
   motorways.sort((a, b) => a.id - b.id);
   military.sort((a, b) => (a.type === b.type ? a.id - b.id : a.type < b.type ? -1 : 1));
   return { osm_base: overpass.osm3s?.timestamp_osm_base ?? null, motorways, military };
@@ -150,7 +183,7 @@ export function build(capture, arrete = ARRETE) {
   // a way that crosses an outline with its middle outside.
   const inMilitary = (way) => militaryRings.find((m) => way.coords.some((p) => pointInRing(p, m.ring)))?.id ?? null;
   const arreteRefs = new Set(arrete.motorways.map((m) => m.ref));
-  const report = { osm_base: capture.osm_base, excluded_military: [], clipped: [], listed_not_crossed: [], not_in_arrete: {}, outside_algeria: [] };
+  const report = { osm_base: capture.osm_base, excluded_military: [], open_military: capture.military.filter((m) => m.open_pieces).map((m) => ({ id: `${m.type}/${m.id}`, open: m.open_pieces, rings: m.rings.length })), clipped: [], listed_not_crossed: [], not_in_arrete: {}, outside_algeria: [] };
 
   const usable = [];
   for (const way of capture.motorways) {
@@ -294,6 +327,12 @@ function reportMarkdown(records, report) {
     "## Excluded as military",
     "",
     ...(report.excluded_military.length ? report.excluded_military.map((m) => `- way ${m.way} (${m.ref ?? "no ref"}): ${m.reason}`) : ["None."]),
+    "",
+    "## Military outlines that do not close",
+    "",
+    "Pieces left out of the exclusion because their outline has a gap in OSM.",
+    "",
+    ...(report.open_military.length ? report.open_military.map((m) => `- ${m.id}: ${m.open} open pieces${m.rings ? `, ${m.rings} closed rings kept` : ""}`) : ["None."]),
     "",
     "## Wilayas the Arrêté lists that the OSM line does not cross",
     "",

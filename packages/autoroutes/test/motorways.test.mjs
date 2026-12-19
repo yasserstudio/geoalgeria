@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { motorways, motorwayByRef, metadata } from "../index.js";
 import { containingWilayaCode } from "../../../scripts/lib/build-utils.mjs";
+import { project } from "../scripts/fetch.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..", "..", "..");
@@ -102,4 +103,33 @@ test("motorwayByRef accepts any case and misses with null", () => {
   assert.equal(motorwayByRef("a2")?.ref, "A2");
   assert.equal(motorwayByRef("A2")?.ref, "A2");
   assert.equal(motorwayByRef("A61"), null);
+});
+
+// The military exclusion only works on closed outlines: a pull without geometry
+// once stored every area with no rings, and a relation's outer ways were kept as
+// open pieces, so the check saw slivers instead of the area (#658).
+test("every military outline in the committed OSM capture is a closed ring", () => {
+  const capture = JSON.parse(readFileSync(join(ROOT, "sources", "autoroutes", "osm-motorways.json"), "utf-8"));
+  const rings = capture.military.flatMap((m) => m.rings.map((r) => ({ id: `${m.type}/${m.id}`, r })));
+  assert.ok(rings.length > 0);
+  const open = rings.filter(({ r }) => r.length < 4 || String(r[0]) !== String(r.at(-1))).map(({ id }) => id);
+  assert.deepEqual(open, []);
+});
+
+const pt = (lon, lat) => ({ lon, lat });
+const military = (members) => ({ elements: [{ type: "relation", id: 9, tags: { landuse: "military" }, members }] });
+
+test("project joins a relation's outer ways into one closed ring", () => {
+  const side = (a, b) => ({ type: "way", role: "outer", geometry: [a, b] });
+  const [sw, se, ne, nw] = [pt(3, 36), pt(3.1, 36), pt(3.1, 36.1), pt(3, 36.1)];
+  // Four 2-node sides, one of them drawn backwards.
+  const { military: [area] } = project(military([side(sw, se), side(ne, se), side(ne, nw), side(nw, sw)]));
+  assert.equal(area.rings.length, 1);
+  assert.equal(area.rings[0].length, 5);
+  assert.deepEqual(area.rings[0][0], area.rings[0].at(-1));
+});
+
+test("project refuses a military area pulled without geometry", () => {
+  assert.throws(() => project({ elements: [{ type: "way", id: 2, tags: { landuse: "military" } }] }), /way\/2/);
+  assert.throws(() => project(military([{ type: "way", role: "outer" }])), /relation\/9/);
 });
