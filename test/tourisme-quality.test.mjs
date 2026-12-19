@@ -108,6 +108,38 @@ describe("tourisme data quality floor", () => {
     );
   });
 
+  it("publishes none of the names found not to be place names", () => {
+    // Left on 2026-12-19 (private tracker #608): 17 OpenStreetMap points whose name, checked
+    // on the OSM API, names no place: keyboard noise ("Hffvh", "Ne", "So"), a note to self
+    // ("Rdv p1", "beaux-parents"), an office or a company ("Les impos", "EPW-EREPEV"), or a
+    // former military unit ("ex 410 raa"). The bronze fisherman statue "Le Conjadeur" in Jijel
+    // is a real place and stays.
+    const junk = new Set(
+      [
+        "Hffvh", "Ne", "So", "venec", "Car m", "M RET", "Cette 1850 HMD", "P_Contrôle",
+        "ex 410 raa", "EPW-EREPEV", "Les impos", "beaux-parents", "Dr.", "Battoir",
+      ].map((name) => name.toLowerCase()),
+    );
+    const found = rows.filter((row) => {
+      const name = String(row.name ?? "").trim();
+      return junk.has(name.toLowerCase()) || /^rdv p\d+$/i.test(name);
+    });
+    assert.deepEqual(
+      found.map((row) => `${row.id} ${row.name}`),
+      [],
+    );
+  });
+
+  it("keeps the real place checked alongside them", () => {
+    // Checked with the names above on 2026-12-19 (private tracker #608): "Le Conjadeur" in Jijel
+    // is a bronze statue of a fisherman from 1888, a real place. An exclusion must not take it.
+    const kept = rows.filter((row) => row.layer === "historic" && row.refs?.osm === "2560377515");
+    assert.deepEqual(
+      kept.map((row) => `${row.id} ${row.name}`),
+      ["historic-612 Le Conjadeur"],
+    );
+  });
+
   it("keeps cross-category OSM references bounded and visible", () => {
     const byRef = new Map();
     for (const row of rows) {

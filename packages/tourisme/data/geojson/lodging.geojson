@@ -1735,84 +1735,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.043117,
-          31.8493985
-        ]
-      },
-      "properties": {
-        "id": "lodging-1057",
-        "name": "Rdv p1",
-        "wilaya_code": "30",
-        "commune_code": null,
-        "commune": null,
-        "lat": 31.8493985,
-        "lng": 5.043117,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6084409285"
-        },
-        "type": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.0421974,
-          31.849043
-        ]
-      },
-      "properties": {
-        "id": "lodging-1058",
-        "name": "Rdv p2",
-        "wilaya_code": "30",
-        "commune_code": null,
-        "commune": null,
-        "lat": 31.849043,
-        "lng": 5.0421974,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6084409286"
-        },
-        "type": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.0420603,
-          31.8498332
-        ]
-      },
-      "properties": {
-        "id": "lodging-1059",
-        "name": "Rdv p3",
-        "wilaya_code": "30",
-        "commune_code": null,
-        "commune": null,
-        "lat": 31.8498332,
-        "lng": 5.0420603,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6084406386"
-        },
-        "type": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.165325,
           35.0579492
         ]
@@ -1936,32 +1858,6 @@
         "source": "osm",
         "refs": {
           "osm": "8766077817"
-        },
-        "type": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.3412707,
-          31.9568071
-        ]
-      },
-      "properties": {
-        "id": "lodging-1064",
-        "name": "beaux-parents",
-        "wilaya_code": "30",
-        "commune_code": null,
-        "commune": null,
-        "lat": 31.9568071,
-        "lng": 5.3412707,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "8732270235"
         },
         "type": "guest_house"
       }
@@ -10828,32 +10724,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.1288861,
-          36.3903101
-        ]
-      },
-      "properties": {
-        "id": "lodging-1368",
-        "name": "Dr.",
-        "wilaya_code": "43",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.3903101,
-        "lng": 6.1288861,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "4637156108"
-        },
-        "type": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.8912675,
           36.3887628
         ]
@@ -17661,32 +17531,6 @@
           "osm": "11874183569"
         },
         "type": "alpine_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.5607104,
-          32.9177835
-        ]
-      },
-      "properties": {
-        "id": "lodging-1598",
-        "name": "Battoir",
-        "wilaya_code": "69",
-        "commune_code": null,
-        "commune": null,
-        "lat": 32.9177835,
-        "lng": 0.5607104,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "4689298289"
-        },
-        "type": "chalet"
       }
     },
     {
@@ -25729,32 +25573,6 @@
         "source": "osm",
         "refs": {
           "osm": "4876158721"
-        },
-        "type": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.0567509,
-          36.7009644
-        ]
-      },
-      "properties": {
-        "id": "lodging-422",
-        "name": "Les impos",
-        "wilaya_code": "15",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7009644,
-        "lng": 4.0567509,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "4876205424"
         },
         "type": "guest_house"
       }
