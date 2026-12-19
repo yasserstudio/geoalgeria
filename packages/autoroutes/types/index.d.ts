@@ -64,6 +64,38 @@ export interface Motorway {
   geometry: MultiLineString;
 }
 
+/**
+ * A National road (route nationale, الطريق الوطني) as one line record: every OSM
+ * way that carries its number, simplified to 50 m. Shipped when its number is
+ * confirmed or created by a décret (scripts/national-roads-2026.json).
+ */
+export interface NationalRoad {
+  /** Stable id: "rn-" and the number in lower case ("rn-5a"). */
+  id: string;
+  /** Road number as signed ("RN 5A"). */
+  ref: string;
+  /** The number alone, upper case, no leading zero ("5A"). */
+  number: string;
+  /** French name ("Route nationale 5A"). */
+  name: string;
+  /** Arabic name, ours ("الطريق الوطني رقم 5 أ"). */
+  name_ar: string;
+  name_ar_source: LabelSource;
+  /** English name, ours ("National Road 5A"). */
+  name_en: string;
+  name_en_source: LabelSource;
+  /** Length in km of the OSM ways, before simplification (a one-way pair counts once). */
+  measured_km: number;
+  /** Current wilaya codes ("01".."69") the road crosses, sorted. */
+  wilaya_codes: string[];
+  /** Key of the décret that created the number, or null for the older network. */
+  classified_by: string | null;
+  /** OpenStreetMap way ids that make up the geometry. */
+  osm_ways: number[];
+  sources: MotorwaySource[];
+  geometry: MultiLineString;
+}
+
 /** One provenance entry in `metadata.sources[]`. */
 export interface SourceRef {
   key: string;
@@ -101,18 +133,30 @@ export interface Metadata {
   motorways: number;
   /** Timestamp of the OpenStreetMap data the geometry was cut from. */
   osm_base: string;
+  /** Number of National roads. */
+  national_roads: number;
+  /** Timestamp of the OpenStreetMap data the National roads come from. */
+  national_roads_osm_base: string;
+  /** ISO date (YYYY-MM-DD) the National roads were captured. */
+  national_roads_retrieved: string;
 }
 
 /** All 8 Motorways, with geometry. */
 export function motorways(): Motorway[];
 /** One Motorway by A-number, any case ("a2" or "A2"), or null. */
 export function motorwayByRef(ref: MotorwayRef | string): Motorway | null;
+/** Every National road shipped, with simplified geometry. */
+export function nationalRoads(): NationalRoad[];
+/** One National road by number, any form ("RN 5A", "rn5a", "5A"), or null. */
+export function nationalRoadByRef(ref: string): NationalRoad | null;
 /** Dataset metadata. */
 export function metadata(): Metadata;
 
 declare const _default: {
   motorways: typeof motorways;
   motorwayByRef: typeof motorwayByRef;
+  nationalRoads: typeof nationalRoads;
+  nationalRoadByRef: typeof nationalRoadByRef;
   metadata: typeof metadata;
 };
 export default _default;

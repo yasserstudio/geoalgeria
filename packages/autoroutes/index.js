@@ -8,6 +8,11 @@ export const motorwayByRef = (ref) => {
   const r = String(ref).toUpperCase(); // accepts "a2" or "A2"
   return motorways().find((m) => m.ref === r) ?? null;
 };
+export const nationalRoads = () => load("national-roads.json"); // National roads (RN), simplified geometry
+export const nationalRoadByRef = (ref) => {
+  const n = String(ref).toUpperCase().replace(/^(RN|N)/, "").replace(/\s+/g, "").replace(/^0+/, ""); // "RN 5A", "rn5a", "5A"
+  return nationalRoads().find((r) => r.number === n) ?? null;
+};
 export const metadata = () => load("metadata.json");
 
-export default { motorways, motorwayByRef, metadata };
+export default { motorways, motorwayByRef, nationalRoads, nationalRoadByRef, metadata };

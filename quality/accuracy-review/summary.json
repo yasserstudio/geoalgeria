@@ -12,11 +12,15 @@
     },
     {
       "path": "packages/autoroutes/data/metadata.json",
-      "sha256": "8f414e75083fa58af1955f34e8de4585d7ee0a99ef2c90e58f0bd4a19d92f0f6"
+      "sha256": "bcf7cf77ba5b17410d6d2735457c3a9a5a643f4869f12711cfb04b086e552338"
     },
     {
       "path": "packages/autoroutes/data/motorways.json",
-      "sha256": "b852deb5e04bed590ad9a5e2dd749523798f580248932167546bfb783c8ea780"
+      "sha256": "083e0bb19c10e643dc83baa32ee55013bb5061839e56d9220da3e527542a7b37"
+    },
+    {
+      "path": "packages/autoroutes/data/national-roads.json",
+      "sha256": "fb626ca016fd70affd48557514b08459c25989264c43490a6dec2ce215b623b9"
     },
     {
       "path": "packages/aviation/data/airports.json",
@@ -425,9 +429,9 @@
       "metadata": {
         "package": "@geoalgeria/autoroutes",
         "schema_version": "2.0.0",
-        "title_fr": "Autoroutes numérotées d'Algérie",
-        "title_ar": "الطرق السيارة المرقمة في الجزائر",
-        "title_en": "Algeria numbered motorways",
+        "title_fr": "Autoroutes et routes nationales d'Algérie",
+        "title_ar": "الطرق السيارة والطرق الوطنية في الجزائر",
+        "title_en": "Algeria motorways and National roads",
         "record_count": 8,
         "geocoded_count": 8,
         "geocoded_pct": 100,
@@ -437,13 +441,13 @@
         },
         "estimated_universe": 8,
         "coverage_pct": 100,
-        "coverage_note": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not included.",
-        "wilayas_covered": 23,
+        "coverage_note": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m.",
+        "wilayas_covered": 69,
         "bbox": [
-          -1.848711,
-          34.794453,
-          8.499805,
-          36.810526
+          -8.15376,
+          19.55288,
+          10.53277,
+          37.00542
         ],
         "sources": [
           {
@@ -469,12 +473,47 @@
             "license": "ODbL-1.0",
             "evidence_type": "crowdsourced",
             "retrieved": "2026-12-19"
+          },
+          {
+            "key": "decret-02-185",
+            "name": "Décret exécutif n° 02-185 du 26 mai 2002 (JORADP n° 38), classement de certaines voies en routes nationales",
+            "url": "https://www.joradp.dz/FTP/jo-francais/2002/F2002038.pdf",
+            "license": "Official journal text, factual (credit)",
+            "evidence_type": "official",
+            "retrieved": "2026-12-19"
+          },
+          {
+            "key": "decret-11-21",
+            "name": "Décret exécutif n° 11-21 (JORADP 2011 n° 06), classement de certaines voies en routes nationales",
+            "url": "https://www.joradp.dz/FTP/jo-francais/2011/F2011006.pdf",
+            "license": "Official journal text, factual (credit)",
+            "evidence_type": "official",
+            "retrieved": "2026-12-19"
+          },
+          {
+            "key": "decret-24-201",
+            "name": "Décret exécutif n° 24-201 (JORADP 2024 n° 45), classement et déclassement de certains tronçons de voies",
+            "url": "https://www.joradp.dz/FTP/jo-francais/2024/F2024045.pdf",
+            "license": "Official journal text, factual (credit)",
+            "evidence_type": "official",
+            "retrieved": "2026-12-19"
+          },
+          {
+            "key": "decret-26-379",
+            "name": "Décret exécutif n° 26-379 du 16 novembre 2026 (JORADP n° 83), classement et déclassement de certains tronçons de voies",
+            "url": "https://www.joradp.dz/FTP/jo-francais/2026/F2026083.pdf",
+            "license": "Official journal text, factual (credit)",
+            "evidence_type": "official",
+            "retrieved": "2026-12-19"
           }
         ],
-        "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), credited",
+        "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
         "updated": "2026-12-19",
         "motorways": 8,
-        "osm_base": "2026-12-19T16:35:02Z"
+        "osm_base": "2026-12-19T16:35:02Z",
+        "national_roads": 198,
+        "national_roads_osm_base": "2026-12-19T18:03:35Z",
+        "national_roads_retrieved": "2026-12-19"
       }
     },
     {
@@ -2828,6 +2867,10 @@
   "excluded": [
     {
       "path": "packages/autoroutes/data/motorways.json",
+      "reason": "Not a geospatial record array"
+    },
+    {
+      "path": "packages/autoroutes/data/national-roads.json",
       "reason": "Not a geospatial record array"
     },
     {

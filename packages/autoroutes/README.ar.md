@@ -4,7 +4,7 @@
 
 # @geoalgeria/autoroutes
 
-**الطرق السيارة المرقمة في الجزائر، من A1 إلى A102، خطوطًا جاهزة للرسم على الخريطة.**
+**الطرق السيارة المرقمة والطرق الوطنية في الجزائر، خطوطًا جاهزة للرسم على الخريطة.**
 
 [![npm](https://img.shields.io/npm/v/@geoalgeria/autoroutes)](https://www.npmjs.com/package/@geoalgeria/autoroutes)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
@@ -18,7 +18,8 @@
 المحاور الرئيسية الثلاثة A1 وA2 وA3، والطرق السيارة الخمسة الأخرى A20 وA60 وA62 وA100 وA102.
 يحمل كل طريق رقمه الرسمي واسمه ونقطتي بدايته ونهايته بالفرنسية والعربية والإنجليزية،
 والولايات التي يعبرها، ومساره المرسوم انطلاقًا من OpenStreetMap:
-1,421 كم من الطريق عبر 23 ولاية. جزء من [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
+1,421 كم من الطريق عبر 23 ولاية. وتضم الحزمة أيضًا 198 طريقًا وطنيًا، مرسومة بالطريقة نفسها.
+جزء من [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 </div>
 
@@ -33,6 +34,9 @@ const all = autoroutes.motorways();          // 8
 const a2 = autoroutes.motorwayByRef("A2");   // الجزائر - الطارف، 604.2 كم مرسومة
 a2.wilaya_codes;                             // ["09", "10", "16", ...] 12 ولاية
 a2.geometry;                                 // MultiLineString، جاهزة لطبقة خريطة
+
+const rn = autoroutes.nationalRoads();       // 198
+autoroutes.nationalRoadByRef("RN 5");        // الجزائر - قسنطينة، 422.7 كم
 ```
 
 <div dir="rtl">
@@ -59,8 +63,49 @@ a2.geometry;                                 // MultiLineString، جاهزة ل�
 `length_km` هو الطول الوارد في القرار. `measured_km` هو طول الهندسة التي تضمها هذه
 الحزمة، محسوبًا بالمسافة على سطح الأرض بين نقاطه (haversine)، ويُحتسب كل زوج من المسارين أحاديي الاتجاه مرة واحدة.
 يتوقف الخط حيث يتوقف المقطع الوارد في القرار، وتُستبعد مسارات OSM التي تتجاوز ذلك
-(35.2 كم على A20 و30.1 كم على A60). يسرد [`OSM-REPORT.md`](OSM-REPORT.md)
+(0.3 كم على A1 و35.2 كم على A20 و30.1 كم على A60 و45 م على A62). يسرد [`OSM-REPORT.md`](OSM-REPORT.md)
 كل قطع وكل فرق رُصد في آخر سحب للبيانات.
+
+## الطرق الوطنية
+
+198 طريقًا وطنيًا، من RN 1 إلى RN 127، بمجموع 31,760 كم، عبر الولايات الـ69.
+يحمل كل سجل رقمه واسمه بالفرنسية والعربية والإنجليزية، والولايات التي يعبرها،
+وخطه المأخوذ من OpenStreetMap، مبسَّطًا إلى 50 م حتى تتسع الشبكة كلها في ملف
+GeoJSON واحد حجمه 1.2 ميغابايت. يُحسب `measured_km` قبل التبسيط.
+
+لا يُضمّ الطريق إلى الحزمة إلا إذا تأكد رقمه، إما بالمرسوم التنفيذي الذي أنشأه
+(02-185 أو 11-21 أو 24-201 أو 26-379، مذكور في `classified_by`)، وإما بقائمتنا المراجَعة
+للأرقام المستعملة [`scripts/national-roads-2026.json`](scripts/national-roads-2026.json).
+أما رقم OSM الذي لا يؤكده أي مصدر، مثل RN 9 bis، فيبقى خارج الخريطة. و14 رقمًا
+مؤكدًا ليس لها خط في OSM بعد، منها RN 128 وRN 129.
+يسرد [`OSM-REPORT-NATIONAL.md`](OSM-REPORT-NATIONAL.md) المجموعتين.
+
+ويُخرج المرسوم التنفيذي 26-379 كذلك 33 مقطعًا من الشبكة، أغلبها داخل المدن، محددة
+بالنقطة الكيلومترية. وما زالت الخطوط تتضمنها، ويسردها التقرير واحدًا واحدًا.
+
+</div>
+
+```json
+{
+  "id": "rn-52a",
+  "ref": "RN 52A",
+  "number": "52A",
+  "name": "Route nationale 52A",
+  "name_ar": "الطريق الوطني رقم 52 أ",
+  "name_en": "National Road 52A",
+  "measured_km": 190.5,
+  "wilaya_codes": ["01"],
+  "classified_by": "decret-26-379",
+  "osm_ways": [],
+  "sources": [{ "key": "decret-26-379", "title": "Décret exécutif n° 26-379 …", "url": "https://www.joradp.dz/…" }],
+  "geometry": { "type": "MultiLineString", "coordinates": [] }
+}
+```
+
+<div dir="rtl">
+
+الاسم بالفرنسية يتبع الصيغة الرسمية. أما `name_ar` و`name_en` فترجماتنا، موسومة
+`"translation"`.
 
 ## الصيغ
 
@@ -75,10 +120,13 @@ const all: Motorway[] = autoroutes.motorways();
 
 ```
 data/
-  motorways.json             # 8 طرق سيارة، مع الهندسة
-  metadata.json              # المصادر، الأعداد، الرخصة، وقت لقطة OSM
-  csv/motorways.csv          # سطر لكل طريق، دون هندسة (osm_way_count بدلًا منها)
-  geojson/motorways.geojson  # عناصر MultiLineString
+  motorways.json                  # 8 طرق سيارة، مع الهندسة
+  national-roads.json             # 198 طريقًا وطنيًا، مع الهندسة
+  metadata.json                   # المصادر، الأعداد، الرخصة، أوقات لقطات OSM
+  csv/motorways.csv               # سطر لكل طريق، دون هندسة (osm_way_count بدلًا منها)
+  csv/national-roads.csv          # سطر لكل طريق، دون هندسة
+  geojson/motorways.geojson       # عناصر MultiLineString
+  geojson/national-roads.geojson  # عناصر MultiLineString، دون osm_ways
 ```
 
 <div dir="rtl">
@@ -136,13 +184,20 @@ data/
 - **الهندسة:** مسارات OpenStreetMap الحاملة لكل `ref`، سُحبت في التاريخ المدوَّن في
   `metadata.json` (`osm_base`). شغّل `npm run fetch` للسحب من جديد، أو
   `npm run fetch -- --cache` لإعادة البناء من السحب المحفوظ.
+- **أرقام الطرق الوطنية:** المراسيم التنفيذية 02-185 (الجريدة الرسمية عدد 38 لسنة 2002)
+  و11-21 (عدد 6 لسنة 2011) و24-201 (عدد 45 لسنة 2024) و26-379 (عدد 83 لسنة 2026)،
+  وقائمتنا المراجَعة للأرقام.
+- **خطوط الطرق الوطنية:** مسارات OpenStreetMap التي يحمل `ref` فيها رقم RN، سُحبت في
+  التاريخ المدوَّن في `metadata.json` (`national_roads_osm_base`). أعد البناء بالأمر
+  `node scripts/fetch-national.mjs --cache`.
 
 ## الرخصة والإسناد
 
 الشيفرة تحت رخصة [MIT](LICENSE). الهندسة © مساهمو OpenStreetMap، بموجب رخصة
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/). أما معطيات الترقيم فمصدرها
 القرار المؤرخ في 29 مارس 2022 (الجريدة الرسمية عدد 36) وAlgérienne des Autoroutes (ADA):
-اذكر المصدرين عند إعادة الاستعمال. الشروط الكاملة في [LICENSE](LICENSE).
+اذكر المصدرين عند إعادة الاستعمال. وأرقام الطرق الوطنية مصدرها المراسيم المذكورة أعلاه:
+اذكر الجريدة الرسمية (JORADP). الشروط الكاملة في [LICENSE](LICENSE).
 
 [تصفّح كل الحزم →](https://geoalgeria.com/data)
 

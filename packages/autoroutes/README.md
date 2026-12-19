@@ -4,7 +4,7 @@
 
 # @geoalgeria/autoroutes
 
-**Algeria's numbered motorways, A1 to A102, as lines you can map.**
+**Algeria's numbered motorways and National roads, as lines you can map.**
 
 [![npm](https://img.shields.io/npm/v/@geoalgeria/autoroutes)](https://www.npmjs.com/package/@geoalgeria/autoroutes)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
@@ -16,7 +16,8 @@ The 8 motorways numbered by the Arrêté of 29 March 2022 (JORADP n° 36): the t
 main axes A1, A2 and A3, and the five link motorways A20, A60, A62, A100 and A102.
 Each one carries its official number, its name and end points in French, Arabic
 and English, the wilayas it crosses, and its drawn path from OpenStreetMap:
-1,421 km of motorway across 23 wilayas. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
+1,421 km of motorway across 23 wilayas. The package also ships 198 National
+roads (routes nationales), drawn the same way. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash
 npm install @geoalgeria/autoroutes
@@ -29,6 +30,9 @@ const all = autoroutes.motorways();          // 8
 const a2 = autoroutes.motorwayByRef("A2");   // Algiers - El Tarf, 604.2 km drawn
 a2.wilaya_codes;                             // ["09", "10", "16", ...] 12 wilayas
 a2.geometry;                                 // MultiLineString, ready for a map layer
+
+const rn = autoroutes.nationalRoads();       // 198
+autoroutes.nationalRoadByRef("RN 5");        // Algiers - Constantine, 422.7 km
 ```
 
 ## What you can build
@@ -53,8 +57,45 @@ a2.geometry;                                 // MultiLineString, ready for a map
 `length_km` is the Arrêté's figure. `measured_km` is the length of the geometry this
 package ships, measured as great-circle distance between its points (haversine), with a one-way pair counted once.
 The line stops where the Arrêté's section stops: OSM ways past that point are left out
-(35.2 km on the A20, 30.1 km on the A60). [`OSM-REPORT.md`](OSM-REPORT.md)
+(0.3 km on the A1, 35.2 km on the A20, 30.1 km on the A60, 45 m on the A62). [`OSM-REPORT.md`](OSM-REPORT.md)
 lists every cut and every mismatch found in the last pull.
+
+## National roads
+
+198 National roads, RN 1 to RN 127, 31,760 km in all, across the 69 wilayas.
+Each record has its number, its name in French, Arabic and English, the wilayas it
+crosses, and its line from OpenStreetMap, simplified to 50 m so the whole network
+fits in one 1.2 MB GeoJSON file. `measured_km` is taken before simplification.
+
+A road ships only when its number is confirmed, by the décret that created it
+(02-185, 11-21, 24-201 or 26-379, named in `classified_by`) or by our checked list
+of numbers in use, [`scripts/national-roads-2026.json`](scripts/national-roads-2026.json).
+An OSM number that nothing confirms, such as RN 9 bis, stays off the map. 14
+confirmed numbers have no OSM line yet, RN 128 and RN 129 among them.
+[`OSM-REPORT-NATIONAL.md`](OSM-REPORT-NATIONAL.md) lists both groups.
+
+Décret 26-379 also takes 33 stretches out of the network, most of them inside towns,
+set by kilometre point. The lines still include them; the report lists each one.
+
+```json
+{
+  "id": "rn-52a",
+  "ref": "RN 52A",
+  "number": "52A",
+  "name": "Route nationale 52A",
+  "name_ar": "الطريق الوطني رقم 52 أ",
+  "name_en": "National Road 52A",
+  "measured_km": 190.5,
+  "wilaya_codes": ["01"],
+  "classified_by": "decret-26-379",
+  "osm_ways": [],
+  "sources": [{ "key": "decret-26-379", "title": "Décret exécutif n° 26-379 …", "url": "https://www.joradp.dz/…" }],
+  "geometry": { "type": "MultiLineString", "coordinates": [] }
+}
+```
+
+The French name follows the official form. `name_ar` and `name_en` are ours, marked
+`"translation"`.
 
 ## Formats
 
@@ -67,10 +108,13 @@ const all: Motorway[] = autoroutes.motorways();
 
 ```
 data/
-  motorways.json             # 8 motorways, geometry included
-  metadata.json              # sources, counts, licence, OSM snapshot time
-  csv/motorways.csv          # one row each, no geometry (osm_way_count instead)
-  geojson/motorways.geojson  # MultiLineString features
+  motorways.json                  # 8 motorways, geometry included
+  national-roads.json             # 198 National roads, geometry included
+  metadata.json                   # sources, counts, licence, OSM snapshot times
+  csv/motorways.csv               # one row each, no geometry (osm_way_count instead)
+  csv/national-roads.csv          # one row each, no geometry
+  geojson/motorways.geojson       # MultiLineString features
+  geojson/national-roads.geojson  # MultiLineString features, no osm_ways
 ```
 
 No install needed for a quick look:
@@ -122,13 +166,20 @@ publishes no Arabic or English, so `name_ar`, `name_en`, `start_ar`, `start_en`,
 - **Geometry:** OpenStreetMap ways tagged with each `ref`, pulled on the date in
   `metadata.json` (`osm_base`). Run `npm run fetch` to pull again, or
   `npm run fetch -- --cache` to rebuild from the saved pull.
+- **National road numbers:** décrets exécutifs 02-185 (JORADP n° 38 of 2002),
+  11-21 (n° 6 of 2011), 24-201 (n° 45 of 2024) and 26-379 (n° 83 of 2026), and our
+  checked number list.
+- **National road lines:** OpenStreetMap ways whose `ref` carries an RN number,
+  pulled on the date in `metadata.json` (`national_roads_osm_base`). Rebuild with
+  `node scripts/fetch-national.mjs --cache`.
 
 ## Licence & attribution
 
 Code is [MIT](LICENSE). Geometry is © OpenStreetMap contributors, under the
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/). The numbering facts come from
 the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA):
-credit both when you reuse them. Full terms in [LICENSE](LICENSE).
+credit both when you reuse them. National road numbers come from the décrets listed
+above: credit the Journal Officiel (JORADP). Full terms in [LICENSE](LICENSE).
 
 [Browse all packages →](https://geoalgeria.com/data)
 

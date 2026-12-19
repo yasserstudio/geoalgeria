@@ -24,7 +24,7 @@
 //   node scripts/fetch.mjs --from-json <file>  capture a saved Overpass response
 //                                              (QUERY below, run by hand), then build
 
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { toCSV, haversine, round6 } from "../../schema/index.js";
@@ -32,6 +32,7 @@ import { writeCapture, readCapture, captureMeta } from "../../../scripts/lib/sou
 import { containingWilayaCode } from "../../../scripts/lib/build-utils.mjs";
 import { languageFields, translationTable } from "../../../scripts/lib/language-pass.mjs";
 import { readRetiredIds, writeRetiredIds } from "../../../scripts/lib/v2-transforms.mjs";
+import { militaryRings, vertexInMilitary } from "./military.mjs";
 
 const PKG_DIR = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(PKG_DIR, "data");
@@ -135,16 +136,6 @@ const refsOf = (way) => String(way.tags.ref ?? "").split(";").map((r) => r.trim(
 const midpoint = (coords) => coords[Math.floor(coords.length / 2)];
 const isOneway = (way) => way.tags.oneway === "yes" || way.tags.oneway === "-1" || way.tags.oneway === "1";
 
-function pointInRing([x, y], ring) {
-  let inside = false;
-  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
-    const [xi, yi] = ring[i];
-    const [xj, yj] = ring[j];
-    if (yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
-  }
-  return inside;
-}
-
 /** Length of a polyline in km. */
 export function lineKm(coords) {
   let m = 0;
@@ -184,10 +175,10 @@ function wilayasCrossed(ways) {
 
 /** Select, clip and check the ways of every Motorway. Throws on a gap. */
 export function build(capture, arrete = ARRETE) {
-  const militaryRings = capture.military.flatMap((m) => m.rings.map((ring) => ({ id: `${m.type}/${m.id}`, ring })));
   // Any vertex inside a military outline excludes the way: a midpoint test would keep
-  // a way that crosses an outline with its middle outside.
-  const inMilitary = (way) => militaryRings.find((m) => way.coords.some((p) => pointInRing(p, m.ring)))?.id ?? null;
+  // a way that crosses an outline with its middle outside. See military.mjs.
+  const rings = militaryRings(capture.military);
+  const inMilitary = (way) => vertexInMilitary(way.coords, rings);
   const arreteRefs = new Set(arrete.motorways.map((m) => m.ref));
   const report = { osm_base: capture.osm_base, excluded_military: [], open_military: capture.military.filter((m) => m.open_pieces).map((m) => ({ id: `${m.type}/${m.id}`, open: m.open_pieces, rings: m.rings.length })), clipped: [], listed_not_crossed: [], not_in_arrete: {}, outside_algeria: [] };
 
@@ -213,7 +204,7 @@ export function build(capture, arrete = ARRETE) {
     if (clip) {
       const beyond = ways.filter((w) => !keptByClip(w, clip));
       ways = ways.filter((w) => keptByClip(w, clip));
-      report.clipped.push({ ref: a.ref, ways: beyond.map((w) => w.id), km: Math.round(measuredKm(beyond) * 10) / 10 });
+      report.clipped.push({ ref: a.ref, ways: beyond.map((w) => w.id), km: Math.round(measuredKm(beyond) * 10) / 10, m: Math.round(measuredKm(beyond) * 1000) });
     }
     const measured = Math.round(measuredKm(ways) * 10) / 10;
     if (!ways.length || Math.abs(measured - a.length_km) / a.length_km > TOLERANCE)
@@ -260,10 +251,22 @@ export function build(capture, arrete = ARRETE) {
 
 const CSV_COLUMNS = ["id", "ref", "name", "name_ar", "name_en", "length_km", "measured_km", "start", "start_ar", "start_en", "end", "end_ar", "end_en", "wilaya_codes", "osm_way_count"];
 
-function bboxOf(records) {
-  const xs = [], ys = [];
-  for (const r of records) for (const line of r.geometry.coordinates) for (const [x, y] of line) xs.push(x), ys.push(y);
-  return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)].map(round6);
+/** Bounding box of every line of every record (a loop: the RN network has too many points to spread). */
+export function bboxOf(records) {
+  const b = [Infinity, Infinity, -Infinity, -Infinity];
+  for (const r of records)
+    for (const line of r.geometry.coordinates)
+      for (const [x, y] of line) (b[0] = Math.min(b[0], x)), (b[1] = Math.min(b[1], y)), (b[2] = Math.max(b[2], x)), (b[3] = Math.max(b[3], y));
+  return b.map(round6);
+}
+
+/** The package's other file, for the shared bbox and wilaya count, or [] before it exists. */
+export const readData = (file) => (existsSync(join(DATA, file)) ? JSON.parse(readFileSync(join(DATA, file), "utf-8")) : []);
+
+/** Metadata fields that describe the whole package (Motorways and National roads together). */
+export function packageExtent(motorways, nationalRoads) {
+  const all = [...motorways, ...nationalRoads];
+  return { wilayas_covered: new Set(all.flatMap((r) => r.wilaya_codes)).size, bbox: bboxOf(all) };
 }
 
 function emit({ records, report }, retrieved) {
@@ -275,33 +278,37 @@ function emit({ records, report }, retrieved) {
   const features = records.map(({ geometry, ...properties }) => ({ type: "Feature", id: properties.id, properties, geometry }));
   writeFileSync(join(DATA, "geojson", "motorways.geojson"), JSON.stringify({ type: "FeatureCollection", features }) + "\n");
 
-  const wilayas = new Set(records.flatMap((r) => r.wilaya_codes));
   const metadata = {
     package: "@geoalgeria/autoroutes",
     schema_version: "2.0.0",
-    title_fr: "Autoroutes numérotées d'Algérie",
-    title_ar: "الطرق السيارة المرقمة في الجزائر",
-    title_en: "Algeria numbered motorways",
+    title_fr: "Autoroutes et routes nationales d'Algérie",
+    title_ar: "الطرق السيارة والطرق الوطنية في الجزائر",
+    title_en: "Algeria motorways and National roads",
     record_count: records.length,
     geocoded_count: records.length,
     geocoded_pct: 100,
     precision: { exact: 0, approximate: 0 },
     estimated_universe: ARRETE.motorways.length,
     coverage_pct: Math.round((records.length / ARRETE.motorways.length) * 1000) / 10,
-    coverage_note: "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not included.",
-    wilayas_covered: wilayas.size,
-    bbox: bboxOf(records),
+    coverage_note: "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m.",
+    ...packageExtent(records, readData("national-roads.json")),
     sources: [
       { key: "joradp-2022-036", name: "Arrêté du 29 mars 2022 (JORADP n° 36), numérotation des autoroutes", url: "http://www.joradp.dz/FTP/jo-francais/2022/F2022036.pdf", license: "Official journal text, factual (credit)", evidence_type: "official", retrieved: "2026-12-18" },
       { key: "ada", name: "Algérienne des Autoroutes (ADA)", url: "https://ada.dz", license: "Factual public listing (ADA), credited", evidence_type: "official", retrieved: "2026-12-18" },
       { key: "osm", name: "OpenStreetMap", url: "https://www.openstreetmap.org/copyright", license: "ODbL-1.0", evidence_type: "crowdsourced", retrieved },
     ],
-    license: "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), credited",
+    license: "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
     updated: retrieved,
     motorways: records.length,
     osm_base: report.osm_base,
   };
-  writeFileSync(join(DATA, "metadata.json"), JSON.stringify(metadata, null, 2) + "\n");
+  // scripts/fetch-national.mjs owns the National road fields and their décret sources: keep them.
+  const path = join(DATA, "metadata.json");
+  const previous = existsSync(path) ? JSON.parse(readFileSync(path, "utf-8")) : {};
+  for (const [k, v] of Object.entries(previous)) if (k.startsWith("national_roads")) metadata[k] = v;
+  const decreeKeys = new Set(JSON.parse(readFileSync(join(PKG_DIR, "scripts", "national-roads-2026.json"), "utf-8")).decrees.map((d) => d.key));
+  for (const s of previous.sources ?? []) if (decreeKeys.has(s.key)) metadata.sources.push(s);
+  writeFileSync(path, JSON.stringify(metadata, null, 2) + "\n");
   // A-numbers are fixed by the Arrêté, so nothing is retired yet; the shared
   // ledger keeps any id a later Arrêté drops, and ships no file while empty.
   writeRetiredIds(DATA, readRetiredIds(DATA));
@@ -322,7 +329,7 @@ function reportMarkdown(records, report) {
     "",
     "## Cut at the Arrêté's end point",
     "",
-    ...report.clipped.map((c) => `- ${c.ref}: ${c.ways.length} ways, ${c.km} km beyond the classified section, left out: ${c.ways.join(", ")}`),
+    ...report.clipped.map((c) => `- ${c.ref}: ${c.ways.length} ways, ${c.m < 100 ? `${c.m} m` : `${c.km} km`} beyond the classified section, left out: ${c.ways.join(", ")}`),
     "",
     "## A-numbers in OSM that the Arrêté does not have",
     "",
@@ -332,13 +339,14 @@ function reportMarkdown(records, report) {
     "",
     "## Excluded as military",
     "",
-    ...(report.excluded_military.length ? report.excluded_military.map((m) => `- way ${m.way} (${m.ref ?? "no ref"}): ${m.reason}`) : ["None."]),
+    // Counted, never named or located (project rule: no military site anywhere).
+    `${report.excluded_military.length} ${report.excluded_military.length === 1 ? "way" : "ways"} with a point inside a military area, left out.`,
     "",
     "## Military outlines that do not close",
     "",
     "Pieces left out of the exclusion because their outline has a gap in OSM.",
     "",
-    ...(report.open_military.length ? report.open_military.map((m) => `- ${m.id}: ${m.open} open pieces${m.rings ? `, ${m.rings} closed rings kept` : ""}`) : ["None."]),
+    report.open_military.length ? `${report.open_military.length} outlines, ${report.open_military.reduce((n, m) => n + m.open, 0)} open pieces in all.` : "None.",
     "",
     "## Wilayas the Arrêté lists that the OSM line does not cross",
     "",

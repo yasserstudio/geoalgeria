@@ -4,7 +4,7 @@
 
 # @geoalgeria/autoroutes
 
-**Les autoroutes numérotées d'Algérie, de l'A1 à l'A102, sous forme de lignes cartographiables.**
+**Les autoroutes numérotées et les routes nationales d'Algérie, sous forme de lignes cartographiables.**
 
 [![npm](https://img.shields.io/npm/v/@geoalgeria/autoroutes)](https://www.npmjs.com/package/@geoalgeria/autoroutes)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
@@ -16,7 +16,8 @@ Les 8 autoroutes numérotées par l'arrêté du 29 mars 2022 (JORADP n° 36) : l
 axes principaux A1, A2 et A3, et les cinq pénétrantes A20, A60, A62, A100 et A102.
 Chacune porte son numéro officiel, son nom et ses extrémités en français, en arabe
 et en anglais, les wilayas qu'elle traverse et son tracé dessiné d'après OpenStreetMap :
-1 421 km d'autoroute répartis sur 23 wilayas. Fait partie de [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
+1 421 km d'autoroute répartis sur 23 wilayas. Le paquet livre aussi 198 routes
+nationales, dessinées de la même façon. Fait partie de [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash
 npm install @geoalgeria/autoroutes
@@ -29,6 +30,9 @@ const all = autoroutes.motorways();          // 8
 const a2 = autoroutes.motorwayByRef("A2");   // Alger - El Tarf, 604,2 km dessinés
 a2.wilaya_codes;                             // ["09", "10", "16", ...] 12 wilayas
 a2.geometry;                                 // MultiLineString, prête pour une couche de carte
+
+const rn = autoroutes.nationalRoads();       // 198
+autoroutes.nationalRoadByRef("RN 5");        // Alger - Constantine, 422,7 km
 ```
 
 ## Ce que vous pouvez construire
@@ -53,8 +57,45 @@ a2.geometry;                                 // MultiLineString, prête pour une
 `length_km` est la valeur de l'arrêté. `measured_km` est la longueur de la géométrie livrée
 par ce paquet, mesurée en distance orthodromique entre ses points (haversine), une paire de sens uniques comptée une fois.
 Le tracé s'arrête là où s'arrête le tronçon de l'arrêté : les ways OSM au-delà sont écartés
-(35,2 km sur l'A20, 30,1 km sur l'A60). [`OSM-REPORT.md`](OSM-REPORT.md)
+(0,3 km sur l'A1, 35,2 km sur l'A20, 30,1 km sur l'A60, 45 m sur l'A62). [`OSM-REPORT.md`](OSM-REPORT.md)
 liste chaque coupe et chaque écart relevé lors de la dernière extraction.
+
+## Routes nationales
+
+198 routes nationales, de la RN 1 à la RN 127, 31 760 km au total, réparties sur les 69 wilayas.
+Chaque route a son numéro, son nom en français, en arabe et en anglais, les wilayas qu'elle
+traverse et son tracé d'après OpenStreetMap, simplifié à 50 m pour que tout le réseau
+tienne dans un seul fichier GeoJSON de 1,2 Mo. `measured_km` est calculé avant la simplification.
+
+Une route n'est livrée que si son numéro est confirmé, soit par le décret exécutif qui l'a créée
+(02-185, 11-21, 24-201 ou 26-379, nommé dans `classified_by`), soit par notre liste vérifiée
+des numéros en usage, [`scripts/national-roads-2026.json`](scripts/national-roads-2026.json).
+Un numéro OSM que rien ne confirme, comme la RN 9 bis, reste hors de la carte. 14 numéros
+confirmés n'ont pas encore de ligne OSM, dont la RN 128 et la RN 129.
+[`OSM-REPORT-NATIONAL.md`](OSM-REPORT-NATIONAL.md) liste les deux groupes.
+
+Le décret exécutif 26-379 retire aussi 33 tronçons du réseau, pour la plupart en traversée de ville,
+définis par point kilométrique. Les tracés les contiennent encore ; le rapport les liste un par un.
+
+```json
+{
+  "id": "rn-52a",
+  "ref": "RN 52A",
+  "number": "52A",
+  "name": "Route nationale 52A",
+  "name_ar": "الطريق الوطني رقم 52 أ",
+  "name_en": "National Road 52A",
+  "measured_km": 190.5,
+  "wilaya_codes": ["01"],
+  "classified_by": "decret-26-379",
+  "osm_ways": [],
+  "sources": [{ "key": "decret-26-379", "title": "Décret exécutif n° 26-379 …", "url": "https://www.joradp.dz/…" }],
+  "geometry": { "type": "MultiLineString", "coordinates": [] }
+}
+```
+
+Le nom français suit la forme officielle. `name_ar` et `name_en` sont les nôtres, marqués
+`"translation"`.
 
 ## Formats
 
@@ -67,10 +108,13 @@ const all: Motorway[] = autoroutes.motorways();
 
 ```
 data/
-  motorways.json             # 8 autoroutes, géométrie incluse
-  metadata.json              # sources, décomptes, licence, date de l'instantané OSM
-  csv/motorways.csv          # une ligne chacune, sans géométrie (osm_way_count à la place)
-  geojson/motorways.geojson  # entités MultiLineString
+  motorways.json                  # 8 autoroutes, géométrie incluse
+  national-roads.json             # 198 routes nationales, géométrie incluse
+  metadata.json                   # sources, décomptes, licence, dates des instantanés OSM
+  csv/motorways.csv               # une ligne chacune, sans géométrie (osm_way_count à la place)
+  csv/national-roads.csv          # une ligne chacune, sans géométrie
+  geojson/motorways.geojson       # entités MultiLineString
+  geojson/national-roads.geojson  # entités MultiLineString, sans osm_ways
 ```
 
 Aucune installation nécessaire pour un aperçu rapide :
@@ -122,13 +166,20 @@ champ `*_source` (ADR 0007).
 - **Géométrie :** ways OpenStreetMap portant chaque `ref`, extraits à la date indiquée dans
   `metadata.json` (`osm_base`). Lancez `npm run fetch` pour extraire à nouveau, ou
   `npm run fetch -- --cache` pour reconstruire à partir de l'extraction enregistrée.
+- **Numéros des routes nationales :** décrets exécutifs 02-185 (JORADP n° 38 de 2002),
+  11-21 (n° 6 de 2011), 24-201 (n° 45 de 2024) et 26-379 (n° 83 de 2026), et notre
+  liste vérifiée des numéros.
+- **Tracés des routes nationales :** ways OpenStreetMap dont la `ref` porte un numéro RN,
+  extraits à la date indiquée dans `metadata.json` (`national_roads_osm_base`). Reconstruisez avec
+  `node scripts/fetch-national.mjs --cache`.
 
 ## Licence & attribution
 
 Le code est sous [MIT](LICENSE). La géométrie est © contributeurs OpenStreetMap, sous
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/). Les faits de numérotation viennent de
 l'arrêté du 29 mars 2022 (JORADP n° 36) et d'Algérienne des Autoroutes (ADA) :
-citez les deux en cas de réutilisation. Conditions complètes dans [LICENSE](LICENSE).
+citez les deux en cas de réutilisation. Les numéros des routes nationales viennent des décrets
+cités plus haut : citez le Journal officiel (JORADP). Conditions complètes dans [LICENSE](LICENSE).
 
 [Voir tous les paquets →](https://geoalgeria.com/data)
 

@@ -4,8 +4,9 @@
   "inputs": [
     {"path":"packages/agriculture/data/agriculture.json","sha256":"ca6a1e0e7705d3a85b6b01d35d2590e03f61f8c7133509dd67c768a4d5ae65ec"},
     {"path":"packages/agriculture/data/metadata.json","sha256":"6c5e0e23bf45eadc7dd48fcb302a7e5facd2cfd76b58c8ca8a5675193f0fa548"},
-    {"path":"packages/autoroutes/data/metadata.json","sha256":"8f414e75083fa58af1955f34e8de4585d7ee0a99ef2c90e58f0bd4a19d92f0f6"},
-    {"path":"packages/autoroutes/data/motorways.json","sha256":"b852deb5e04bed590ad9a5e2dd749523798f580248932167546bfb783c8ea780"},
+    {"path":"packages/autoroutes/data/metadata.json","sha256":"bcf7cf77ba5b17410d6d2735457c3a9a5a643f4869f12711cfb04b086e552338"},
+    {"path":"packages/autoroutes/data/motorways.json","sha256":"083e0bb19c10e643dc83baa32ee55013bb5061839e56d9220da3e527542a7b37"},
+    {"path":"packages/autoroutes/data/national-roads.json","sha256":"fb626ca016fd70affd48557514b08459c25989264c43490a6dec2ce215b623b9"},
     {"path":"packages/aviation/data/airports.json","sha256":"67c8097584c1c119fad35a7640926734cdebefc91fb12c8ae53f5d24f147345b"},
     {"path":"packages/aviation/data/metadata.json","sha256":"3a2485a6c4c16ccfe7b1c365624fd41f5dafb126bf44d999d287f6ac51131c61"},
     {"path":"packages/aviation/data/route-endpoints.json","sha256":"68c631a5f5552a31dd4a3079fa4429ef81abf1c37b8c872c6ab94b0bfcd38c3e"},

@@ -6,5 +6,13 @@
     "retrieved": "2026-12-19",
     "sha256": "7d0a48b4715ac4354f63af0b38360a1e542f2092887efb1b10fd36929b8e6405",
     "url": "https://overpass-api.de/api/interpreter"
+  },
+  "osm-national-roads": {
+    "bytes": 11593128,
+    "note": "Trimmed projection: every highway way in Algeria whose ref names an RN number (id, the tags the build reads, line as a \"lng,lat lng,lat\" string at 5 decimals). Query: QUERY in packages/autoroutes/scripts/fetch-national.mjs, run on overpass-turbo.",
+    "records": 18646,
+    "retrieved": "2026-12-19",
+    "sha256": "3b3d8a69c1d62b54b062014a4a6f726d825916fef91d1b25f541e5fc67d18019",
+    "url": "https://overpass-api.de/api/interpreter"
   }
 }
