@@ -1,10 +1,10 @@
 {
   "osm-motorways": {
-    "bytes": 5999720,
+    "bytes": 7498272,
     "note": "Trimmed projection: every highway=motorway way in Algeria (id, the tags the build reads, coordinates to 7 decimals) and the landuse=military areas a way must stay out of. Query: QUERY in packages/autoroutes/scripts/fetch.mjs.",
     "records": 3287,
     "retrieved": "2026-12-19",
-    "sha256": "4137f8c4f406a73c17b64ffd2e281f394cc488cece92bb68ab63411923024b75",
+    "sha256": "4710fb97b6baba7e3aebf974b47969178cc702dde322985f36551188a334dc58",
     "url": "https://overpass-api.de/api/interpreter"
   }
 }
