@@ -45,10 +45,10 @@ const inOran = aviation.airportsByWilaya(31);     // aéroports de la wilaya 31
 | Jeu de données | Nombre | Notes |
 | --- | --- | --- |
 | Aéroports civils | **36** | nom officiel, codes OACI et IATA, adresse, téléphone, site web, coordonnées |
-| Liaisons sans escale | **282** | liaisons directionnelles avec exploitant, statut, niveau de preuve et liste de citations |
+| Liaisons sans escale | **284** | liaisons directionnelles avec exploitant, statut, niveau de preuve et liste de citations |
 | Liaisons planifiées | **21** | annoncées, pas encore exploitées ; une collection distincte, jamais un statut |
 | Compagnies aériennes | **2** | les compagnies aériennes qui exploitent les liaisons, avec leurs codes IATA et OACI, nommées en trois langues |
-| Extrémités de liaison | **93** | les deux extrémités de chaque liaison (28 aéroports algériens, 65 étrangers), nommées en trois langues |
+| Extrémités de liaison | **94** | les deux extrémités de chaque liaison (28 aéroports algériens, 66 étrangers), nommées en trois langues |
 
 Couvrant **33 wilayas**, chaque aéroport est géocodé et porte un code IATA. `wilaya_code`
 est lié au modèle 69 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).

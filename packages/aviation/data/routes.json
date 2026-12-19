@@ -2566,6 +2566,22 @@
     "great_circle_km": 376
   },
   {
+    "id": "czl-mlh",
+    "from": "CZL",
+    "to": "MLH",
+    "carrier": "AH",
+    "flight": "AH 1170",
+    "status": "active",
+    "days": null,
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr",
+    "sources": [
+      "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr"
+    ],
+    "great_circle_km": 1261
+  },
+  {
     "id": "czl-mrs",
     "from": "CZL",
     "to": "MRS",
@@ -3597,6 +3613,26 @@
       "https://www.algerie360.com/air-algerie-nouvelles-destinations-conakry-shanghai-tripoli/"
     ],
     "great_circle_km": 1012
+  },
+  {
+    "id": "mlh-czl",
+    "from": "MLH",
+    "to": "CZL",
+    "carrier": "AH",
+    "flight": "AH 1171",
+    "status": "active",
+    "days": [
+      "tue",
+      "thu",
+      "sat"
+    ],
+    "evidence": "listed",
+    "planned": false,
+    "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr",
+    "sources": [
+      "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr"
+    ],
+    "great_circle_km": 1261
   },
   {
     "id": "mpl-alg",
