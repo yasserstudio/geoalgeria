@@ -199,7 +199,8 @@ How strongly a Direction's Membership order is established, carried by the Direc
 _Avoid_: order status, validated, QA status
 
 **Motorway**:
-A numbered road the State classes as an autoroute: one of the 8 the Arrêté of 29 March 2022 (JORADP n° 36) numbers, A1 to A102, drawn as one MultiLineString from OSM (`@geoalgeria/autoroutes`). Its `ref` is the official number; the drawn path is whatever OSM tags with that ref, so a stretch still under construction is absent. FR autoroute, AR الطريق السيار.
+One of the 8 autoroutes the Arrêté of 29 March 2022 (JORADP n° 36) numbers, A1 to A102, drawn as one MultiLineString from OSM (`@geoalgeria/autoroutes`). Its `ref` is the official number. The drawn path is the OSM ways tagged with that ref, cut at the end of the section the Arrêté classifies: OSM ways past that end (A20, A60) and any stretch OSM does not yet tag are absent.
+_Translations_: FR **autoroute**; AR **الطريق السيار**.
 _Avoid_: highway, road, route, line
 _Note_: "Line" and "Route" are services; a Motorway is infrastructure and carries no service.
 

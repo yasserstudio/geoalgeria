@@ -57,7 +57,7 @@ a2.geometry;                                 // MultiLineString، جاهزة ل�
 | A102 | Pénétrante de Boudouaou | 13 | 12.7 | 1 |
 
 `length_km` هو الطول الوارد في القرار. `measured_km` هو طول الهندسة التي تضمها هذه
-الحزمة، مقيسًا على الأرض (haversine)، ويُحتسب كل زوج من المسارين أحاديي الاتجاه مرة واحدة.
+الحزمة، محسوبًا بالمسافة على سطح الأرض بين نقاطه (haversine)، ويُحتسب كل زوج من المسارين أحاديي الاتجاه مرة واحدة.
 يتوقف الخط حيث يتوقف المقطع الوارد في القرار، وتُستبعد مسارات OSM التي تتجاوز ذلك
 (35.2 كم على A20 و30.1 كم على A60). يسرد [`OSM-REPORT.md`](OSM-REPORT.md)
 كل قطع وكل فرق رُصد في آخر سحب للبيانات.
@@ -70,7 +70,7 @@ a2.geometry;                                 // MultiLineString، جاهزة ل�
 
 ```ts
 import autoroutes, { type Motorway } from "@geoalgeria/autoroutes";
-const lines: Motorway[] = autoroutes.motorways();
+const all: Motorway[] = autoroutes.motorways();
 ```
 
 ```

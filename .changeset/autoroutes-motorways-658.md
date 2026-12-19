@@ -1,5 +1,5 @@
 ---
-"@geoalgeria/autoroutes": minor
+"@geoalgeria/autoroutes": major
 "@geoalgeria/transport": minor
 ---
 

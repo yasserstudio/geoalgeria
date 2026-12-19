@@ -16,7 +16,7 @@ The 8 motorways numbered by the Arrêté of 29 March 2022 (JORADP n° 36): the t
 main axes A1, A2 and A3, and the five link motorways A20, A60, A62, A100 and A102.
 Each one carries its official number, its name and end points in French, Arabic
 and English, the wilayas it crosses, and its drawn path from OpenStreetMap:
-1,421 km of carriageway across 23 wilayas. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
+1,421 km of motorway across 23 wilayas. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash
 npm install @geoalgeria/autoroutes
@@ -34,7 +34,7 @@ a2.geometry;                                 // MultiLineString, ready for a map
 ## What you can build
 
 - **Road maps**: one line layer per motorway, labelled by its official number.
-- **Route context**: tell a traveller which motorway serves a wilaya, and where it starts and ends.
+- **Wilaya lookups**: tell a traveller which motorway serves a wilaya, and where it starts and ends.
 - **Infrastructure views**: compare the length the Arrêté gives with the length drawn today.
 
 ## What's inside
@@ -51,7 +51,7 @@ a2.geometry;                                 // MultiLineString, ready for a map
 | A102 | Pénétrante de Boudouaou | 13 | 12.7 | 1 |
 
 `length_km` is the Arrêté's figure. `measured_km` is the length of the geometry this
-package ships, measured on the ground (haversine), with a one-way pair counted once.
+package ships, measured as great-circle distance between its points (haversine), with a one-way pair counted once.
 The line stops where the Arrêté's section stops: OSM ways past that point are left out
 (35.2 km on the A20, 30.1 km on the A60). [`OSM-REPORT.md`](OSM-REPORT.md)
 lists every cut and every mismatch found in the last pull.
@@ -62,7 +62,7 @@ The npm package ships JSON, CSV and GeoJSON, with types:
 
 ```ts
 import autoroutes, { type Motorway } from "@geoalgeria/autoroutes";
-const lines: Motorway[] = autoroutes.motorways();
+const all: Motorway[] = autoroutes.motorways();
 ```
 
 ```
@@ -106,7 +106,7 @@ French and English ones, `osm_ways` lists every way (1,167 for the A2), and `sou
 lists all five. `ref` is the official number and the stable key. `wilaya_codes` uses
 the current 69-wilaya codes of [`geoalgeria`](https://www.npmjs.com/package/geoalgeria);
 it holds every wilaya the line crosses plus any the Arrêté names, so the A2 keeps
-Blida (09) though under 0.5 km of drawn carriageway falls inside it.
+Blida (09) though under 0.5 km of the drawn motorway falls inside it.
 
 **Names.** The French name and end points are the Arrêté's own wording. The Arrêté
 publishes no Arabic or English, so `name_ar`, `name_en`, `start_ar`, `start_en`,

@@ -46,7 +46,7 @@ area["ISO3166-1"="DZ"][admin_level=2]->.dz;
 way["highway"="motorway"](area.dz);
 out tags geom;
 (way["landuse"="military"](area.dz);relation["landuse"="military"](area.dz););
-out tags geom;`;
+out geom;`;
 
 // Measured length may differ from the Arrêté's by this much before the build fails
 // (spec #658; an initial value the Owner may adjust after the first measurement).
@@ -146,7 +146,9 @@ function wilayasCrossed(ways) {
 /** Select, clip and check the ways of every Motorway. Throws on a gap. */
 export function build(capture, arrete = ARRETE) {
   const militaryRings = capture.military.flatMap((m) => m.rings.map((ring) => ({ id: `${m.type}/${m.id}`, ring })));
-  const inMilitary = (way) => militaryRings.find((m) => pointInRing(midpoint(way.coords), m.ring))?.id ?? null;
+  // Any vertex inside a military outline excludes the way: a midpoint test would keep
+  // a way that crosses an outline with its middle outside.
+  const inMilitary = (way) => militaryRings.find((m) => way.coords.some((p) => pointInRing(p, m.ring)))?.id ?? null;
   const arreteRefs = new Set(arrete.motorways.map((m) => m.ref));
   const report = { osm_base: capture.osm_base, excluded_military: [], clipped: [], listed_not_crossed: [], not_in_arrete: {}, outside_algeria: [] };
 

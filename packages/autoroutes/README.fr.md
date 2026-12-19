@@ -16,7 +16,7 @@ Les 8 autoroutes numérotées par l'arrêté du 29 mars 2022 (JORADP n° 36) : l
 axes principaux A1, A2 et A3, et les cinq pénétrantes A20, A60, A62, A100 et A102.
 Chacune porte son numéro officiel, son nom et ses extrémités en français, en arabe
 et en anglais, les wilayas qu'elle traverse et son tracé dessiné d'après OpenStreetMap :
-1 421 km de chaussée répartis sur 23 wilayas. Fait partie de [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
+1 421 km d'autoroute répartis sur 23 wilayas. Fait partie de [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash
 npm install @geoalgeria/autoroutes
@@ -34,7 +34,7 @@ a2.geometry;                                 // MultiLineString, prête pour une
 ## Ce que vous pouvez construire
 
 - **Cartes routières** : une couche de lignes par autoroute, étiquetée de son numéro officiel.
-- **Contexte de trajet** : indiquer à un voyageur quelle autoroute dessert une wilaya, et où elle commence et finit.
+- **Recherche par wilaya** : indiquer à un voyageur quelle autoroute dessert une wilaya, et où elle commence et finit.
 - **Vues d'infrastructure** : comparer la longueur donnée par l'arrêté à la longueur dessinée aujourd'hui.
 
 ## Contenu
@@ -51,7 +51,7 @@ a2.geometry;                                 // MultiLineString, prête pour une
 | A102 | Pénétrante de Boudouaou | 13 | 12.7 | 1 |
 
 `length_km` est la valeur de l'arrêté. `measured_km` est la longueur de la géométrie livrée
-par ce paquet, mesurée sur le terrain (haversine), une paire de sens uniques comptée une fois.
+par ce paquet, mesurée en distance orthodromique entre ses points (haversine), une paire de sens uniques comptée une fois.
 Le tracé s'arrête là où s'arrête le tronçon de l'arrêté : les ways OSM au-delà sont écartés
 (35,2 km sur l'A20, 30,1 km sur l'A60). [`OSM-REPORT.md`](OSM-REPORT.md)
 liste chaque coupe et chaque écart relevé lors de la dernière extraction.
@@ -62,7 +62,7 @@ Le paquet npm livre du JSON, du CSV et du GeoJSON, avec les types :
 
 ```ts
 import autoroutes, { type Motorway } from "@geoalgeria/autoroutes";
-const lines: Motorway[] = autoroutes.motorways();
+const all: Motorway[] = autoroutes.motorways();
 ```
 
 ```
@@ -106,7 +106,7 @@ des champs français et anglais, `osm_ways` liste chaque way (1 167 pour l'A2) e
 en liste cinq. `ref` est le numéro officiel et la clé stable. `wilaya_codes` utilise
 les codes actuels à 69 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) ;
 il contient chaque wilaya que la ligne traverse, plus celles que l'arrêté nomme, si bien que l'A2 garde
-Blida (09) alors que moins de 0,5 km de chaussée dessinée s'y trouve.
+Blida (09) alors que moins de 0,5 km de l'autoroute dessinée s'y trouve.
 
 **Noms.** Le nom français et les extrémités reprennent la formulation de l'arrêté. L'arrêté
 ne publie ni arabe ni anglais : `name_ar`, `name_en`, `start_ar`, `start_en`,
