@@ -80,6 +80,7 @@ import { writeCapture, readCapture } from "../../../scripts/lib/source-store.mjs
 import { stripLeadingMarks, looseNameKeys } from "../../../scripts/lib/name-script.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
 import { attachCommuneWithRules, describeLinkage, haversine } from "../../../scripts/lib/build-utils.mjs";
+import { SECURITY_OSM_IDS } from "../../../scripts/lib/security-osm-ids.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "data");
@@ -338,6 +339,9 @@ const NO_IDS = new Set();
  *   - way/186937625 "Clinique militaire les Oliviers", Kouba (published as 16-00234)
  *   - way/272971869 "HMRB 3°RM", Béchar, a 3rd Military Region hospital (08-00008)
  *   - way/724673804 "Centre Medical 3eme RM", Béchar (08-00016)
+ *   - way/245965240 "Centre de rééducation militaire", Staoueli: never published here,
+ *     since @geoalgeria/sante had matched EHS Azur Plage onto it; sante dropped it
+ *     (private tracker #626), which would otherwise hand it to this package.
  * Police (2026-11-17, private tracker #603):
  *   - way/550314465 "Centre médical de la police", Bouira (10-00034)
  *   - node/13338617305 "Dispensaire de la police", Aïn Taya (16-00013)
@@ -350,22 +354,7 @@ const NO_IDS = new Set();
  *   - node/3334397403 "Rouchai Boualem", Belouizdad, operator=DGSN (16-00045)
  *   - way/263638052 "مصحة مانيون للشرطة", Villa Magnon police hospital, Alger Centre (16-00318)
  */
-// A Map, not a Set: classify logs and the README counts each exclusion by reason.
-const SECURITY_OSM_IDS = new Map([
-  ["way/186937625", "military"],
-  ["way/272971869", "military"],
-  ["way/724673804", "military"],
-  ["way/550314465", "police"],
-  ["node/13338617305", "police"],
-  ["way/264325095", "police"],
-  ["way/266335603", "police"],
-  ["way/354705492", "police"],
-  ["node/7817989485", "police"],
-  ["node/4715920794", "police"],
-  ["way/428954277", "police"],
-  ["node/3334397403", "police"],
-  ["way/263638052", "police"],
-]);
+// The list itself lives in scripts/lib/security-osm-ids.mjs, shared with sante.
 
 /**
  * Decide what a record is: `{ type }` to keep it, `{ excluded }` to drop it with
