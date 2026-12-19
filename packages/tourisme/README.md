@@ -154,8 +154,8 @@ lodging or attraction can have a `commune_ar` while its `commune` is null. Every
 leaves both fields out.
 
 Optional contact and classification fields are present where the source publishes them, and
-absent otherwise, never null. On lodging: `address` (206 records), `phone` (203, several
-numbers `;`-separated as OSM tags them), `website` (84), `stars` (60) and `rooms` (24). On
+absent otherwise, never null. On lodging: `address` (206 records), `phone` (251, several
+numbers `;`-separated as OSM tags them), `website` (90), `stars` (60) and `rooms` (24). On
 attractions: `description` (23). On historic sites: `heritage_status` (17, e.g.
 `"part of UNESCO World Heritage Site"`) and `heritage` (12, the OSM protection level). `address` is left out when it only named a locality
 (one lodging, "Centre ville").

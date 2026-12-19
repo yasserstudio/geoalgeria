@@ -50,11 +50,32 @@ describe("tourisme data quality floor", () => {
     // (#603) took `address` to 207 (lodging-1328, a police rest house with a street) and
     // `phone` to 203 (lodging-1197, a police hotel with a phone).
     // #605 then published lodging's one town-only address as null, so 206.
-    const floors = { address: 206, phone: 203, website: 84, stars: 60, rooms: 24 };
+    // #622 carried the OSM phone and website of non-hotel lodging (48 phones and 6
+    // websites, read again from the OSM API on 2026-12-19), so 251 and 90.
+    const floors = { address: 206, phone: 251, website: 90, stars: 60, rooms: 24 };
     for (const [field, minimum] of Object.entries(floors)) {
       const count = lodging.filter((row) => present(row, field)).length;
       assert.ok(count >= minimum, `${field}: ${count} fell below ${minimum}`);
     }
+  });
+
+  it("carries contact details for every lodging type, not only hotels", () => {
+    // Until #622 only `hotel` records kept `phone` and `website`; hostels, guest houses,
+    // motels and the rest lost theirs although OSM had them.
+    const lodging = rows.filter((row) => row.layer === "lodging" && row.type !== "hotel");
+    const withPhone = new Set(lodging.filter((row) => present(row, "phone")).map((row) => row.type));
+    for (const type of ["hostel", "guest_house", "motel", "chalet", "apartment", "alpine_hut"]) {
+      assert.ok(withPhone.has(type), `no ${type} record carries a phone`);
+    }
+    const hostel = lodging.find((row) => row.id === "lodging-1122");
+    assert.equal(hostel?.phone, "+213 (0) 41 53 31 25");
+    assert.equal(hostel?.website, "http://www.odejoran.com");
+  });
+
+  it("publishes no email address as a website", () => {
+    // Two guest houses tag an email as `website` ("http://name@yahoo.com"); #622 left it out.
+    const emails = rows.filter((row) => /^(https?:\/\/)?[^/]*@/.test(String(row.website ?? "")));
+    assert.deepEqual(emails.map((row) => `${row.id} ${row.website}`), []);
   });
 
   it("publishes no register code or bare number as a place name", () => {

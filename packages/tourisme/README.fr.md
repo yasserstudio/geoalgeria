@@ -160,7 +160,7 @@ alors que sa `commune` est nulle. Les autres enregistrements n'ont pas ces deux 
 
 Les champs de contact et de classification optionnels sont présents lorsque la source les
 publie, et absents sinon, jamais nuls. Sur l'hébergement : `address` (206 enregistrements),
-`phone` (203, plusieurs numéros séparés par `;` comme OSM les balise), `website` (84), `stars`
+`phone` (251, plusieurs numéros séparés par `;` comme OSM les balise), `website` (90), `stars`
 (60) et `rooms` (24). Sur les attractions : `description` (23). Sur les sites historiques :
 `heritage_status` (17, par exemple `"part of UNESCO World Heritage Site"`) et `heritage`
 (12, le niveau de protection OSM). `address` est omise quand elle ne nommait qu'un lieu-dit
