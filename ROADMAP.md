@@ -437,10 +437,12 @@ reads as further along than it is.
 
 ## Transport
 
-- [ ] **`@geoalgeria/roads`: the numbered motorways (#658, batch 2026-21).**
+- [ ] **`@geoalgeria/roads`: Motorways and National roads (#658, batch 2026-21).**
   New package: the 8 Motorways the Arrêté of 29 March 2022 (JORADP n° 36) numbers,
   A1 to A102, as MultiLineString geometry from OpenStreetMap, 1,421 km across 23
   wilayas, names in en/fr/ar with a `*_source` on each. ADA numbering credited.
+  Also 198 National roads from OpenStreetMap, 21 with the décret that classified
+  them. Named `roads` by Owner decision on 19 Dec (was `autoroutes`, never published).
   Built on `feat/2026-21-autoroutes`; ships with the batch release once the
   name is bootstrapped on npm (RELEASING.md, one-time setup step 2).
 
