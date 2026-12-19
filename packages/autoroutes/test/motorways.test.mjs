@@ -133,3 +133,21 @@ test("project refuses a military area pulled without geometry", () => {
   assert.throws(() => project({ elements: [{ type: "way", id: 2, tags: { landuse: "military" } }] }), /way\/2/);
   assert.throws(() => project(military([{ type: "way", role: "outer" }])), /relation\/9/);
 });
+
+// A piece cut off from the rest is a section the Arrêté does not classify (the
+// RN 1 stub south of Boughezoul, tagged A1 in OSM, was one). Pieces join when an
+// end of one lies within 1 km of an end of another.
+test("each motorway's geometry is one connected line", () => {
+  const km = ([ax, ay], [bx, by]) => Math.hypot((ax - bx) * 111.32 * Math.cos((ay * Math.PI) / 180), (ay - by) * 110.57);
+  for (const m of rows) {
+    const lines = m.geometry.coordinates;
+    const parent = lines.map((_, i) => i);
+    const root = (i) => (parent[i] === i ? i : (parent[i] = root(parent[i])));
+    const ends = lines.map((l) => [l[0], l[l.length - 1]]);
+    for (let i = 0; i < lines.length; i++)
+      for (let j = i + 1; j < lines.length; j++)
+        if (ends[i].some((a) => ends[j].some((b) => km(a, b) < 1))) parent[root(i)] = root(j);
+    const groups = new Set(lines.map((_, i) => root(i)));
+    assert.equal(groups.size, 1, `${m.ref} splits into ${groups.size} pieces`);
+  }
+});

@@ -47,7 +47,7 @@ a2.geometry;                                 // MultiLineString، جاهزة ل�
 
 | المرجع | الاسم (القرار) | كم القرار | كم المرسوم | الولايات |
 | --- | --- | ---: | ---: | ---: |
-| A1 | Autoroute Nord-Sud Alger - Boughezoul | 173 | 167.8 | 4 |
+| A1 | Autoroute Nord-Sud Alger - Boughezoul | 173 | 167.5 | 4 |
 | A2 | Autoroute Alger - El Tarf | 614 | 604.2 | 12 |
 | A3 | Autoroute Blida - Tlemcen | 511 | 509.1 | 8 |
 | A20 | Pénétrante de Béjaïa | 52 | 54.7 | 2 |

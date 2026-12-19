@@ -14,7 +14,7 @@
 // future pull shows a ref that disagrees with the Arrêté on an Arrêté path, the
 // rule must change to a path match; the length check below is what notices.
 //
-// The geometry covers the classified section only. A20 and A60 now run past the
+// The geometry covers the classified section only. A1, A20, A60 and A62 run past the
 // Arrêté's end point; CLIPS cuts each at that end point, and the ways beyond it
 // go to the report, never into `geometry`.
 //
@@ -62,9 +62,15 @@ const MIN_WILAYA_KM = 0.5;
 //   there); OSM's A20 runs on north-east to Amizour.
 //   A60 ends at the RN 90 A interchange at Oued El Kheir (links 851701319 and
 //   851701307); OSM's A60 runs on east to El Hamadna.
+//   A1 ends at its RN 40 junction at Boughezoul; OSM also tags A1 on two ways
+//   (907570445, 1573900778) of the Autoroute Transsaharienne (RN 1) south of it.
+//   A62 ends at El Karma; OSM also tags A62 on two ways (29251090, 29251092)
+//   8.7 km further north, towards Oran.
 const CLIPS = {
+  A1: { cut: [2.8, 35.66], keep: [2.757, 35.76] },
   A20: { cut: [4.6535, 36.568], keep: [4.234, 36.278] },
   A60: { cut: [0.428, 35.9296], keep: [0.12, 35.93] },
+  A62: { cut: [-0.585, 35.615], keep: [-0.47, 35.56] },
 };
 
 const OSM_CITATION = { key: "osm", title: "OpenStreetMap contributors (geometry, ODbL 1.0)", url: "https://www.openstreetmap.org/copyright" };
