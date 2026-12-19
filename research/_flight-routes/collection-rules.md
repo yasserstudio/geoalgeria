@@ -1193,3 +1193,37 @@ only on `unclear` rows in `routes()`, and ALG-VLC shipped `seasonal` on an
 article about Budapest via Vienna. Curated on its own sources, it then failed
 the test: two announcements made before the first flight, and no report that
 it flew (section 40).
+
+## 44. Domestic legs ship on an airport board or three nonstop landings (2026-12-19)
+
+Section 2 kept the dataset international. ADR 0009 opened it to every Airline
+and to legs with both ends in Algeria, and #664 collects them for Air Algérie
+(AH) and Domestic Airlines (SF). Domestic legs live in `domestic-legs.json`
+beside the build script, in the shape of `LISTED`, with a `basis` per record.
+They ship `listed`, never `verified`, until a later pass reads them on boards.
+
+A domestic leg ships on one of two grounds:
+
+- **An Algerian airport's own board** (Official tier, section 35): the leg is on
+  the airport's weekly programme under one city, and the FlightStats lead shows
+  the same number flying that sector nonstop. A board city that names two stops
+  settles nothing on its own.
+- **Three nonstop landings** (section 36): three or more `Arrived` rows on the
+  flight's trip.com history, on different dates, with at least three different
+  time pairs, since templated pages repeat one pair. trip.com prints a
+  multi-stop flight's whole journey as one row, so a row counts only when its
+  block time fits a nonstop flight: 0.6 to 1.45 times (the great-circle time at
+  450 km/h for an ATR, or 700 km/h for any other type, plus 25 minutes).
+
+A leg flown under two or more numbers, on the board or in the lead, ships with
+null `days`, as section 43 has it, and null `flight` too; the note lists its
+numbers. FlightStats is a lead only: it chose which pages to read and settled
+stop order, and nothing ships on it. The build refuses a `DOMESTIC` record with
+an end outside Algeria, an unknown airport, a `basis` other than `czl-board` or
+`trip.com`, or `evidence` other than `listed`.
+
+Left out: Rhourde Nouss and TFT have no IATA code. Domestic Airlines' SF 1xxx
+numbers to the oil sites are on no public schedule and no tracker, so they read
+as charters, not Routes. Legs seen but not proved wait for the next schedule
+check, as silence is not a negative (section 7). The first pass is
+`verification-2026-12-19-domestic.md`.

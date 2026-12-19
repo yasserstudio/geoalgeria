@@ -46,10 +46,10 @@ const inOran = aviation.airportsByWilaya(31);     // airports in wilaya 31
 | Dataset | Count | Notes |
 | --- | --- | --- |
 | Civil airports | **36** | official name, ICAO + IATA codes, address, phone, website, coordinates |
-| Nonstop routes | **177** | directional legs with operator, status, evidence tier and a citation list |
+| Nonstop routes | **282** | directional legs with operator, status, evidence tier and a citation list |
 | Planned routes | **21** | announced, not yet flying; a separate collection, never a status |
 | Airlines | **2** | the Airlines that fly the routes, with IATA and ICAO codes, named in three languages |
-| Route endpoints | **76** | both ends of every route (11 Algerian, 65 foreign airports), named in three languages |
+| Route endpoints | **93** | both ends of every route (28 Algerian, 65 foreign airports), named in three languages |
 
 Spanning **33 wilayas**, every airport geocoded and every one carrying an IATA code.
 `wilaya_code` is linked against the
@@ -66,8 +66,8 @@ checked against schedules: treat it as a dated snapshot, not an evergreen fact.
 Every route's `carrier` is the IATA code of an Airline in `airlines()`. Each Airline has its
 ICAO code, its name in English, French and Arabic, and where each name comes from;
 `airlineByIata("AH")` returns one. Routes are open to every Airline serving Algeria, domestic legs
-included. This release holds Air Algérie's international routes; other Airlines are added as
-their routes are checked.
+included. This release holds Air Algérie's international and domestic routes and Domestic Airlines'
+routes inside Algeria. Other Airlines are added as their routes are checked.
 
 Every route ships its citations as plain urls. `source` is the primary one, and `sources`
 is every link behind the row, because one row can rest on several documents: a launch

@@ -1205,6 +1205,15 @@ LISTED = [
      "extra_sources": ["https://www.aaco.org/media-center/news/aaco-members/air-algerie-commences-constantine-monastir-and-algiers-luanda-services-in-june-2026"]},
 ]
 
+# Domestic legs, both ends in Algeria, for Air Algérie and Domestic Airlines
+# (#664, ADR 0009, collection-rules.md section 44). About a hundred rows, so
+# they live as data beside this file, in the same shape as LISTED. Each row's
+# `basis` says how it was proved: `czl-board` is Constantine airport's own weekly
+# board (Official tier); `trip.com` is three or more dated `Arrived` rows on the
+# flight's history (section 36), written out in
+# verification-2026-12-19-domestic.md.
+DOMESTIC = json.load(open(os.path.join(HERE, "domestic-legs.json"), encoding="utf-8"))
+
 
 # Explicitly announced, but not operating on AS_OF. These stay separate from
 # VERIFIED because `plannedRoutes()` is the package's lifecycle boundary. A
@@ -1775,6 +1784,17 @@ def main():
         add_curated_route(record, routes, "verified")
 
     for record in LISTED:
+        add_curated_route(record, routes, record["evidence"])
+
+    for record in DOMESTIC:
+        # Section 44's invariants, checked here so a bad row fails loudly instead of
+        # being skipped as "no endpoint" or shipping a tier the rules do not allow.
+        leg = f'{record["from"]}-{record["to"]}/{record["carrier"]}'
+        for end in (record["from"], record["to"]):
+            if end not in ep or ep[end].get("country") != "DZ":
+                raise SystemExit(f"{leg}: domestic-legs.json names {end}, not an Algerian airport")
+        if record["evidence"] != "listed" or record.get("basis") not in ("czl-board", "trip.com"):
+            raise SystemExit(f"{leg}: a domestic leg ships listed, on czl-board or trip.com (section 44)")
         add_curated_route(record, routes, record["evidence"])
 
     for record in PLANNED:

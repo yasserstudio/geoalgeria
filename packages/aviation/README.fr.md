@@ -45,10 +45,10 @@ const inOran = aviation.airportsByWilaya(31);     // aéroports de la wilaya 31
 | Jeu de données | Nombre | Notes |
 | --- | --- | --- |
 | Aéroports civils | **36** | nom officiel, codes OACI et IATA, adresse, téléphone, site web, coordonnées |
-| Liaisons sans escale | **177** | liaisons directionnelles avec exploitant, statut, niveau de preuve et liste de citations |
+| Liaisons sans escale | **282** | liaisons directionnelles avec exploitant, statut, niveau de preuve et liste de citations |
 | Liaisons planifiées | **21** | annoncées, pas encore exploitées ; une collection distincte, jamais un statut |
 | Compagnies aériennes | **2** | les compagnies aériennes qui exploitent les liaisons, avec leurs codes IATA et OACI, nommées en trois langues |
-| Extrémités de liaison | **76** | les deux extrémités de chaque liaison (11 aéroports algériens, 65 étrangers), nommées en trois langues |
+| Extrémités de liaison | **93** | les deux extrémités de chaque liaison (28 aéroports algériens, 65 étrangers), nommées en trois langues |
 
 Couvrant **33 wilayas**, chaque aéroport est géocodé et porte un code IATA. `wilaya_code`
 est lié au modèle 69 wilayas de [`geoalgeria`](https://www.npmjs.com/package/geoalgeria).
@@ -66,7 +66,7 @@ Le `carrier` de chaque liaison est le code IATA d'une compagnie aérienne de `ai
 compagnie aérienne a son code OACI, son nom en anglais, en français et en arabe, et l'origine
 de chaque nom ; `airlineByIata("AH")` en renvoie une. Les liaisons sont ouvertes à toutes les compagnies aériennes
 qui desservent l'Algérie, liaisons intérieures comprises. Cette version contient les liaisons
-internationales d'Air Algérie ; les autres compagnies aériennes sont ajoutées au fur et à mesure
+internationales et intérieures d'Air Algérie et les liaisons intérieures de Domestic Airlines ; les autres compagnies aériennes sont ajoutées au fur et à mesure
 que leurs liaisons sont vérifiées.
 
 Chaque liaison livre ses citations sous forme de simples liens. `source` est la citation

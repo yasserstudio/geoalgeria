@@ -1,37 +1,58 @@
 id,from,to,carrier,flight,status,days,evidence,planned,source,sources,great_circle_km
+aae-alg,AAE,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6007/,https://ph.trip.com/flights/status-ah6007/,411
+aae-alg-sf,AAE,ALG,SF,,active,,listed,false,https://ph.trip.com/flights/status-sf2133/,https://ph.trip.com/flights/status-sf2133/,411
 aae-cdg,AAE,CDG,AH,AH 1544,active,,listed,false,https://ph.trip.com/flights/status-ah1544/,https://ph.trip.com/flights/status-ah1544/,1420
+aae-elu-sf,AAE,ELU,SF,SF 2105,active,mon fri,listed,false,https://ph.trip.com/flights/status-sf2105/,https://ph.trip.com/flights/status-sf2105/,381
 aae-ist,AAE,IST,AH,AH 3020,active,wed sun,listed,false,https://ph.trip.com/flights/status-ah3020/,https://ph.trip.com/flights/status-ah3020/,1867
 aae-jed,AAE,JED,AH,AH 486,active,mon wed,verified,false,https://www.flightradar24.com/data/flights/ah486,https://www.flightradar24.com/data/flights/ah486,3452
 aae-lys,AAE,LYS,AH,AH 1156,active,,verified,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1016
 aae-mrs,AAE,MRS,AH,AH 1150,active,mon tue thu fri sun,listed,false,https://ph.trip.com/flights/status-ah1150/,https://ph.trip.com/flights/status-ah1150/,768
+aae-orn,AAE,ORN,AH,AH 6164,active,mon thu sat,listed,false,https://ph.trip.com/flights/status-ah6164/,https://ph.trip.com/flights/status-ah6164/,768
 aae-ory,AAE,ORY,AH,AH 1144,active,,listed,false,https://ph.trip.com/flights/status-ah1144/,https://ph.trip.com/flights/status-ah1144/ https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals,1396
+aae-tmr,AAE,TMR,AH,AH 6420,active,fri,listed,false,https://ph.trip.com/flights/status-ah6420/,https://ph.trip.com/flights/status-ah6420/,1574
 abv-alg,ABV,ALG,AH,AH 5354,active,fri,verified,false,https://www.algerie360.com/air-algerie-accelere-son-envol-en-afrique-avec-40-vols-hebdomadaires-a-lhorizon-2026/,https://www.algerie360.com/air-algerie-accelere-son-envol-en-afrique-avec-40-vols-hebdomadaires-a-lhorizon-2026/,3106
 abv-los,ABV,LOS,AH,AH 5354,active,tue,verified,false,https://www.flightradar24.com/data/flights/ah5354,https://www.flightradar24.com/data/flights/ah5354 https://www.aeroroutes.com/eng/260820-ahnw26af,511
 alc-alg,ALC,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,376
 alc-orn,ALC,ORN,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,296
+alg-aae,ALG,AAE,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6170/,https://ph.trip.com/flights/status-ah6170/,411
+alg-aae-sf,ALG,AAE,SF,,active,,listed,false,https://ph.trip.com/flights/status-sf2100/,https://ph.trip.com/flights/status-sf2100/,411
 alg-abj,ALG,ABJ,AH,AH 5318,active,mon wed fri,listed,false,https://ph.trip.com/flights/status-ah5318/,https://ph.trip.com/flights/status-ah5318/,3571
 alg-abv,ALG,ABV,AH,AH 5354,active,mon,verified,false,https://www.agenceecofin.com/actualites-services/0704-127328-air-algerie-a-lance-sa-ligne-alger-abuja,https://www.agenceecofin.com/actualites-services/0704-127328-air-algerie-a-lance-sa-ligne-alger-abuja,3106
 alg-alc,ALG,ALC,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,376
+alg-azr,ALG,AZR,AH,,active,,listed,false,https://us.trip.com/flights/status-ah6142/,https://us.trip.com/flights/status-ah6142/ https://ph.trip.com/flights/status-ah6140/,1035
+alg-azr-sf,ALG,AZR,SF,,active,,listed,false,https://ph.trip.com/flights/status-sf2320/,https://ph.trip.com/flights/status-sf2320/,1035
 alg-bcn,ALG,BCN,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,520
 alg-ber,ALG,BER,AH,AH 2072,active,mon,verified,false,https://www.algerie360.com/air-algerie-nouvelle-ligne-directe-berlin/,https://www.algerie360.com/air-algerie-nouvelle-ligne-directe-berlin/,1919
 alg-bey,ALG,BEY,AH,,suspended,,listed,false,https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai,https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai,2934
+alg-bja,ALG,BJA,AH,,active,,listed,false,https://us.trip.com/flights/status-ah6050/,https://us.trip.com/flights/status-ah6050/,166
+alg-blj,ALG,BLJ,AH,AH 6038,active,wed fri sat,listed,false,https://ph.trip.com/flights/status-ah6038/,https://ph.trip.com/flights/status-ah6038/,297
 alg-bod,ALG,BOD,AH,AH 1190,active,sat sun,verified,false,https://www.flightradar24.com/data/flights/ah1190,https://www.flightradar24.com/data/flights/ah1190,962
 alg-bru,ALG,BRU,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,1582
+alg-bsk,ALG,BSK,AH,,active,,listed,false,https://us.trip.com/flights/status-ah6040/,https://us.trip.com/flights/status-ah6040/,311
 alg-bud,ALG,BUD,AH,AH 2028,active,thu,verified,false,https://www.aeroroutes.com/eng/260102-ahapr26bud,https://www.aeroroutes.com/eng/260102-ahapr26bud,1777
 alg-bzv,ALG,BZV,AH,AH 5390,active,mon wed sat,verified,false,https://www.flightradar24.com/data/flights/ah5390,https://www.flightradar24.com/data/flights/ah5390 https://www.algerie360.com/air-algerie-nouvelles-lignes-afrique-conakry-brazzaville-lagos/ https://www.visa-algerie.com/air-algerie-les-ventes-sont-ouvertes-pour-quatre-nouvelles-lignes-internationales/ https://www.algerie360.com/air-algerie-nouvelles-destinations-conakry-shanghai-tripoli/,4722
 alg-cai,ALG,CAI,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,2706
 alg-can,ALG,CAN,AH,,active,,verified,false,https://www.air-journal.fr/2025-08-29-air-algerie-etend-son-reseau-a-linternational-desservant-addis-abeba-et-guangzhou-5265040.html,https://www.air-journal.fr/2025-08-29-air-algerie-etend-son-reseau-a-linternational-desservant-addis-abeba-et-guangzhou-5265040.html,10106
+alg-cbh,ALG,CBH,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6136/,https://ph.trip.com/flights/status-ah6136/ https://ph.trip.com/flights/status-ah6132/,753
+alg-cbh-sf,ALG,CBH,SF,SF 2382,active,wed sun,listed,false,https://ph.trip.com/flights/status-sf2382/,https://ph.trip.com/flights/status-sf2382/,753
 alg-cdg,ALG,CDG,AH,AH 1002,active,,verified,false,https://www.parisaeroport.fr/,https://www.parisaeroport.fr/,1370
 alg-cky,ALG,CKY,AH,AH 5358,active,tue thu sun,verified,false,https://www.africaguinee.com/transport-aerien-air-algerie-signe-son-grand-retour-en-guinee-apres-45-ans-dabsence/,https://www.africaguinee.com/transport-aerien-air-algerie-signe-son-grand-retour-en-guinee-apres-45-ans-dabsence/ https://www.guinee114.com/2026/10/26/45-ans-apres-un-avion-dair-algerie-atterrit-en-guinee-reouverture-de-la-ligne-alger-conakry-fruit-dune-victoire-diplomatique/ https://www.algerie360.com/air-algerie-nouvelles-lignes-afrique-conakry-brazzaville-lagos/ https://www.visa-algerie.com/air-algerie-les-ventes-sont-ouvertes-pour-quatre-nouvelles-lignes-internationales/ https://www.algerie360.com/air-algerie-nouvelles-destinations-conakry-shanghai-tripoli/,3459
+alg-czl,ALG,CZL,AH,,active,,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,308
+alg-czl-sf,ALG,CZL,SF,,active,,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,308
 alg-dje,ALG,DJE,AH,AH 4708,seasonal,,verified,false,https://www.visa-algerie.com/air-algerie-relance-ses-vols-saisonniers-vers-la-destination-la-plus-prisee-de-tunisie/,https://www.visa-algerie.com/air-algerie-relance-ses-vols-saisonniers-vers-la-destination-la-plus-prisee-de-tunisie/,755
+alg-djg,ALG,DJG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6294/,https://ph.trip.com/flights/status-ah6294/,1503
 alg-dla,ALG,DLA,AH,AH 5350,active,,verified,false,https://www.aeroroutes.com/eng/260609-ahjun26lbv,https://www.aeroroutes.com/eng/260609-ahjun26lbv,3696
 alg-doh,ALG,DOH,AH,AH 4078,active,sun tue fri,verified,false,https://thepeninsulaqatar.com/article/30/09/2026/hia-welcomes-first-air-algerie-flight-as-direct-doha-algiers-service-launches,https://thepeninsulaqatar.com/article/30/09/2026/hia-welcomes-first-air-algerie-flight-as-direct-doha-algiers-service-launches,4733
 alg-dss,ALG,DSS,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,3168
 alg-dxb,ALG,DXB,AH,,suspended,,listed,false,https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai,https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai https://www.air-journal.fr/2026-02-18-emirates-prepare-la-fin-de-sa-ligne-dubai-alger-en-2027-sur-fond-de-crise-diplomatique-avec-lalgerie-5273218.html,5069
+alg-elu,ALG,ELU,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6250/,https://ph.trip.com/flights/status-ah6250/,481
 alg-etz,ALG,ETZ,AH,AH 1216,active,,verified,false,https://www.lorraineaeroport.com/vols-destinations/alger/,https://www.lorraineaeroport.com/vols-destinations/alger/,1388
 alg-fco,ALG,FCO,AH,,active,,listed,false,https://www.aeroroutes.com/eng/260706-ahns26320,https://www.aeroroutes.com/eng/260706-ahns26320,963
 alg-fra,ALG,FRA,AH,,active,,listed,false,https://www.air-journal.fr/2026-09-16-air-algerie-ouvre-alger-berlin-une-liaison-directe-attendue-depuis-2014-5277525.html,https://www.air-journal.fr/2026-09-16-air-algerie-ouvre-alger-berlin-une-liaison-directe-attendue-depuis-2014-5277525.html https://observalgerie.com/2026/05/02/voyage/air-algerie-attention-a-ce-changement-a-laeroport-de-francfort/,1543
+alg-gha,ALG,GHA,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6200/,https://ph.trip.com/flights/status-ah6200/ https://ph.trip.com/flights/status-ah6202/,483
+alg-gjl,ALG,GJL,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6058/,https://ph.trip.com/flights/status-ah6058/,238
 alg-gva,ALG,GVA,AH,AH 2046,active,mon thu fri sat,verified,false,https://www.flightradar24.com/data/flights/ah2046,https://www.flightradar24.com/data/flights/ah2046,1088
+alg-hme,ALG,HME,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6228/,https://ph.trip.com/flights/status-ah6228/,620
 alg-hrg,ALG,HRG,AH,,seasonal,,verified,false,https://observalgerie.com/2026/07/26/voyage/air-algerie-le-1er-vol-charter-alger-hurghada-effectue/,https://observalgerie.com/2026/07/26/voyage/air-algerie-le-1er-vol-charter-alger-hurghada-effectue/ https://www.aeroroutes.com/eng/250722-ah3q25eg,3058
 alg-ist,ALG,IST,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,2255
 alg-jed,ALG,JED,AH,AH 484,active,tue,verified,false,https://ph.trip.com/flights/status-ah484/,https://ph.trip.com/flights/status-ah484/ https://www.flightradar24.com/data/flights/ah486,3838
@@ -40,6 +61,7 @@ alg-kul,ALG,KUL,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/n
 alg-lbv,ALG,LBV,AH,AH 5350,active,,verified,false,https://www.aeroroutes.com/eng/260609-ahjun26lbv,https://www.aeroroutes.com/eng/260609-ahjun26lbv,4080
 alg-lhr,ALG,LHR,AH,AH 2054,active,,listed,false,https://www.aeroroutes.com/eng/260720-ahjul267m8,https://www.aeroroutes.com/eng/260720-ahjul267m8,1668
 alg-lil,ALG,LIL,AH,AH 1074,active,mon tue wed sat,verified,false,https://www.flightradar24.com/data/flights/ah1074,https://www.flightradar24.com/data/flights/ah1074 https://www.tsa-algerie.com/air-algerie-renonce-a-quitter-laeroport-de-londres-heathrow-voici-les-raisons/,1542
+alg-loo,ALG,LOO,AH,AH 6070,active,mon sun,listed,false,https://ph.trip.com/flights/status-ah6070/,https://ph.trip.com/flights/status-ah6070/,327
 alg-los,ALG,LOS,AH,AH 5354,active,thu,verified,false,https://www.flightradar24.com/data/flights/ah5354,https://www.flightradar24.com/data/flights/ah5354 https://www.visa-algerie.com/air-algerie-les-ventes-sont-ouvertes-pour-quatre-nouvelles-lignes-internationales/ https://www.algerie360.com/air-algerie-nouvelles-destinations-conakry-shanghai-tripoli/,3349
 alg-lys,ALG,LYS,AH,AH 1032,active,,verified,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1016
 alg-man,ALG,MAN,AH,AH 2058,seasonal,tue sun,verified,false,https://mediacentre.manchesterairport.co.uk/air-algerie-to-launch-first-flights-from-manchester-airport-to-north-african-hub/,https://mediacentre.manchesterairport.co.uk/air-algerie-to-launch-first-flights-from-manchester-airport-to-north-african-hub/,1900
@@ -50,35 +72,57 @@ alg-nbj,ALG,NBJ,AH,AH 5360,active,,verified,false,https://www.aeroroutes.com/eng
 alg-ndj,ALG,NDJ,AH,AH 5370,active,wed sat,verified,false,https://www.flightradar24.com/data/flights/ah5370,https://www.flightradar24.com/data/flights/ah5370 https://www.aeroroutes.com/eng/260622-ahnw267m8,2976
 alg-nkc,ALG,NKC,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,2774
 alg-nte,ALG,NTE,AH,,active,,listed,false,https://www.nantes.aeroport.fr/fr/air-algerie,https://www.nantes.aeroport.fr/fr/air-algerie,1228
+alg-ogx,ALG,OGX,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6216/,https://ph.trip.com/flights/status-ah6216/,567
+alg-orn,ALG,ORN,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6180/,https://ph.trip.com/flights/status-ah6180/,364
+alg-orn-sf,ALG,ORN,SF,,active,,listed,false,https://ph.trip.com/flights/status-sf2220/,https://ph.trip.com/flights/status-sf2220/ https://ph.trip.com/flights/status-sf2206/,364
 alg-ory,ALG,ORY,AH,AH 1008,active,mon tue wed thu fri sat sun,verified,false,https://www.flightradar24.com/data/flights/ah1008,https://www.flightradar24.com/data/flights/ah1008 https://www.parisaeroport.fr/en/passengers/flights/airlines/airline?airline=AH&,1339
 alg-oua,ALG,OUA,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,2748
 alg-pek,ALG,PEK,AH,AH 3060,active,,verified,false,https://www.aeroroutes.com/eng/260416-ahmay26pek,https://www.aeroroutes.com/eng/260416-ahmay26pek,9105
 alg-pvg,ALG,PVG,AH,AH 3082,active,mon wed sat,verified,false,https://observalgerie.com/2026/10/26/voyage/air-algerie-inaugure-une-nouvelle-liaison-long-courrier,https://observalgerie.com/2026/10/26/voyage/air-algerie-inaugure-une-nouvelle-liaison-long-courrier https://www.aps.dz/fr/economie/commerce-et-service/mvp5bhj8-air-algerie-ouvre-une-nouvelle-liaison-vers-shanghai https://www.visa-algerie.com/air-algerie-ouvre-une-nouvelle-ligne-vers-la-chine-dates-horaires-et-prix/ https://www.algerie360.com/air-algerie-nouvelles-destinations-conakry-shanghai-tripoli/,10131
+alg-qsf,ALG,QSF,AH,AH 6212,active,wed sat,listed,false,https://ph.trip.com/flights/status-ah6212/,https://ph.trip.com/flights/status-ah6212/,198
 alg-rtm,ALG,RTM,AH,AH 2084,active,tue sat,verified,false,https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/,https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/ https://www.aeroroutes.com/eng/250901-ahnw25rtm,1699
 alg-stn,ALG,STN,AH,AH 2056,active,wed thu sat sun,verified,false,https://mediacentre.stanstedairport.com/new-airline-air-algerie-launches-direct-flights-to-algiers/,https://mediacentre.stanstedairport.com/new-airline-air-algerie-launches-direct-flights-to-algiers/,1705
 alg-sxb,ALG,SXB,AH,AH 1452,active,tue sat,verified,false,https://www.flightradar24.com/data/flights/ah1452,https://www.flightradar24.com/data/flights/ah1452 https://www.strasbourg.aeroport.fr/passagers/nouveau-alger-avec-air-algerie-2/,1365
+alg-tee,ALG,TEE,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6032/,https://ph.trip.com/flights/status-ah6032/,463
+alg-tgr,ALG,TGR,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6266/,https://ph.trip.com/flights/status-ah6266/,482
+alg-tin,ALG,TIN,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6146/,https://ph.trip.com/flights/status-ah6146/,1463
+alg-tin-sf,ALG,TIN,SF,SF 2340,active,wed sun,listed,false,https://ph.trip.com/flights/status-sf2340/,https://ph.trip.com/flights/status-sf2340/,1463
+alg-tlm,ALG,TLM,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6116/,https://ph.trip.com/flights/status-ah6116/,460
+alg-tmr,ALG,TMR,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6234/,https://ph.trip.com/flights/status-ah6234/,1559
+alg-tmx,ALG,TMX,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6156/,https://ph.trip.com/flights/status-ah6156/,873
 alg-tun,ALG,TUN,AH,AH 4002,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,625
 alg-vie,ALG,VIE,AH,,active,,verified,false,https://www.aeroroutes.com/eng/250728-ahnw25bud,https://www.aeroroutes.com/eng/250728-ahnw25bud,1672
 alg-yul,ALG,YUL,AH,,active,,verified,false,https://www.aeroroutes.com/eng/260430-ahns26yul,https://www.aeroroutes.com/eng/260430-ahns26yul,6275
+azr-alg,AZR,ALG,AH,,active,,listed,false,https://us.trip.com/flights/status-ah6143/,https://us.trip.com/flights/status-ah6143/ https://ph.trip.com/flights/status-ah6141/,1035
+azr-alg-sf,AZR,ALG,SF,,active,,listed,false,https://ph.trip.com/flights/status-sf2323/,https://ph.trip.com/flights/status-sf2323/,1035
+azr-czl,AZR,CZL,AH,AH 6387,active,mon tue thu fri,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,1136
+azr-orn,AZR,ORN,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6391/,https://ph.trip.com/flights/status-ah6391/,866
+azr-orn-sf,AZR,ORN,SF,SF 2352,active,mon sat,listed,false,https://ph.trip.com/flights/status-sf2352/,https://ph.trip.com/flights/status-sf2352/,866
 bcn-alg,BCN,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,520
 ber-alg,BER,ALG,AH,AH 2073,active,mon,verified,false,https://www.visa-algerie.com/air-algerie-la-nouvelle-ligne-vers-leurope-maintenue-sans-escale-en-hiver/,https://www.visa-algerie.com/air-algerie-la-nouvelle-ligne-vers-leurope-maintenue-sans-escale-en-hiver/,1919
 bey-alg,BEY,ALG,AH,,suspended,,listed,false,https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai,https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai,2934
+bja-alg,BJA,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6053/,https://ph.trip.com/flights/status-ah6053/,166
 bja-cdg,BJA,CDG,AH,AH 1114,active,,listed,false,https://ph.trip.com/flights/status-ah1114/,https://ph.trip.com/flights/status-ah1114/ https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals,1382
 bja-lys,BJA,LYS,AH,AH 1138,active,,verified,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1002
 bja-mrs,BJA,MRS,AH,AH 1196,active,thu sun,listed,false,https://ph.trip.com/flights/status-ah1196/,https://ph.trip.com/flights/status-ah1196/,748
 bja-ory,BJA,ORY,AH,AH 1112,active,,listed,false,https://ph.trip.com/flights/status-ah1112/,https://ph.trip.com/flights/status-ah1112/ https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals,1354
+blj-alg,BLJ,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6039/,https://ph.trip.com/flights/status-ah6039/,297
 blj-lys,BLJ,LYS,AH,AH 1038,active,,verified,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1113
 blj-mrs,BLJ,MRS,AH,AH 1106,active,mon,listed,false,https://ph.trip.com/flights/status-ah1106/,https://ph.trip.com/flights/status-ah1106/,859
 blj-ory,BLJ,ORY,AH,AH 1120,active,,verified,false,https://www.flightsfrom.com/BLJ-ORY,https://www.flightsfrom.com/BLJ-ORY,1478
 bod-alg,BOD,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,962
 bod-orn,BOD,ORN,AH,,active,,listed,false,https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie,https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie,1024
 bru-alg,BRU,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,1582
+bsk-alg,BSK,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6041/,https://ph.trip.com/flights/status-ah6041/,311
 bsk-cdg,BSK,CDG,AH,AH 1124,active,sat,listed,false,https://ph.trip.com/flights/status-ah1124/,https://ph.trip.com/flights/status-ah1124/,1602
 bsk-lys,BSK,LYS,AH,AH 1258,active,,verified,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1217
 bud-alg,BUD,ALG,AH,AH 2028,active,,verified,false,https://www.aeroroutes.com/eng/260102-ahapr26bud,https://www.aeroroutes.com/eng/260102-ahapr26bud,1777
 bzv-alg,BZV,ALG,AH,AH 5391,active,tue thu sun,verified,false,https://www.flightradar24.com/data/flights/ah5391,https://www.flightradar24.com/data/flights/ah5391 https://www.visa-algerie.com/air-algerie-les-ventes-sont-ouvertes-pour-quatre-nouvelles-lignes-internationales/ https://www.algerie360.com/air-algerie-nouvelles-destinations-conakry-shanghai-tripoli/,4722
 cai-alg,CAI,ALG,AH,AH 4039,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,2706
 can-alg,CAN,ALG,AH,AH 3181,active,,verified,false,https://www.aeroroutes.com/eng/260620-ahnw26cankul,https://www.aeroroutes.com/eng/260620-ahnw26cankul,10106
+cbh-alg,CBH,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6137/,https://ph.trip.com/flights/status-ah6137/,753
+cbh-alg-sf,CBH,ALG,SF,SF 2383,active,wed sun,listed,false,https://ph.trip.com/flights/status-sf2383/,https://ph.trip.com/flights/status-sf2383/,753
+cbh-orn,CBH,ORN,AH,AH 6389,active,fri sat sun,listed,false,https://ph.trip.com/flights/status-ah6389/,https://ph.trip.com/flights/status-ah6389/,467
 cdg-alg,CDG,ALG,AH,AH 1013,active,,verified,false,https://www.parisaeroport.fr/,https://www.parisaeroport.fr/,1370
 cdg-bja,CDG,BJA,AH,AH 1115,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1382
 cdg-cfk,CDG,CFK,AH,AH 1149,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1426
@@ -87,8 +131,14 @@ cdg-orn,CDG,ORN,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/n
 cfk-cdg,CFK,CDG,AH,AH 1148,active,wed sat,listed,false,https://ph.trip.com/flights/status-ah1148/,https://ph.trip.com/flights/status-ah1148/,1426
 cfk-mrs,CFK,MRS,AH,AH 1136,active,wed sat,verified,false,https://www.flightradar24.com/data/flights/ah1136,https://www.flightradar24.com/data/flights/ah1136 https://en.wikipedia.org/wiki/Chlef_International_Airport,869
 cky-alg,CKY,ALG,AH,AH 5359,active,mon wed fri,verified,false,https://www.flightradar24.com/data/flights/ah5359,https://www.flightradar24.com/data/flights/ah5359 https://www.visa-algerie.com/air-algerie-les-ventes-sont-ouvertes-pour-quatre-nouvelles-lignes-internationales/ https://www.algerie360.com/air-algerie-nouvelles-destinations-conakry-shanghai-tripoli/,3459
+czl-alg,CZL,ALG,AH,,active,,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,308
+czl-alg-sf,CZL,ALG,SF,,active,,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,308
+czl-azr,CZL,AZR,AH,AH 6386,active,tue fri,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,1136
 czl-cdg,CZL,CDG,AH,AH 1528,active,mon tue wed thu,listed,false,https://ph.trip.com/flights/status-ah1528/,https://ph.trip.com/flights/status-ah1528/,1453
+czl-djg,CZL,DJG,AH,,active,,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,1361
+czl-elg,CZL,ELG,AH,AH 6166,active,thu,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr,724
 czl-etz,CZL,ETZ,AH,,active,,listed,false,https://lorraineaeroport.com/vols-destinations/,https://lorraineaeroport.com/vols-destinations/,1412
+czl-gha,CZL,GHA,AH,,active,,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr,506
 czl-ist,CZL,IST,AH,AH 3022,active,mon tue thu fri sat,verified,false,https://www.flightradar24.com/data/flights/ah3022,https://www.flightradar24.com/data/flights/ah3022 https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport,1989
 czl-jed,CZL,JED,AH,AH 468,active,,listed,false,https://ph.trip.com/flights/status-ah468/,https://ph.trip.com/flights/status-ah468/,3533
 czl-lil,CZL,LIL,AH,AH 1180,active,wed,listed,false,https://us.trip.com/flights/status-ah1180/,https://us.trip.com/flights/status-ah1180/,1613
@@ -97,19 +147,40 @@ czl-med,CZL,MED,AH,AH 326,active,thu,listed,false,https://ph.trip.com/flights/st
 czl-mir,CZL,MIR,AH,,seasonal,,listed,false,https://www.lapresse.tn/2026/06/26/ete-2026-air-algerie-lance-des-vols-vers-une-perle-touristique-tunisienne/,https://www.lapresse.tn/2026/06/26/ete-2026-air-algerie-lance-des-vols-vers-une-perle-touristique-tunisienne/ https://www.aaco.org/media-center/news/aaco-members/air-algerie-commences-constantine-monastir-and-algiers-luanda-services-in-june-2026,376
 czl-mrs,CZL,MRS,AH,AH 1426,active,mon tue wed thu fri sat sun,listed,false,https://ph.trip.com/flights/status-ah1426/,https://ph.trip.com/flights/status-ah1426/,805
 czl-nce,CZL,NCE,AH,AH 1198,active,mon thu sat,verified,false,https://www.flightradar24.com/data/flights/ah1198,https://www.flightradar24.com/data/flights/ah1198 https://en.wikipedia.org/wiki/Mohamed_Boudiaf_International_Airport,822
+czl-ogx,CZL,OGX,AH,,active,,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,496
+czl-orn,CZL,ORN,AH,AH 6169,active,mon tue wed thu fri,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,655
 czl-ory,CZL,ORY,AH,AH 1122,active,fri sat sun,listed,false,https://ph.trip.com/flights/status-ah1122/,https://ph.trip.com/flights/status-ah1122/,1427
 czl-ssh,CZL,SSH,AH,,seasonal,,verified,false,https://www.visa-algerie.com/apres-djerba-en-tunisie-air-algerie-se-pose-a-charm-el-cheikh-en-egypte/,https://www.visa-algerie.com/apres-djerba-en-tunisie-air-algerie-se-pose-a-charm-el-cheikh-en-egypte/,2762
+czl-tin,CZL,TIN,AH,AH 6348,active,mon thu,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr,1686
 czl-tls,CZL,TLS,AH,AH 1052,active,tue,verified,false,https://www.toulouse.aeroport.fr/vols-et-destinations/constantine,https://www.toulouse.aeroport.fr/vols-et-destinations/constantine,931
+czl-tmr,CZL,TMR,AH,AH 6352,active,mon fri sun,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,1502
+czl-tmx-sf,CZL,TMX,SF,SF 2302,active,fri,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,981
+czl-vvz-sf,CZL,VVZ,SF,SF 2365,active,wed,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr,1080
+djg-alg,DJG,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6295/,https://ph.trip.com/flights/status-ah6295/,1503
+djg-czl,DJG,CZL,AH,AH 6355,active,mon thu,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr,1361
+djg-orn,DJG,ORN,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6412/,https://ph.trip.com/flights/status-ah6412/,1588
 dla-alg,DLA,ALG,AH,,active,,verified,false,https://www.aeroroutes.com/eng/260629-ahnw26,https://www.aeroroutes.com/eng/260629-ahnw26,3696
 doh-alg,DOH,ALG,AH,AH 4079,active,sun tue fri,verified,false,https://thepeninsulaqatar.com/article/30/09/2026/hia-welcomes-first-air-algerie-flight-as-direct-doha-algiers-service-launches,https://thepeninsulaqatar.com/article/30/09/2026/hia-welcomes-first-air-algerie-flight-as-direct-doha-algiers-service-launches,4733
 dxb-alg,DXB,ALG,AH,,suspended,,listed,false,https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai,https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai,5069
+elg-alg,ELG,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6409/,https://ph.trip.com/flights/status-ah6409/,682
+elg-czl,ELG,CZL,AH,AH 6167,active,fri,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,724
+elu-aae-sf,ELU,AAE,SF,SF 2104,active,mon fri,listed,false,https://ph.trip.com/flights/status-sf2104/,https://ph.trip.com/flights/status-sf2104/,381
 elu-cdg,ELU,CDG,AH,AH 1162,active,mon,listed,false,https://ph.trip.com/flights/status-ah1162/,https://ph.trip.com/flights/status-ah1162/,1759
+elu-orn,ELU,ORN,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6255/,https://ph.trip.com/flights/status-ah6255/,717
 etz-alg,ETZ,ALG,AH,AH 1217,active,mon tue wed fri,verified,false,https://www.lorraineaeroport.com/vols-destinations/alger/,https://www.lorraineaeroport.com/vols-destinations/alger/,1388
 etz-czl,ETZ,CZL,AH,,active,wed,verified,false,https://www.lorraineaeroport.com/vols-destinations/constantine/,https://www.lorraineaeroport.com/vols-destinations/constantine/,1412
 etz-orn,ETZ,ORN,AH,AH 1185,seasonal,,verified,false,https://www.lorraineaeroport.com/vols-destinations/oran/,https://www.lorraineaeroport.com/vols-destinations/oran/,1588
 fco-alg,FCO,ALG,AH,,active,,listed,false,https://www.aeroroutes.com/eng/260706-ahns26320,https://www.aeroroutes.com/eng/260706-ahns26320,963
 fra-alg,FRA,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,1543
+gha-alg,GHA,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6201/,https://ph.trip.com/flights/status-ah6201/,483
+gha-czl,GHA,CZL,AH,,active,,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr,506
+gha-orn,GHA,ORN,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6381/,https://ph.trip.com/flights/status-ah6381/,543
+gjl-alg,GJL,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6059/,https://ph.trip.com/flights/status-ah6059/,238
 gva-alg,GVA,ALG,AH,AH 2047,active,mon thu fri sat,verified,false,https://www.flightradar24.com/data/flights/ah2047,https://www.flightradar24.com/data/flights/ah2047,1088
+hme-alg,HME,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6223/,https://ph.trip.com/flights/status-ah6223/ https://ph.trip.com/flights/status-ah6229/,620
+hme-orn,HME,ORN,AH,AH 6382,active,tue wed fri,listed,false,https://ph.trip.com/flights/status-ah6382/,https://ph.trip.com/flights/status-ah6382/,763
+iam-alg,IAM,ALG,AH,AH 6245,active,tue wed fri,listed,false,https://ph.trip.com/flights/status-ah6245/,https://ph.trip.com/flights/status-ah6245/,1135
+inz-alg,INZ,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6297/,https://ph.trip.com/flights/status-ah6297/,1053
 ist-alg,IST,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,2255
 ist-czl,IST,CZL,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,1989
 jnb-alg,JNB,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,7463
@@ -118,6 +189,7 @@ lbv-alg,LBV,ALG,AH,,active,,verified,false,https://www.aeroroutes.com/eng/260629
 lhr-alg,LHR,ALG,AH,,active,,verified,false,https://www.aps.dz/en/economy/trade-services/mm0cvuxi-air-algerie-expands-its-uk-presence-with-heathrow-stansted-routes,https://www.aps.dz/en/economy/trade-services/mm0cvuxi-air-algerie-expands-its-uk-presence-with-heathrow-stansted-routes,1668
 lil-alg,LIL,ALG,AH,AH 1075,active,mon tue wed sat,verified,false,https://www.flightradar24.com/data/flights/ah1075,https://www.flightradar24.com/data/flights/ah1075,1542
 lil-czl,LIL,CZL,AH,AH 1181,active,wed,listed,false,https://ph.trip.com/flights/status-ah1181/,https://ph.trip.com/flights/status-ah1181/,1613
+loo-alg,LOO,ALG,AH,AH 6071,active,mon wed sun,listed,false,https://ph.trip.com/flights/status-ah6071/,https://ph.trip.com/flights/status-ah6071/,327
 los-abv,LOS,ABV,AH,AH 5354,active,fri,verified,false,https://www.flightradar24.com/data/flights/ah5354,https://www.flightradar24.com/data/flights/ah5354 https://www.aeroroutes.com/eng/260820-ahnw26af,511
 los-alg,LOS,ALG,AH,AH 5354,active,tue,verified,false,https://www.flightradar24.com/data/flights/ah5354,https://www.flightradar24.com/data/flights/ah5354 https://www.visa-algerie.com/air-algerie-les-ventes-sont-ouvertes-pour-quatre-nouvelles-lignes-internationales/ https://www.algerie360.com/air-algerie-nouvelles-destinations-conakry-shanghai-tripoli/,3349
 lys-aae,LYS,AAE,AH,AH 1157,active,,verified,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1016
@@ -141,16 +213,32 @@ nce-alg,NCE,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/n
 ndj-alg,NDJ,ALG,AH,AH 5371,active,thu sun,verified,false,https://www.flightradar24.com/data/flights/ah5371,https://www.flightradar24.com/data/flights/ah5371,2976
 nkc-alg,NKC,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,2774
 nte-alg,NTE,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,1228
+orn-aae,ORN,AAE,AH,AH 6165,active,mon thu sun,listed,false,https://ph.trip.com/flights/status-ah6165/,https://ph.trip.com/flights/status-ah6165/,768
 orn-alc,ORN,ALC,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,296
+orn-alg,ORN,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6107/,https://ph.trip.com/flights/status-ah6107/,364
+orn-alg-sf,ORN,ALG,SF,,active,,listed,false,https://ph.trip.com/flights/status-sf2207/,https://ph.trip.com/flights/status-sf2207/,364
+orn-azr,ORN,AZR,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6390/,https://ph.trip.com/flights/status-ah6390/,866
+orn-azr-sf,ORN,AZR,SF,SF 2353,active,mon sat,listed,false,https://ph.trip.com/flights/status-sf2353/,https://ph.trip.com/flights/status-sf2353/,866
 orn-bcn,ORN,BCN,AH,AH 2018,active,thu sun,listed,false,https://ph.trip.com/flights/status-ah2018/,https://ph.trip.com/flights/status-ah2018/,673
 orn-bod,ORN,BOD,AH,,active,,listed,false,https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie,https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie,1024
+orn-cbh,ORN,CBH,AH,AH 6388,active,mon wed thu sat sun,listed,false,https://ph.trip.com/flights/status-ah6388/,https://ph.trip.com/flights/status-ah6388/,467
+orn-cbh-sf,ORN,CBH,SF,SF 2385,active,sun,listed,false,https://us.trip.com/flights/status-sf2385/,https://us.trip.com/flights/status-sf2385/,467
 orn-cdg,ORN,CDG,AH,AH 1084,active,mon tue wed thu sat sun,verified,false,https://www.flightradar24.com/data/flights/ah1084,https://www.flightradar24.com/data/flights/ah1084,1511
+orn-czl,ORN,CZL,AH,AH 6168,active,mon tue wed thu fri,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,655
+orn-djg,ORN,DJG,AH,AH 6406,active,thu,listed,false,https://ph.trip.com/flights/status-ah6406/,https://ph.trip.com/flights/status-ah6406/,1588
+orn-elu,ORN,ELU,AH,,active,,listed,false,https://us.trip.com/flights/status-ah6254/,https://us.trip.com/flights/status-ah6254/,717
 orn-etz,ORN,ETZ,AH,,seasonal,,verified,false,https://www.lorraineaeroport.com/vols-destinations/oran/,https://www.lorraineaeroport.com/vols-destinations/oran/,1588
+orn-gha,ORN,GHA,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6380/,https://ph.trip.com/flights/status-ah6380/,543
+orn-hme,ORN,HME,AH,AH 6383,active,mon wed fri,listed,false,https://ph.trip.com/flights/status-ah6383/,https://ph.trip.com/flights/status-ah6383/,763
 orn-ist,ORN,IST,AH,AH 3024,active,,verified,false,https://www.aeroroutes.com/,https://www.aeroroutes.com/,2618
 orn-lil,ORN,LIL,AH,AH 1078,active,mon wed sat,verified,false,https://www.flightradar24.com/data/flights/ah1078,https://www.flightradar24.com/data/flights/ah1078 https://en.wikipedia.org/wiki/Ahmed_Ben_Bella_Airport,1689
 orn-lys,ORN,LYS,AH,AH 1080,active,,verified,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1222
 orn-mpl,ORN,MPL,AH,AH 1072,active,,verified,false,https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines,https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines,967
 orn-mrs,ORN,MRS,AH,AH 1068,active,mon tue wed thu fri sat sun,listed,false,https://ph.trip.com/flights/status-ah1068/,https://ph.trip.com/flights/status-ah1068/,1002
+orn-tin,ORN,TIN,AH,AH 6392,active,tue wed fri sun,listed,false,https://ph.trip.com/flights/status-ah6392/,https://ph.trip.com/flights/status-ah6392/,1133
+orn-tmr,ORN,TMR,AH,AH 6404,active,tue thu sat sun,listed,false,https://ph.trip.com/flights/status-ah6404/,https://ph.trip.com/flights/status-ah6404/,1539
+orn-tmr-sf,ORN,TMR,SF,SF 2317,active,fri,listed,false,https://ph.trip.com/flights/status-sf2317/,https://ph.trip.com/flights/status-sf2317/,1539
+orn-tmx,ORN,TMX,AH,AH 6378,active,wed fri,listed,false,https://us.trip.com/flights/status-ah6378/,https://us.trip.com/flights/status-ah6378/,714
 ory-aae,ORY,AAE,AH,AH 1145,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1396
 ory-alg,ORY,ALG,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,1339
 ory-bja,ORY,BJA,AH,AH 1113,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1354
@@ -162,19 +250,36 @@ ory-qsf,ORY,QSF,AH,AH 1109,active,,listed,false,https://www.parisaeroport.fr/en/
 ory-tlm,ORY,TLM,AH,AH 1287,active,,listed,false,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures,1557
 pek-alg,PEK,ALG,AH,AH 3061,active,,verified,false,https://www.aeroroutes.com/eng/260416-ahmay26pek,https://www.aeroroutes.com/eng/260416-ahmay26pek,9105
 pvg-alg,PVG,ALG,AH,AH 3083,active,tue thu sun,verified,false,https://www.flightradar24.com/data/flights/ah3083,https://www.flightradar24.com/data/flights/ah3083 https://www.visa-algerie.com/air-algerie-ouvre-une-nouvelle-ligne-vers-la-chine-dates-horaires-et-prix/ https://www.algerie360.com/air-algerie-nouvelles-destinations-conakry-shanghai-tripoli/,10131
+qsf-alg,QSF,ALG,AH,AH 6213,active,wed sat,listed,false,https://ph.trip.com/flights/status-ah6213/,https://ph.trip.com/flights/status-ah6213/,198
 qsf-cdg,QSF,CDG,AH,AH 1108,active,mon,verified,false,https://www.flightradar24.com/data/flights/ah1108,https://www.flightradar24.com/data/flights/ah1108,1445
 qsf-lys,QSF,LYS,AH,AH 1154,active,,verified,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1062
 qsf-ory,QSF,ORY,AH,AH 1108,active,tue sat sun,verified,false,https://www.flightradar24.com/data/flights/ah1108,https://www.flightradar24.com/data/flights/ah1108 https://en.wikipedia.org/wiki/Ain_Arnat_Airport,1417
 rtm-alg,RTM,ALG,AH,AH 2085,active,tue sat,verified,false,https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/,https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/ https://www.aeroroutes.com/eng/250901-ahnw25rtm,1699
 stn-alg,STN,ALG,AH,,active,,verified,false,https://www.aps.dz/en/economy/trade-services/mm0cvuxi-air-algerie-expands-its-uk-presence-with-heathrow-stansted-routes,https://www.aps.dz/en/economy/trade-services/mm0cvuxi-air-algerie-expands-its-uk-presence-with-heathrow-stansted-routes,1705
 sxb-alg,SXB,ALG,AH,AH 1453,active,tue sat,verified,false,https://www.flightradar24.com/data/flights/ah1453,https://www.flightradar24.com/data/flights/ah1453 https://www.strasbourg.aeroport.fr/passagers/nouveau-alger-avec-air-algerie-2/,1365
+tee-alg,TEE,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6033/,https://ph.trip.com/flights/status-ah6033/,463
+tgr-alg,TGR,ALG,AH,,active,,listed,false,https://us.trip.com/flights/status-ah6267/,https://us.trip.com/flights/status-ah6267/,482
+tin-alg,TIN,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6150/,https://ph.trip.com/flights/status-ah6150/,1463
+tin-alg-sf,TIN,ALG,SF,SF 2341,active,wed sun,listed,false,https://ph.trip.com/flights/status-sf2341/,https://ph.trip.com/flights/status-sf2341/,1463
+tin-czl,TIN,CZL,AH,AH 6349,active,tue fri,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,1686
+tin-orn,TIN,ORN,AH,AH 6393,active,mon wed thu sat,listed,false,https://ph.trip.com/flights/status-ah6393/,https://ph.trip.com/flights/status-ah6393/,1133
+tlm-alg,TLM,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6117/,https://ph.trip.com/flights/status-ah6117/,460
 tlm-cdg,TLM,CDG,AH,AH 1286,active,,listed,false,https://www.trip.com/flights/status-ah1286/,https://www.trip.com/flights/status-ah1286/,1590
 tlm-lys,TLM,LYS,AH,AH 1098,active,wed,verified,false,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie,1313
 tlm-mrs,TLM,MRS,AH,AH 1092,active,,verified,false,https://www.marseille.aeroport.fr/vols-et-destinations/destinations/toutes-les-destinations/afrique/algerie/tlemcen,https://www.marseille.aeroport.fr/vols-et-destinations/destinations/toutes-les-destinations/afrique/algerie/tlemcen,1098
 tlm-ory,TLM,ORY,AH,AH 1286,active,,listed,false,https://www.trip.com/flights/status-ah1286/,https://www.trip.com/flights/status-ah1286/,1557
 tls-czl,TLS,CZL,AH,AH 1053,active,tue,verified,false,https://www.toulouse.aeroport.fr/vols-et-destinations/constantine,https://www.toulouse.aeroport.fr/vols-et-destinations/constantine,931
 tls-orn,TLS,ORN,AH,,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,907
+tmr-aae,TMR,AAE,AH,AH 6421,active,sat,listed,false,https://ph.trip.com/flights/status-ah6421/,https://ph.trip.com/flights/status-ah6421/,1574
+tmr-alg,TMR,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6236/,https://ph.trip.com/flights/status-ah6236/ https://ph.trip.com/flights/status-ah6238/,1559
+tmr-czl,TMR,CZL,AH,AH 6353,active,mon tue,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr,1502
+tmr-orn,TMR,ORN,AH,AH 6405,active,mon wed fri sun,listed,false,https://ph.trip.com/flights/status-ah6405/,https://ph.trip.com/flights/status-ah6405/,1539
+tmr-orn-sf,TMR,ORN,SF,SF 2316,active,fri,listed,false,https://ph.trip.com/flights/status-sf2316/,https://ph.trip.com/flights/status-sf2316/,1539
+tmx-alg,TMX,ALG,AH,,active,,listed,false,https://ph.trip.com/flights/status-ah6161/,https://ph.trip.com/flights/status-ah6161/,873
+tmx-czl-sf,TMX,CZL,SF,SF 2303,active,fri,listed,false,https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr,981
+tmx-orn,TMX,ORN,AH,AH 6379,active,wed fri,listed,false,https://ph.trip.com/flights/status-ah6379/,https://ph.trip.com/flights/status-ah6379/,714
 tun-alg,TUN,ALG,AH,AH 4001,active,,verified,false,https://www.airalgerie.dz/decouvrir/nos-destinations/,https://www.airalgerie.dz/decouvrir/nos-destinations/,625
+vvz-alg,VVZ,ALG,AH,AH 6251,active,thu,listed,false,https://ph.trip.com/flights/status-ah6251/,https://ph.trip.com/flights/status-ah6251/,1221
 yul-alg,YUL,ALG,AH,,active,,verified,false,https://www.visa-algerie.com/air-algerie-se-renforce-a-montreal-pour-compenser-labsence-dair-canada/,https://www.visa-algerie.com/air-algerie-se-renforce-a-montreal-pour-compenser-labsence-dair-canada/,6275
 alg-ath,ALG,ATH,AH,AH 3040,unclear,thu,listed,true,https://www.aeroroutes.com/eng/261118-ahdec26ath,https://www.aeroroutes.com/eng/261118-ahdec26ath,1835
 alg-bko,ALG,BKO,AH,AH 5326,unclear,mon wed thu sat sun,verified,true,https://www.aeroroutes.com/eng/261202-ahns27bko,https://www.aeroroutes.com/eng/261202-ahns27bko https://www.tsa-algerie.com/air-algerie-ouvre-les-reservations-pour-alger-bamako-des-69-935-da/,2909
