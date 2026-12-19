@@ -29,6 +29,7 @@ transport.aviation.routes();            // الرحلات الدولية الم�
 transport.ferroviaire.stations();       // السكك / الترامواي / المترو (SNTF / SETRAM / SEMA)
 transport.garesRoutieres.stations();    // المحطات البرية (SOGRAL)
 transport.buses.lines();                // شبكات الحافلات الحضرية وشبه الحضرية (16 مشغلًا)
+transport.autoroutes.motorways();       // الطرق السيارة الثمانية المرقمة، خطوطًا (من A1 إلى A102)
 
 // أو استيراد عضو مباشرةً:
 import { ferroviaire } from "@geoalgeria/transport";
@@ -44,6 +45,7 @@ import { ferroviaire } from "@geoalgeria/transport";
 | `ferroviaire` | [`@geoalgeria/ferroviaire`](https://www.npmjs.com/package/@geoalgeria/ferroviaire) | السكك والترامواي والمترو (SNTF / SETRAM / SEMA) |
 | `garesRoutieres` | [`@geoalgeria/gares-routieres`](https://www.npmjs.com/package/@geoalgeria/gares-routieres) | المحطات البرية (SOGRAL) |
 | `buses` | [`@geoalgeria/buses`](https://www.npmjs.com/package/@geoalgeria/buses) | شبكات الحافلات الحضرية وشبه الحضرية (16 مشغلًا) |
+| `autoroutes` | [`@geoalgeria/autoroutes`](https://www.npmjs.com/package/@geoalgeria/autoroutes) | الطرق السيارة الثمانية المرقمة خطوطًا (قرار 29 مارس 2022، OpenStreetMap) |
 
 تكفيك مجموعة بيانات واحدة؟ ثبّت ذلك العضو وحده. هذه الحزمة الجامعة لمن يريد القطاع كله.
 

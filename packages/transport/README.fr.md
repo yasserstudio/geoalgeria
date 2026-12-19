@@ -25,6 +25,7 @@ transport.aviation.routes();            // liaisons directes internationales d'A
 transport.ferroviaire.stations();       // rail / tram / métro (SNTF / SETRAM / SEMA)
 transport.garesRoutieres.stations();    // gares routières (SOGRAL)
 transport.buses.lines();                // réseaux de bus urbains et suburbains (16 exploitants)
+transport.autoroutes.motorways();       // les 8 autoroutes numérotées, en lignes (A1 à A102)
 
 // ou importer un membre directement :
 import { ferroviaire } from "@geoalgeria/transport";
@@ -38,6 +39,7 @@ import { ferroviaire } from "@geoalgeria/transport";
 | `ferroviaire` | [`@geoalgeria/ferroviaire`](https://www.npmjs.com/package/@geoalgeria/ferroviaire) | Rail, tram & métro (SNTF / SETRAM / SEMA) |
 | `garesRoutieres` | [`@geoalgeria/gares-routieres`](https://www.npmjs.com/package/@geoalgeria/gares-routieres) | Gares routières (SOGRAL) |
 | `buses` | [`@geoalgeria/buses`](https://www.npmjs.com/package/@geoalgeria/buses) | Réseaux de bus urbains et suburbains (16 exploitants) |
+| `autoroutes` | [`@geoalgeria/autoroutes`](https://www.npmjs.com/package/@geoalgeria/autoroutes) | Les 8 autoroutes numérotées en lignes (arrêté du 29 mars 2022, OpenStreetMap) |
 
 Un seul jeu de données vous suffit ? Installez uniquement ce membre. Ce paquet parapluie est fait pour qui veut
 tout le secteur.

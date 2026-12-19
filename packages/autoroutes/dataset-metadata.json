@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Algeria numbered motorways",
+  "alternateName": "Autoroutes numérotées d'Algérie",
+  "identifier": "@geoalgeria/autoroutes",
+  "description": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not included.",
+  "conditionsOfAccess": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), credited",
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Organization",
+    "name": "Yasser's studio",
+    "url": "https://yasser.studio"
+  },
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Algeria",
+    "geo": {
+      "@type": "GeoShape",
+      "box": "34.794453 -1.848711 36.810526 8.499805"
+    }
+  },
+  "variableMeasured": "8 records, 23 wilayas",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "motorways (JSON)",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/motorways.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "motorways (CSV)",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/csv/motorways.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "motorways (GeoJSON)",
+      "encodingFormat": "application/geo+json",
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/geojson/motorways.geojson"
+    }
+  ],
+  "dateModified": "2026-12-19",
+  "url": "https://geoalgeria.com",
+  "sameAs": "https://github.com/yasserstudio/geoalgeria",
+  "citation": [
+    "Arrêté du 29 mars 2022 (JORADP n° 36), numérotation des autoroutes, Official journal text, factual (credit)",
+    "Algérienne des Autoroutes (ADA), Factual public listing (ADA), credited",
+    "OpenStreetMap, ODbL-1.0"
+  ]
+}

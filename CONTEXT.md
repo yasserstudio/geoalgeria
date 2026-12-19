@@ -198,6 +198,11 @@ _Avoid_: stop sequence, call, terminus
 How strongly a Direction's Membership order is established, carried by the Direction and inherited by its Memberships: `osm_member_order_unvalidated` (OSM order kept, not checked), `osm_member_order_consistent` (OSM order agrees with the Direction's drawn path), `osm_member_order_inconsistent` (it does not; still published, flagged), or `operator_sequence` (order taken from the Operator's own published list; reserved, no Direction carries it yet). Consistent is not validated: only `operator_sequence` claims passenger stop order. A Line has no stored status of its own; it is read from its Directions.
 _Avoid_: order status, validated, QA status
 
+**Motorway**:
+A numbered road the State classes as an autoroute: one of the 8 the Arrêté of 29 March 2022 (JORADP n° 36) numbers, A1 to A102, drawn as one MultiLineString from OSM (`@geoalgeria/autoroutes`). Its `ref` is the official number; the drawn path is whatever OSM tags with that ref, so a stretch still under construction is absent. FR autoroute, AR الطريق السيار.
+_Avoid_: highway, road, route, line
+_Note_: "Line" and "Route" are services; a Motorway is infrastructure and carries no service.
+
 **Listed stop**:
 One name in an Operator's published ordered list of stops for a Line, kept in the Operator's order. It may be resolved to a Station, or remain a name only; it is never placed by guess.
 _Avoid_: stop, station (until resolved), halt

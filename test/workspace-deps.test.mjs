@@ -166,7 +166,7 @@ test("a workspace package with no version of its own is rejected", () => {
 test("staging an umbrella resolves every workspace: spec it carries", () => {
   // @geoalgeria/transport's real manifest shape: every runtime dependency is a
   // workspace: alias, nothing else. This is what used to make stage-publish.js
-  // refuse it, so each of the four has to come out as real semver or the staged
+  // refuse it, so each of the five has to come out as real semver or the staged
   // tarball is uninstallable (EUNSUPPORTEDPROTOCOL).
   const transport = {
     name: "@geoalgeria/transport",
@@ -176,6 +176,7 @@ test("staging an umbrella resolves every workspace: spec it carries", () => {
       "@geoalgeria/ferroviaire": "workspace:^",
       "@geoalgeria/gares-routieres": "workspace:^",
       "@geoalgeria/buses": "workspace:^",
+      "@geoalgeria/autoroutes": "workspace:^",
     },
   };
   const versions = new Map([
@@ -183,18 +184,20 @@ test("staging an umbrella resolves every workspace: spec it carries", () => {
     ["@geoalgeria/ferroviaire", "2.1.1"],
     ["@geoalgeria/gares-routieres", "2.2.2"],
     ["@geoalgeria/buses", "2.2.0"],
+    ["@geoalgeria/autoroutes", "0.1.0"],
   ]);
 
   const { manifest, rewritten, unresolved, changed } = rewriteWorkspaceSpecs(transport, versions);
   assert.deepEqual(unresolved, []);
   assert.equal(changed, true);
-  assert.equal(rewritten.length, 4, "all four runtime deps rewrite");
+  assert.equal(rewritten.length, 5, "all five runtime deps rewrite");
   assert.deepEqual(findWorkspaceSpecs(manifest), [], "no workspace: spec survives");
   assert.deepEqual(manifest.dependencies, {
     "@geoalgeria/aviation": "^2.5.2",
     "@geoalgeria/ferroviaire": "^2.1.1",
     "@geoalgeria/gares-routieres": "^2.2.2",
     "@geoalgeria/buses": "^2.2.0",
+    "@geoalgeria/autoroutes": "^0.1.0",
   });
 });
 

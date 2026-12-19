@@ -31,6 +31,7 @@ import { toCSV, haversine, round6 } from "../../schema/index.js";
 import { writeCapture, readCapture, captureMeta } from "../../../scripts/lib/source-store.mjs";
 import { containingWilayaCode } from "../../../scripts/lib/build-utils.mjs";
 import { languageFields, translationTable } from "../../../scripts/lib/language-pass.mjs";
+import { readRetiredIds, writeRetiredIds } from "../../../scripts/lib/v2-transforms.mjs";
 
 const PKG_DIR = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(PKG_DIR, "data");
@@ -260,7 +261,9 @@ function emit({ records, report }, retrieved) {
     osm_base: report.osm_base,
   };
   writeFileSync(join(DATA, "metadata.json"), JSON.stringify(metadata, null, 2) + "\n");
-  writeFileSync(join(DATA, "retired-ids.json"), JSON.stringify([], null, 2) + "\n");
+  // A-numbers are fixed by the Arrêté, so nothing is retired yet; the shared
+  // ledger keeps any id a later Arrêté drops, and ships no file while empty.
+  writeRetiredIds(DATA, readRetiredIds(DATA));
   writeFileSync(join(PKG_DIR, "OSM-REPORT.md"), reportMarkdown(records, report));
 }
 

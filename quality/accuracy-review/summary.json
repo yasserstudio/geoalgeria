@@ -11,6 +11,14 @@
       "sha256": "6c5e0e23bf45eadc7dd48fcb302a7e5facd2cfd76b58c8ca8a5675193f0fa548"
     },
     {
+      "path": "packages/autoroutes/data/metadata.json",
+      "sha256": "e2309c2656175744800a8925b6ecc0825a38710d50e52b832f15d17226a5064e"
+    },
+    {
+      "path": "packages/autoroutes/data/motorways.json",
+      "sha256": "b852deb5e04bed590ad9a5e2dd749523798f580248932167546bfb783c8ea780"
+    },
+    {
       "path": "packages/aviation/data/airports.json",
       "sha256": "67c8097584c1c119fad35a7640926734cdebefc91fb12c8ae53f5d24f147345b"
     },
@@ -331,7 +339,7 @@
       "sha256": "e9c5cfb8bfd25012f8c0a751c97de8bba2186e0f1ecb7adfe05f50ea638b0e86"
     }
   ],
-  "total_datasets": 26,
+  "total_datasets": 27,
   "total_entities": 34,
   "total_records": 71207,
   "candidates": 2526,
@@ -406,6 +414,67 @@
           "osm_point": 6
         },
         "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
+      }
+    },
+    {
+      "dataset": "autoroutes",
+      "total_records": 0,
+      "candidates": 0,
+      "reasons": {},
+      "metadata_path": "packages/autoroutes/data/metadata.json",
+      "metadata": {
+        "package": "@geoalgeria/autoroutes",
+        "schema_version": "2.0.0",
+        "title_fr": "Autoroutes numérotées d'Algérie",
+        "title_ar": "الطرق السيارة المرقمة في الجزائر",
+        "title_en": "Algeria numbered motorways",
+        "record_count": 8,
+        "geocoded_count": 8,
+        "geocoded_pct": 100,
+        "precision": {
+          "exact": 0,
+          "approximate": 0
+        },
+        "estimated_universe": 8,
+        "coverage_pct": 100,
+        "coverage_note": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not included.",
+        "wilayas_covered": 23,
+        "bbox": [
+          -1.848711,
+          34.794453,
+          8.499805,
+          36.810526
+        ],
+        "sources": [
+          {
+            "key": "joradp-2022-036",
+            "name": "Arrêté du 29 mars 2022 (JORADP n° 36), numérotation des autoroutes",
+            "url": "http://www.joradp.dz/FTP/jo-francais/2022/F2022036.pdf",
+            "license": "Official journal text, factual (credit)",
+            "evidence_type": "official",
+            "retrieved": "2026-12-18"
+          },
+          {
+            "key": "ada",
+            "name": "Algérienne des Autoroutes (ADA)",
+            "url": "https://ada.dz",
+            "license": "Factual public listing (ADA), credited",
+            "evidence_type": "official",
+            "retrieved": "2026-12-18"
+          },
+          {
+            "key": "osm",
+            "name": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/copyright",
+            "license": "ODbL-1.0",
+            "evidence_type": "crowdsourced",
+            "retrieved": "2026-12-19"
+          }
+        ],
+        "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), credited",
+        "updated": "2026-12-19",
+        "motorways": 8,
+        "osm_base": "2026-12-19T15:42:12Z"
       }
     },
     {
@@ -2757,6 +2826,10 @@
     }
   ],
   "excluded": [
+    {
+      "path": "packages/autoroutes/data/motorways.json",
+      "reason": "Not a geospatial record array"
+    },
     {
       "path": "packages/aviation/data/route-endpoints.json",
       "reason": "Route endpoints include international airports outside this audit"

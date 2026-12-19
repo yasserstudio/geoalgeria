@@ -1,0 +1,8 @@
+---
+"@geoalgeria/autoroutes": minor
+"@geoalgeria/transport": minor
+---
+
+New package `@geoalgeria/autoroutes`: Algeria's 8 numbered Motorways, A1 to A102, as numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Each Motorway carries its official `ref`, its names and termini in French, Arabic and English (each with a `*_source`), the wilayas it crosses, and its OpenStreetMap geometry as one MultiLineString: 1,421 km across 23 wilayas. `motorways()` returns all 8 and `motorwayByRef("A1")` finds one. Geometry is ODbL (© OpenStreetMap contributors); the numbering is credited to the Arrêté and to Algérienne des Autoroutes (ADA).
+
+`@geoalgeria/transport` now re-exports it as `transport.autoroutes`.

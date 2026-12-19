@@ -136,6 +136,10 @@ jobs:
         working-directory: packages/protection-civile
         run: node --input-type=module -e "import('./index.js').then(m=>{const u=m.units(); if(!Array.isArray(u)||!u.length){console.error('empty data');process.exit(1)} console.log('protection-civile:',u.length,'units,',m.metadata().wilayas_covered,'wilayas')})"
 
+      - name: "Smoke test: @geoalgeria/autoroutes (ESM)"
+        working-directory: packages/autoroutes
+        run: node --input-type=module -e "import('./index.js').then(m=>{const r=m.motorways(); if(!Array.isArray(r)||!r.length||m.motorwayByRef('a1')?.ref!=='A1'){console.error('empty data or broken lookup');process.exit(1)} console.log('autoroutes:',r.length,'motorways')})"
+
       - name: Smoke test - @geoalgeria/cliniques (ESM)
         working-directory: packages/cliniques
         run: node --input-type=module -e "import('./index.js').then(m=>{const c=m.cliniques(); if(!Array.isArray(c)||!c.length){console.error('empty data');process.exit(1)} console.log('cliniques:',c.length,'facilities,',m.metadata().wilayas_covered,'wilayas')})"
