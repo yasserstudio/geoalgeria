@@ -11,20 +11,24 @@
       "sha256": "6c5e0e23bf45eadc7dd48fcb302a7e5facd2cfd76b58c8ca8a5675193f0fa548"
     },
     {
+      "path": "packages/aviation/data/airlines.json",
+      "sha256": "d1a553e40d152b6d2b77885c11812c3ec3661fee5f7fa22dc8ed68c16b3d1202"
+    },
+    {
       "path": "packages/aviation/data/airports.json",
       "sha256": "67c8097584c1c119fad35a7640926734cdebefc91fb12c8ae53f5d24f147345b"
     },
     {
       "path": "packages/aviation/data/metadata.json",
-      "sha256": "3a2485a6c4c16ccfe7b1c365624fd41f5dafb126bf44d999d287f6ac51131c61"
+      "sha256": "a284b8168cdd1e2aeca39efa9f0b0325341a0496bc749f0c7adeca25a7405746"
     },
     {
       "path": "packages/aviation/data/route-endpoints.json",
-      "sha256": "68c631a5f5552a31dd4a3079fa4429ef81abf1c37b8c872c6ab94b0bfcd38c3e"
+      "sha256": "85f07d42e0b7c2d143b1ee37282f6875be301ec0c8c41b18c2b5c34b3b757c5f"
     },
     {
       "path": "packages/aviation/data/routes.json",
-      "sha256": "0078a36d4eb8693ca7697726f1b3818664e832e47e1df8c50aa92b4018c1a3e2"
+      "sha256": "6073595950164fca9090b147d6924500b33c0bfe8f0aa9e7caadd2930196140d"
     },
     {
       "path": "packages/banques/data/banks.json",
@@ -474,8 +478,8 @@
           "anac": 33,
           "ourairports": 3
         },
-        "routes": 199,
-        "routes_as_of": "2026-10-09"
+        "routes": 303,
+        "routes_as_of": "2026-12-19"
       }
     },
     {
@@ -2757,6 +2761,10 @@
     }
   ],
   "excluded": [
+    {
+      "path": "packages/aviation/data/airlines.json",
+      "reason": "Not a geospatial record array"
+    },
     {
       "path": "packages/aviation/data/route-endpoints.json",
       "reason": "Route endpoints include international airports outside this audit"

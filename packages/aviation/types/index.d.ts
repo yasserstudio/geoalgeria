@@ -182,13 +182,15 @@ export type RouteEvidence = "verified" | "listed";
  *  Known codeshares are excluded rather than marked: this file says a carrier
  *  FLIES these, and a codeshare would make that false. */
 export interface Route {
-  /** Stable id, `{from}-{to}` lowercased, e.g. "alg-cdg". */
+  /** Stable id, lowercased: `{from}-{to}` for Air Algérie ("alg-cdg"),
+   *  `{from}-{to}-{carrier}` for any other Airline ("alg-ist-tk"). */
   id: string;
   /** Origin airport IATA code. */
   from: string;
   /** Destination airport IATA code. */
   to: string;
-  /** Operating carrier's IATA code, e.g. "AH". */
+  /** IATA code of the Airline that flies it, e.g. "AH"; resolve it with
+   *  `airlineByIata()`. One Route per direction and Airline. */
   carrier: string;
   /** Flight number where a schedule check established one, else null. */
   flight: string | null;
@@ -244,6 +246,35 @@ export function airportByIata(code: string): Airport | null;
 export function airportsByWilaya(code: string | number): Airport[];
 /** Dataset metadata (counts, source, generated_at). */
 export function metadata(): Metadata;
+/** Where an Airline's name comes from: the Airline (or an Algerian state body)
+ *  publishes it, or it is our own labelled translation. */
+export type AirlineNameSource = "publisher" | "translation";
+
+/** The company whose crew and aircraft fly a Route (ADR 0009). A codeshare
+ *  partner that only sells seats is not listed for that Route. */
+export interface Airline {
+  /** IATA code, e.g. "AH". The key a Route's `carrier` names. */
+  iata: string;
+  /** ICAO code, e.g. "DAH". */
+  icao: string;
+  name_en: string;
+  name_en_source: AirlineNameSource;
+  name_fr: string;
+  name_fr_source: AirlineNameSource;
+  name_ar: string;
+  name_ar_source: AirlineNameSource;
+  /** ISO 3166-1 alpha-2 country of registration, e.g. "DZ". */
+  country: string;
+  /** The Airline's own website, or null when none is confirmed. */
+  website: string | null;
+  /** Pages the codes and names were taken from. */
+  sources: string[];
+}
+
+/** Every Airline a Route names. */
+export function airlines(): Airline[];
+/** One Airline by IATA code (case-insensitive), or null. */
+export function airlineByIata(code: string): Airline | null;
 /** Nonstop routes that are flying, seasonal, suspended or of unclear cadence.
  *  Excludes announced-but-not-yet-operating ones: see `plannedRoutes()`. */
 export function routes(): Route[];
@@ -266,5 +297,7 @@ declare const _default: {
   plannedRoutes: typeof plannedRoutes;
   routeEndpoints: typeof routeEndpoints;
   routesFrom: typeof routesFrom;
+  airlines: typeof airlines;
+  airlineByIata: typeof airlineByIata;
 };
 export default _default;

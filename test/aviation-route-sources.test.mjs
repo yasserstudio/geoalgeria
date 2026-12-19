@@ -225,22 +225,23 @@ test("the 2026-11-21 Flightradar24 pass ships each leg operating on its own hist
   // AH 486's Algiers to Jeddah sector of 21 Nov was only Scheduled on this
   // read; the 28 Nov read shows it Landed (see the next test).
   // AH 5370 continues via N'Djamena, so it is no evidence for a nonstop
-  // Addis Ababa leg, and alg-add keeps the listing it had.
-  const add = routes.find((r) => r.id === "alg-add");
-  assert.equal(add.evidence, "listed");
-  assert.ok(!add.sources.some((u) => u.startsWith("https://www.flightradar24.com/")));
+  // Addis Ababa leg; the July test (#663) removed alg-add on that filing.
+  assert.equal(routes.find((r) => r.id === "alg-add"), undefined);
 });
 
-test("the 2026-11-28 read ships alg-jed on one Landed rotation, days unknown", () => {
+test("alg-jed ships on AH 484's weekly Tuesday, with the 21 Nov AH 486 rotation behind it", () => {
   // Section 39: Air Algerie metal on a pair retires its OPERATED_BY_OTHERS entry.
-  // One rotation is no weekly pattern, so the leg is `unclear` with null days.
+  // The July test (#663) found the weekly number; AH 486 is Annaba's.
   const r = routes.find((x) => x.id === "alg-jed");
   assert.ok(r, "alg-jed is missing");
   assert.equal(r.carrier, "AH");
-  assert.equal(r.flight, "AH 486");
-  assert.equal(r.status, "unclear");
-  assert.equal(r.days, null);
+  assert.equal(r.flight, "AH 484");
+  assert.equal(r.status, "active");
+  assert.deepEqual(r.days, ["tue"]);
   assert.equal(r.evidence, "verified");
   assert.equal(r.planned, false);
-  assert.deepEqual(r.sources, ["https://www.flightradar24.com/data/flights/ah486"]);
+  assert.deepEqual(r.sources, [
+    "https://ph.trip.com/flights/status-ah484/",
+    "https://www.flightradar24.com/data/flights/ah486",
+  ]);
 });

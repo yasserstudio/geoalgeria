@@ -1,0 +1,37 @@
+{
+  "_note": "Every Airline a Route in @geoalgeria/aviation names as its `carrier` (ADR 0009). Written by hand from the cited pages; build-routes.mjs ships it as data/airlines.json and refuses a Route whose carrier is missing here. name_*_source: `publisher` when the Airline or an Algerian state body (APS, Radio Algérie) publishes the name, `translation` for our own labelled rendering where none does.",
+  "airlines": [
+    {
+      "iata": "AH",
+      "icao": "DAH",
+      "name_en": "Air Algérie",
+      "name_en_source": "publisher",
+      "name_fr": "Air Algérie",
+      "name_fr_source": "publisher",
+      "name_ar": "الخطوط الجوية الجزائرية",
+      "name_ar_source": "publisher",
+      "country": "DZ",
+      "website": "https://airalgerie.dz",
+      "sources": [
+        "https://www.airalgerie.dz/ar/"
+      ]
+    },
+    {
+      "iata": "SF",
+      "icao": "DTH",
+      "name_en": "Domestic Airlines",
+      "name_en_source": "publisher",
+      "name_fr": "Domestic Airlines",
+      "name_fr_source": "publisher",
+      "name_ar": "الخطوط الجوية الداخلية",
+      "name_ar_source": "publisher",
+      "country": "DZ",
+      "website": null,
+      "sources": [
+        "https://news.radioalgerie.dz/ar/node/69794",
+        "https://news.radioalgerie.dz/ar/node/86269",
+        "https://news.radioalgerie.dz/fr/node/67326"
+      ]
+    }
+  ]
+}

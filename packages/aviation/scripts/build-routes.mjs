@@ -27,16 +27,19 @@
  * Usage: node scripts/build-routes.mjs
  */
 
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { toCSV } from "../../schema/index.js";
 import { foldNameDashes } from "../../../scripts/lib/no-em-dash.mjs";
 import { caseRecord } from "../../../scripts/lib/casing.mjs";
+import { airlineProblems, newestChange } from "../../../scripts/lib/aviation-gate.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA = join(__dirname, "..", "data");
-const SRC = join(__dirname, "..", "..", "..", "research", "_flight-routes", "route-dataset.json");
+const RESEARCH = join(__dirname, "..", "..", "..", "research", "_flight-routes");
+const SRC = join(RESEARCH, "route-dataset.json");
+const AIRLINES = join(RESEARCH, "airlines.json");
 
 /** Points along the great circle from a to b, so the drawn path is the real one. */
 function greatCircle([lng1, lat1], [lng2, lat2], steps = 48) {
@@ -66,7 +69,15 @@ function greatCircle([lng1, lat1], [lng2, lat2], steps = 48) {
 }
 
 function main() {
-  const { routes, planned, endpoints: rawEndpoints, as_of: asOf } = JSON.parse(readFileSync(SRC, "utf-8"));
+  const { routes, planned, endpoints: rawEndpoints, as_of: checkedAsOf } = JSON.parse(readFileSync(SRC, "utf-8"));
+  // The stamp is the newer of the dataset's own date and the newest dated change
+  // beside it, a verification note or a dated collection-rules section (#612), so
+  // a pass that changes Routes can no longer leave the package date behind.
+  const newest = newestChange({
+    notes: readdirSync(RESEARCH),
+    rules: readFileSync(join(RESEARCH, "collection-rules.md"), "utf-8"),
+  });
+  const asOf = [checkedAsOf, newest?.date].filter(Boolean).sort().at(-1);
   // Validated BEFORE any write, same discipline as writePackageV2: a dataset
   // regenerated without a validity stamp must abort with the directory
   // untouched, not after four files are already on disk.
@@ -119,10 +130,18 @@ function main() {
   const ids = new Set(rows.map((r) => r.id));
   if (ids.size !== rows.length) throw new Error("duplicate route id");
 
+  // Every Route names the Airline that flies it (ADR 0009), described in
+  // airlines.json: a carrier code a consumer cannot resolve to a name is a label
+  // the Web would have to invent. Same rules the publish gate runs.
+  const { airlines } = JSON.parse(readFileSync(AIRLINES, "utf-8"));
+  const problems = airlineProblems({ airlines, routes: rows });
+  if (problems.length) throw new Error(`airlines: ${problems.join("; ")}`);
+
   mkdirSync(join(DATA, "csv"), { recursive: true });
   mkdirSync(join(DATA, "geojson"), { recursive: true });
 
   writeFileSync(join(DATA, "routes.json"), JSON.stringify(rows, null, 2) + "\n");
+  writeFileSync(join(DATA, "airlines.json"), JSON.stringify(airlines, null, 2) + "\n");
 
   // CSV is a flat table, so `sources` is space-separated, the same encoding the
   // `days` column uses: a url carries no space, so the cell splits cleanly on
@@ -175,7 +194,8 @@ function main() {
 
   // Routes churn seasonally, so the package carries a validity stamp instead of
   // reading as evergreen: `as_of` is the date the network was last checked
-  // against schedules, set in the research dataset by a real verification pass.
+  // or changed: the research dataset's date or its newest dated change, whichever
+  // is later (see main's head).
   // Patched into metadata.json here (fetch.mjs preserves it), because the shared
   // writer that owns metadata.json runs from a live ANAC pull this script must
   // not trigger.
