@@ -1,0 +1,54 @@
+{
+  "package": "@geoalgeria/autoroutes",
+  "schema_version": "2.0.0",
+  "title_fr": "Autoroutes numérotées d'Algérie",
+  "title_ar": "الطرق السيارة المرقمة في الجزائر",
+  "title_en": "Algeria numbered motorways",
+  "record_count": 8,
+  "geocoded_count": 8,
+  "geocoded_pct": 100,
+  "precision": {
+    "exact": 0,
+    "approximate": 0
+  },
+  "estimated_universe": 8,
+  "coverage_pct": 100,
+  "coverage_note": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not included.",
+  "wilayas_covered": 23,
+  "bbox": [
+    -1.848711,
+    34.794453,
+    8.499805,
+    36.810526
+  ],
+  "sources": [
+    {
+      "key": "joradp-2022-036",
+      "name": "Arrêté du 29 mars 2022 (JORADP n° 36), numérotation des autoroutes",
+      "url": "http://www.joradp.dz/FTP/jo-francais/2022/F2022036.pdf",
+      "license": "Official journal text, factual (credit)",
+      "evidence_type": "official",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "key": "ada",
+      "name": "Algérienne des Autoroutes (ADA)",
+      "url": "https://ada.dz",
+      "license": "Factual public listing (ADA), credited",
+      "evidence_type": "official",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "key": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL-1.0",
+      "evidence_type": "crowdsourced",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), credited",
+  "updated": "2026-12-19",
+  "motorways": 8,
+  "osm_base": "2026-12-19T15:42:12Z"
+}

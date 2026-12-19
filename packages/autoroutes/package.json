@@ -1,0 +1,58 @@
+{
+  "name": "@geoalgeria/autoroutes",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Algeria's 8 numbered motorways (A1, A2, A3, A20, A60, A62, A100, A102) as lines: the Arrêté of 29 March 2022 numbering and lengths, OpenStreetMap geometry cut to each classified section, names in French, Arabic and English, wilaya codes. JSON, CSV, GeoJSON, TypeScript.",
+  "main": "index.js",
+  "types": "types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./index.js"
+    },
+    "./data/*": "./data/*"
+  },
+  "files": [
+    "dataset-metadata.json",
+    "data/**/*.json",
+    "data/**/*.csv",
+    "data/**/*.geojson",
+    "types/",
+    "loaders.cjs",
+    "index.js"
+  ],
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "test": "node ../../scripts/validate-packages.mjs autoroutes"
+  },
+  "keywords": [
+    "algeria",
+    "autoroute",
+    "motorway",
+    "highway",
+    "autoroute est-ouest",
+    "ada",
+    "joradp",
+    "openstreetmap",
+    "geojson",
+    "geoalgeria",
+    "dz"
+  ],
+  "author": "Yasser's studio (https://yasser.studio)",
+  "license": "MIT AND ODbL-1.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "bugs": {
+    "url": "https://github.com/yasserstudio/geoalgeria/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yasserstudio/geoalgeria.git",
+    "directory": "packages/autoroutes"
+  },
+  "homepage": "https://geoalgeria.com",
+  "engines": {
+    "node": ">=18"
+  }
+}

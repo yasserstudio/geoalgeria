@@ -1,0 +1,206 @@
+{
+  "package": "autoroutes",
+  "note": "The Arrêté of 29 March 2022 names each Motorway and its start and end in French only (#658): our Arabic and English, marked translation. Arabic منفذ for pénétrante follows APS usage; Ahnif and Oued Ouchayah keep the Arrêté's spelling. Applied by packages/autoroutes/scripts/fetch.mjs.",
+  "fields": [
+    {
+      "field": "name",
+      "source": "name",
+      "lang": "fr",
+      "fill": {
+        "ar": "name_ar",
+        "en": "name_en"
+      },
+      "file": "motorways.json"
+    },
+    {
+      "field": "start",
+      "source": "start",
+      "lang": "fr",
+      "fill": {
+        "ar": "start_ar",
+        "en": "start_en"
+      },
+      "file": "motorways.json"
+    },
+    {
+      "field": "end",
+      "source": "end",
+      "lang": "fr",
+      "fill": {
+        "ar": "end_ar",
+        "en": "end_en"
+      },
+      "file": "motorways.json"
+    }
+  ],
+  "entries": [
+    {
+      "field": "name",
+      "text": "Autoroute Alger - El Tarf",
+      "ar": "الطريق السيار الجزائر - الطارف",
+      "en": "Algiers - El Tarf Motorway",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Autoroute Blida - Tlemcen",
+      "ar": "الطريق السيار البليدة - تلمسان",
+      "en": "Blida - Tlemcen Motorway",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Autoroute Nord-Sud Alger - Boughezoul",
+      "ar": "الطريق السيار شمال-جنوب الجزائر - بوغزول",
+      "en": "North-South Motorway Algiers - Boughezoul",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Pénétrante d'Oran",
+      "ar": "منفذ وهران",
+      "en": "Oran Link Motorway",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Pénétrante de Boudouaou",
+      "ar": "منفذ بودواو",
+      "en": "Boudouaou Link Motorway",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Pénétrante de Béjaïa",
+      "ar": "منفذ بجاية",
+      "en": "Béjaïa Link Motorway",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Pénétrante de Mostaganem",
+      "ar": "منفذ مستغانم",
+      "en": "Mostaganem Link Motorway",
+      "review": "checked"
+    },
+    {
+      "field": "name",
+      "text": "Pénétrante de Zéralda",
+      "ar": "منفذ زرالدة",
+      "en": "Zéralda Link Motorway",
+      "review": "checked"
+    },
+    {
+      "field": "start",
+      "text": "jonction autoroute Alger - El Tarf, Ahnif (Bouira)",
+      "ar": "تقاطع مع الطريق السيار الجزائر - الطارف، أحنيف (البويرة)",
+      "en": "Junction with the Algiers - El Tarf Motorway, Ahnif (Bouira)",
+      "review": "checked"
+    },
+    {
+      "field": "start",
+      "text": "jonction autoroute Alger - El Tarf, Khémis El Khechna (Boumerdès)",
+      "ar": "تقاطع مع الطريق السيار الجزائر - الطارف، خميس الخشنة (بومرداس)",
+      "en": "Junction with the Algiers - El Tarf Motorway, Khemis El Khechna (Boumerdès)",
+      "review": "checked"
+    },
+    {
+      "field": "start",
+      "text": "jonction autoroute Blida - Tlemcen, diffuseur d'Oran (Mascara)",
+      "ar": "تقاطع مع الطريق السيار البليدة - تلمسان، محول وهران (معسكر)",
+      "en": "Junction with the Blida - Tlemcen Motorway, Oran interchange (Mascara)",
+      "review": "checked"
+    },
+    {
+      "field": "start",
+      "text": "jonction autoroute Nord-Sud, Birtouta (Alger)",
+      "ar": "تقاطع مع الطريق السيار شمال-جنوب، بئر توتة (الجزائر)",
+      "en": "Junction with the North-South Motorway, Bir Touta (Algiers)",
+      "review": "checked"
+    },
+    {
+      "field": "start",
+      "text": "jonction autoroute Nord-Sud, Chiffa (Blida)",
+      "ar": "تقاطع مع الطريق السيار شمال-جنوب، الشفة (البليدة)",
+      "en": "Junction with the North-South Motorway, Chiffa (Blida)",
+      "review": "checked"
+    },
+    {
+      "field": "start",
+      "text": "jonction autoroute de l'Est, Oued-Ouchayah (Alger)",
+      "ar": "تقاطع مع الطريق السيار الشرقي، وادي أوشايح (الجزائر)",
+      "en": "Junction with the East Motorway, Oued Ouchayah (Algiers)",
+      "review": "checked"
+    },
+    {
+      "field": "start",
+      "text": "jonction rocade Sud, Staoueli (Alger)",
+      "ar": "تقاطع مع الطريق الدائري الجنوبي، سطاوالي (الجزائر)",
+      "en": "Junction with the Southern Ring Road, Staoueli (Algiers)",
+      "review": "checked"
+    },
+    {
+      "field": "start",
+      "text": "ville de Mostaganem",
+      "ar": "مدينة مستغانم",
+      "en": "Mostaganem city",
+      "review": "checked"
+    },
+    {
+      "field": "end",
+      "text": "El-Karma (Oran)",
+      "ar": "الكرمة (وهران)",
+      "en": "El Kerma (Oran)",
+      "review": "checked"
+    },
+    {
+      "field": "end",
+      "text": "intersection RN 5, Boudouaou (Boumerdès)",
+      "ar": "تقاطع مع الطريق الوطني رقم 5، بودواو (بومرداس)",
+      "en": "Intersection with National Road 5, Boudouaou (Boumerdès)",
+      "review": "checked"
+    },
+    {
+      "field": "end",
+      "text": "jonction RN 40, Boughezoul (Médéa)",
+      "ar": "تقاطع مع الطريق الوطني رقم 40، بوغزول (المدية)",
+      "en": "Junction with National Road 40, Boughezoul (Médéa)",
+      "review": "checked"
+    },
+    {
+      "field": "end",
+      "text": "jonction RN 74, Seddouk (Béjaïa)",
+      "ar": "تقاطع مع الطريق الوطني رقم 74، صدوق (بجاية)",
+      "en": "Junction with National Road 74, Seddouk (Béjaïa)",
+      "review": "checked"
+    },
+    {
+      "field": "end",
+      "text": "jonction RN 90 A, Oued-El Kheir (Mostaganem)",
+      "ar": "تقاطع مع الطريق الوطني رقم 90 أ، وادي الخير (مستغانم)",
+      "en": "Junction with National Road 90 A, Oued El Kheir (Mostaganem)",
+      "review": "checked"
+    },
+    {
+      "field": "end",
+      "text": "jonction autoroute Alger - El Tarf, Birtouta (Alger)",
+      "ar": "تقاطع مع الطريق السيار الجزائر - الطارف، بئر توتة (الجزائر)",
+      "en": "Junction with the Algiers - El Tarf Motorway, Bir Touta (Algiers)",
+      "review": "checked"
+    },
+    {
+      "field": "end",
+      "text": "limite Est wilaya d'El Tarf",
+      "ar": "الحدود الشرقية لولاية الطارف",
+      "en": "Eastern boundary of El Tarf wilaya",
+      "review": "checked"
+    },
+    {
+      "field": "end",
+      "text": "limite Ouest wilaya de Tlemcen",
+      "ar": "الحدود الغربية لولاية تلمسان",
+      "en": "Western boundary of Tlemcen wilaya",
+      "review": "checked"
+    }
+  ]
+}
