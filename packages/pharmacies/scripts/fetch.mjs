@@ -39,6 +39,7 @@ import { communeTable, languageFields, translationTable } from "../../../scripts
 import { dropLocalityAddress } from "../../../scripts/lib/locality-address.mjs";
 import { withRoadAddresses } from "../../../scripts/lib/road-address.mjs";
 import { mergeDoubleMappings } from "../../../scripts/lib/merge-double-mappings.mjs";
+import { retireKnownDoubleMappings } from "../../../scripts/lib/known-double-mappings.mjs";
 import https from "node:https";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -533,6 +534,9 @@ async function main() {
     rows = rows.filter((r) => !SECURITY_OSM_IDS.has(r.refs?.osm));
     if (excluded.length) console.log(`  security exclusion: ${excluded.map((r) => r.id).join(", ")} retired`);
   }
+  // Hand-checked double mappings no merge rule can see (#607): after the ids are
+  // pinned, on a pull and a re-emit alike, so each retired id forwards to its twin.
+  rows = retireKnownDoubleMappings({ pkg: "pharmacies", rows, committed, retiredIds, migrations });
   // Latin names and addresses are cased once the ids are pinned (the build keys on
   // source text) and before the ledger, whose expect values are in cased form.
   rows = rows.map((r) => caseRecord(r, "pharmacies"));

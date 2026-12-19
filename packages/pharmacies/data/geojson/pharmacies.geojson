@@ -17248,41 +17248,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.726426,
-          34.854779
-        ]
-      },
-      "properties": {
-        "id": "07-00005",
-        "name": null,
-        "name_fr": null,
-        "name_ar": null,
-        "wilaya_code": "07",
-        "commune_code": "0701",
-        "commune": "Biskra",
-        "commune_ar": "بسكرة",
-        "commune_ar_source": "derived",
-        "lat": 34.854779,
-        "lng": 5.726426,
-        "geo_precision": "exact",
-        "geo_method": "osm_node",
-        "source": "osm",
-        "refs": {
-          "osm": "node/3449613517"
-        },
-        "operator": null,
-        "phone": null,
-        "opening_hours": null,
-        "dispensing": null,
-        "address": "Boulevard Zaatcha, Biskra",
-        "address_source": "derived_osm_road"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.714726,
           34.845472
         ]

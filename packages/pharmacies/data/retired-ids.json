@@ -16,6 +16,14 @@
       ],
       "note": "Re-issued as the id on the right: this record's wilaya changed, and the id documents its wilaya in the prefix, so the old id was no longer readable. Same pharmacy, same OpenStreetMap element, new public id."
     },
+    "07-00005": {
+      "merged_into": "07-00031",
+      "osm": [
+        "node/4520851992",
+        "node/3449613517"
+      ],
+      "note": "Merged into 07-00031: one place OpenStreetMap held as two elements, a nameless one metres from a named one of the same kind, checked by hand (private tracker #607). Elements node/4520851992 (kept) and node/3449613517 (merged away, it carried no name or other detail)."
+    },
     "07-00018": {
       "merged_into": "51-00040",
       "osm": [
@@ -221,6 +229,7 @@
     "02-00063",
     "02-00160",
     "04-00007",
+    "07-00005",
     "07-00018",
     "07-00052",
     "10-00021",

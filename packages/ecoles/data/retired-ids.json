@@ -1,6 +1,33 @@
 {
   "note": "Ids no record may ever hold again. Keeping them reserved prevents a public join key from silently pointing to a different place after a later refresh.",
+  "migrations": {
+    "05-00004": {
+      "merged_into": "05-00127",
+      "osm": [
+        "way/1274232907",
+        "node/3048741949"
+      ],
+      "note": "Merged into 05-00127: one place OpenStreetMap held as two elements, a nameless one metres from a named one of the same kind, checked by hand (private tracker #607). Elements way/1274232907 (kept) and node/3048741949 (merged away, it carried no name or other detail)."
+    },
+    "16-00340": {
+      "merged_into": "16-00025",
+      "osm": [
+        "node/11929172387",
+        "way/1286070219"
+      ],
+      "note": "Merged into 16-00025: one place OpenStreetMap held as two elements, a nameless one metres from a named one of the same kind, checked by hand (private tracker #607). Elements node/11929172387 (kept) and way/1286070219 (merged away, it carried no name or other detail)."
+    },
+    "39-00037": {
+      "merged_into": "39-00280",
+      "osm": [
+        "way/993404661",
+        "node/6917385785"
+      ],
+      "note": "Merged into 39-00280: one place OpenStreetMap held as two elements, a nameless one metres from a named one of the same kind, checked by hand (private tracker #607). Elements way/993404661 (kept) and node/6917385785 (merged away, it carried no name or other detail)."
+    }
+  },
   "ids": [
+    "05-00004",
     "05-00282",
     "06-00248",
     "08-00007",
@@ -11,6 +38,7 @@
     "14-00230",
     "16-00043",
     "16-00206",
+    "16-00340",
     "16-00454",
     "18-00018",
     "19-00005",
@@ -18,6 +46,7 @@
     "30-00088",
     "34-00046",
     "34-00109",
-    "34-00192"
+    "34-00192",
+    "39-00037"
   ]
 }

@@ -96,15 +96,15 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "aedb683193af98dd27ddf5c3eb47e790f6d5beac3030cb5969b43d59a92d2411"
+      "sha256": "8d0538abd009eba2484df2d1531e2e60f531d9d9e7a5fb2f876aa334673b03ca"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
-      "sha256": "b973656c00847851597fb85e52c423431ce90e7ad95913566088b89e3608618e"
+      "sha256": "c97f09d509752007cf1a13bdd0ded637867094ee81cab71b5efc760993afbde3"
     },
     {
       "path": "packages/ecoles/data/retired-ids.json",
-      "sha256": "c3bf908cebdc5be789949d08310e1cdb839f0a7cdcb458e089111e7022358ab0"
+      "sha256": "5637a48d7f65d77a1cc7b193bd47de2c03e743c658d12b00fa382ca3f7b60775"
     },
     {
       "path": "packages/emploi/data/alem.json",
@@ -232,15 +232,15 @@
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
-      "sha256": "cb9af8fcf9f94cf760e0c48b032c47ec067c4ad5c703d9a6bd48bb42e8f54f7e"
+      "sha256": "4184c78d574b3a6dcb0a77fa7c242730682fed61602013283c941c35f95c9de9"
     },
     {
       "path": "packages/pharmacies/data/pharmacies.json",
-      "sha256": "23a75d4a5cfa2beeaccacfc778b614bbb013691c9e92197710f035f0df8dd4ed"
+      "sha256": "c3665562551cda6d4dc1fae00d22a22f2d861fe8f243e1f6d89d494ccd0598bf"
     },
     {
       "path": "packages/pharmacies/data/retired-ids.json",
-      "sha256": "f518faf017c483381682f6f3402a7f4f965612f84e0b44c0e37c505f4e18e63e"
+      "sha256": "1e33de0d229efb29a7c8bd08671c5ae6ead734d8b060fdce16879a50fea415b3"
     },
     {
       "path": "packages/poste/data/atms.json",
@@ -333,7 +333,7 @@
   ],
   "total_datasets": 26,
   "total_entities": 34,
-  "total_records": 71228,
+  "total_records": 71224,
   "candidates": 2526,
   "reasons": {
     "approximate_coordinate": 1893,
@@ -964,7 +964,7 @@
     },
     {
       "dataset": "ecoles",
-      "total_records": 11847,
+      "total_records": 11844,
       "candidates": 12,
       "reasons": {
         "approximate_coordinate": 12
@@ -976,11 +976,11 @@
         "title_fr": "Écoles d'Algérie",
         "title_ar": "مدارس الجزائر",
         "title_en": "Algeria schools",
-        "record_count": 11847,
-        "geocoded_count": 11847,
+        "record_count": 11844,
+        "geocoded_count": 11844,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 11835,
+          "exact": 11832,
           "approximate": 12
         },
         "estimated_universe": 29702,
@@ -1010,11 +1010,11 @@
           "primaire": 3782,
           "moyen": 2370,
           "secondaire": 1502,
-          "autre": 3927,
+          "autre": 3924,
           "prescolaire": 266
         },
         "by_kind": {
-          "regular": 11669,
+          "regular": 11666,
           "formation": 88,
           "coranique": 36,
           "special": 30,
@@ -1025,7 +1025,7 @@
           "private": 44,
           "public": 316
         },
-        "with_address": 2185,
+        "with_address": 2184,
         "cycle_note": "Cycle is inferred from isced:level and the French/Arabic name (CEM→moyen, lycée→secondaire, maternelle/روضة→préscolaire); a bare \"école\"/\"مدرسة\" with no cycle word is classified primaire per Algerian convention, and anything unresolved is \"autre\".",
         "kind_note": "Kind is the establishment type, orthogonal to cycle: most are \"regular\"; \"langues\"/\"coranique\"/\"conduite\"/\"formation\" are special-purpose places OSM files under amenity=school but that sit outside the K-12 ladder (they carry cycle \"autre\"); \"special\" are adapted/special-needs schools (which keep a cycle)."
       }
@@ -1787,7 +1787,7 @@
     },
     {
       "dataset": "pharmacies",
-      "total_records": 3808,
+      "total_records": 3807,
       "candidates": 0,
       "reasons": {},
       "metadata_path": "packages/pharmacies/data/metadata.json",
@@ -1797,16 +1797,16 @@
         "title_fr": "Pharmacies d'Algérie",
         "title_ar": "صيدليات الجزائر",
         "title_en": "Algeria pharmacies (officines)",
-        "record_count": 3808,
-        "geocoded_count": 3808,
+        "record_count": 3807,
+        "geocoded_count": 3807,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 3808,
+          "exact": 3807,
           "approximate": 0
         },
         "estimated_universe": 11000,
         "coverage_pct": 34.6,
-        "coverage_note": "3808 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north.",
+        "coverage_note": "3807 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north.",
         "wilayas_covered": 67,
         "bbox": [
           -8.139568,
@@ -1829,7 +1829,7 @@
         "named": 2540,
         "with_phone": 146,
         "with_hours": 258,
-        "with_address": 1779,
+        "with_address": 1778,
         "with_dispensing": 536,
         "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
       }
@@ -2447,7 +2447,7 @@
     {
       "dataset": "ecoles",
       "entity": "ecoles.json",
-      "total_records": 11847,
+      "total_records": 11844,
       "candidates": 12,
       "reasons": {
         "approximate_coordinate": 12
@@ -2593,7 +2593,7 @@
     {
       "dataset": "pharmacies",
       "entity": "pharmacies.json",
-      "total_records": 3808,
+      "total_records": 3807,
       "candidates": 0,
       "reasons": {},
       "path": "packages/pharmacies/data/pharmacies.json"

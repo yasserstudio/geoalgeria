@@ -31,13 +31,15 @@
  *
  * Usage: node scripts/fetch.mjs            # live pull
  *        node scripts/fetch.mjs --cache    # rebuild from sources/ecoles/osm.json
+ *        node scripts/fetch.mjs --reemit   # re-emit the committed records, no pull
  */
 
 import { readFileSync } from "node:fs";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join } from "node:path";
 import https from "node:https";
-import { MIGRATIONS, writePackageV2, resolveDates, carryOverIds, readCommitted, readRetiredIds } from "../../../scripts/lib/v2-transforms.mjs";
+import { MIGRATIONS, writePackageV2, resolveDates, carryOverIds, readCommitted, readRetiredIds, readRetiredMigrations } from "../../../scripts/lib/v2-transforms.mjs";
+import { retireKnownDoubleMappings } from "../../../scripts/lib/known-double-mappings.mjs";
 import { attachCommuneWithRules, describeLinkage, loadCommunes } from "../../../scripts/lib/build-utils.mjs";
 import { writeCapture, readCapture } from "../../../scripts/lib/source-store.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
@@ -544,6 +546,43 @@ async function main() {
   // Offline replay: rebuild from the committed capture (sources/ecoles/osm.json)
   // with no network: a dead upstream never blocks re-emission.
   const OFFLINE = process.argv.includes("--cache");
+  // --reemit runs the writer over the committed records with no pull at all, as
+  // pharmacies' does: how a hand-checked merge (#607) lands without a refresh.
+  const REEMIT = process.argv.includes("--reemit");
+  const cfg = MIGRATIONS.ecoles;
+  const committed = readCommitted(OUT_DIR, "ecoles.json");
+  const retiredIds = readRetiredIds(OUT_DIR);
+  const migrations = readRetiredMigrations(OUT_DIR);
+  let pinned = REEMIT ? structuredClone(committed) : await build(OFFLINE, cfg, committed, retiredIds);
+  // A pull drops military and police elements in build(); a re-emit has no pull, so
+  // it applies the same guard to the committed records and reserves each dropped id.
+  if (REEMIT) {
+    const isSecurity = (r) => SECURITY_OSM_REFS.has(r.refs?.osm) || SECURITY_OSM_REFS.has(canonicalOsmRef(r.refs?.osm));
+    const excluded = pinned.filter(isSecurity);
+    for (const r of excluded) retiredIds.add(r.id);
+    pinned = pinned.filter((r) => !isSecurity(r));
+    if (excluded.length) console.log(`  security exclusion: ${excluded.map((r) => r.id).join(", ")} retired`);
+  }
+  const v2 = retireKnownDoubleMappings({ pkg: "ecoles", rows: pinned, committed, retiredIds, migrations });
+  const { updated, retrieved } = resolveDates(OUT_DIR, OFFLINE || REEMIT);
+  let oldMeta = {};
+  try { oldMeta = JSON.parse(readFileSync(join(OUT_DIR, "metadata.json"), "utf-8")); } catch {}
+  const { records, metadata } = writePackageV2({
+    pkg: "ecoles",
+    dir: OUT_DIR,
+    files: [{ file: "ecoles.json", rows: v2 }],
+    meta: cfg.meta,
+    updated,
+    retrieved,
+    oldMeta,
+    retiredIds,
+    retiredMigrations: migrations,
+  });
+  console.log(`Wrote ${records.length} schools → v2 (${metadata.named} named, ${metadata.wilayas_covered} wilayas).`);
+}
+
+/** Pull (or replay) OpenStreetMap and pin every school to the id it shipped under. */
+async function build(OFFLINE, cfg, committed, retiredIds) {
   const osmRaw = OFFLINE ? readCapture("ecoles", "osm").elements : await fetchOSM();
   let rows = normOSM(osmRaw);
   // Military and police establishments leave the package before anything else sees them.
@@ -582,10 +621,7 @@ async function main() {
   // commune fix (dataset/algeria.json) shows up as corrected wilaya/commune, not as
   // a re-sequencing of every id in the re-scoped wilayas. The cycle/kind notes are
   // preserved from the committed metadata (meta.preserve).
-  const cfg = MIGRATIONS.ecoles;
-  const { updated, retrieved } = resolveDates(OUT_DIR, OFFLINE);
   const v2 = rows.map(cfg.map);
-  const committed = readCommitted(OUT_DIR, "ecoles.json");
   // Normalize both sides of known OSM primitive migrations for id carry-over.
   // A synthetic committed row also makes this deterministic when rebuilding on
   // top of an already-regenerated worktree rather than the last release.
@@ -594,7 +630,6 @@ async function main() {
   for (const [currentRef, migration] of OSM_REF_MIGRATIONS) {
     carryCommitted.push({ id: migration.id, refs: { osm: currentRef } });
   }
-  const retiredIds = readRetiredIds(OUT_DIR);
   carryOverIds(
     v2,
     carryCommitted,
@@ -603,19 +638,7 @@ async function main() {
     retiredIds,
   );
   preservePublishedOsmMigrations(v2, committed);
-  let oldMeta = {};
-  try { oldMeta = JSON.parse(readFileSync(join(OUT_DIR, "metadata.json"), "utf-8")); } catch {}
-  const { records, metadata } = writePackageV2({
-    pkg: "ecoles",
-    dir: OUT_DIR,
-    files: [{ file: "ecoles.json", rows: v2 }],
-    meta: cfg.meta,
-    updated,
-    retrieved,
-    oldMeta,
-    retiredIds,
-  });
-  console.log(`Wrote ${records.length} schools → v2 (${metadata.named} named, ${metadata.wilayas_covered} wilayas).`);
+  return v2;
 }
 
 // Importable for the name tests; only the direct invocation builds.

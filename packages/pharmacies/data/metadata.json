@@ -4,16 +4,16 @@
   "title_fr": "Pharmacies d'Algérie",
   "title_ar": "صيدليات الجزائر",
   "title_en": "Algeria pharmacies (officines)",
-  "record_count": 3808,
-  "geocoded_count": 3808,
+  "record_count": 3807,
+  "geocoded_count": 3807,
   "geocoded_pct": 100,
   "precision": {
-    "exact": 3808,
+    "exact": 3807,
     "approximate": 0
   },
   "estimated_universe": 11000,
   "coverage_pct": 34.6,
-  "coverage_note": "3808 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north.",
+  "coverage_note": "3807 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north.",
   "wilayas_covered": 67,
   "bbox": [
     -8.139568,
@@ -36,7 +36,7 @@
   "named": 2540,
   "with_phone": 146,
   "with_hours": 258,
-  "with_address": 1779,
+  "with_address": 1778,
   "with_dispensing": 536,
   "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
 }

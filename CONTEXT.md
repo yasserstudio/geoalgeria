@@ -336,7 +336,9 @@ are **merged** into one record, which keeps every field any of them stated and
 whose own value stands wherever two of them disagree; the merged-away element's id
 is retired and forwarded in `retired-ids.json`, which cites every upstream element
 the merge stood for. Two elements are one double mapping when they stand within 40 m
-and their names share a **Loose name key**.
+and their names share a **Loose name key**, or when a person checked the map and
+found a nameless element metres from a named one of the same kind with nothing the
+named one lacks (`scripts/lib/known-double-mappings.mjs`).
 _Avoid_: duplicate, de-duplication, dupe, clone, collision, twin (that is a Twin post)
 
 **Loose name key**:

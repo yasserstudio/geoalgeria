@@ -4,11 +4,11 @@
   "title_fr": "Écoles d'Algérie",
   "title_ar": "مدارس الجزائر",
   "title_en": "Algeria schools",
-  "record_count": 11847,
-  "geocoded_count": 11847,
+  "record_count": 11844,
+  "geocoded_count": 11844,
   "geocoded_pct": 100,
   "precision": {
-    "exact": 11835,
+    "exact": 11832,
     "approximate": 12
   },
   "estimated_universe": 29702,
@@ -38,11 +38,11 @@
     "primaire": 3782,
     "moyen": 2370,
     "secondaire": 1502,
-    "autre": 3927,
+    "autre": 3924,
     "prescolaire": 266
   },
   "by_kind": {
-    "regular": 11669,
+    "regular": 11666,
     "formation": 88,
     "coranique": 36,
     "special": 30,
@@ -53,7 +53,7 @@
     "private": 44,
     "public": 316
   },
-  "with_address": 2185,
+  "with_address": 2184,
   "cycle_note": "Cycle is inferred from isced:level and the French/Arabic name (CEM→moyen, lycée→secondaire, maternelle/روضة→préscolaire); a bare \"école\"/\"مدرسة\" with no cycle word is classified primaire per Algerian convention, and anything unresolved is \"autre\".",
   "kind_note": "Kind is the establishment type, orthogonal to cycle: most are \"regular\"; \"langues\"/\"coranique\"/\"conduite\"/\"formation\" are special-purpose places OSM files under amenity=school but that sit outside the K-12 ladder (they carry cycle \"autre\"); \"special\" are adapted/special-needs schools (which keep a cycle)."
 }
