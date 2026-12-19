@@ -27,3 +27,10 @@ The rules that stay:
 - `routes()` changes meaning (no longer Air Algérie and international only), so the
   package takes a major version.
 - The Web flights map and Guides must read well with several Airlines.
+
+## Delivery (Owner, 2026-12-19)
+
+The scope above ships in two steps. 3.0.0 holds Air Algérie and Domestic Airlines,
+international and domestic legs. Foreign Airlines follow in a minor release
+(#665, #666 and #667 move to batch 2026-22). Once 3.0.0 is out, `routes()` already
+holds more than one Airline, so adding Airlines needs no new major version.
