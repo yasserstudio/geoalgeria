@@ -23,8 +23,8 @@
       "note": "MADR directory has no coordinates (0/196 points placed); refreshing means a manual geocoding pass. packages/agriculture/scripts/build.mjs re-emits the package offline from its committed records (casing, mirrors, metadata); a refresh through the research/agriculture Python steps has to be followed by that build."
     },
     {
-      "package": "@geoalgeria/autoroutes",
-      "path": "pnpm --filter @geoalgeria/autoroutes run fetch",
+      "package": "@geoalgeria/roads",
+      "path": "pnpm --filter @geoalgeria/roads run fetch",
       "source": {
         "name": "Arrêté du 29 mars 2022 (JORADP n° 36), numérotation des autoroutes",
         "url": "http://www.joradp.dz/FTP/jo-francais/2022/F2022036.pdf"
@@ -386,7 +386,7 @@
       "cadence": "n/a",
       "last_retrieved": null,
       "next_due": null,
-      "note": "Umbrella: re-exports aviation + ferroviaire + gares-routieres + buses + autoroutes, holds no data of its own."
+      "note": "Umbrella: re-exports aviation + ferroviaire + gares-routieres + buses + roads, holds no data of its own."
     }
   ]
 }

@@ -154,9 +154,9 @@ test("aviation: airportByIcao and airportByIata reach every record, and null mat
   }
 });
 
-test("autoroutes: motorwayByRef reaches every Motorway, and null matches nothing", async () => {
-  const m = await pkg("autoroutes");
-  const rows = data("autoroutes", "motorways.json");
+test("roads: motorwayByRef reaches every Motorway, and null matches nothing", async () => {
+  const m = await pkg("roads");
+  const rows = data("roads", "motorways.json");
   assert.ok(rows.length > 0, "no motorways to test with");
   for (const r of rows) {
     assert.equal(m.motorwayByRef(r.ref)?.id, r.id, `ref lookup missed ${r.ref}`);

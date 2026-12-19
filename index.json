@@ -24,32 +24,6 @@
       "updated": "2026-06-30"
     },
     {
-      "package": "@geoalgeria/autoroutes",
-      "schema_version": "2.0.0",
-      "title": "Algeria motorways and National roads",
-      "record_count": 8,
-      "geocoded_count": 8,
-      "geocoded_pct": 100,
-      "precision": {
-        "exact": 0,
-        "approximate": 0
-      },
-      "coverage": {
-        "pct": 100,
-        "of": 8,
-        "note": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m."
-      },
-      "wilayas_covered": 69,
-      "bbox": [
-        -8.15376,
-        19.55288,
-        10.53277,
-        37.00542
-      ],
-      "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
-      "updated": "2026-12-19"
-    },
-    {
       "package": "@geoalgeria/aviation",
       "schema_version": "2.0.0",
       "title": "Algeria airports",
@@ -509,6 +483,32 @@
       ],
       "license": "DGPC records © Direction Générale de la Protection Civile; redistributed for reference with no stated open licence. Reviewed OpenStreetMap coordinate evidence © OpenStreetMap contributors, ODbL 1.0.",
       "updated": "2026-09-08"
+    },
+    {
+      "package": "@geoalgeria/roads",
+      "schema_version": "2.0.0",
+      "title": "Algeria motorways and National roads",
+      "record_count": 8,
+      "geocoded_count": 8,
+      "geocoded_pct": 100,
+      "precision": {
+        "exact": 0,
+        "approximate": 0
+      },
+      "coverage": {
+        "pct": 100,
+        "of": 8,
+        "note": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m."
+      },
+      "wilayas_covered": 69,
+      "bbox": [
+        -8.15376,
+        19.55288,
+        10.53277,
+        37.00542
+      ],
+      "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
+      "updated": "2026-12-19"
     },
     {
       "package": "@geoalgeria/sante",

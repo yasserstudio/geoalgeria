@@ -176,7 +176,7 @@ test("staging an umbrella resolves every workspace: spec it carries", () => {
       "@geoalgeria/ferroviaire": "workspace:^",
       "@geoalgeria/gares-routieres": "workspace:^",
       "@geoalgeria/buses": "workspace:^",
-      "@geoalgeria/autoroutes": "workspace:^",
+      "@geoalgeria/roads": "workspace:^",
     },
   };
   const versions = new Map([
@@ -184,7 +184,7 @@ test("staging an umbrella resolves every workspace: spec it carries", () => {
     ["@geoalgeria/ferroviaire", "2.1.1"],
     ["@geoalgeria/gares-routieres", "2.2.2"],
     ["@geoalgeria/buses", "2.2.0"],
-    ["@geoalgeria/autoroutes", "1.0.0"],
+    ["@geoalgeria/roads", "1.0.0"],
   ]);
 
   const { manifest, rewritten, unresolved, changed } = rewriteWorkspaceSpecs(transport, versions);
@@ -197,7 +197,7 @@ test("staging an umbrella resolves every workspace: spec it carries", () => {
     "@geoalgeria/ferroviaire": "^2.1.1",
     "@geoalgeria/gares-routieres": "^2.2.2",
     "@geoalgeria/buses": "^2.2.0",
-    "@geoalgeria/autoroutes": "^1.0.0",
+    "@geoalgeria/roads": "^1.0.0",
   });
 });
 

@@ -50,7 +50,7 @@ jobs:
       # workspace.
       - name: Dry-run publish
         run: |
-          for pkg in packages/dataset packages/poste packages/emploi packages/mobilis packages/telecom packages/aviation packages/banques packages/livraison packages/jeunesse packages/sports packages/enseignement-superieur packages/tourisme packages/formation-professionnelle packages/djezzy packages/mosquees packages/sante packages/cliniques packages/culture packages/agriculture packages/ecoles packages/gares-routieres packages/ferroviaire packages/buses packages/autoroutes packages/industrie-pharmaceutique packages/pharmacies packages/ooredoo packages/protection-civile packages/normalize packages/transport packages/pharma; do
+          for pkg in packages/dataset packages/poste packages/emploi packages/mobilis packages/telecom packages/aviation packages/banques packages/livraison packages/jeunesse packages/sports packages/enseignement-superieur packages/tourisme packages/formation-professionnelle packages/djezzy packages/mosquees packages/sante packages/cliniques packages/culture packages/agriculture packages/ecoles packages/gares-routieres packages/ferroviaire packages/buses packages/roads packages/industrie-pharmaceutique packages/pharmacies packages/ooredoo packages/protection-civile packages/normalize packages/transport packages/pharma; do
             PKG_NAME=$(node -p "require('./$pkg/package.json').name")
             PKG_VER=$(node -p "require('./$pkg/package.json').version")
             REGISTRY_VER=$(npm view "$PKG_NAME" version 2>/dev/null || echo "")
@@ -105,7 +105,7 @@ jobs:
           # v1.4.0/v1.5.0 project releases; their per-package releases were
           # backfilled 2026-07-05, so future bumps flow through here normally:
           # the tag-existence guard below skips the already-released 1.0.0 tags.)
-          for pkg in packages/dataset packages/poste packages/emploi packages/mobilis packages/telecom packages/aviation packages/banques packages/livraison packages/jeunesse packages/sports packages/enseignement-superieur packages/tourisme packages/formation-professionnelle packages/djezzy packages/mosquees packages/sante packages/cliniques packages/culture packages/agriculture packages/ecoles packages/gares-routieres packages/ferroviaire packages/buses packages/autoroutes packages/industrie-pharmaceutique packages/pharmacies packages/ooredoo packages/protection-civile packages/normalize packages/transport packages/pharma; do
+          for pkg in packages/dataset packages/poste packages/emploi packages/mobilis packages/telecom packages/aviation packages/banques packages/livraison packages/jeunesse packages/sports packages/enseignement-superieur packages/tourisme packages/formation-professionnelle packages/djezzy packages/mosquees packages/sante packages/cliniques packages/culture packages/agriculture packages/ecoles packages/gares-routieres packages/ferroviaire packages/buses packages/roads packages/industrie-pharmaceutique packages/pharmacies packages/ooredoo packages/protection-civile packages/normalize packages/transport packages/pharma; do
             NAME=$(node -p "require('./$pkg/package.json').name")
             VER=$(node -p "require('./$pkg/package.json').version")
             TAG="$NAME@$VER"

@@ -1,4 +1,4 @@
-// @geoalgeria/autoroutes: loaders for Algeria's 8 numbered motorways (Arrêté of
+// @geoalgeria/roads: loaders for Algeria's 8 numbered motorways (Arrêté of
 // 29 March 2022). `load` reaches each data file by a literal path a bundler can
 // follow; a path built at runtime builds fine and then throws ENOENT (loaders.cjs, #290).
 import load from "./loaders.cjs";

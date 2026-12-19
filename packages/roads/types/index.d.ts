@@ -1,4 +1,4 @@
-// Type definitions for @geoalgeria/autoroutes (schema v2).
+// Type definitions for @geoalgeria/roads (schema v2).
 // Algeria's 8 numbered Motorways: the numbering, names and lengths of the
 // Arrêté of 29 March 2022 (JORADP n° 36), with OpenStreetMap (ODbL) geometry
 // cut to each classified section.
@@ -108,7 +108,7 @@ export interface SourceRef {
 
 /** Dataset metadata (data/metadata.json). */
 export interface Metadata {
-  package: "@geoalgeria/autoroutes";
+  package: "@geoalgeria/roads";
   schema_version: string;
   title_fr: string;
   title_ar: string;

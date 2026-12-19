@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// @geoalgeria/autoroutes: the 8 Motorways of the Arrêté of 29 March 2022 as lines (#658).
+// @geoalgeria/roads: the 8 Motorways of the Arrêté of 29 March 2022 as lines (#658).
 //
 // Facts (A-number, name, start, end, length, wilayas) come from the committed
 // transcription of the Arrêté's annex, scripts/arrete-2022.json, never fetched
 // live. Geometry comes from OpenStreetMap: every highway=motorway way in Algeria,
 // plus the military areas a way must stay out of, captured once into
-// sources/autoroutes/osm-motorways.json through the source store.
+// sources/roads/osm-motorways.json through the source store.
 //
 // How ways are selected (checked on the 19 Dec 2026 pull): OSM already tags the
 // motorways with the 2022 numbers, so a way belongs to a Motorway when its `ref`
@@ -228,7 +228,7 @@ export function build(capture, arrete = ARRETE) {
   });
   if (failures.length) throw new Error(`completeness check failed:\n  ${failures.join("\n  ")}`);
 
-  const translations = translationTable("autoroutes");
+  const translations = translationTable("roads");
   const records = motorways.map(({ a, ways, measured, codes, mismatch }) => {
     const base = {
       id: a.ref.toLowerCase(),
@@ -279,7 +279,7 @@ function emit({ records, report }, retrieved) {
   writeFileSync(join(DATA, "geojson", "motorways.geojson"), JSON.stringify({ type: "FeatureCollection", features }) + "\n");
 
   const metadata = {
-    package: "@geoalgeria/autoroutes",
+    package: "@geoalgeria/roads",
     schema_version: "2.0.0",
     title_fr: "Autoroutes et routes nationales d'Algérie",
     title_ar: "الطرق السيارة والطرق الوطنية في الجزائر",
@@ -374,18 +374,18 @@ async function pull() {
 
 async function main() {
   let capture;
-  if (flag("--cache")) capture = readCapture("autoroutes", "osm-motorways");
+  if (flag("--cache")) capture = readCapture("roads", "osm-motorways");
   else {
     const file = option("--from-json");
     const raw = file ? JSON.parse(readFileSync(file, "utf-8")) : await pull();
     capture = project(raw);
-    writeCapture("autoroutes", "osm-motorways", capture, {
+    writeCapture("roads", "osm-motorways", capture, {
       url: OVERPASS,
       records: capture.motorways.length,
-      note: "Trimmed projection: every highway=motorway way in Algeria (id, the tags the build reads, coordinates to 7 decimals) and the landuse=military areas a way must stay out of. Query: QUERY in packages/autoroutes/scripts/fetch.mjs.",
+      note: "Trimmed projection: every highway=motorway way in Algeria (id, the tags the build reads, coordinates to 7 decimals) and the landuse=military areas a way must stay out of. Query: QUERY in packages/roads/scripts/fetch.mjs.",
     });
   }
-  const retrieved = captureMeta("autoroutes", "osm-motorways").retrieved;
+  const retrieved = captureMeta("roads", "osm-motorways").retrieved;
   const built = build(capture);
   emit(built, retrieved);
   for (const r of built.records) console.log(`  ${r.ref.padEnd(5)} ${String(r.measured_km).padStart(6)} km of ${r.length_km}, ${r.osm_ways.length} ways, wilayas ${r.wilaya_codes.join(" ")}`);

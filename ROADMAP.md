@@ -437,7 +437,7 @@ reads as further along than it is.
 
 ## Transport
 
-- [ ] **`@geoalgeria/autoroutes`: the numbered motorways (#658, batch 2026-21).**
+- [ ] **`@geoalgeria/roads`: the numbered motorways (#658, batch 2026-21).**
   New package: the 8 Motorways the Arrêté of 29 March 2022 (JORADP n° 36) numbers,
   A1 to A102, as MultiLineString geometry from OpenStreetMap, 1,421 km across 23
   wilayas, names in en/fr/ar with a `*_source` on each. ADA numbering credited.

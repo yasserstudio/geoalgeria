@@ -26,8 +26,6 @@ importers:
 
   packages/agriculture: {}
 
-  packages/autoroutes: {}
-
   packages/aviation: {}
 
   packages/banques: {}
@@ -95,6 +93,8 @@ importers:
         specifier: workspace:^
         version: link:../schema
 
+  packages/roads: {}
+
   packages/sante: {}
 
   packages/schema: {}
@@ -111,9 +111,6 @@ importers:
 
   packages/transport:
     dependencies:
-      '@geoalgeria/autoroutes':
-        specifier: workspace:^
-        version: link:../autoroutes
       '@geoalgeria/aviation':
         specifier: workspace:^
         version: link:../aviation
@@ -126,6 +123,9 @@ importers:
       '@geoalgeria/gares-routieres':
         specifier: workspace:^
         version: link:../gares-routieres
+      '@geoalgeria/roads':
+        specifier: workspace:^
+        version: link:../roads
 
 packages:
 

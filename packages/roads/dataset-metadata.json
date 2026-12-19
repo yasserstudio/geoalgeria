@@ -3,7 +3,7 @@
   "@type": "Dataset",
   "name": "Algeria motorways and National roads",
   "alternateName": "Autoroutes et routes nationales d'Algérie",
-  "identifier": "@geoalgeria/autoroutes",
+  "identifier": "@geoalgeria/roads",
   "description": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m.",
   "conditionsOfAccess": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
   "isAccessibleForFree": true,
@@ -26,37 +26,37 @@
       "@type": "DataDownload",
       "name": "motorways (JSON)",
       "encodingFormat": "application/json",
-      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/motorways.json"
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/motorways.json"
     },
     {
       "@type": "DataDownload",
       "name": "motorways (CSV)",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/csv/motorways.csv"
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/csv/motorways.csv"
     },
     {
       "@type": "DataDownload",
       "name": "motorways (GeoJSON)",
       "encodingFormat": "application/geo+json",
-      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/geojson/motorways.geojson"
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/geojson/motorways.geojson"
     },
     {
       "@type": "DataDownload",
       "name": "national-roads (JSON)",
       "encodingFormat": "application/json",
-      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/national-roads.json"
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/national-roads.json"
     },
     {
       "@type": "DataDownload",
       "name": "national-roads (CSV)",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/csv/national-roads.csv"
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/csv/national-roads.csv"
     },
     {
       "@type": "DataDownload",
       "name": "national-roads (GeoJSON)",
       "encodingFormat": "application/geo+json",
-      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/geojson/national-roads.geojson"
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/geojson/national-roads.geojson"
     }
   ],
   "dateModified": "2026-12-19",

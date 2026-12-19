@@ -2,11 +2,11 @@
 
 <div align="center">
 
-# @geoalgeria/autoroutes
+# @geoalgeria/roads
 
 **Algeria's numbered motorways and National roads, as lines you can map.**
 
-[![npm](https://img.shields.io/npm/v/@geoalgeria/autoroutes)](https://www.npmjs.com/package/@geoalgeria/autoroutes)
+[![npm](https://img.shields.io/npm/v/@geoalgeria/roads)](https://www.npmjs.com/package/@geoalgeria/roads)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
 [![Data: ODbL](https://img.shields.io/badge/Geometry-ODbL%201.0-blue.svg)](LICENSE)
 
@@ -20,19 +20,19 @@ and English, the wilayas it crosses, and its drawn path from OpenStreetMap:
 roads (routes nationales), drawn the same way. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash
-npm install @geoalgeria/autoroutes
+npm install @geoalgeria/roads
 ```
 
 ```js
-import autoroutes from "@geoalgeria/autoroutes";
+import roads from "@geoalgeria/roads";
 
-const all = autoroutes.motorways();          // 8
-const a2 = autoroutes.motorwayByRef("A2");   // Algiers - El Tarf, 604.2 km drawn
+const all = roads.motorways();          // 8
+const a2 = roads.motorwayByRef("A2");   // Algiers - El Tarf, 604.2 km drawn
 a2.wilaya_codes;                             // ["09", "10", "16", ...] 12 wilayas
 a2.geometry;                                 // MultiLineString, ready for a map layer
 
-const rn = autoroutes.nationalRoads();       // 198
-autoroutes.nationalRoadByRef("RN 5");        // Algiers - Constantine, 422.7 km
+const rn = roads.nationalRoads();       // 198
+roads.nationalRoadByRef("RN 5");        // Algiers - Constantine, 422.7 km
 ```
 
 ## What you can build
@@ -102,8 +102,8 @@ The French name follows the official form. `name_ar` and `name_en` are ours, mar
 The npm package ships JSON, CSV and GeoJSON, with types:
 
 ```ts
-import autoroutes, { type Motorway } from "@geoalgeria/autoroutes";
-const all: Motorway[] = autoroutes.motorways();
+import roads, { type Motorway } from "@geoalgeria/roads";
+const all: Motorway[] = roads.motorways();
 ```
 
 ```
@@ -118,7 +118,7 @@ data/
 ```
 
 No install needed for a quick look:
-`https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/geojson/motorways.geojson`
+`https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/geojson/motorways.geojson`
 
 ## Record shape
 

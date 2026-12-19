@@ -1,4 +1,4 @@
-// @geoalgeria/autoroutes through its public read, checked against the committed
+// @geoalgeria/roads through its public read, checked against the committed
 // transcription of the Arrêté of 29 March 2022 (scripts/arrete-2022.json), never
 // against the OSM pull the geometry comes from: the facts and the geometry are
 // derived from different sources, so neither can vouch for itself (#658).
@@ -109,7 +109,7 @@ test("motorwayByRef accepts any case and misses with null", () => {
 // once stored every area with no rings, and a relation's outer ways were kept as
 // open pieces, so the check saw slivers instead of the area (#658).
 test("every military outline in the committed OSM capture is a closed ring", () => {
-  const capture = JSON.parse(readFileSync(join(ROOT, "sources", "autoroutes", "osm-motorways.json"), "utf-8"));
+  const capture = JSON.parse(readFileSync(join(ROOT, "sources", "roads", "osm-motorways.json"), "utf-8"));
   const rings = capture.military.flatMap((m) => m.rings.map((r) => ({ id: `${m.type}/${m.id}`, r })));
   assert.ok(rings.length > 0);
   const open = rings.filter(({ r }) => r.length < 4 || String(r[0]) !== String(r.at(-1))).map(({ id }) => id);

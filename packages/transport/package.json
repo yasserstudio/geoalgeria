@@ -2,7 +2,7 @@
   "name": "@geoalgeria/transport",
   "version": "2.0.7",
   "type": "module",
-  "description": "Algeria's transport sector in one install: re-exports @geoalgeria/aviation (airports), ferroviaire (rail/tram/metro), gares-routieres (intercity bus stations), buses (urban bus networks) and autoroutes (numbered motorways). Umbrella meta-package.",
+  "description": "Algeria's transport sector in one install: re-exports @geoalgeria/aviation (airports), ferroviaire (rail/tram/metro), gares-routieres (intercity bus stations), buses (urban bus networks) and roads (numbered motorways and National roads). Umbrella meta-package.",
   "main": "index.js",
   "types": "types/index.d.ts",
   "exports": {
@@ -21,7 +21,7 @@
     "@geoalgeria/ferroviaire": "workspace:^",
     "@geoalgeria/gares-routieres": "workspace:^",
     "@geoalgeria/buses": "workspace:^",
-    "@geoalgeria/autoroutes": "workspace:^"
+    "@geoalgeria/roads": "workspace:^"
   },
   "keywords": [
     "algeria",

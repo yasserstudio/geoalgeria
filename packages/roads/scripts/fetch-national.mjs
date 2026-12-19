@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// @geoalgeria/autoroutes: Algeria's National roads (routes nationales) as lines (#658).
+// @geoalgeria/roads: Algeria's National roads (routes nationales) as lines (#658).
 //
 // Which numbers ship comes from the committed list scripts/national-roads-2026.json:
 // the numbers a secondary list of national routes confirms, plus the numbers the
 // décrets since 2002 create. Geometry comes from OpenStreetMap: every highway way
 // whose `ref` names an RN number, captured once into
-// sources/autoroutes/osm-national-roads.json. A number OSM tags that neither the list
+// sources/roads/osm-national-roads.json. A number OSM tags that neither the list
 // nor a décret has is left out and reported, never shipped.
 //
 // Décret 26-379 (16 Nov 2026) also takes stretches out of the network by kilometre
@@ -320,19 +320,19 @@ function reportMarkdown(records, report) {
 
 async function main() {
   let capture;
-  if (flag("--cache")) capture = readCapture("autoroutes", "osm-national-roads");
+  if (flag("--cache")) capture = readCapture("roads", "osm-national-roads");
   else {
     const file = option("--from-json");
     if (!file) throw new Error(`Pass --from-json <file>: run QUERY on overpass-turbo and export the raw JSON. QUERY:\n${QUERY}`);
     capture = project(JSON.parse(readFileSync(file, "utf-8")));
-    writeCapture("autoroutes", "osm-national-roads", capture, {
+    writeCapture("roads", "osm-national-roads", capture, {
       url: OVERPASS,
       records: capture.ways.length,
-      note: "Trimmed projection: every highway way in Algeria whose ref names an RN number (id, the tags the build reads, line as a \"lng,lat lng,lat\" string at 5 decimals). Query: QUERY in packages/autoroutes/scripts/fetch-national.mjs, run on overpass-turbo.",
+      note: "Trimmed projection: every highway way in Algeria whose ref names an RN number (id, the tags the build reads, line as a \"lng,lat lng,lat\" string at 5 decimals). Query: QUERY in packages/roads/scripts/fetch-national.mjs, run on overpass-turbo.",
     });
   }
-  const retrieved = captureMeta("autoroutes", "osm-national-roads").retrieved;
-  const military = readCapture("autoroutes", "osm-motorways").military;
+  const retrieved = captureMeta("roads", "osm-national-roads").retrieved;
+  const military = readCapture("roads", "osm-motorways").military;
   const built = build(capture, military);
   emit(built, retrieved);
   console.log(`  ${built.records.length} National roads, ${built.report.network_km} km; missing ${built.report.missing.join(" ")}; unconfirmed ${Object.keys(built.report.unconfirmed).join(" ")}`);

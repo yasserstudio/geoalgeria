@@ -2,11 +2,11 @@
 
 <div align="center">
 
-# @geoalgeria/autoroutes
+# @geoalgeria/roads
 
 **Les autoroutes numérotées et les routes nationales d'Algérie, sous forme de lignes cartographiables.**
 
-[![npm](https://img.shields.io/npm/v/@geoalgeria/autoroutes)](https://www.npmjs.com/package/@geoalgeria/autoroutes)
+[![npm](https://img.shields.io/npm/v/@geoalgeria/roads)](https://www.npmjs.com/package/@geoalgeria/roads)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
 [![Data: ODbL](https://img.shields.io/badge/Geometry-ODbL%201.0-blue.svg)](LICENSE)
 
@@ -20,19 +20,19 @@ et en anglais, les wilayas qu'elle traverse et son tracé dessiné d'après Open
 nationales, dessinées de la même façon. Fait partie de [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash
-npm install @geoalgeria/autoroutes
+npm install @geoalgeria/roads
 ```
 
 ```js
-import autoroutes from "@geoalgeria/autoroutes";
+import roads from "@geoalgeria/roads";
 
-const all = autoroutes.motorways();          // 8
-const a2 = autoroutes.motorwayByRef("A2");   // Alger - El Tarf, 604,2 km dessinés
+const all = roads.motorways();          // 8
+const a2 = roads.motorwayByRef("A2");   // Alger - El Tarf, 604,2 km dessinés
 a2.wilaya_codes;                             // ["09", "10", "16", ...] 12 wilayas
 a2.geometry;                                 // MultiLineString, prête pour une couche de carte
 
-const rn = autoroutes.nationalRoads();       // 198
-autoroutes.nationalRoadByRef("RN 5");        // Alger - Constantine, 422,7 km
+const rn = roads.nationalRoads();       // 198
+roads.nationalRoadByRef("RN 5");        // Alger - Constantine, 422,7 km
 ```
 
 ## Ce que vous pouvez construire
@@ -102,8 +102,8 @@ Le nom français suit la forme officielle. `name_ar` et `name_en` sont les nôtr
 Le paquet npm livre du JSON, du CSV et du GeoJSON, avec les types :
 
 ```ts
-import autoroutes, { type Motorway } from "@geoalgeria/autoroutes";
-const all: Motorway[] = autoroutes.motorways();
+import roads, { type Motorway } from "@geoalgeria/roads";
+const all: Motorway[] = roads.motorways();
 ```
 
 ```
@@ -118,7 +118,7 @@ data/
 ```
 
 Aucune installation nécessaire pour un aperçu rapide :
-`https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/geojson/motorways.geojson`
+`https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/geojson/motorways.geojson`
 
 ## Forme d'un enregistrement
 

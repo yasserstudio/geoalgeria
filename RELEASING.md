@@ -9,7 +9,7 @@ unscoped as the flagship) plus **`@geoalgeria/poste`**, **`@geoalgeria/emploi`**
 **`@geoalgeria/djezzy`**, **`@geoalgeria/mosquees`**, **`@geoalgeria/sante`**, **`@geoalgeria/cliniques`**,
 **`@geoalgeria/culture`**, **`@geoalgeria/agriculture`**, **`@geoalgeria/ecoles`**,
 **`@geoalgeria/gares-routieres`**, **`@geoalgeria/ferroviaire`**, **`@geoalgeria/buses`**,
-**`@geoalgeria/autoroutes`**,
+**`@geoalgeria/roads`**,
 **`@geoalgeria/transport`**, **`@geoalgeria/industrie-pharmaceutique`**,
 **`@geoalgeria/pharmacies`**, **`@geoalgeria/ooredoo`**,
 **`@geoalgeria/protection-civile`**, **`@geoalgeria/pharma`** and
@@ -519,7 +519,7 @@ These are prerequisites the workflow can't do for you:
    > `@geoalgeria/transport` and `@geoalgeria/pharma` are bootstrapped and
    > already on npm, and they bump through CI like every other package.
    >
-   > **Owed (#658):** `@geoalgeria/autoroutes` is a new name, not yet on npm. Bootstrap
+   > **Owed (#658):** `@geoalgeria/roads` is a new name, not yet on npm. Bootstrap
    > it and add its Trusted Publisher entry before the release that carries it:
    > `@geoalgeria/transport` depends on it, so the umbrella cannot stage until it exists.
 3. **Trusted Publisher per package**: for each of the **31** packages the workflow
@@ -531,10 +531,10 @@ These are prerequisites the workflow can't do for you:
    `@geoalgeria/sante`, `@geoalgeria/cliniques`, `@geoalgeria/culture`,
    `@geoalgeria/agriculture`,
    `@geoalgeria/ecoles`, `@geoalgeria/gares-routieres`, `@geoalgeria/ferroviaire`,
-   `@geoalgeria/buses`, `@geoalgeria/autoroutes`, `@geoalgeria/industrie-pharmaceutique`, `@geoalgeria/pharmacies`,
+   `@geoalgeria/buses`, `@geoalgeria/roads`, `@geoalgeria/industrie-pharmaceutique`, `@geoalgeria/pharmacies`,
    `@geoalgeria/ooredoo`, `@geoalgeria/protection-civile`, `@geoalgeria/normalize`,
    `@geoalgeria/transport`, `@geoalgeria/pharma`).
-   All but `@geoalgeria/autoroutes` have an entry as of **2026-09-30**: `@geoalgeria/normalize` on
+   All but `@geoalgeria/roads` have an entry as of **2026-09-30**: `@geoalgeria/normalize` on
    2026-09-29 (the grant attaches to an existing package, so its entry could only
    follow the bootstrap publish in step 2), then the two umbrellas on 2026-09-30
    when they joined the staged path. Only the unpublished

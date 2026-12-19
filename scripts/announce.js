@@ -50,7 +50,7 @@ const PACKAGES = {
   "@geoalgeria/gares-routieres": { dir: "packages/gares-routieres", label: "Algeria's intercity bus stations (SOGRAL)" },
   "@geoalgeria/ferroviaire": { dir: "packages/ferroviaire", label: "Algeria's rail & urban transit (SNTF/SETRAM/SEMA)" },
   "@geoalgeria/buses": { dir: "packages/buses", label: "Algeria's urban bus networks (ETUSA)" },
-  "@geoalgeria/autoroutes": { dir: "packages/autoroutes", label: "Algeria's numbered motorways (Arrêté 2022)" },
+  "@geoalgeria/roads": { dir: "packages/roads", label: "Algeria's numbered motorways (Arrêté 2022)" },
   "@geoalgeria/transport": { dir: "packages/transport", label: "Algeria's transport sector (umbrella)" },
   "@geoalgeria/pharmacies": { dir: "packages/pharmacies", label: "Algeria's pharmacies (officines)" },
   "@geoalgeria/industrie-pharmaceutique": { dir: "packages/industrie-pharmaceutique", label: "Algeria's approved pharmaceutical manufacturers" },

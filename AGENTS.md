@@ -50,8 +50,8 @@ Conservative key, Loose key, Rule, Golden corpus.
 | `packages/gares-routieres/` | `@geoalgeria/gares-routieres` | intercity bus stations – 74 SOGRAL gares routières, 52 wilayas, geocoded with surfaces from the archived SOGRAL registry plus current MAHATATI agency ids |
 | `packages/ferroviaire/` | `@geoalgeria/ferroviaire` | rail & urban transit – 691 train/tram/metro/aerial-tramway/gondola nodes (SNTF/SETRAM/SEMA), Wikidata + OSM composite, bilingual |
 | `packages/buses/` | `@geoalgeria/buses` | urban/suburban bus networks – 184 Lines, 76 shapes, 128 Directions and 1,599 Stations across 16 Operators |
-| `packages/autoroutes/` | `@geoalgeria/autoroutes` | numbered motorways – 8 Motorways (A1 to A102, Arrêté of 29 March 2022) as OSM lines, no points |
-| `packages/transport/` | `@geoalgeria/transport` | transport umbrella – re-exports aviation + ferroviaire + gares-routieres + buses + autoroutes |
+| `packages/roads/` | `@geoalgeria/roads` | numbered motorways – 8 Motorways (A1 to A102, Arrêté of 29 March 2022) as OSM lines, no points |
+| `packages/transport/` | `@geoalgeria/transport` | transport umbrella – re-exports aviation + ferroviaire + gares-routieres + buses + roads |
 
 The postal data under `packages/dataset/data/poste/` is a **generated mirror**;
 edit it in `packages/poste`, then `npm run fetch` there. Never hand-edit the mirror.

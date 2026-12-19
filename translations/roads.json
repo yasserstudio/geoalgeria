@@ -1,6 +1,6 @@
 {
-  "package": "autoroutes",
-  "note": "The Arrêté of 29 March 2022 names each Motorway and its start and end in French only (#658): our Arabic and English, marked translation. Arabic منفذ for pénétrante follows APS usage; Ahnif and Oued Ouchayah keep the Arrêté's spelling. Applied by packages/autoroutes/scripts/fetch.mjs.",
+  "package": "roads",
+  "note": "The Arrêté of 29 March 2022 names each Motorway and its start and end in French only (#658): our Arabic and English, marked translation. Arabic منفذ for pénétrante follows APS usage; Ahnif and Oued Ouchayah keep the Arrêté's spelling. Applied by packages/roads/scripts/fetch.mjs.",
   "fields": [
     {
       "field": "name",

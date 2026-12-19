@@ -21,7 +21,6 @@ body:
       description: The package the record belongs to. Pick "other / not sure" if you cannot tell.
       options:
         - agriculture
-        - autoroutes
         - aviation
         - banques
         - buses
@@ -44,6 +43,7 @@ body:
         - pharmacies
         - poste
         - protection-civile
+        - roads
         - sante
         - sports
         - telecom

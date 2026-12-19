@@ -4,7 +4,7 @@
 // package is ESM, where there is no lazy synchronous JSON import, so the
 // requires live here in CommonJS: `index.js` imports this as its `load`
 // helper and its call sites are unchanged. A `require` inside a function stays
-// lazy, so importing @geoalgeria/autoroutes still parses nothing.
+// lazy, so importing @geoalgeria/roads still parses nothing.
 //
 // Why, and what each bundler does with it: scripts/check-bundlers.mjs
 // (issues #276 and #290).
@@ -29,6 +29,6 @@ const LOADERS = {
  */
 module.exports = function load(file) {
   const loader = LOADERS[file];
-  if (!loader) throw new Error(`@geoalgeria/autoroutes: no data file "${file}" in this package`);
+  if (!loader) throw new Error(`@geoalgeria/roads: no data file "${file}" in this package`);
   return structuredClone(loader());
 };

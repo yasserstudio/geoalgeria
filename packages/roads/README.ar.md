@@ -2,11 +2,11 @@
 
 <div align="center" dir="rtl">
 
-# @geoalgeria/autoroutes
+# @geoalgeria/roads
 
 **الطرق السيارة المرقمة والطرق الوطنية في الجزائر، خطوطًا جاهزة للرسم على الخريطة.**
 
-[![npm](https://img.shields.io/npm/v/@geoalgeria/autoroutes)](https://www.npmjs.com/package/@geoalgeria/autoroutes)
+[![npm](https://img.shields.io/npm/v/@geoalgeria/roads)](https://www.npmjs.com/package/@geoalgeria/roads)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
 [![Data: ODbL](https://img.shields.io/badge/Geometry-ODbL%201.0-blue.svg)](LICENSE)
 
@@ -24,19 +24,19 @@
 </div>
 
 ```bash
-npm install @geoalgeria/autoroutes
+npm install @geoalgeria/roads
 ```
 
 ```js
-import autoroutes from "@geoalgeria/autoroutes";
+import roads from "@geoalgeria/roads";
 
-const all = autoroutes.motorways();          // 8
-const a2 = autoroutes.motorwayByRef("A2");   // الجزائر - الطارف، 604.2 كم مرسومة
+const all = roads.motorways();          // 8
+const a2 = roads.motorwayByRef("A2");   // الجزائر - الطارف، 604.2 كم مرسومة
 a2.wilaya_codes;                             // ["09", "10", "16", ...] 12 ولاية
 a2.geometry;                                 // MultiLineString، جاهزة لطبقة خريطة
 
-const rn = autoroutes.nationalRoads();       // 198
-autoroutes.nationalRoadByRef("RN 5");        // الجزائر - قسنطينة، 422.7 كم
+const rn = roads.nationalRoads();       // 198
+roads.nationalRoadByRef("RN 5");        // الجزائر - قسنطينة، 422.7 كم
 ```
 
 <div dir="rtl">
@@ -114,8 +114,8 @@ GeoJSON واحد حجمه 1.2 ميغابايت. يُحسب `measured_km` قبل 
 </div>
 
 ```ts
-import autoroutes, { type Motorway } from "@geoalgeria/autoroutes";
-const all: Motorway[] = autoroutes.motorways();
+import roads, { type Motorway } from "@geoalgeria/roads";
+const all: Motorway[] = roads.motorways();
 ```
 
 ```
@@ -132,7 +132,7 @@ data/
 <div dir="rtl">
 
 لا حاجة إلى تثبيت لإلقاء نظرة سريعة:
-`https://cdn.jsdelivr.net/npm/@geoalgeria/autoroutes/data/geojson/motorways.geojson`
+`https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/geojson/motorways.geojson`
 
 ## شكل السجل
 

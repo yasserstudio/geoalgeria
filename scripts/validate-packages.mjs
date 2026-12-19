@@ -3,7 +3,7 @@
 // /telecom, /aviation, /banques, /livraison, /jeunesse, /sports,
 // /enseignement-superieur, /tourisme, /formation-professionnelle, /djezzy,
 // /mosquees, /sante, /cliniques, /culture, /agriculture, /ecoles, /gares-routieres,
-// /ferroviaire, /buses, /autoroutes)
+// /ferroviaire, /buses, /roads)
 // for integrity and cross-format consistency. The flagship
 // `geoalgeria` dataset has its own Python validator
 // (packages/dataset/scripts/validate.py); this is the single Node gate for every
@@ -13,7 +13,7 @@
 // livraison keeps a dedicated validator for its mixed entity kinds, sharing the
 // same error accumulator + helpers.
 //
-// Usage: node scripts/validate-packages.mjs [poste|mobilis|emploi|aviation|banques|livraison|jeunesse|sports|enseignement-superieur|tourisme|formation-professionnelle|djezzy|mosquees|sante|cliniques|culture|agriculture|ecoles|gares-routieres|ferroviaire|buses|autoroutes]
+// Usage: node scripts/validate-packages.mjs [poste|mobilis|emploi|aviation|banques|livraison|jeunesse|sports|enseignement-superieur|tourisme|formation-professionnelle|djezzy|mosquees|sante|cliniques|culture|agriculture|ecoles|gares-routieres|ferroviaire|buses|roads]
 //        (no arg = validate all)
 //
 // Checks, per dataset:
@@ -802,7 +802,7 @@ const PACKAGES = {
       required: ["id", "wilaya_code", "lat", "lng"],
     },
   ],
-  autoroutes: [
+  roads: [
     {
       // Lines, not points: each Motorway is a MultiLineString across several
       // wilayas, so it has no lat/lng and no single wilaya_code. `records: false`
@@ -1724,7 +1724,7 @@ function validateRetiredIds(pkgs) {
 // GeoRecords; validate.py owns it).
 const TYPED = {
   agriculture: { "agriculture.json": "AgricultureInstitution" },
-  autoroutes: { "motorways.json": "Motorway", "national-roads.json": "NationalRoad" },
+  roads: { "motorways.json": "Motorway", "national-roads.json": "NationalRoad" },
   aviation: { "airports.json": "Airport", "routes.json": "Route" },
   banques: { "banks.json": "Institution", "institutions.json": "Institution", "branches.json": "Branch" },
   buses: {

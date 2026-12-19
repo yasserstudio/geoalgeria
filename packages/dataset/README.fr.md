@@ -247,11 +247,11 @@ Ce jeu de données utilise le [versionnement sémantique](https://semver.org/). 
 | [`@geoalgeria/gares-routieres`](https://www.npmjs.com/package/@geoalgeria/gares-routieres) | Gares routières: 74 gares SOGRAL sur 52 wilayas, géolocalisées avec surfaces et rattachement commune/wilaya |
 | [`@geoalgeria/ferroviaire`](https://www.npmjs.com/package/@geoalgeria/ferroviaire) | Rail & transport urbain: 691 nœuds train/tram/métro/télécabine/gondole (SNTF/SETRAM/SEMA), composite Wikidata + OpenStreetMap, bilingue |
 | [`@geoalgeria/buses`](https://www.npmjs.com/package/@geoalgeria/buses) | Réseaux de bus urbains: 184 lignes et 1 599 stations de 16 exploitants, avec tracés, terminus et communes desservies, noms en français, anglais et arabe |
-| [`@geoalgeria/autoroutes`](https://www.npmjs.com/package/@geoalgeria/autoroutes) | Autoroutes: les 8 autoroutes numérotées (A1 à A102) de l'arrêté du 29 mars 2022 en lignes OpenStreetMap, 1 421 km sur 23 wilayas, noms en français, anglais et arabe |
+| [`@geoalgeria/roads`](https://www.npmjs.com/package/@geoalgeria/roads) | Autoroutes: les 8 autoroutes numérotées (A1 à A102) de l'arrêté du 29 mars 2022 en lignes OpenStreetMap, 1 421 km sur 23 wilayas, noms en français, anglais et arabe |
 | [`@geoalgeria/industrie-pharmaceutique`](https://www.npmjs.com/package/@geoalgeria/industrie-pharmaceutique) | Fabricants pharmaceutiques: 171 fabricants agréés de médicaments & dispositifs médicaux du Ministère de l'Industrie Pharmaceutique, bilingues, géolocalisés |
 | [`@geoalgeria/pharmacies`](https://www.npmjs.com/package/@geoalgeria/pharmacies) | Pharmacies (officines), 3 807 géolocalisées sur 67 wilayas depuis OpenStreetMap, bilingues si nommées |
 | [`@geoalgeria/ooredoo`](https://www.npmjs.com/package/@geoalgeria/ooredoo) | Points de vente Ooredoo: 572 EO / City Shop / Espace Services avec coordonnées réelles ; complète le trio télécom |
-| [`@geoalgeria/transport`](https://www.npmjs.com/package/@geoalgeria/transport) | Ombrelle transport: installe aviation + ferroviaire + gares-routieres + buses + autoroutes en une étape |
+| [`@geoalgeria/transport`](https://www.npmjs.com/package/@geoalgeria/transport) | Ombrelle transport: installe aviation + ferroviaire + gares-routieres + buses + roads en une étape |
 | [`@geoalgeria/pharma`](https://www.npmjs.com/package/@geoalgeria/pharma) | Parapluie pharma: installe industrie-pharmaceutique + pharmacies en une fois |
 | [`@geoalgeria/protection-civile`](https://www.npmjs.com/package/@geoalgeria/protection-civile) | Unités de la Protection Civile: 880 unités de la DGPC sur toutes les wilayas, noms arabes, adresse/téléphone/fax & palier de statut, géolocalisées, rattachement wilaya post-réforme 2026 |
 

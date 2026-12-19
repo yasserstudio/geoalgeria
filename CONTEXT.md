@@ -199,13 +199,13 @@ How strongly a Direction's Membership order is established, carried by the Direc
 _Avoid_: order status, validated, QA status
 
 **Motorway**:
-One of the 8 autoroutes the Arrêté of 29 March 2022 (JORADP n° 36) numbers, A1 to A102, drawn as one MultiLineString from OSM (`@geoalgeria/autoroutes`). Its `ref` is the official number. The drawn path is the OSM ways tagged with that ref, cut at the end of the section the Arrêté classifies: OSM ways past that end (A20, A60) and any stretch OSM does not yet tag are absent.
+One of the 8 autoroutes the Arrêté of 29 March 2022 (JORADP n° 36) numbers, A1 to A102, drawn as one MultiLineString from OSM (`@geoalgeria/roads`). Its `ref` is the official number. The drawn path is the OSM ways tagged with that ref, cut at the end of the section the Arrêté classifies: OSM ways past that end (A20, A60) and any stretch OSM does not yet tag are absent.
 _Translations_: FR **autoroute**; AR **الطريق السيار**.
 _Avoid_: highway, road, route, line
 _Note_: "Line" and "Route" are services; a Motorway is infrastructure and carries no service.
 
 **National road**:
-One route nationale, RN 1 to RN 129, drawn as one MultiLineString from OSM and simplified to 50 m (`@geoalgeria/autoroutes`, `nationalRoads()`). Its `number` ("5A") is the official number without "RN" or leading zeros. It ships only when a décret creates the number or our checked number list confirms it; OSM numbers nothing confirms are reported, never shipped. The drawn path is every OSM way whose `ref` carries the number, so it runs past any stretch a décret has declassified by kilometre point.
+One route nationale, RN 1 to RN 129, drawn as one MultiLineString from OSM and simplified to 50 m (`@geoalgeria/roads`, `nationalRoads()`). Its `number` ("5A") is the official number without "RN" or leading zeros. It ships only when a décret creates the number or our checked number list confirms it; OSM numbers nothing confirms are reported, never shipped. The drawn path is every OSM way whose `ref` carries the number, so it runs past any stretch a décret has declassified by kilometre point.
 _Translations_: FR **route nationale**; AR **الطريق الوطني**.
 _Avoid_: highway, road, route, RN (alone, in prose)
 _Note_: A Motorway is never also a National road here, even where OSM tags a way with both numbers.
