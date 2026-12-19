@@ -32853,11 +32853,16 @@
         "carrier": "AH",
         "flight": "AH 1170",
         "status": "active",
-        "days": null,
-        "evidence": "listed",
+        "days": [
+          "tue",
+          "thu",
+          "sat"
+        ],
+        "evidence": "verified",
         "planned": false,
-        "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr",
+        "source": "https://www.euroairport.com/vols-a-l-arrivee",
         "sources": [
+          "https://www.euroairport.com/vols-a-l-arrivee",
           "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr"
         ],
         "great_circle_km": 1261,
@@ -46061,10 +46066,11 @@
           "thu",
           "sat"
         ],
-        "evidence": "listed",
+        "evidence": "verified",
         "planned": false,
-        "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr",
+        "source": "https://www.euroairport.com/vols-au-depart",
         "sources": [
+          "https://www.euroairport.com/vols-au-depart",
           "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr"
         ],
         "great_circle_km": 1261,

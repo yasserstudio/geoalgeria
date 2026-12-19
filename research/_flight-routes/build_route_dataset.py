@@ -367,6 +367,22 @@ VERIFIED = [
     # number unpublished, as on ORN-ETZ above. CZL-ETZ stays `listed` below.
     {"from": "ETZ", "to": "CZL", "status": "active", "days": ["wed"],
      "source": "https://www.lorraineaeroport.com/vols-destinations/constantine/"},
+    # Constantine and Basel-Mulhouse (#646), under MLH, the code Air Algérie
+    # files (collection rules, section 2). Both airports' own boards, read 19 Dec
+    # 2026 (verification-2026-12-19-czl-mlh.md). Constantine's weekly board:
+    # AH 1170 leaves at 08:00, AH 1171 lands at 13:30, Air Algérie. EuroAirport's
+    # board: AH 1170 lands from Constantine at 10:05 to 10:15 on 19, 22 and 24
+    # Dec (26 Dec "sous réserve") and AH 1171 leaves for Constantine at 11:10 on
+    # 19, 22, 24 and 26 Dec, one city each, no stop.
+    # Blocks 2h05 to 2h15 out (ratio 1.00 to 1.08) and 2h20 back (1.12).
+    {"from": "CZL", "to": "MLH", "flight": "AH 1170", "status": "active",
+     "days": ["tue", "thu", "sat"],
+     "source": "https://www.euroairport.com/vols-a-l-arrivee",
+     "extra_sources": ["https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr"]},
+    {"from": "MLH", "to": "CZL", "flight": "AH 1171", "status": "active",
+     "days": ["tue", "thu", "sat"],
+     "source": "https://www.euroairport.com/vols-au-depart",
+     "extra_sources": ["https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr"]},
     # Montpellier (#662). The airport's own board, read for 18 to 31 Dec 2026,
     # shows AH 1070 in from Algiers, AH 1071 out to Algiers, AH 1072 in from Oran
     # and AH 1073 out to Oran; its Algiers and Oran pages give 1h30 each (ratios
@@ -1192,19 +1208,6 @@ LISTED = [
     {"from": "LIL", "to": "CZL", "flight": "AH 1181", "status": "active", "evidence": "listed",
      "days": ["wed"],
      "source": "https://ph.trip.com/flights/status-ah1181/"},
-    # Constantine and Basel-Mulhouse (#646), under MLH, the code Air Algérie
-    # files (Basel-Mulhouse rule above). Constantine airport's own weekly board,
-    # read 19 Dec 2026, lists AH 1170 leaving for Mulhouse on Thursday (08:00)
-    # and Saturday (shown as taken off) and AH 1171 landing from Mulhouse at 13:30 on Tuesday,
-    # Thursday and Saturday. CZL-MLH days stay null: the board shows no Tuesday
-    # departure for the Tuesday arrival, so its departure days are incomplete.
-    # trip.com shows no Arrived row for either number yet, so both stay `listed`
-    # (verification-2026-12-19-czl-mlh.md).
-    {"from": "CZL", "to": "MLH", "flight": "AH 1170", "status": "active", "evidence": "listed",
-     "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr"},
-    {"from": "MLH", "to": "CZL", "flight": "AH 1171", "status": "active", "evidence": "listed",
-     "days": ["tue", "thu", "sat"],
-     "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr"},
     # Frankfurt: Reported (section 9). Air-journal on 16 Sep 2026 names "les quatre
     # fréquences hebdomadaires déjà opérées par Air Algérie vers Francfort", and
     # Observ Algérie on 2 May 2026 reports the airline's terminal move there.
