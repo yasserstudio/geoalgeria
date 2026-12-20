@@ -40,6 +40,10 @@ out tags geom qt;`;
 
 export const SIMPLIFY_M = 50;
 const MIN_WILAYA_KM = 0.5;
+// A stray piece: ways of a road shorter than STRAY_KM in all, more than STRAY_GAP_KM
+// from the rest of the road (#682).
+export const STRAY_KM = 2;
+export const STRAY_GAP_KM = 50;
 // Ways that carry an RN ref but are not the road itself: works, plans, paths beside it.
 const NOT_ROAD = new Set(["construction", "proposed", "abandoned", "disused", "razed", "platform", "bus_stop", "services", "rest_area", "footway", "path", "cycleway", "steps", "pedestrian", "bridleway", "corridor", "elevator"]);
 const TAGS = ["highway", "ref", "name", "oneway", "access"];
@@ -104,6 +108,9 @@ function lineKm(coords) {
   for (let i = 1; i < coords.length; i++) m += haversine(coords[i - 1][1], coords[i - 1][0], coords[i][1], coords[i][0]);
   return m / 1000;
 }
+
+/** A way's length as road: a oneway carriageway counts half, its twin the other half. */
+const wayKm = (way) => lineKm(way.coords) / (isOneway(way) ? 2 : 1);
 
 /** Join lines that share an end point into longer lines, so the simplified network keeps no seams. */
 export function mergeLines(lines) {
@@ -178,6 +185,46 @@ function wilayasCrossed(ways) {
 }
 
 
+/**
+ * Split a road's ways into the ones that ship and its stray pieces (#682). A piece is
+ * the ways that come within STRAY_GAP_KM of one another; a piece other than the
+ * longest is a stray when it measures under STRAY_KM. OSM tags a few city streets with
+ * the number of a road at the other end of the country (RN 24 in Oran, RN 3 and RN 7
+ * across the Tunisian border); a real stretch past a gap in the mapping is longer or nearer.
+ */
+export function splitStrays(ways) {
+  const parent = ways.map((_, i) => i);
+  const find = (i) => (parent[i] === i ? i : (parent[i] = find(parent[i])));
+  // Points about 1 km apart along each way, in grid cells at least STRAY_GAP_KM wide:
+  // a degree of longitude is over 80 km south of 43.9° N.
+  const cell = STRAY_GAP_KM / 80;
+  const grid = new Map();
+  ways.forEach((w, i) => {
+    let since = Infinity;
+    w.coords.forEach(([x, y], j) => {
+      if (j) since += haversine(w.coords[j - 1][1], w.coords[j - 1][0], y, x) / 1000;
+      if (since < 1 && j < w.coords.length - 1) return;
+      since = 0;
+      const k = `${Math.floor(x / cell)},${Math.floor(y / cell)}`;
+      (grid.get(k) ?? grid.set(k, []).get(k)).push([x, y, i]);
+    });
+  });
+  for (const [k, points] of grid) {
+    const [cx, cy] = k.split(",").map(Number);
+    for (let dx = -1; dx <= 1; dx++)
+      for (let dy = -1; dy <= 1; dy++)
+        for (const [x2, y2, j] of grid.get(`${cx + dx},${cy + dy}`) ?? [])
+          for (const [x, y, i] of points)
+            if (find(i) !== find(j) && haversine(y, x, y2, x2) <= STRAY_GAP_KM * 1000) parent[find(i)] = find(j);
+  }
+  const pieces = new Map();
+  ways.forEach((w, i) => (pieces.get(find(i)) ?? pieces.set(find(i), []).get(find(i))).push(w));
+  const km = (piece) => piece.reduce((sum, w) => sum + wayKm(w), 0);
+  const [, ...rest] = [...pieces.values()].sort((a, b) => km(b) - km(a));
+  const strays = rest.filter((piece) => km(piece) < STRAY_KM);
+  return { kept: ways.filter((w) => !strays.some((piece) => piece.includes(w))), strays };
+}
+
 const sortNumbers = (a, b) => parseInt(a) - parseInt(b) || (a < b ? -1 : a > b ? 1 : 0);
 
 /**
@@ -213,13 +260,25 @@ export function build(capture, military = [], list = LIST) {
       else {
         const r = (report.unconfirmed[n] ??= { ways: 0, km: 0, refs: new Set() });
         r.ways++;
-        r.km += lineKm(way.coords) / (isOneway(way) ? 2 : 1);
+        r.km += wayKm(way);
         r.refs.add(way.tags.ref);
       }
     }
   }
   for (const r of Object.values(report.unconfirmed)) (r.km = Math.round(r.km * 10) / 10), (r.refs = [...r.refs].sort());
   report.missing = [...shipped.keys()].filter((n) => !byNumber.has(n)).sort(sortNumbers);
+  report.strays = [];
+  for (const n of [...byNumber.keys()].sort(sortNumbers)) {
+    const { kept, strays } = splitStrays(byNumber.get(n));
+    byNumber.set(n, kept);
+    for (const piece of strays)
+      report.strays.push({
+        ref: `RN ${n}`,
+        ways: piece.map((w) => w.id).sort((a, b) => a - b),
+        km: Math.round(piece.reduce((km, w) => km + wayKm(w), 0) * 100) / 100,
+        wilaya_codes: wilayasCrossed(piece),
+      });
+  }
 
   const records = [...byNumber.keys()].sort(sortNumbers).map((n) => {
     const ways = byNumber.get(n);
@@ -234,7 +293,7 @@ export function build(capture, military = [], list = LIST) {
       ref: `RN ${n}`,
       number: n,
       ...withSources(names(n)),
-      measured_km: Math.round(ways.reduce((km, w) => km + lineKm(w.coords) / (isOneway(w) ? 2 : 1), 0) * 10) / 10,
+      measured_km: Math.round(ways.reduce((km, w) => km + wayKm(w), 0) * 10) / 10,
       wilaya_codes: wilayasCrossed(ways),
       classified_by: decree?.key ?? null,
       osm_ways: ways.map((w) => w.id).sort((a, b) => a - b),
@@ -245,7 +304,7 @@ export function build(capture, military = [], list = LIST) {
   // Network length counts a way once, though two numbers can share it (RN 1 and RN 8 run together).
   const seen = new Map();
   for (const ways of byNumber.values()) for (const w of ways) seen.set(w.id, w);
-  report.network_km = Math.round([...seen.values()].reduce((km, w) => km + lineKm(w.coords) / (isOneway(w) ? 2 : 1), 0));
+  report.network_km = Math.round([...seen.values()].reduce((km, w) => km + wayKm(w), 0));
   return { records, report };
 }
 
@@ -298,6 +357,14 @@ function reportMarkdown(records, report) {
       ? Object.entries(report.unconfirmed)
           .sort(([a], [b]) => sortNumbers(a, b))
           .map(([n, r]) => `- RN ${n}: ${r.ways} ${r.ways === 1 ? "way" : "ways"}, ${r.km} km (ref ${r.refs.map((x) => `\`${x}\``).join(", ")})`)
+      : ["None."]),
+    "",
+    "## Stray pieces left out",
+    "",
+    `Ways under ${STRAY_KM} km in all, more than ${STRAY_GAP_KM} km from the rest of the road their ref names: a wrong ref in OSM, or a road across the border.`,
+    "",
+    ...(report.strays.length
+      ? report.strays.map((s) => `- ${s.ref}: ${s.km} km${s.wilaya_codes.length ? ` in wilaya ${s.wilaya_codes.join(", ")}` : " outside Algeria"} (${s.ways.length === 1 ? "way" : "ways"} ${s.ways.join(", ")})`)
       : ["None."]),
     "",
     "## Stretches décret 26-379 takes out of the network",

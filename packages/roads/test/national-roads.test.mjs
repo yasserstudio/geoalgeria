@@ -8,7 +8,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { nationalRoads, nationalRoadByRef, motorways, metadata } from "../index.js";
-import { rnNumber, names, mergeLines, simplify, build, SIMPLIFY_M } from "../scripts/fetch-national.mjs";
+import { rnNumber, names, mergeLines, simplify, build, SIMPLIFY_M, STRAY_KM, STRAY_GAP_KM } from "../scripts/fetch-national.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const LIST = JSON.parse(readFileSync(join(HERE, "..", "scripts", "national-roads-2026.json"), "utf-8"));
@@ -97,6 +97,39 @@ test("reads refs split by commas or dashes, and reports a ref it cannot read", (
   assert.deepEqual(report.unreadable, [{ way: 4, ref: "RN 5 / CW 3" }]);
 });
 
+test("leaves out a stray piece: tiny and far from the rest of its road, with its wilaya", () => {
+  // RN 24 in OSM: Algiers to Bejaia, plus a few ways in Oran city tagged RN 24 (#682).
+  const capture = {
+    osm_base: "t",
+    ways: [
+      { id: 1, tags: { highway: "primary", ref: "RN 24" }, line: "3.10,36.75 3.25,36.76 3.40,36.77" },
+      { id: 2, tags: { highway: "primary", ref: "RN 24" }, line: "-0.6390,35.6840 -0.6430,35.6890" },
+    ],
+  };
+  const { records, report } = build(capture, [], { confirmed: ["24"], decrees: [], not_applied: [] });
+  const [road] = records;
+  assert.ok(!road.wilaya_codes.includes("31"), road.wilaya_codes.join(","));
+  assert.deepEqual(road.osm_ways, [1]);
+  assert.equal(road.geometry.coordinates.length, 1);
+  assert.ok(road.measured_km > 25 && road.measured_km < 30, `${road.measured_km} km`);
+  assert.deepEqual(report.strays.map((s) => [s.ref, s.ways, s.wilaya_codes]), [["RN 24", [2], ["31"]]]);
+  assert.equal(report.network_km, Math.round(road.measured_km));
+});
+
+test("keeps a piece past a mapping gap, and a far piece longer than STRAY_KM", () => {
+  const list = { confirmed: ["5"], decrees: [], not_applied: [] };
+  const body = { id: 1, tags: { highway: "primary", ref: "RN 5" }, line: "3.10,36.75 3.40,36.77" };
+  // A short piece under STRAY_GAP_KM away: a road OSM has not mapped in full.
+  const near = { id: 2, tags: { highway: "primary", ref: "RN 5" }, line: "3.70,36.77 3.71,36.77" };
+  // A piece far away, but long enough to be a real stretch of the road.
+  const long = { id: 3, tags: { highway: "primary", ref: "RN 5" }, line: "-0.60,35.70 -0.55,35.72" };
+  // The near piece is 27 km off, the long one 5 km long.
+  assert.ok(STRAY_GAP_KM > 27 && STRAY_KM < 5);
+  const { records, report } = build({ osm_base: "t", ways: [body, near, long] }, [], list);
+  assert.deepEqual(records[0].osm_ways, [1, 2, 3]);
+  assert.deepEqual(report.strays, []);
+});
+
 test("refuses a suffix letter it has no Arabic for", () => {
   assert.throws(() => names("9BIS"), /No Arabic letter/);
 });
@@ -130,6 +163,10 @@ test("the long trunk roads measure what a map shows", () => {
   assert.equal(nationalRoadByRef("rn5a")?.ref, "RN 5A");
   assert.equal(nationalRoadByRef("RN 05A")?.ref, "RN 5A");
   assert.equal(nationalRoadByRef("RN 999"), null);
+});
+
+test("RN 24 runs Bejaia to Algiers, with no stray Oran ways (#682)", () => {
+  assert.deepEqual(nationalRoadByRef("RN 24").wilaya_codes, ["06", "15", "16", "35"]);
 });
 
 test("simplified to SIMPLIFY_M: the package file stays small next to the motorways", () => {

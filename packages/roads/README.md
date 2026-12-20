@@ -62,7 +62,7 @@ lists every cut and every mismatch found in the last pull.
 
 ## National roads
 
-198 National roads, RN 1 to RN 127, 31,760 km in all, across the 69 wilayas.
+198 National roads, RN 1 to RN 127, 31,757 km in all, across the 69 wilayas.
 Each record has its number, its name in French, Arabic and English, the wilayas it
 crosses, and its line from OpenStreetMap, simplified to 50 m so the whole network
 fits in one 1.2 MB GeoJSON file. `measured_km` is taken before simplification.

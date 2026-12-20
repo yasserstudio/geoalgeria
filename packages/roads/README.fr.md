@@ -62,7 +62,7 @@ liste chaque coupe et chaque écart relevé lors de la dernière extraction.
 
 ## Routes nationales
 
-198 routes nationales, de la RN 1 à la RN 127, 31 760 km au total, réparties sur les 69 wilayas.
+198 routes nationales, de la RN 1 à la RN 127, 31 757 km au total, réparties sur les 69 wilayas.
 Chaque route a son numéro, son nom en français, en arabe et en anglais, les wilayas qu'elle
 traverse et son tracé d'après OpenStreetMap, simplifié à 50 m pour que tout le réseau
 tienne dans un seul fichier GeoJSON de 1,2 Mo. `measured_km` est calculé avant la simplification.
