@@ -74,6 +74,10 @@ Un numéro OSM que rien ne confirme, comme la RN 9 bis, reste hors de la carte. 
 confirmés n'ont pas encore de ligne OSM, dont la RN 128 et la RN 129.
 [`OSM-REPORT-NATIONAL.md`](OSM-REPORT-NATIONAL.md) liste les deux groupes.
 
+Quelques ways OSM portent le numéro d'une route loin de la route elle-même : moins de 2 km
+au total et à plus de 50 km du reste du tracé, comme six courts ways à Oran étiquetés RN 24.
+Ils sont écartés du tracé, de `osm_ways` et de `measured_km` ; le rapport les liste aussi.
+
 Le décret exécutif 26-379 retire aussi 33 tronçons du réseau, pour la plupart en traversée de ville,
 définis par point kilométrique. Les tracés les contiennent encore ; le rapport les liste un par un.
 

@@ -205,7 +205,7 @@ _Avoid_: highway, road, route, line
 _Note_: "Line" and "Route" are services; a Motorway is infrastructure and carries no service.
 
 **National road**:
-One route nationale, RN 1 to RN 129, drawn as one MultiLineString from OSM and simplified to 50 m (`@geoalgeria/roads`, `nationalRoads()`). Its `number` ("5A") is the official number without "RN" or leading zeros. It ships only when a décret creates the number or our checked number list confirms it; OSM numbers nothing confirms are reported, never shipped. The drawn path is every OSM way whose `ref` carries the number, so it runs past any stretch a décret has declassified by kilometre point.
+One route nationale, RN 1 to RN 129, drawn as one MultiLineString from OSM and simplified to 50 m (`@geoalgeria/roads`, `nationalRoads()`). Its `number` ("5A") is the official number without "RN" or leading zeros. It ships only when a décret creates the number or our checked number list confirms it; OSM numbers nothing confirms are reported, never shipped. The drawn path is every OSM way whose `ref` carries the number, so it runs past any stretch a décret has declassified by kilometre point. Only a stray piece is left out: ways under 2 km in all, more than 50 km from the rest of the road, a wrong `ref` in OSM or a road across the border. `OSM-REPORT-NATIONAL.md` lists each one.
 _Translations_: FR **route nationale**; AR **الطريق الوطني**.
 _Avoid_: highway, road, route, RN (alone, in prose)
 _Note_: A Motorway is never also a National road here, even where OSM tags a way with both numbers.

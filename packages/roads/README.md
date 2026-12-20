@@ -74,6 +74,10 @@ An OSM number that nothing confirms, such as RN 9 bis, stays off the map. 14
 confirmed numbers have no OSM line yet, RN 128 and RN 129 among them.
 [`OSM-REPORT-NATIONAL.md`](OSM-REPORT-NATIONAL.md) lists both groups.
 
+A few OSM ways carry a road's number far from the road itself: under 2 km in all and
+more than 50 km from the rest of it, such as six short ways in Oran tagged RN 24. They
+are left out of the line, `osm_ways` and `measured_km`; the report lists them too.
+
 Décret 26-379 also takes 33 stretches out of the network, most of them inside towns,
 set by kilometre point. The lines still include them; the report lists each one.
 
