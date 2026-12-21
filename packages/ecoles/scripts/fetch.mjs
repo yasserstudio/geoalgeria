@@ -44,6 +44,7 @@ import { attachCommuneWithRules, describeLinkage, loadCommunes } from "../../../
 import { writeCapture, readCapture } from "../../../scripts/lib/source-store.mjs";
 import { withoutEmDash } from "../../../scripts/lib/no-em-dash.mjs";
 import { stripLeadingMarks } from "../../../scripts/lib/name-script.mjs";
+import { communeTable, languageFields, translationTable } from "../../../scripts/lib/language-pass.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "data");
@@ -542,13 +543,15 @@ function assignIds(rows) {
 }
 
 // --- main ------------------------------------------------------------------
-async function main() {
+/** Build and write the package. `outDir` is where the files go: a test replays into a
+ *  temporary directory, while the committed state is always read from data/. */
+export async function main({ argv = process.argv, outDir = OUT_DIR } = {}) {
   // Offline replay: rebuild from the committed capture (sources/ecoles/osm.json)
   // with no network: a dead upstream never blocks re-emission.
-  const OFFLINE = process.argv.includes("--cache");
+  const OFFLINE = argv.includes("--cache");
   // --reemit runs the writer over the committed records with no pull at all, as
   // pharmacies' does: how a hand-checked merge (#607) lands without a refresh.
-  const REEMIT = process.argv.includes("--reemit");
+  const REEMIT = argv.includes("--reemit");
   const cfg = MIGRATIONS.ecoles;
   const committed = readCommitted(OUT_DIR, "ecoles.json");
   const retiredIds = readRetiredIds(OUT_DIR);
@@ -569,7 +572,7 @@ async function main() {
   try { oldMeta = JSON.parse(readFileSync(join(OUT_DIR, "metadata.json"), "utf-8")); } catch {}
   const { records, metadata } = writePackageV2({
     pkg: "ecoles",
-    dir: OUT_DIR,
+    dir: outDir,
     files: [{ file: "ecoles.json", rows: v2 }],
     meta: cfg.meta,
     updated,
@@ -638,7 +641,12 @@ async function build(OFFLINE, cfg, committed, retiredIds) {
     retiredIds,
   );
   preservePublishedOsmMigrations(v2, committed);
-  return v2;
+  // The review ledger quotes records as published, with the translation table's labels
+  // (#604), but the writer applies it before the language pass. The pass runs here first
+  // so a pulled row reads as a committed one does; a second pass changes nothing (#677).
+  const communeAr = communeTable();
+  const translations = translationTable("ecoles");
+  return v2.map((row) => languageFields(row, communeAr, translations, "ecoles.json"));
 }
 
 // Importable for the name tests; only the direct invocation builds.
