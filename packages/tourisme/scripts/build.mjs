@@ -240,6 +240,11 @@ const MERGED_WIKIDATA = {
   },
 };
 
+/** A website tagged without a scheme ("www.abc-hotel.net") gets `http://`, or a client
+ *  reads it as a relative link (private tracker #679). */
+const withScheme = (row) =>
+  row.website && !/^https?:\/\//i.test(row.website) ? { ...row, website: `http://${row.website}` } : row;
+
 const cfg = MIGRATIONS.tourisme;
 const oldMeta = read("metadata.json");
 const retiredIds = readRetiredIds(DATA);
@@ -249,7 +254,7 @@ let dropped = 0;
 const files = cfg.files.map(({ file }) => {
   const excluded = new Set([...(EXCLUDED_OSM[file] ?? []), ...(EXCLUDED_UNNAMED_OSM[file] ?? [])]);
   const merged = MERGED_WIKIDATA[file] ?? {};
-  const all = read(file).map((r) => caseRecord(r, "tourisme"));
+  const all = read(file).map((r) => withScheme(caseRecord(r, "tourisme")));
   const byId = new Map(all.map((row) => [row.id, row]));
   const rows = all.filter((row) => {
     const into = merged[row.refs?.wikidata ?? ""];

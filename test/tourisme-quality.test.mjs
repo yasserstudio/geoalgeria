@@ -78,6 +78,13 @@ describe("tourisme data quality floor", () => {
     assert.deepEqual(emails.map((row) => `${row.id} ${row.website}`), []);
   });
 
+  it("publishes every website with its scheme", () => {
+    // `lodging-574` shipped "www.abc-hotel.net", which a client reads as a relative link
+    // (private tracker #679).
+    const bare = rows.filter((row) => present(row, "website") && !/^https?:\/\//i.test(row.website));
+    assert.deepEqual(bare.map((row) => `${row.id} ${row.website}`), []);
+  });
+
   it("publishes no register code or bare number as a place name", () => {
     // OSM points in Algiers and Boumerdès named only by an inventory code ("112PA123456,87,IN,INV")
     // or a bare number ("213406"), tagged as artworks or an apartment with nothing
