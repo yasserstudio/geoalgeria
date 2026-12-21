@@ -9,6 +9,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import roads, { roadWorks, motorways, nationalRoads, metadata } from "../index.js";
 import { build, matches, project } from "../scripts/fetch-works.mjs";
+import { packageDate } from "../scripts/package-date.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const FACTS = JSON.parse(readFileSync(join(HERE, "..", "scripts", "road-works-2026.json"), "utf-8"));
@@ -117,6 +118,12 @@ test("roads under construction stay out of the Motorway and National road files"
   assert.match(meta.road_works_retrieved, DATE);
 });
 
+test("the package date is never older than any retrieval date it holds", () => {
+  const meta = metadata();
+  const dates = [meta.road_works_retrieved, meta.national_roads_retrieved, ...meta.sources.map((s) => s.retrieved)].filter(Boolean);
+  for (const d of dates) assert.ok(meta.updated >= d, `updated ${meta.updated} is older than ${d}`);
+});
+
 test("the CSV gives the finished length with the date of its latest section", () => {
   const csv = readFileSync(new URL("../data/csv/road-works.csv", import.meta.url), "utf-8").trim().split("\n");
   assert.match(csv[0], /,finished_km,finished_as_of,/);
@@ -125,4 +132,12 @@ test("the CSV gives the finished length with the date of its latest section", ()
     const line = csv.find((l) => l.startsWith(`${r.id},`));
     assert.ok(line.includes(`,${Number(sum(r.finished_sections).toFixed(2))},${last},`), r.id);
   }
+});
+
+test("packageDate takes the newest date any writer left, whichever ran last", () => {
+  const base = { updated: "2026-12-19", sources: [{ retrieved: "2026-12-18" }] };
+  assert.equal(packageDate(base), "2026-12-19");
+  assert.equal(packageDate({ ...base, road_works_retrieved: "2026-12-21" }), "2026-12-21");
+  assert.equal(packageDate({ ...base, national_roads_retrieved: "2026-12-20" }), "2026-12-20");
+  assert.equal(packageDate({ ...base, sources: [{ retrieved: "2026-12-22" }] }), "2026-12-22");
 });

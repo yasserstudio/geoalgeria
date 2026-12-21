@@ -33,6 +33,7 @@ import { containingWilayaCode } from "../../../scripts/lib/build-utils.mjs";
 import { languageFields, translationTable } from "../../../scripts/lib/language-pass.mjs";
 import { readRetiredIds, writeRetiredIds } from "../../../scripts/lib/v2-transforms.mjs";
 import { militaryRings, vertexInMilitary } from "./military.mjs";
+import { packageDate } from "./package-date.mjs";
 
 const PKG_DIR = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(PKG_DIR, "data");
@@ -308,6 +309,7 @@ function emit({ records, report }, retrieved) {
   for (const [k, v] of Object.entries(previous)) if (k.startsWith("national_roads") || k.startsWith("road_works")) metadata[k] = v;
   const decreeKeys = new Set(JSON.parse(readFileSync(join(PKG_DIR, "scripts", "national-roads-2026.json"), "utf-8")).decrees.map((d) => d.key));
   for (const s of previous.sources ?? []) if (decreeKeys.has(s.key) || s.key.startsWith("road-works-")) metadata.sources.push(s);
+  metadata.updated = packageDate(metadata);
   writeFileSync(path, JSON.stringify(metadata, null, 2) + "\n");
   // A-numbers are fixed by the Arrêté, so nothing is retired yet; the shared
   // ledger keeps any id a later Arrêté drops, and ships no file while empty.

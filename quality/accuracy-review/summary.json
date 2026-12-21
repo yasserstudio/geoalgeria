@@ -268,7 +268,7 @@
     },
     {
       "path": "packages/roads/data/metadata.json",
-      "sha256": "16f35f54feba6dbb490deb8dbde43dc6d087cc1f8d25b92a9f6638c7b48fe54c"
+      "sha256": "74414703e0592cccc5e6ee5f05a6f6685c98498d0c2d5fa60bcb789a9b157953"
     },
     {
       "path": "packages/roads/data/motorways.json",
@@ -2074,7 +2074,7 @@
           }
         ],
         "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
-        "updated": "2026-12-19",
+        "updated": "2026-12-21",
         "motorways": 8,
         "osm_base": "2026-12-19T16:35:02Z",
         "national_roads": 198,

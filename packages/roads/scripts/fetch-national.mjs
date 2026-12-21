@@ -28,6 +28,7 @@ import { writeCapture, readCapture, captureMeta } from "../../../scripts/lib/sou
 import { containingWilayaCode } from "../../../scripts/lib/build-utils.mjs";
 import { militaryRings, vertexInMilitary, lineInMilitary } from "./military.mjs";
 import { packageExtent, readData } from "./fetch.mjs";
+import { packageDate } from "./package-date.mjs";
 
 const PKG_DIR = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(PKG_DIR, "data");
@@ -331,6 +332,7 @@ function emit({ records, report }, retrieved) {
   meta.national_roads = records.length;
   meta.national_roads_osm_base = report.osm_base;
   meta.national_roads_retrieved = retrieved;
+  meta.updated = packageDate(meta);
   writeFileSync(metaPath, JSON.stringify(meta, null, 2) + "\n");
   writeFileSync(join(PKG_DIR, "OSM-REPORT-NATIONAL.md"), reportMarkdown(records, report));
 }

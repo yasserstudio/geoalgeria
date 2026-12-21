@@ -18,6 +18,7 @@ import { toCSV, round6 } from "../../schema/index.js";
 import { writeCapture, readCapture, captureMeta } from "../../../scripts/lib/source-store.mjs";
 import { militaryRings, vertexInMilitary, lineInMilitary } from "./military.mjs";
 import { mergeLines, readWay, simplify, wayKm, wilayasCrossed } from "./fetch-national.mjs";
+import { packageDate } from "./package-date.mjs";
 
 const PKG_DIR = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(PKG_DIR, "data");
@@ -120,6 +121,7 @@ function emit({ records, report }, list) {
   meta.road_works = records.length;
   meta.road_works_osm_base = report.osm_base;
   meta.road_works_retrieved = list.retrieved;
+  meta.updated = packageDate(meta);
   writeFileSync(metaPath, JSON.stringify(meta, null, 2) + "\n");
   writeFileSync(join(PKG_DIR, "OSM-REPORT-WORKS.md"), reportMarkdown(records, report));
 }
