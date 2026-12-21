@@ -29,11 +29,11 @@
         "name": "Arrêté du 29 mars 2022 (JORADP n° 36), numérotation des autoroutes",
         "url": "http://www.joradp.dz/FTP/jo-francais/2022/F2022036.pdf"
       },
-      "sources_count": 7,
+      "sources_count": 8,
       "cadence": "quarterly",
       "last_retrieved": "2026-12-18",
       "next_due": "2027-03-18",
-      "note": "The numbering is fixed by the Arrêté and changes only with a new one; the refresh re-reads the OSM geometry (fetch without --cache) and keeps the measured lengths in step. National roads refresh in the same pass: run QUERY from scripts/fetch-national.mjs on overpass-turbo, then node scripts/fetch-national.mjs --from-json <export>, and add any new décret to scripts/national-roads-2026.json."
+      "note": "The numbering is fixed by the Arrêté and changes only with a new one; the refresh re-reads the OSM geometry (fetch without --cache) and keeps the measured lengths in step. National roads refresh in the same pass: run QUERY from scripts/fetch-national.mjs on overpass-turbo, then node scripts/fetch-national.mjs --from-json <export>, and add any new décret to scripts/national-roads-2026.json. Roads under construction too: run QUERY from scripts/fetch-works.mjs, recheck every road's facts and dates in scripts/road-works-2026.json (one that has opened in full leaves the list), then node scripts/fetch-works.mjs --from-json <export>."
     },
     {
       "package": "@geoalgeria/aviation",

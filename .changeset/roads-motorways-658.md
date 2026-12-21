@@ -7,4 +7,6 @@ New package `@geoalgeria/roads`: Algeria's 8 numbered Motorways, A1 to A102, as 
 
 It also holds 198 National roads (routes nationales) drawn from OpenStreetMap: `nationalRoads()` returns them and `nationalRoadByRef("RN 5")` finds one. 21 of them name the décret that classified them in `classified_by`.
 
+And it holds 10 roads under construction, nine link motorways and the first part of the 4th Algiers ring road: `roadWorks()` returns them. Each one needs both a line OpenStreetMap draws as under construction and an official source, and carries its official length, finished sections, latest progress figure and works status, each with its date. They count in neither the Motorways nor the National roads.
+
 `@geoalgeria/transport` now re-exports it as `transport.roads`.

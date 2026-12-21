@@ -268,7 +268,7 @@
     },
     {
       "path": "packages/roads/data/metadata.json",
-      "sha256": "b65e206eb8a20a6f1baa8d507f02169731b0bb0d179bbb33d789428774e15b0c"
+      "sha256": "16f35f54feba6dbb490deb8dbde43dc6d087cc1f8d25b92a9f6638c7b48fe54c"
     },
     {
       "path": "packages/roads/data/motorways.json",
@@ -277,6 +277,10 @@
     {
       "path": "packages/roads/data/national-roads.json",
       "sha256": "459f074282f15551aeabe94d9d4ac3a8506e984aad2e69b6ee60ba5035347c14"
+    },
+    {
+      "path": "packages/roads/data/road-works.json",
+      "sha256": "f5ab641d2c39f1b2166c9562b943a6bac3c5c24b06226425217bdf1b4d91a171"
     },
     {
       "path": "packages/sante/data/metadata.json",
@@ -1996,7 +2000,7 @@
         },
         "estimated_universe": 8,
         "coverage_pct": 100,
-        "coverage_note": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m.",
+        "coverage_note": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m, and the main Roads under construction (road-works.json, counted in road_works, in neither total).",
         "wilayas_covered": 69,
         "bbox": [
           -8.15376,
@@ -2060,6 +2064,13 @@
             "license": "Official journal text, factual (credit)",
             "evidence_type": "official",
             "retrieved": "2026-12-19"
+          },
+          {
+            "key": "road-works-press",
+            "name": "Ministry of Public Works and ADA statements, as reported by the press (cited on each record)",
+            "license": "Facts only, each report credited",
+            "evidence_type": "official",
+            "retrieved": "2026-12-21"
           }
         ],
         "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
@@ -2068,7 +2079,10 @@
         "osm_base": "2026-12-19T16:35:02Z",
         "national_roads": 198,
         "national_roads_osm_base": "2026-12-19T18:03:35Z",
-        "national_roads_retrieved": "2026-12-19"
+        "national_roads_retrieved": "2026-12-19",
+        "road_works": 10,
+        "road_works_osm_base": "2026-12-03T23:00:51Z",
+        "road_works_retrieved": "2026-12-21"
       }
     },
     {
@@ -2955,6 +2969,10 @@
     },
     {
       "path": "packages/roads/data/national-roads.json",
+      "reason": "Not a geospatial record array"
+    },
+    {
+      "path": "packages/roads/data/road-works.json",
       "reason": "Not a geospatial record array"
     },
     {

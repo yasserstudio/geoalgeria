@@ -17,7 +17,7 @@ axes principaux A1, A2 et A3, et les cinq pénétrantes A20, A60, A62, A100 et A
 Chacune porte son numéro officiel, son nom et ses extrémités en français, en arabe
 et en anglais, les wilayas qu'elle traverse et son tracé dessiné d'après OpenStreetMap :
 1 421 km d'autoroute répartis sur 23 wilayas. Le paquet livre aussi 198 routes
-nationales, dessinées de la même façon. Fait partie de [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
+nationales, dessinées de la même façon, et 10 routes en travaux. Fait partie de [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash
 npm install @geoalgeria/roads
@@ -33,6 +33,8 @@ a2.geometry;                                 // MultiLineString, prête pour une
 
 const rn = roads.nationalRoads();       // 198
 roads.nationalRoadByRef("RN 5");        // Alger - Constantine, 422,7 km
+
+roads.roadWorks();                      // 10 routes en travaux, avec des faits datés
 ```
 
 ## Ce que vous pouvez construire
@@ -101,6 +103,64 @@ définis par point kilométrique. Les tracés les contiennent encore ; le rappor
 Le nom français suit la forme officielle. `name_ar` et `name_en` sont les nôtres, marqués
 `"translation"`.
 
+## Routes en travaux
+
+10 routes de type autoroutier en construction : neuf pénétrantes et la première partie de
+la 4e rocade d'Alger. Ni le total des autoroutes ni celui des routes nationales ne les
+compte. N'ajoutez pas leurs longueurs à celles des autoroutes : les 100 km de la pénétrante de
+Béjaïa comprennent les 52 km de l'A20.
+
+| Route | Route entière, km | Terminés, km | Travaux | Travaux au |
+| --- | ---: | ---: | --- | --- |
+| Pénétrante Djen Djen - El Eulma | 110 | 27 | En cours | 2026-04-18 |
+| Pénétrante Batna - Chelghoum Laïd | 62 | 20.9 | En cours | 2026-09-09 |
+| Pénétrante Tizi Ouzou - Djebahia | 48 | 15 | En cours | 2025-11-04 |
+| Pénétrante Skikda - El Harrouch | 31 | 0 | À l'arrêt | 2026-02-09 |
+| Pénétrante de Guelma | 36 | 0 | À l'arrêt | 2026-02-14 |
+| Pénétrante Sig - Mascara | 43 | 22.7 | En cours | 2025-08-05 |
+| 4e rocade d'Alger, Khemis Miliana - Berrouaghia | 67 | 27 | En cours | 2026-01-13 |
+| Pénétrante de Béjaïa | 100 | 89 | En cours | 2026-03-12 |
+| Pénétrante de Ghazaouet | 41 | 11.6 | En cours | 2026-08-16 |
+| Pénétrante de Ténès, Bouzghaia - Oued Sly | 25 | 0 | À l'arrêt | 2026-01-13 |
+
+Une route n'est listée qu'avec deux preuves : une ligne qu'OpenStreetMap dessine en
+construction, et une source officielle, l'Algérienne des Autoroutes (ADA) ou le ministère
+des Travaux publics cité par la presse. `length_km` est la longueur officielle de la route
+entière. La géométrie couvre la partie encore dessinée en construction, longue de
+`drawn_km`. OpenStreetMap peut être en retard sur une mise en service : les longueurs
+terminée et dessinée ne donnent donc pas toujours le total.
+
+Chaque fait porte sa date, et chaque section terminée la sienne. `progress_pct` est nul quand aucun chiffre officiel n'est publié, et aucune date
+d'ouverture prévue n'est donnée. Les routes seulement projetées restent en dehors. La liste
+est revérifiée à chaque publication des données, et une route entièrement ouverte en sort.
+[`OSM-REPORT-WORKS.md`](OSM-REPORT-WORKS.md) donne ce qu'OpenStreetMap dessine en
+construction et que cette liste écarte.
+
+```json
+{
+  "id": "djen-djen-el-eulma",
+  "name": "Pénétrante Djen Djen - El Eulma",
+  "name_ar": "منفذ جن جن - العلمة",
+  "name_en": "Djen Djen - El Eulma Link Motorway",
+  "length_km": 110,
+  "finished_sections": [
+    { "km": 14, "as_of": "2025-01-21", "source": "mtp-2025-01-22" },
+    { "km": 13, "as_of": "2025-01-21", "source": "mtp-2025-01-23" }
+  ],
+  "progress_pct": 68,
+  "progress_date": "2026-11-12",
+  "works_status": "in_progress",
+  "works_status_date": "2026-04-18",
+  "drawn_km": 85.2,
+  "wilaya_codes": ["18", "19", "43"],
+  "osm_ways": [],
+  "sources": [{ "key": "aps-2026-11-12", "title": "APS, …", "url": "https://…" }],
+  "geometry": { "type": "MultiLineString", "coordinates": [] }
+}
+```
+
+Les noms français suivent l'usage de l'ADA ; `name_ar` et `name_en` sont les nôtres, marqués `"translation"`.
+
 ## Formats
 
 Le paquet npm livre du JSON, du CSV et du GeoJSON, avec les types :
@@ -114,11 +174,14 @@ const all: Motorway[] = roads.motorways();
 data/
   motorways.json                  # 8 autoroutes, géométrie incluse
   national-roads.json             # 198 routes nationales, géométrie incluse
+  road-works.json                 # 10 routes en travaux, géométrie incluse
   metadata.json                   # sources, décomptes, licence, dates des instantanés OSM
   csv/motorways.csv               # une ligne chacune, sans géométrie (osm_way_count à la place)
   csv/national-roads.csv          # une ligne chacune, sans géométrie
+  csv/road-works.csv              # une ligne chacune, sans géométrie
   geojson/motorways.geojson       # entités MultiLineString
   geojson/national-roads.geojson  # entités MultiLineString, sans osm_ways
+  geojson/road-works.geojson      # entités MultiLineString, sans osm_ways
 ```
 
 Aucune installation nécessaire pour un aperçu rapide :
@@ -176,6 +239,10 @@ champ `*_source` (ADR 0007).
 - **Tracés des routes nationales :** ways OpenStreetMap dont la `ref` porte un numéro RN,
   extraits à la date indiquée dans `metadata.json` (`national_roads_osm_base`). Reconstruisez avec
   `node scripts/fetch-national.mjs --cache`.
+- **Routes en travaux :** faits de l'ADA et du ministère des Travaux publics, avec un lien sur
+  chaque enregistrement, tenus dans [`scripts/road-works-2026.json`](scripts/road-works-2026.json).
+  Tracés des ways OpenStreetMap `highway=construction`, à la date `road_works_osm_base` de
+  `metadata.json`. Reconstruisez avec `node scripts/fetch-works.mjs --cache`.
 
 ## Licence & attribution
 

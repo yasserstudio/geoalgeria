@@ -14,5 +14,13 @@
     "retrieved": "2026-12-19",
     "sha256": "3b3d8a69c1d62b54b062014a4a6f726d825916fef91d1b25f541e5fc67d18019",
     "url": "https://overpass-api.de/api/interpreter"
+  },
+  "osm-road-works": {
+    "bytes": 262658,
+    "note": "Trimmed projection: motorway and trunk ways tagged highway=construction in Algeria (id, the tags the build reads, line as a \"lng,lat lng,lat\" string at 5 decimals). First capture cut from the Geofabrik Algeria extract of 3 Dec 2026; QUERY in packages/roads/scripts/fetch-works.mjs gives the same ways from Overpass.",
+    "records": 557,
+    "retrieved": "2026-12-21",
+    "sha256": "ff9fcf4917bf0eb98e53288c2688b22a9a00e0643c87250d05a7834c6bccd356",
+    "url": "https://download.geofabrik.de/africa/algeria.html"
   }
 }

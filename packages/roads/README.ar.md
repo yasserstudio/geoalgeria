@@ -18,7 +18,7 @@
 المحاور الرئيسية الثلاثة A1 وA2 وA3، والطرق السيارة الخمسة الأخرى A20 وA60 وA62 وA100 وA102.
 يحمل كل طريق رقمه الرسمي واسمه ونقطتي بدايته ونهايته بالفرنسية والعربية والإنجليزية،
 والولايات التي يعبرها، ومساره المرسوم انطلاقًا من OpenStreetMap:
-1,421 كم من الطريق عبر 23 ولاية. وتضم الحزمة أيضًا 198 طريقًا وطنيًا، مرسومة بالطريقة نفسها.
+1,421 كم من الطريق عبر 23 ولاية. وتضم الحزمة أيضًا 198 طريقًا وطنيًا، مرسومة بالطريقة نفسها، و10 طرق قيد الإنجاز.
 جزء من [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 </div>
@@ -37,6 +37,8 @@ a2.geometry;                                 // MultiLineString، جاهزة ل�
 
 const rn = roads.nationalRoads();       // 198
 roads.nationalRoadByRef("RN 5");        // الجزائر - قسنطينة، 422.7 كم
+
+roads.roadWorks();                      // 10 طرق قيد الإنجاز، بمعلومات مؤرخة
 ```
 
 <div dir="rtl">
@@ -111,6 +113,64 @@ GeoJSON واحد حجمه 1.2 ميغابايت. يُحسب `measured_km` قبل 
 الاسم بالفرنسية يتبع الصيغة الرسمية. أما `name_ar` و`name_en` فترجماتنا، موسومة
 `"translation"`.
 
+## طرق قيد الإنجاز
+
+10 طرق من صنف الطرق السيارة قيد الإنجاز: تسعة منافذ والجزء الأول من الطريق الاجتنابي
+الرابع للجزائر. لا تدخل في مجموع الطرق السيارة ولا في مجموع الطرق الوطنية.
+لا تجمع أطوالها مع أطوال الطرق السيارة: طول منفذ بجاية، 100 كم، يشمل 52 كم من الطريق السيار A20.
+
+| الطريق | الطريق كاملًا، كم | المنجز، كم | الأشغال | تاريخ حالة الأشغال |
+| --- | ---: | ---: | --- | --- |
+| Pénétrante Djen Djen - El Eulma | 110 | 27 | جارية | 2026-04-18 |
+| Pénétrante Batna - Chelghoum Laïd | 62 | 20.9 | جارية | 2026-09-09 |
+| Pénétrante Tizi Ouzou - Djebahia | 48 | 15 | جارية | 2025-11-04 |
+| Pénétrante Skikda - El Harrouch | 31 | 0 | متوقفة | 2026-02-09 |
+| Pénétrante de Guelma | 36 | 0 | متوقفة | 2026-02-14 |
+| Pénétrante Sig - Mascara | 43 | 22.7 | جارية | 2025-08-05 |
+| 4e rocade d'Alger, Khemis Miliana - Berrouaghia | 67 | 27 | جارية | 2026-01-13 |
+| Pénétrante de Béjaïa | 100 | 89 | جارية | 2026-03-12 |
+| Pénétrante de Ghazaouet | 41 | 11.6 | جارية | 2026-08-16 |
+| Pénétrante de Ténès, Bouzghaia - Oued Sly | 25 | 0 | متوقفة | 2026-01-13 |
+
+لا يُدرج الطريق إلا بدليلين: خط يرسمه OpenStreetMap على أنه قيد الإنجاز، ومصدر رسمي هو
+الجزائرية للطرق السيارة (ADA) أو وزارة الأشغال العمومية كما نقلت عنها الصحافة. `length_km`
+هو الطول الرسمي للطريق كاملًا. وتغطي الهندسة الجزء الذي ما زال مرسومًا قيد الإنجاز، وطوله
+`drawn_km`. قد يتأخر OpenStreetMap عن فتح مقطع، لذلك لا يساوي مجموع الطولين المنجز
+والمرسوم طول الطريق دائمًا.
+
+لكل معلومة تاريخها، ولكل مقطع منجز تاريخه. تكون قيمة `progress_pct` فارغة (null) إذا لم يُنشر رقم رسمي، ولا نذكر أي تاريخ متوقع للفتح. وتبقى الطرق
+المبرمجة فقط خارج القائمة. تُراجَع القائمة عند كل إصدار للبيانات، ويخرج منها كل طريق فُتح كاملًا.
+يسرد [`OSM-REPORT-WORKS.md`](OSM-REPORT-WORKS.md) ما يرسمه OpenStreetMap قيد الإنجاز ولا تضمه هذه القائمة.
+
+</div>
+
+```json
+{
+  "id": "djen-djen-el-eulma",
+  "name": "Pénétrante Djen Djen - El Eulma",
+  "name_ar": "منفذ جن جن - العلمة",
+  "name_en": "Djen Djen - El Eulma Link Motorway",
+  "length_km": 110,
+  "finished_sections": [
+    { "km": 14, "as_of": "2025-01-21", "source": "mtp-2025-01-22" },
+    { "km": 13, "as_of": "2025-01-21", "source": "mtp-2025-01-23" }
+  ],
+  "progress_pct": 68,
+  "progress_date": "2026-11-12",
+  "works_status": "in_progress",
+  "works_status_date": "2026-04-18",
+  "drawn_km": 85.2,
+  "wilaya_codes": ["18", "19", "43"],
+  "osm_ways": [],
+  "sources": [{ "key": "aps-2026-11-12", "title": "APS, …", "url": "https://…" }],
+  "geometry": { "type": "MultiLineString", "coordinates": [] }
+}
+```
+
+<div dir="rtl">
+
+الأسماء الفرنسية تتبع استعمال ADA. أما `name_ar` و`name_en` فترجماتنا، موسومة `"translation"`.
+
 ## الصيغ
 
 تضم حزمة npm ملفات JSON وCSV وGeoJSON، مع تعريفات الأنواع:
@@ -126,11 +186,14 @@ const all: Motorway[] = roads.motorways();
 data/
   motorways.json                  # 8 طرق سيارة، مع الهندسة
   national-roads.json             # 198 طريقًا وطنيًا، مع الهندسة
+  road-works.json                 # 10 طرق قيد الإنجاز، مع الهندسة
   metadata.json                   # المصادر، الأعداد، الرخصة، أوقات لقطات OSM
   csv/motorways.csv               # سطر لكل طريق، دون هندسة (osm_way_count بدلًا منها)
   csv/national-roads.csv          # سطر لكل طريق، دون هندسة
+  csv/road-works.csv              # سطر لكل طريق، دون هندسة
   geojson/motorways.geojson       # عناصر MultiLineString
   geojson/national-roads.geojson  # عناصر MultiLineString، دون osm_ways
+  geojson/road-works.geojson      # عناصر MultiLineString، دون osm_ways
 ```
 
 <div dir="rtl">
@@ -194,6 +257,10 @@ data/
 - **خطوط الطرق الوطنية:** مسارات OpenStreetMap التي يحمل `ref` فيها رقم RN، سُحبت في
   التاريخ المدوَّن في `metadata.json` (`national_roads_osm_base`). أعد البناء بالأمر
   `node scripts/fetch-national.mjs --cache`.
+- **الطرق قيد الإنجاز:** معلومات من ADA ووزارة الأشغال العمومية، مع رابط في كل سجل، محفوظة في
+  [`scripts/road-works-2026.json`](scripts/road-works-2026.json). والخطوط من مسارات OpenStreetMap
+  الموسومة `highway=construction`، بتاريخ `road_works_osm_base` في `metadata.json`. أعد البناء بالأمر
+  `node scripts/fetch-works.mjs --cache`.
 
 ## الرخصة والإسناد
 

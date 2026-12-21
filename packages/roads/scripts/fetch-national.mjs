@@ -101,7 +101,7 @@ export function project(overpass) {
 /** A captured way with its line read back into coordinates. */
 export const readWay = (way) => ({ ...way, coords: way.line.split(" ").map((p) => p.split(",").map(Number)) });
 
-const isOneway = (way) => way.tags.oneway === "yes" || way.tags.oneway === "-1" || way.tags.oneway === "1";
+export const isOneway = (way) => way.tags.oneway === "yes" || way.tags.oneway === "-1" || way.tags.oneway === "1";
 
 function lineKm(coords) {
   let m = 0;
@@ -110,7 +110,7 @@ function lineKm(coords) {
 }
 
 /** A way's length as road: a oneway carriageway counts half, its twin the other half. */
-const wayKm = (way) => lineKm(way.coords) / (isOneway(way) ? 2 : 1);
+export const wayKm = (way) => lineKm(way.coords) / (isOneway(way) ? 2 : 1);
 
 /** Join lines that share an end point into longer lines, so the simplified network keeps no seams. */
 export function mergeLines(lines) {
@@ -169,7 +169,7 @@ export function simplify(coords, tolerance = SIMPLIFY_M) {
 }
 
 /** Current wilaya codes a road's ways run through, by carriageway length. */
-function wilayasCrossed(ways) {
+export function wilayasCrossed(ways) {
   const km = new Map();
   for (const w of ways)
     for (let i = 1; i < w.coords.length; i++) {
