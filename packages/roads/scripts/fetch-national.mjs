@@ -5,7 +5,8 @@
 // the numbers a secondary list of national routes confirms, plus the numbers the
 // décrets since 2002 create. Geometry comes from OpenStreetMap: every highway way
 // whose `ref` names an RN number, captured once into
-// sources/roads/osm-national-roads.json. A number OSM tags that neither the list
+// sources/roads/osm-national-roads.json, plus the ways without a ref that close a cut
+// (sources/roads/osm-national-gaps.json, from find-national-gaps.mjs). A number OSM tags that neither the list
 // nor a décret has is left out and reported, never shipped.
 //
 // Décret 26-379 (16 Nov 2026) also takes stretches out of the network by kilometre
@@ -84,17 +85,18 @@ export function names(number) {
   return { name: `Route nationale ${number}`, name_ar: `الطريق الوطني رقم ${ar}`, name_en: `National Road ${number}` };
 }
 
+export const pickTags = (tags = {}) => Object.fromEntries(TAGS.filter((k) => k in tags).map((k) => [k, tags[k]]));
+
 /**
  * The trimmed projection the build reads: way ids, the tags it uses, and the line
  * as one "lng,lat lng,lat" string at 5 decimals (about 1 m, far under SIMPLIFY_M),
  * which keeps the capture of ~18,000 ways under the store's 20 MB.
  */
 export function project(overpass) {
-  const pick = (tags = {}) => Object.fromEntries(TAGS.filter((k) => k in tags).map((k) => [k, tags[k]]));
   const r5 = (v) => Math.round(v * 1e5) / 1e5;
   const ways = (overpass.elements ?? [])
     .filter((e) => e.type === "way" && e.geometry?.length >= 2)
-    .map((e) => ({ id: e.id, tags: pick(e.tags), line: e.geometry.map((p) => `${r5(p.lon)},${r5(p.lat)}`).join(" ") }))
+    .map((e) => ({ id: e.id, tags: pickTags(e.tags), line: e.geometry.map((p) => `${r5(p.lon)},${r5(p.lat)}`).join(" ") }))
     .sort((a, b) => a.id - b.id);
   return { osm_base: overpass.osm3s?.timestamp_osm_base ?? null, ways };
 }
@@ -232,17 +234,23 @@ const sortNumbers = (a, b) => parseInt(a) - parseInt(b) || (a < b ? -1 : a > b ?
  * Select and group the ways of every shipped RN number. `military` is the
  * landuse=military outlines of the Motorway capture: a way with a vertex inside
  * one stays off the map, as for Motorways (military.mjs). A simplified line that would
- * cut across an outline keeps its full detail instead.
+ * cut across an outline keeps its full detail instead. `gaps` is the capture of
+ * find-national-gaps.mjs: each of its ways names in `roads` the numbers it belongs to.
  */
-export function build(capture, military = [], list = LIST) {
+export function build(capture, military = [], list = LIST, gaps = { roads_osm_base: capture.osm_base, ways: [], open: [], closed: 0, military: 0 }) {
+  // Gaps found against an older pull would draw a stretch twice once its ways are split or retagged.
+  if (gaps.roads_osm_base !== capture.osm_base)
+    throw new Error(`The gaps were found against the National roads of ${gaps.roads_osm_base}, not ${capture.osm_base}: run find-national-gaps.mjs again.`);
   const shipped = shippedNumbers(list);
   const rings = militaryRings(military);
   const inMilitary = (way) => vertexInMilitary(way.coords, rings);
 
-  const report = { osm_base: capture.osm_base, not_road: {}, excluded_military: [], unconfirmed: {}, unreadable: [], missing: [], not_applied: list.not_applied };
+  const report = { osm_base: capture.osm_base, not_road: {}, excluded_military: [], unconfirmed: {}, unreadable: [], missing: [], not_applied: list.not_applied, gaps };
   const byNumber = new Map();
-  for (const way of capture.ways.map(readWay)) {
-    const numbers = rnNumbers(way);
+  // A mapper may have added the ref since: the tagged way wins over the gap entry.
+  const tagged = new Set(capture.ways.map((w) => w.id));
+  for (const way of [...capture.ways, ...gaps.ways.filter((w) => !tagged.has(w.id))].map(readWay)) {
+    const numbers = way.roads ?? rnNumbers(way);
     if (!numbers.length) {
       if (looksRn(way.tags.ref)) report.unreadable.push({ way: way.id, ref: way.tags.ref });
       continue;
@@ -337,6 +345,24 @@ function emit({ records, report }, retrieved) {
   writeFileSync(join(PKG_DIR, "OSM-REPORT-NATIONAL.md"), reportMarkdown(records, report));
 }
 
+const OPEN_KM = 0.1;
+const OPEN_REASON = {
+  shared: "runs along another National road",
+  other: "the road between carries another number (motorway, wilaya road) or is a side road",
+  indirect: "the main road between goes a long way round",
+  between: "an unnumbered stretch between two other National roads, so nothing says which road it belongs to",
+  no_road: "no trunk to tertiary road between in OSM",
+};
+
+function gapLines(ways) {
+  const byRoad = new Map();
+  for (const w of ways) for (const n of w.roads) byRoad.set(n, [...(byRoad.get(n) ?? []), w]);
+  return [...byRoad].sort(([a], [b]) => sortNumbers(a, b)).map(([n, list]) => {
+    const km = Math.round(list.reduce((sum, w) => sum + wayKm(readWay(w)), 0) * 10) / 10;
+    return `- RN ${n}: ${km} km (${list.length === 1 ? "way" : "ways"} ${list.map((w) => w.id).join(", ")})`;
+  });
+}
+
 function reportMarkdown(records, report) {
   return [
     "# OpenStreetMap report: National roads",
@@ -369,6 +395,21 @@ function reportMarkdown(records, report) {
       ? report.strays.map((s) => `- ${s.ref}: ${s.km} km${s.wilaya_codes.length ? ` in wilaya ${s.wilaya_codes.join(", ")}` : " outside Algeria"} (${s.ways.length === 1 ? "way" : "ways"} ${s.ways.join(", ")})`)
       : ["None."]),
     "",
+    "## Ways with no RN ref that close a cut",
+    "",
+    `Main-road ways without a \`ref\` that join two pieces of a National road, found in the OSM extract of ${report.gaps.osm_base} by \`scripts/find-national-gaps.mjs\`. They are drawn as part of the road; adding the ref in OSM is the lasting fix. ${report.gaps.closed} cuts closed this way.`,
+    "",
+    ...gapLines(report.gaps.ways),
+    "",
+    "## Cuts left open",
+    "",
+    `Cuts of ${OPEN_KM} km or more that no untagged main road closes. A cut along another National road shows no gap on the map: that road's line is there. ${report.gaps.military} more run through a military area and are only counted.`,
+    "",
+    ...["shared", "between", "other", "indirect", "no_road"].flatMap((reason) => {
+      const list = report.gaps.open.filter((o) => o.reason === reason && o.km >= OPEN_KM);
+      return list.length ? [`- ${OPEN_REASON[reason]}: ${list.map((o) => `RN ${o.number} (${o.km} km)`).join(", ")}`] : [];
+    }),
+    "",
     "## Stretches décret 26-379 takes out of the network",
     "",
     "Located by kilometre point only, which OSM does not carry, so not cut from the lines.",
@@ -400,9 +441,10 @@ async function main() {
       note: "Trimmed projection: every highway way in Algeria whose ref names an RN number (id, the tags the build reads, line as a \"lng,lat lng,lat\" string at 5 decimals). Query: QUERY in packages/roads/scripts/fetch-national.mjs, run on overpass-turbo.",
     });
   }
-  const retrieved = captureMeta("roads", "osm-national-roads").retrieved;
+  // The oldest of the two pulls: the package is only as fresh as that one.
+  const retrieved = ["osm-national-roads", "osm-national-gaps"].map((name) => captureMeta("roads", name).retrieved).sort()[0];
   const military = readCapture("roads", "osm-motorways").military;
-  const built = build(capture, military);
+  const built = build(capture, military, LIST, readCapture("roads", "osm-national-gaps"));
   emit(built, retrieved);
   console.log(`  ${built.records.length} National roads, ${built.report.network_km} km; missing ${built.report.missing.join(" ")}; unconfirmed ${Object.keys(built.report.unconfirmed).join(" ")}`);
 }

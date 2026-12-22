@@ -7,6 +7,14 @@
     "sha256": "7d0a48b4715ac4354f63af0b38360a1e542f2092887efb1b10fd36929b8e6405",
     "url": "https://overpass-api.de/api/interpreter"
   },
+  "osm-national-gaps": {
+    "bytes": 667057,
+    "note": "Ways without an RN ref that close a cut in a National road (`roads`: the numbers each one closes), and the cuts left open with the reason. Found by packages/roads/scripts/find-national-gaps.mjs in the Geofabrik Algeria extract; the rules are in its header. Geofabrik keeps only the latest extract, so a new run can choose other ways; the package builds from this capture. Tied to the osm-national-roads pull in `roads_osm_base`: refresh both together.",
+    "records": 1512,
+    "retrieved": "2026-12-22",
+    "sha256": "56fc89b7c0988e43b6c94f39ef70bdd8acb47cd9fd8c5c821c5f7e0b0ec9e5f3",
+    "url": "https://download.geofabrik.de/africa/algeria.html"
+  },
   "osm-national-roads": {
     "bytes": 11593128,
     "note": "Trimmed projection: every highway way in Algeria whose ref names an RN number (id, the tags the build reads, line as a \"lng,lat lng,lat\" string at 5 decimals). Query: QUERY in packages/roads/scripts/fetch-national.mjs, run on overpass-turbo.",

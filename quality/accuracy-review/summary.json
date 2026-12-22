@@ -268,7 +268,7 @@
     },
     {
       "path": "packages/roads/data/metadata.json",
-      "sha256": "74414703e0592cccc5e6ee5f05a6f6685c98498d0c2d5fa60bcb789a9b157953"
+      "sha256": "c7ea0f90290046c942242f8cc89a9bc3761081a05bcbf09957d7e6f0f42fd282"
     },
     {
       "path": "packages/roads/data/motorways.json",
@@ -276,7 +276,7 @@
     },
     {
       "path": "packages/roads/data/national-roads.json",
-      "sha256": "459f074282f15551aeabe94d9d4ac3a8506e984aad2e69b6ee60ba5035347c14"
+      "sha256": "70ee1535c3cef0aa507cac2a42d33e25f663f99b1ba7a2c4648bb3db43d38579"
     },
     {
       "path": "packages/roads/data/road-works.json",
@@ -2034,6 +2034,13 @@
             "retrieved": "2026-12-19"
           },
           {
+            "key": "road-works-press",
+            "name": "Ministry of Public Works and ADA statements, as reported by the press (cited on each record)",
+            "license": "Facts only, each report credited",
+            "evidence_type": "official",
+            "retrieved": "2026-12-21"
+          },
+          {
             "key": "decret-02-185",
             "name": "Décret exécutif n° 02-185 du 26 mai 2002 (JORADP n° 38), classement de certaines voies en routes nationales",
             "url": "https://www.joradp.dz/FTP/jo-francais/2002/F2002038.pdf",
@@ -2064,17 +2071,10 @@
             "license": "Official journal text, factual (credit)",
             "evidence_type": "official",
             "retrieved": "2026-12-19"
-          },
-          {
-            "key": "road-works-press",
-            "name": "Ministry of Public Works and ADA statements, as reported by the press (cited on each record)",
-            "license": "Facts only, each report credited",
-            "evidence_type": "official",
-            "retrieved": "2026-12-21"
           }
         ],
         "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
-        "updated": "2026-12-21",
+        "updated": "2026-12-22",
         "motorways": 8,
         "osm_base": "2026-12-19T16:35:02Z",
         "national_roads": 198,

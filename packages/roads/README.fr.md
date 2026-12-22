@@ -32,7 +32,7 @@ a2.wilaya_codes;                             // ["09", "10", "16", ...] 12 wilay
 a2.geometry;                                 // MultiLineString, prête pour une couche de carte
 
 const rn = roads.nationalRoads();       // 198
-roads.nationalRoadByRef("RN 5");        // Alger - Constantine, 422,7 km
+roads.nationalRoadByRef("RN 5");        // Alger - Constantine, 428,8 km
 
 roads.roadWorks();                      // 10 routes en travaux, avec des faits datés
 ```
@@ -64,10 +64,10 @@ liste chaque coupe et chaque écart relevé lors de la dernière extraction.
 
 ## Routes nationales
 
-198 routes nationales, de la RN 1 à la RN 127, 31 757 km au total, réparties sur les 69 wilayas.
+198 routes nationales, de la RN 1 à la RN 127, 32 067 km au total, réparties sur les 69 wilayas.
 Chaque route a son numéro, son nom en français, en arabe et en anglais, les wilayas qu'elle
 traverse et son tracé d'après OpenStreetMap, simplifié à 50 m pour que tout le réseau
-tienne dans un seul fichier GeoJSON de 1,2 Mo. `measured_km` est calculé avant la simplification.
+tienne dans un seul fichier GeoJSON de 1,5 Mo. `measured_km` est calculé avant la simplification.
 
 Une route n'est livrée que si son numéro est confirmé, soit par le décret exécutif qui l'a créée
 (02-185, 11-21, 24-201 ou 26-379, nommé dans `classified_by`), soit par notre liste vérifiée
@@ -79,6 +79,11 @@ confirmés n'ont pas encore de ligne OSM, dont la RN 128 et la RN 129.
 Quelques ways OSM portent le numéro d'une route loin de la route elle-même : moins de 2 km
 au total et à plus de 50 km du reste du tracé, comme six courts ways à Oran étiquetés RN 24.
 Ils sont écartés du tracé, de `osm_ways` et de `measured_km` ; le rapport les liste aussi.
+
+Certains tronçons ne portent aucun numéro dans OSM, ce qui coupait le tracé. Quand une route
+principale sans numéro relie directement les deux bouts d'une coupure, nous la dessinons
+comme partie de la route : 1 512 ways, listés dans le rapport. La coupure reste ouverte quand
+la route intermédiaire porte un autre numéro, fait un long détour ou traverse une zone militaire.
 
 Le décret exécutif 26-379 retire aussi 33 tronçons du réseau, pour la plupart en traversée de ville,
 définis par point kilométrique. Les tracés les contiennent encore ; le rapport les liste un par un.

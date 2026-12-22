@@ -32,7 +32,7 @@ a2.wilaya_codes;                             // ["09", "10", "16", ...] 12 wilay
 a2.geometry;                                 // MultiLineString, ready for a map layer
 
 const rn = roads.nationalRoads();       // 198
-roads.nationalRoadByRef("RN 5");        // Algiers - Constantine, 422.7 km
+roads.nationalRoadByRef("RN 5");        // Algiers - Constantine, 428.8 km
 
 roads.roadWorks();                      // 10 roads under construction, with dated facts
 ```
@@ -64,10 +64,10 @@ lists every cut and every mismatch found in the last pull.
 
 ## National roads
 
-198 National roads, RN 1 to RN 127, 31,757 km in all, across the 69 wilayas.
+198 National roads, RN 1 to RN 127, 32,067 km in all, across the 69 wilayas.
 Each record has its number, its name in French, Arabic and English, the wilayas it
 crosses, and its line from OpenStreetMap, simplified to 50 m so the whole network
-fits in one 1.2 MB GeoJSON file. `measured_km` is taken before simplification.
+fits in one 1.5 MB GeoJSON file. `measured_km` is taken before simplification.
 
 A road ships only when its number is confirmed, by the décret that created it
 (02-185, 11-21, 24-201 or 26-379, named in `classified_by`) or by our checked list
@@ -79,6 +79,11 @@ confirmed numbers have no OSM line yet, RN 128 and RN 129 among them.
 A few OSM ways carry a road's number far from the road itself: under 2 km in all and
 more than 50 km from the rest of it, such as six short ways in Oran tagged RN 24. They
 are left out of the line, `osm_ways` and `measured_km`; the report lists them too.
+
+Some stretches carry no number in OSM, which used to cut the line. Where an unnumbered
+main road directly joins the two ends of a cut, we draw it as part of the road: 1,512
+ways, listed in the report. A cut stays open where the road between carries another
+number, takes a long detour or crosses a military area.
 
 Décret 26-379 also takes 33 stretches out of the network, most of them inside towns,
 set by kilometre point. The lines still include them; the report lists each one.
