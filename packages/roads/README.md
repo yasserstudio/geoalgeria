@@ -252,7 +252,13 @@ Code is [MIT](LICENSE). Geometry is © OpenStreetMap contributors, under the
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/). The numbering facts come from
 the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA):
 credit both when you reuse them. National road numbers come from the décrets listed
-above: credit the Journal Officiel (JORADP). Full terms in [LICENSE](LICENSE).
+above: credit the Journal Officiel (JORADP). Facts on roads under construction come from
+ADA and the Ministry of Public Works, some through the press: credit the source linked on
+the record. Full terms in [LICENSE](LICENSE).
+
+You can use the data in any project, commercial ones included. If you publish a modified
+version of the database, keep it under the ODbL. A map or image made from it can have its
+own licence, with the credit shown.
 
 [Browse all packages →](https://geoalgeria.com/data)
 

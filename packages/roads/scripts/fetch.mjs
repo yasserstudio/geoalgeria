@@ -298,7 +298,7 @@ function emit({ records, report }, retrieved) {
       { key: "ada", name: "Algérienne des Autoroutes (ADA)", url: "https://ada.dz", license: "Factual public listing (ADA), credited", evidence_type: "official", retrieved: "2026-12-18" },
       { key: "osm", name: "OpenStreetMap", url: "https://www.openstreetmap.org/copyright", license: "ODbL-1.0", evidence_type: "crowdsourced", retrieved },
     ],
-    license: "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
+    license: "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), facts on roads under construction from ADA and the Ministry of Public Works, some as reported by the press, all credited",
     updated: retrieved,
     motorways: records.length,
     osm_base: report.osm_base,

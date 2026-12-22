@@ -255,7 +255,13 @@ Le code est sous [MIT](LICENSE). La géométrie est © contributeurs OpenStreetM
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/). Les faits de numérotation viennent de
 l'arrêté du 29 mars 2022 (JORADP n° 36) et d'Algérienne des Autoroutes (ADA) :
 citez les deux en cas de réutilisation. Les numéros des routes nationales viennent des décrets
-cités plus haut : citez le Journal officiel (JORADP). Conditions complètes dans [LICENSE](LICENSE).
+cités plus haut : citez le Journal officiel (JORADP). Les faits sur les routes en travaux
+viennent de l'ADA et du ministère des Travaux publics, parfois par la presse : citez la source
+liée à l'enregistrement. Conditions complètes dans [LICENSE](LICENSE).
+
+Vous pouvez utiliser les données dans tout projet, même commercial. Si vous publiez une version
+modifiée de la base de données, gardez-la sous ODbL. Une carte ou une image produite à partir
+des données peut avoir sa propre licence, à condition d'afficher les crédits.
 
 [Voir tous les paquets →](https://geoalgeria.com/data)
 
