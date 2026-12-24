@@ -2,7 +2,7 @@
   "name": "@geoalgeria/roads",
   "version": "0.0.0",
   "type": "module",
-  "description": "Algeria's 8 numbered motorways (A1, A2, A3, A20, A60, A62, A100, A102) as lines: the Arrêté of 29 March 2022 numbering and lengths, OpenStreetMap geometry cut to each classified section, names in French, Arabic and English, wilaya codes. Also 198 National roads (routes nationales) from OpenStreetMap, 21 of them with the décret that classified them. JSON, CSV, GeoJSON, TypeScript.",
+  "description": "Algeria's 8 numbered motorways (A1, A2, A3, A20, A60, A62, A100, A102) as lines: the Arrêté of 29 March 2022 numbering and lengths, OpenStreetMap geometry cut to each classified section, names in French, Arabic and English, wilaya codes. Also 198 National roads (routes nationales) from OpenStreetMap, 21 of them with the décret that classified them, and 10 roads under construction with dated official facts. JSON, CSV, GeoJSON, TypeScript.",
   "main": "index.js",
   "types": "types/index.d.ts",
   "exports": {

@@ -17,7 +17,7 @@ main axes A1, A2 and A3, and the five link motorways A20, A60, A62, A100 and A10
 Each one carries its official number, its name and end points in French, Arabic
 and English, the wilayas it crosses, and its drawn path from OpenStreetMap:
 1,421 km of motorway across 23 wilayas. The package also ships 198 National
-roads (routes nationales), drawn the same way. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
+roads (routes nationales), drawn the same way, and 10 roads under construction. Part of [GeoAlgeria](https://github.com/yasserstudio/geoalgeria).
 
 ```bash
 npm install @geoalgeria/roads
@@ -32,7 +32,9 @@ a2.wilaya_codes;                             // ["09", "10", "16", ...] 12 wilay
 a2.geometry;                                 // MultiLineString, ready for a map layer
 
 const rn = roads.nationalRoads();       // 198
-roads.nationalRoadByRef("RN 5");        // Algiers - Constantine, 422.7 km
+roads.nationalRoadByRef("RN 5");        // Algiers - Constantine, 428.8 km
+
+roads.roadWorks();                      // 10 roads under construction, with dated facts
 ```
 
 ## What you can build
@@ -62,10 +64,10 @@ lists every cut and every mismatch found in the last pull.
 
 ## National roads
 
-198 National roads, RN 1 to RN 127, 31,757 km in all, across the 69 wilayas.
+198 National roads, RN 1 to RN 127, 32,067 km in all, across the 69 wilayas.
 Each record has its number, its name in French, Arabic and English, the wilayas it
 crosses, and its line from OpenStreetMap, simplified to 50 m so the whole network
-fits in one 1.2 MB GeoJSON file. `measured_km` is taken before simplification.
+fits in one 1.5 MB GeoJSON file. `measured_km` is taken before simplification.
 
 A road ships only when its number is confirmed, by the décret that created it
 (02-185, 11-21, 24-201 or 26-379, named in `classified_by`) or by our checked list
@@ -77,6 +79,11 @@ confirmed numbers have no OSM line yet, RN 128 and RN 129 among them.
 A few OSM ways carry a road's number far from the road itself: under 2 km in all and
 more than 50 km from the rest of it, such as six short ways in Oran tagged RN 24. They
 are left out of the line, `osm_ways` and `measured_km`; the report lists them too.
+
+Some stretches carry no number in OSM, which used to cut the line. Where an unnumbered
+main road directly joins the two ends of a cut, we draw it as part of the road: 1,512
+ways, listed in the report. A cut stays open where the road between carries another
+number, takes a long detour or crosses a military area.
 
 Décret 26-379 also takes 33 stretches out of the network, most of them inside towns,
 set by kilometre point. The lines still include them; the report lists each one.
@@ -101,6 +108,61 @@ set by kilometre point. The lines still include them; the report lists each one.
 The French name follows the official form. `name_ar` and `name_en` are ours, marked
 `"translation"`.
 
+## Roads under construction
+
+10 motorway-class roads being built: nine link motorways and the first part of the
+4th Algiers ring road. They count in neither the Motorway nor the National road total.
+Do not add their lengths to the Motorways: the 100 km of the Béjaïa road include the 52 km of A20.
+
+| Road | Whole road, km | Finished, km | Works | Works as of |
+| --- | ---: | ---: | --- | --- |
+| Pénétrante Djen Djen - El Eulma | 110 | 27 | In progress | 2026-04-18 |
+| Pénétrante Batna - Chelghoum Laïd | 62 | 20.9 | In progress | 2026-09-09 |
+| Pénétrante Tizi Ouzou - Djebahia | 48 | 15 | In progress | 2025-11-04 |
+| Pénétrante Skikda - El Harrouch | 31 | 0 | Stopped | 2026-02-09 |
+| Pénétrante de Guelma | 36 | 0 | Stopped | 2026-02-14 |
+| Pénétrante Sig - Mascara | 43 | 22.7 | In progress | 2025-08-05 |
+| 4e rocade d'Alger, Khemis Miliana - Berrouaghia | 67 | 27 | In progress | 2026-01-13 |
+| Pénétrante de Béjaïa | 100 | 89 | In progress | 2026-03-12 |
+| Pénétrante de Ghazaouet | 41 | 11.6 | In progress | 2026-08-16 |
+| Pénétrante de Ténès, Bouzghaia - Oued Sly | 25 | 0 | Stopped | 2026-01-13 |
+
+A road is listed only with both a line OpenStreetMap draws as under construction and an
+official source: Algérienne des Autoroutes (ADA), or the Ministry of Public Works as the
+press reported it. `length_km` is the official length of the whole road. The geometry
+covers the part still drawn as under construction, `drawn_km` long. OpenStreetMap can lag
+behind an opening, so the finished and drawn lengths do not always add up to the whole.
+
+Every fact has its date; each finished section carries its own. `progress_pct` is null when no official figure is published, and
+there is no expected opening date. Planned roads stay out. The list is checked again at each data release, and a road that has
+fully opened leaves it. [`OSM-REPORT-WORKS.md`](OSM-REPORT-WORKS.md) lists what
+OpenStreetMap draws as under construction and this list leaves out.
+
+```json
+{
+  "id": "djen-djen-el-eulma",
+  "name": "Pénétrante Djen Djen - El Eulma",
+  "name_ar": "منفذ جن جن - العلمة",
+  "name_en": "Djen Djen - El Eulma Link Motorway",
+  "length_km": 110,
+  "finished_sections": [
+    { "km": 14, "as_of": "2025-01-21", "source": "mtp-2025-01-22" },
+    { "km": 13, "as_of": "2025-01-21", "source": "mtp-2025-01-23" }
+  ],
+  "progress_pct": 68,
+  "progress_date": "2026-11-12",
+  "works_status": "in_progress",
+  "works_status_date": "2026-04-18",
+  "drawn_km": 85.2,
+  "wilaya_codes": ["18", "19", "43"],
+  "osm_ways": [],
+  "sources": [{ "key": "aps-2026-11-12", "title": "APS, …", "url": "https://…" }],
+  "geometry": { "type": "MultiLineString", "coordinates": [] }
+}
+```
+
+The French names follow ADA's usage; `name_ar` and `name_en` are ours, marked `"translation"`.
+
 ## Formats
 
 The npm package ships JSON, CSV and GeoJSON, with types:
@@ -114,11 +176,14 @@ const all: Motorway[] = roads.motorways();
 data/
   motorways.json                  # 8 motorways, geometry included
   national-roads.json             # 198 National roads, geometry included
+  road-works.json                 # 10 roads under construction, geometry included
   metadata.json                   # sources, counts, licence, OSM snapshot times
   csv/motorways.csv               # one row each, no geometry (osm_way_count instead)
   csv/national-roads.csv          # one row each, no geometry
+  csv/road-works.csv              # one row each, no geometry
   geojson/motorways.geojson       # MultiLineString features
   geojson/national-roads.geojson  # MultiLineString features, no osm_ways
+  geojson/road-works.geojson      # MultiLineString features, no osm_ways
 ```
 
 No install needed for a quick look:
@@ -176,6 +241,10 @@ publishes no Arabic or English, so `name_ar`, `name_en`, `start_ar`, `start_en`,
 - **National road lines:** OpenStreetMap ways whose `ref` carries an RN number,
   pulled on the date in `metadata.json` (`national_roads_osm_base`). Rebuild with
   `node scripts/fetch-national.mjs --cache`.
+- **Roads under construction:** facts from ADA and the Ministry of Public Works, with a
+  link on each record, kept in [`scripts/road-works-2026.json`](scripts/road-works-2026.json).
+  Lines from OpenStreetMap ways tagged `highway=construction`, as of `road_works_osm_base`
+  in `metadata.json`. Rebuild with `node scripts/fetch-works.mjs --cache`.
 
 ## Licence & attribution
 
@@ -183,7 +252,13 @@ Code is [MIT](LICENSE). Geometry is © OpenStreetMap contributors, under the
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/). The numbering facts come from
 the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA):
 credit both when you reuse them. National road numbers come from the décrets listed
-above: credit the Journal Officiel (JORADP). Full terms in [LICENSE](LICENSE).
+above: credit the Journal Officiel (JORADP). Facts on roads under construction come from
+ADA and the Ministry of Public Works, some through the press: credit the source linked on
+the record. Full terms in [LICENSE](LICENSE).
+
+You can use the data in any project, commercial ones included. If you publish a modified
+version of the database, keep it under the ODbL. A map or image made from it can have its
+own licence, with the credit shown.
 
 [Browse all packages →](https://geoalgeria.com/data)
 

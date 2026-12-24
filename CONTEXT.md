@@ -210,6 +210,11 @@ _Translations_: FR **route nationale**; AR **الطريق الوطني**.
 _Avoid_: highway, road, route, RN (alone, in prose)
 _Note_: A Motorway is never also a National road here, even where OSM tags a way with both numbers.
 
+**Road under construction**:
+A motorway-class road being built, drawn as one MultiLineString (`@geoalgeria/roads`, `roadWorks()`). It ships only with two proofs: OSM ways tagged `highway=construction` and an official source, ADA or the Ministry of Public Works as the press reported it. It carries dated facts only: the whole road's official length, its finished sections, a progress figure when one is published, and whether the works are in progress or stopped. It never counts in the Motorway or National road totals, and leaves the list once it has opened in full.
+_Translations_: FR **route en travaux**; AR **طريق قيد الإنجاز**.
+_Avoid_: project, planned road (a road only planned never ships), future motorway, road work (in prose)
+
 **Listed stop**:
 One name in an Operator's published ordered list of stops for a Line, kept in the Operator's order. It may be resolved to a Station, or remain a name only; it is never placed by guess.
 _Avoid_: stop, station (until resolved), halt

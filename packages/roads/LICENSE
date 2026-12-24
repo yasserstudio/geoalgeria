@@ -25,7 +25,7 @@ SOFTWARE.
 
 ## Data
 
-ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited
+ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), facts on roads under construction from ADA and the Ministry of Public Works, some as reported by the press, all credited
 
 The data is licensed under the Open Data Commons Open Database License (ODbL) 1.0:
 https://opendatacommons.org/licenses/odbl/1-0/
@@ -41,6 +41,10 @@ no open reuse licence is recorded for either.
 National road numbers and names: the décrets exécutifs n° 02-185, 11-21, 24-201 and
 26-379 (JORADP), listed with their links in data/metadata.json `sources`. Factual
 public sources, credited here.
+
+Roads under construction (lengths, finished sections, progress, works status): ADA and
+the Ministry of Public Works, some as reported by the press. Facts only, with a link to
+each source on the record; no open reuse licence is recorded for these sources.
 
 The Arabic and English names, starts and ends are our translations of the French
 text, marked `translation` in the data.
