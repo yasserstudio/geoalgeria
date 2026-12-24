@@ -1,6 +1,6 @@
 # Releasing
 
-GeoAlgeria publishes thirty packages to npm, **`geoalgeria`** (the dataset, kept
+GeoAlgeria publishes 31 packages to npm, **`geoalgeria`** (the dataset, kept
 unscoped as the flagship) plus **`@geoalgeria/poste`**, **`@geoalgeria/emploi`**,
 **`@geoalgeria/mobilis`**, **`@geoalgeria/telecom`**, **`@geoalgeria/aviation`**,
 **`@geoalgeria/banques`**, **`@geoalgeria/livraison`**, **`@geoalgeria/jeunesse`**,
@@ -17,11 +17,11 @@ unscoped as the flagship) plus **`@geoalgeria/poste`**, **`@geoalgeria/emploi`**
 (under the `@geoalgeria` org), using
 [Changesets](https://github.com/changesets/changesets) with a **"Version
 Packages" PR** and **staged Trusted Publishing** (the same flow as the GPC
-monorepo). Of these, `release.yml`'s automated staging lists **30**: the flagship
-`geoalgeria`, `@geoalgeria/telecom`, the 25 sector packages, the code-only
+monorepo). Of these, `release.yml`'s automated staging lists **31**: the flagship
+`geoalgeria`, `@geoalgeria/telecom`, the 26 sector packages, the code-only
 `@geoalgeria/normalize` (search keys, no data bundle) and, since **2026-09-30**,
 the two umbrellas **`@geoalgeria/transport`** and **`@geoalgeria/pharma`**.
-**All 30 stage today.** Two holdouts closed in sequence:
+**All 31 stage today.** Two holdouts closed in sequence:
 `@geoalgeria/normalize` because Trusted Publishing cannot claim a name npm has
 never seen, bootstrapped by hand on **2026-09-29**; and the umbrellas, which
 carry `workspace:` **runtime** deps and used to be published by hand with pnpm on
@@ -450,9 +450,9 @@ These are prerequisites the workflow can't do for you:
    > `@geoalgeria/transport` and `@geoalgeria/pharma` are bootstrapped and
    > already on npm, and they bump through CI like every other package.
    >
-   > **Owed (#658):** `@geoalgeria/roads` is a new name, not yet on npm. Bootstrap
-   > it and add its Trusted Publisher entry before the release that carries it:
-   > `@geoalgeria/transport` depends on it, so the umbrella cannot stage until it exists.
+   > **Done 2026-12-24:** `@geoalgeria/roads` 1.0.0 was published by hand and has its
+   > Trusted Publisher entry. It had to come before the version PR that carried it:
+   > `@geoalgeria/transport` depends on it, so the umbrella could not stage without it.
 3. **Trusted Publisher per package**: for each of the **31** packages the workflow
    stages (`geoalgeria`, `@geoalgeria/poste`, `@geoalgeria/emploi`, `@geoalgeria/mobilis`,
    `@geoalgeria/telecom`, `@geoalgeria/aviation`, `@geoalgeria/banques`,
@@ -465,7 +465,7 @@ These are prerequisites the workflow can't do for you:
    `@geoalgeria/buses`, `@geoalgeria/roads`, `@geoalgeria/industrie-pharmaceutique`, `@geoalgeria/pharmacies`,
    `@geoalgeria/ooredoo`, `@geoalgeria/protection-civile`, `@geoalgeria/normalize`,
    `@geoalgeria/transport`, `@geoalgeria/pharma`).
-   All but `@geoalgeria/roads` have an entry as of **2026-09-30**: `@geoalgeria/normalize` on
+   All 31 have an entry as of **2026-12-24**, when `@geoalgeria/roads` got its own: `@geoalgeria/normalize` on
    2026-09-29 (the grant attaches to an existing package, so its entry could only
    follow the bootstrap publish in step 2), then the two umbrellas on 2026-09-30
    when they joined the staged path. Only the unpublished

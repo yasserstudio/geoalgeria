@@ -437,7 +437,7 @@ reads as further along than it is.
 
 ## Transport
 
-- [ ] **`@geoalgeria/roads`: Motorways and National roads (#658, batch 2026-21).**
+- [x] **`@geoalgeria/roads`: Motorways and National roads (#658, batch 2026-21).**
   New package: the 8 Motorways the Arrêté of 29 March 2022 (JORADP n° 36) numbers,
   A1 to A102, as MultiLineString geometry from OpenStreetMap, 1,421 km across 23
   wilayas, names in en/fr/ar with a `*_source` on each. ADA numbering credited.
@@ -448,9 +448,7 @@ reads as further along than it is.
   construction line and an official source, every fact dated. Checked again at
   each data release; a road that has fully opened leaves the list.
   Named `roads` by Owner decision on 19 Dec (was `autoroutes`, never published).
-  Built on `feat/2026-21-autoroutes` and, for #688,
-  `feat/2026-22-roads-under-construction`; ships with the batch release once the
-  name is bootstrapped on npm (RELEASING.md, one-time setup step 2).
+  Released as 1.0.0 on 2026-12-24.
 
 - [x] **`@geoalgeria/buses` reviewed OSM route release (completed 2026-09-01).**
   The additive release preserves the 50 ETUSA Line ids and publishes the safe reviewed
@@ -675,7 +673,13 @@ reads as further along than it is.
 
 ## Recently closed
 
-- **Release batch 2026-20** (to publish on 2026-12-15, Version PR #393; data
+- **Release batch 2026-21** (2026-12-24, Version PR #447, merge `83fbb7b6`):
+  `@geoalgeria/roads` 1.0.0 (new), `@geoalgeria/aviation` 3.0.0 (Domestic
+  Airlines and domestic routes), `transport` 2.1.0, `buses` 2.5.0, `ecoles`
+  2.5.0, `pharmacies` 2.7.0, `tourisme` 2.3.0, `sante` 2.5.1, `banques` 2.2.1
+  and `cliniques` 1.4.1.
+
+- **Release batch 2026-20** (2026-12-16, Version PR #393; data
   main `61cb49b5` after #411 and #412): seven major bumps to 3.0.0
   (`geoalgeria`, `poste`, `mobilis`, `ooredoo`, `djezzy`, `emploi`,
   `gares-routieres`), because an address that only named a locality is now
