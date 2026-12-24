@@ -1,5 +1,20 @@
 # @geoalgeria/tourisme
 
+## 2.3.0
+
+### Minor Changes
+
+- 886cdfc: **Migration.** Seventeen records leave the package and their ids are retired for good. They are never reused and have no forward, because the places were removed rather than merged: `attraction-172`, `attraction-386`, `attraction-478`, `attraction-827`, `attraction-928`, `attraction-1174`, `attraction-1177`, `attraction-1188`, `historic-391`, `historic-744`, `lodging-422`, `lodging-1057`, `lodging-1058`, `lodging-1059`, `lodging-1064`, `lodging-1368` and `lodging-1598`. They are listed in `data/retired-ids.json`. If you hold one of these ids, it resolves to nothing by design.
+  
+  **Seventeen points whose name names no place are no longer published.** Each OpenStreetMap element was checked on the OSM API. The names were keyboard noise or fragments ("Hffvh", "Ne", "So", "Car m", "M RET", "Cette 1850 HMD", "Dr."), notes to self ("Rdv p1" to "Rdv p3", "beaux-parents"), a museum named after its own e-mail address ("venec"), and names that read as something other than the tag: a control post tagged as a viewpoint ("P_Contrôle"), a tax office and a slaughterhouse tagged as lodging ("Les impos", "Battoir") and a company tagged as a castle ("EPW-EREPEV"). One reads as a former anti-aircraft regiment ("ex 410 raa"). `packages/tourisme/scripts/build.mjs` keeps them out by OpenStreetMap element, and a data test fails if one of these names comes back with a refresh. The statue "Le Conjadeur" in Jijel, a bronze fisherman from 1888, was checked too and stays.
+  
+  Counts: 4,241 records, down from 4,258. Attractions 1,192 from 1,200, historic sites 1,176 from 1,178, lodging 1,564 from 1,571. Every record is still geocoded.
+
+### Patch Changes
+
+- 9a1e480: Hostels, guest houses, motels, chalets, apartments and an alpine hut now carry the phone and website their OpenStreetMap entry gives. Until now only hotels kept them. 48 lodging records gain a phone and 6 a website, read again from the OpenStreetMap API on 19 December 2026. Two guest houses list an email address as their website, so that value is left out.
+- 8b061e8: `lodging-574` now gives its website as `http://www.abc-hotel.net`. It was published without `http://`, so an app that used it as a link opened a broken address.
+
 ## 2.2.0
 
 ### Minor Changes
