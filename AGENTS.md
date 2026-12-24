@@ -93,10 +93,10 @@ refreshing a package: `blocked` means do not run the fetcher at all, and the
    **patch** = corrections).
 5. **Commit** with [Conventional Commits](https://www.conventionalcommits.org):
    `feat(emploi): ...`, `fix(dataset): ...`, `chore(ci): ...`.
-6. **Open a PR** to `main`. CI (Node 22 & 24) runs lockfile/audit/validate/smoke.
+6. **Open a PR** to `main`. CI (Node 22, 24 & 26) runs lockfile/audit/validate/smoke.
 
-Maintainers push small data fixes straight to `main` with a changeset; the
-release machinery below handles versioning either way.
+`main` is protected, so maintainers use a PR too. Data fixes need a changeset;
+the release machinery below handles versioning.
 
 ## Releasing (automated)
 

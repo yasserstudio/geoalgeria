@@ -21,20 +21,20 @@ reads as further along than it is.
 ## Aviation
 
 - [ ] **Scheduled flight duration per route.** Asked for on the route card and
-  refused, correctly: there is no duration field, and **0 of 148** routes in
-  `research/_flight-routes/route-dataset.json` carry one. The great-circle
+  refused, correctly: there is no duration field, and none of the 305 routes
+  in `@geoalgeria/aviation` 3.0.0 carries one. The great-circle
   duration check used during verification was computed and discarded. Deriving a
   duration from distance would put a fabricated number beside sourced ones. Wants
   scheduled block times collected per route from a citable source.
   _(logged 2026-07-28)_
 
-- [ ] **72 rows are `listed` rather than `verified`,** and 70 legs are
-  one-directional (an outbound with no recorded return). `listed` means a
-  published table names the carrier serving the pair without confirming Air
-  Algérie operates it. The screen + confirm pipeline exists now
+- [ ] **149 of 284 operating legs are `listed` rather than `verified`** (127 Air
+  Algérie, 22 Domestic Airlines), and 39 operating legs have no recorded return.
+  `listed` means a published table names the carrier serving the pair without
+  confirming the carrier operates it. The screen + confirm pipeline exists now
   (`research/_flight-routes/screen_returns_soar.py`, hypotheses only, then
   citable confirmation); open-ended collection, better run as background.
-  _(logged 2026-07-28, counts refreshed 2026-10-02)_
+  _(logged 2026-07-28, counts refreshed 2026-12-24)_
 
 - [x] **Settled: `blj-cdg` was Orly all along.** Three independent
   flight-tracking aggregators name ORY for both AH1120 and AH1121 and nothing
@@ -54,7 +54,7 @@ reads as further along than it is.
   plus an `as_of` bump at the next pass, not a correction to make now.
   _(logged 2026-09-27)_
 
-- [ ] **The winter programme's launch dates, to flip on the release-day pass.**
+- [x] **The winter programme's launch dates, to flip on the release-day pass.**
   Every row below is `planned` on the 2026-10-02 snapshot because its launch date
   is still ahead. Each flips to the operating collection only on a dated report
   that it flew, never because the date arrived: `alg-cky` / `cky-alg` (25 Oct),
@@ -96,7 +96,8 @@ reads as further along than it is.
   its outbound; `abv-los` mon to tue and `los-abv` thu to fri, off the rotation
   day onto their own departure day, both also gaining `AH 5354`; `mji-alg` its
   first flight number, `AH 4007`. This item is now RESOLVED: every row it listed
-  is operating.
+  is operating, except the Kuwait-Amman rotation and `alg-svo` / `svo-alg`, which
+  have their own entries below.
 
   `AS_OF` does NOT move, which corrects the 28 Oct plan: this pass read
   first-flight questions only, so Berlin's day, Doha and the Douala/Libreville
@@ -195,11 +196,10 @@ reads as further along than it is.
   was not observed on the 28 Nov read (`verification-2026-11-28.md`).
   _(logged 2026-10-09, updated 2026-11-28)_
 
-- [ ] **Carriers beyond Air Algérie.** v1 is deliberately one operator, which the
-  app's title and copy now have to caveat, since other carriers do fly nonstop
-  from Algeria. Widening it is mostly a collection question: the app's route card
-  already falls back to a bare code for any carrier with no mark on file.
-  _(logged 2026-07-28)_
+- [ ] **Foreign carriers.** `@geoalgeria/aviation` 3.0.0 covers Air Algérie and
+  Domestic Airlines. Foreign carriers also fly nonstop from Algeria and are not
+  collected yet; they are planned for batch 2026-22.
+  _(logged 2026-07-28, updated 2026-12-24)_
 
 ## Core dataset (geoalgeria)
 
@@ -620,11 +620,11 @@ reads as further along than it is.
   so it stages like every other package from here on.
   _(logged 2026-09-06, closed 2026-09-29)_
 
-- [ ] **Web adoption of `@geoalgeria/normalize`** (ticket #136), now that #134 has
+- [x] **Web adoption of `@geoalgeria/normalize`** (ticket #136), now that #134 has
   published, and after the core-extraction ticket #139. Replaces the live Web
   normalizer's three deviations (concatenated tokens, taa marbuta/alef
   maqsura folded into its only key, tatweel not stripped) with the package's
-  keys. _(logged 2026-09-06)_
+  keys. _(logged 2026-09-06, shipped 2026-10-03 in batch 2026-11)_
 
 ## Releases
 
@@ -663,11 +663,11 @@ reads as further along than it is.
   (`GEOALGERIA_DRY_RUN` locally) that renders the Discussion into the job summary
   and posts nothing.
 
-- [ ] **Umbrella release tag for the current state.** Per-package releases have
+- [x] **Umbrella release tag for the current state.** Per-package releases have
   kept up; the project-level tag has not. Manual, and worth doing at the next
   meaningful group of bumps rather than on its own.
   _(logged 2026-07-22; 2026-08-09 is that group: a new package (cliniques) plus
-  the app's health batch; pending the user cutting the tag per RELEASING.md)_
+  the app's health batch; resolved 2026-12-24: each batch now gets one project tag, first `2026.21`, ADR 0010)_
 
 ---
 
@@ -693,8 +693,8 @@ reads as further along than it is.
   `geoalgeria` 2.8.0 (wilaya outlines dissolved from the commune coverage,
   #388) and `@geoalgeria/pharmacies` 2.5.0; PyPI `geoalgeria` 0.2.3 on
   2026-12-07 (#391). Its tooling upgrades (#386) and three languages phase 1
-  (#387) merged on 2026-12-09 and release with batch 2026-20 (Version PR #393,
-  release planned 2026-12-15).
+  (#387) merged on 2026-12-09 and were released with batch 2026-20 (Version PR
+  #393, 2026-12-16).
 
 - **Release batch 2026-18** (2026-12-01, Version PR #374, merge `3179d172`):
   `geoalgeria` 2.7.0, `@geoalgeria/poste` 2.4.0, `@geoalgeria/telecom` 3.1.1,
