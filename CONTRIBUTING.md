@@ -16,7 +16,7 @@ This is a small monorepo:
 | `packages/emploi/` | `@geoalgeria/emploi` | employment agencies (ANEM: AWEM + ALEM) |
 | `packages/mobilis/` | `@geoalgeria/mobilis` | Mobilis agencies & approved points of sale (mobilis.dz) |
 | `packages/telecom/` | `@geoalgeria/telecom` | cross-operator 5G coverage (Djezzy, Mobilis, Ooredoo) |
-| `packages/aviation/` | `@geoalgeria/aviation` | civil airports with ICAO + IATA codes (ANAC + OurAirports) and the nonstop international route network |
+| `packages/aviation/` | `@geoalgeria/aviation` | civil airports with ICAO + IATA codes (ANAC + OurAirports) and the nonstop route network, international and domestic |
 | `packages/banques/` | `@geoalgeria/banques` | licensed banks, institutions & branches (RIB/SWIFT) |
 | `packages/livraison/` | `@geoalgeria/livraison` | delivery carriers & geocoded stop-desks |
 | `packages/jeunesse/` | `@geoalgeria/jeunesse` | youth establishments (Ministry of Youth and Sports) |
@@ -35,7 +35,7 @@ This is a small monorepo:
 | `packages/gares-routieres/` | `@geoalgeria/gares-routieres` | intercity bus stations, 74 SOGRAL gares routières, 52 wilayas, geocoded with surfaces from the archived SOGRAL registry plus current MAHATATI agency ids |
 | `packages/ferroviaire/` | `@geoalgeria/ferroviaire` | rail & urban transit, 691 train/tram/metro/aerial-tramway/gondola nodes (SNTF/SETRAM/SEMA), Wikidata + OSM composite, bilingual |
 | `packages/buses/` | `@geoalgeria/buses` | urban/suburban bus networks, 184 Lines, 76 shapes, 128 Directions and 1,599 Stations across 16 Operators |
-| `packages/roads/` | `@geoalgeria/roads` | numbered motorways, 8 Motorways (A1 to A102, Arrêté of 29 March 2022) as OSM lines |
+| `packages/roads/` | `@geoalgeria/roads` | roads as OSM lines, 8 Motorways (A1 to A102, Arrêté of 29 March 2022), 198 National roads, 10 roads under construction |
 | `packages/industrie-pharmaceutique/` | `@geoalgeria/industrie-pharmaceutique` | pharmaceutical manufacturers, 171 medicine & medical-device makers (Ministry of Pharmaceutical Industry), bilingual, geocoded |
 | `packages/pharmacies/` | `@geoalgeria/pharmacies` | pharmacies (officines), 3,807 geocoded, 67 wilayas (OpenStreetMap) |
 | `packages/ooredoo/` | `@geoalgeria/ooredoo` | Ooredoo stores, 572 EO/CSO/ESO with real coordinates (ooredoo.dz); completes the telecom retail trio |
