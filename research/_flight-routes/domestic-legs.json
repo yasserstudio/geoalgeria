@@ -1,0 +1,2089 @@
+[
+ {
+  "from": "ALG",
+  "to": "CZL",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6012": [
+    "tue",
+    "fri"
+   ],
+   "AH 6024": [
+    "thu"
+   ],
+   "AH 6026": [
+    "mon",
+    "thu",
+    "fri",
+    "sun"
+   ],
+   "AH 6102": [
+    "wed"
+   ],
+   "AH 6190": [
+    "mon",
+    "thu",
+    "fri",
+    "sun"
+   ],
+   "AH 6192": [
+    "mon",
+    "tue",
+    "fri",
+    "sun"
+   ],
+   "AH 6194": [
+    "mon",
+    "wed",
+    "thu",
+    "fri",
+    "sun"
+   ],
+   "AH 6324": [
+    "mon"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6012",
+   "AH 6024",
+   "AH 6026",
+   "AH 6102",
+   "AH 6190",
+   "AH 6192",
+   "AH 6194",
+   "AH 6196",
+   "AH 6258",
+   "AH 6324"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "AZR",
+  "to": "CZL",
+  "carrier": "AH",
+  "flight": "AH 6387",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "tue",
+   "thu",
+   "fri"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6387": [
+    "mon",
+    "tue",
+    "thu",
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6387"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6027": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sun"
+   ],
+   "AH 6191": [
+    "mon",
+    "thu",
+    "fri",
+    "sun"
+   ],
+   "AH 6193": [
+    "mon",
+    "tue",
+    "fri",
+    "sun"
+   ],
+   "AH 6195": [
+    "mon",
+    "wed",
+    "thu",
+    "fri",
+    "sun"
+   ],
+   "AH 6197": [
+    "wed"
+   ],
+   "AH 6325": [
+    "mon"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6027",
+   "AH 6191",
+   "AH 6193",
+   "AH 6195",
+   "AH 6197",
+   "AH 6259",
+   "AH 6325",
+   "AH 6791"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "AZR",
+  "carrier": "AH",
+  "flight": "AH 6386",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "tue",
+   "fri"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6386": [
+    "tue",
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6386"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "DJG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6354": [
+    "wed",
+    "sun"
+   ],
+   "AH 6356": [
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6354",
+   "AH 6356"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "ELG",
+  "carrier": "AH",
+  "flight": "AH 6166",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "thu"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6166": [
+    "thu"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6166"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "GHA",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6350": [
+    "wed"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6286",
+   "AH 6350"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "OGX",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6344": [
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6342",
+   "AH 6344"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": "AH 6169",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "tue",
+   "wed",
+   "thu",
+   "fri"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6169": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6169"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "TIN",
+  "carrier": "AH",
+  "flight": "AH 6348",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "thu"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6348": [
+    "mon",
+    "thu"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6348"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "TMR",
+  "carrier": "AH",
+  "flight": "AH 6352",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "fri",
+   "sun"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=1&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6352": [
+    "mon",
+    "fri",
+    "sun"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6352"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "DJG",
+  "to": "CZL",
+  "carrier": "AH",
+  "flight": "AH 6355",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "thu"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6355": [
+    "mon",
+    "thu"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6355"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "ELG",
+  "to": "CZL",
+  "carrier": "AH",
+  "flight": "AH 6167",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "fri"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6167": [
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6167"
+  ]
+ },
+ {
+  "from": "GHA",
+  "to": "CZL",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6351": [
+    "thu"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6351",
+   "AH 6533"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "CZL",
+  "carrier": "AH",
+  "flight": "AH 6168",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "tue",
+   "wed",
+   "thu",
+   "fri"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6168": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6168"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "TIN",
+  "to": "CZL",
+  "carrier": "AH",
+  "flight": "AH 6349",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "tue",
+   "fri"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6349": [
+    "tue",
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6349"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "TMR",
+  "to": "CZL",
+  "carrier": "AH",
+  "flight": "AH 6353",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "tue"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "AH 6353": [
+    "mon",
+    "tue"
+   ]
+  },
+  "lead_numbers": [
+   "AH 6353"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "CZL",
+  "carrier": "SF",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "SF 2110": [
+    "wed"
+   ],
+   "SF 2112": [
+    "thu"
+   ],
+   "SF 2116": [
+    "thu"
+   ],
+   "SF 2118": [
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "SF 2110",
+   "SF 2112",
+   "SF 2116",
+   "SF 2118"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "ALG",
+  "carrier": "SF",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=2&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "SF 2111": [
+    "mon",
+    "thu"
+   ],
+   "SF 2113": [
+    "fri"
+   ],
+   "SF 2119": [
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "SF 2111",
+   "SF 2113",
+   "SF 2117",
+   "SF 2119"
+  ],
+  "extra_sources": [
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr",
+   "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "TMX",
+  "carrier": "SF",
+  "flight": "SF 2302",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "fri"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "SF 2302": [
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "SF 2302"
+  ]
+ },
+ {
+  "from": "CZL",
+  "to": "VVZ",
+  "carrier": "SF",
+  "flight": "SF 2365",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "wed"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=4&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "SF 2365": [
+    "wed"
+   ]
+  },
+  "lead_numbers": [
+   "SF 2365"
+  ]
+ },
+ {
+  "from": "TMX",
+  "to": "CZL",
+  "carrier": "SF",
+  "flight": "SF 2303",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "fri"
+  ],
+  "source": "https://www.egsa-constantine.dz/programme_vols.php?jour=6&type_vol=Tous&lang=fr",
+  "basis": "czl-board",
+  "board_numbers": {
+   "SF 2303": [
+    "fri"
+   ]
+  },
+  "lead_numbers": [
+   "SF 2303"
+  ]
+ },
+ {
+  "from": "AAE",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6007/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6001",
+   "AH 6005",
+   "AH 6007",
+   "AH 6009",
+   "AH 6171",
+   "AH 6173",
+   "AH 6175",
+   "AH 6177",
+   "AH 6179",
+   "AH 6303"
+  ]
+ },
+ {
+  "from": "AAE",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": "AH 6164",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "thu",
+   "sat"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6164/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6164"
+  ]
+ },
+ {
+  "from": "AAE",
+  "to": "TMR",
+  "carrier": "AH",
+  "flight": "AH 6420",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "fri"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6420/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6420"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "AAE",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6170/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6000",
+   "AH 6006",
+   "AH 6008",
+   "AH 6170",
+   "AH 6172",
+   "AH 6174",
+   "AH 6176",
+   "AH 6178",
+   "AH 6302"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "AZR",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://us.trip.com/flights/status-ah6142/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6140",
+   "AH 6142",
+   "AH 6144",
+   "AH 6420",
+   "AH 6454",
+   "AH 6458",
+   "AH 6464",
+   "AH 6570",
+   "AH 6862"
+  ],
+  "extra_sources": [
+   "https://ph.trip.com/flights/status-ah6140/"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "BJA",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://us.trip.com/flights/status-ah6050/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6050",
+   "AH 6052"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "BLJ",
+  "carrier": "AH",
+  "flight": "AH 6038",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "wed",
+   "fri",
+   "sat"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6038/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6038"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "BSK",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://us.trip.com/flights/status-ah6040/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6040",
+   "AH 6042",
+   "AH 6044"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "CBH",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6136/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6132",
+   "AH 6136",
+   "AH 6148",
+   "AH 6840"
+  ],
+  "extra_sources": [
+   "https://ph.trip.com/flights/status-ah6132/"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "DJG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6294/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6292",
+   "AH 6294",
+   "AH 6312",
+   "AH 6472"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "ELU",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6250/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6250",
+   "AH 6252",
+   "AH 6254",
+   "AH 6552",
+   "AH 6756",
+   "AH 6950"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "GHA",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6200/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6200",
+   "AH 6202",
+   "AH 6236",
+   "AH 6530"
+  ],
+  "extra_sources": [
+   "https://ph.trip.com/flights/status-ah6202/"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "GJL",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6058/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6056",
+   "AH 6058"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "HME",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6228/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6220",
+   "AH 6222",
+   "AH 6224",
+   "AH 6226",
+   "AH 6228",
+   "AH 6372"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "LOO",
+  "carrier": "AH",
+  "flight": "AH 6070",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6070/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6070"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "OGX",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6216/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6216",
+   "AH 6218",
+   "AH 6228",
+   "AH 6240",
+   "AH 6304"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6180/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6100",
+   "AH 6106",
+   "AH 6108",
+   "AH 6110",
+   "AH 6112",
+   "AH 6180",
+   "AH 6182",
+   "AH 6184",
+   "AH 6186",
+   "AH 6332",
+   "AH 6580"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "QSF",
+  "carrier": "AH",
+  "flight": "AH 6212",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "wed",
+   "sat"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6212/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6212"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "TEE",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6032/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6030",
+   "AH 6032"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "TGR",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6266/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6222",
+   "AH 6266"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "TIN",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6146/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6138",
+   "AH 6146"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "TLM",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6116/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6116",
+   "AH 6118",
+   "AH 6120"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "TMR",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6234/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6230",
+   "AH 6232",
+   "AH 6234",
+   "AH 6238",
+   "AH 6288",
+   "AH 6892"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "TMX",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6156/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6156",
+   "AH 6160",
+   "AH 6162"
+  ]
+ },
+ {
+  "from": "AZR",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://us.trip.com/flights/status-ah6143/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6141",
+   "AH 6143",
+   "AH 6145",
+   "AH 6297",
+   "AH 6421",
+   "AH 6456",
+   "AH 6573"
+  ],
+  "extra_sources": [
+   "https://ph.trip.com/flights/status-ah6141/"
+  ]
+ },
+ {
+  "from": "AZR",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6391/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6385",
+   "AH 6386",
+   "AH 6391"
+  ]
+ },
+ {
+  "from": "BJA",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6053/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6051",
+   "AH 6053"
+  ]
+ },
+ {
+  "from": "BLJ",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6039/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6037",
+   "AH 6039"
+  ]
+ },
+ {
+  "from": "BSK",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6041/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6041",
+   "AH 6043",
+   "AH 6045"
+  ]
+ },
+ {
+  "from": "CBH",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6137/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6133",
+   "AH 6137"
+  ]
+ },
+ {
+  "from": "CBH",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": "AH 6389",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "fri",
+   "sat",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6389/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6389"
+  ]
+ },
+ {
+  "from": "DJG",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6295/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6232",
+   "AH 6295",
+   "AH 6472"
+  ]
+ },
+ {
+  "from": "DJG",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6412/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6407",
+   "AH 6410"
+  ]
+ },
+ {
+  "from": "ELG",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6409/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6319",
+   "AH 6409",
+   "AH 6521"
+  ]
+ },
+ {
+  "from": "ELU",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6255/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6252",
+   "AH 6255"
+  ]
+ },
+ {
+  "from": "GHA",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6201/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6201",
+   "AH 6203",
+   "AH 6238"
+  ]
+ },
+ {
+  "from": "GHA",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6381/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6381",
+   "AH 6412"
+  ]
+ },
+ {
+  "from": "GJL",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6059/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6057",
+   "AH 6059"
+  ]
+ },
+ {
+  "from": "HME",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6223/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 1801",
+   "AH 6221",
+   "AH 6223",
+   "AH 6225",
+   "AH 6227",
+   "AH 6229",
+   "AH 6373"
+  ],
+  "extra_sources": [
+   "https://ph.trip.com/flights/status-ah6229/"
+  ]
+ },
+ {
+  "from": "HME",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": "AH 6382",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "tue",
+   "wed",
+   "fri"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6382/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6382"
+  ]
+ },
+ {
+  "from": "IAM",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": "AH 6245",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "tue",
+   "wed",
+   "fri"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6245/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6245"
+  ]
+ },
+ {
+  "from": "INZ",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6297/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6297",
+   "AH 6299",
+   "AH 6464"
+  ]
+ },
+ {
+  "from": "LOO",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": "AH 6071",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "wed",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6071/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6071"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "AAE",
+  "carrier": "AH",
+  "flight": "AH 6165",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "thu",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6165/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6165"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6107/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 1227",
+   "AH 6103",
+   "AH 6107",
+   "AH 6109",
+   "AH 6111",
+   "AH 6181",
+   "AH 6183",
+   "AH 6185",
+   "AH 6187",
+   "AH 6333"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "AZR",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6390/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6384",
+   "AH 6387",
+   "AH 6390"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "CBH",
+  "carrier": "AH",
+  "flight": "AH 6388",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "wed",
+   "thu",
+   "sat",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6388/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6388"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "DJG",
+  "carrier": "AH",
+  "flight": "AH 6406",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "thu"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6406/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6406"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "ELU",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://us.trip.com/flights/status-ah6254/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6253",
+   "AH 6254"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "GHA",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6380/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6380",
+   "AH 6410"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "HME",
+  "carrier": "AH",
+  "flight": "AH 6383",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "wed",
+   "fri"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6383/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6383"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "TIN",
+  "carrier": "AH",
+  "flight": "AH 6392",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "tue",
+   "wed",
+   "fri",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6392/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6392"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "TMR",
+  "carrier": "AH",
+  "flight": "AH 6404",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "tue",
+   "thu",
+   "sat",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6404/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6404"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "TMX",
+  "carrier": "AH",
+  "flight": "AH 6378",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "wed",
+   "fri"
+  ],
+  "source": "https://us.trip.com/flights/status-ah6378/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6378"
+  ]
+ },
+ {
+  "from": "QSF",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": "AH 6213",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "wed",
+   "sat"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6213/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6213"
+  ]
+ },
+ {
+  "from": "TEE",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6033/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6031",
+   "AH 6033"
+  ]
+ },
+ {
+  "from": "TGR",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://us.trip.com/flights/status-ah6267/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6223",
+   "AH 6267"
+  ]
+ },
+ {
+  "from": "TIN",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6150/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6139",
+   "AH 6147",
+   "AH 6148"
+  ]
+ },
+ {
+  "from": "TIN",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": "AH 6393",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "wed",
+   "thu",
+   "sat"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6393/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6393"
+  ]
+ },
+ {
+  "from": "TLM",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6117/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6117",
+   "AH 6119",
+   "AH 6121"
+  ]
+ },
+ {
+  "from": "TMR",
+  "to": "AAE",
+  "carrier": "AH",
+  "flight": "AH 6421",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "sat"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6421/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6421"
+  ]
+ },
+ {
+  "from": "TMR",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6236/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 5322",
+   "AH 6231",
+   "AH 6235",
+   "AH 6236",
+   "AH 6240",
+   "AH 6292"
+  ],
+  "extra_sources": [
+   "https://ph.trip.com/flights/status-ah6238/"
+  ]
+ },
+ {
+  "from": "TMR",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": "AH 6405",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "wed",
+   "fri",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6405/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6405"
+  ]
+ },
+ {
+  "from": "TMX",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-ah6161/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6157",
+   "AH 6161"
+  ]
+ },
+ {
+  "from": "TMX",
+  "to": "ORN",
+  "carrier": "AH",
+  "flight": "AH 6379",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "wed",
+   "fri"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6379/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "AH 6379"
+  ]
+ },
+ {
+  "from": "VVZ",
+  "to": "ALG",
+  "carrier": "AH",
+  "flight": "AH 6251",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "thu"
+  ],
+  "source": "https://ph.trip.com/flights/status-ah6251/",
+  "basis": "trip.com",
+  "lead_numbers": []
+ },
+ {
+  "from": "AAE",
+  "to": "ALG",
+  "carrier": "SF",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-sf2133/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2101",
+   "SF 2133"
+  ]
+ },
+ {
+  "from": "AAE",
+  "to": "ELU",
+  "carrier": "SF",
+  "flight": "SF 2105",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "fri"
+  ],
+  "source": "https://ph.trip.com/flights/status-sf2105/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2105"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "AAE",
+  "carrier": "SF",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-sf2100/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2100",
+   "SF 2132"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "AZR",
+  "carrier": "SF",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-sf2320/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2320",
+   "SF 2322"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "CBH",
+  "carrier": "SF",
+  "flight": "SF 2382",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "wed",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-sf2382/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2382"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "ORN",
+  "carrier": "SF",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-sf2220/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2202",
+   "SF 2206",
+   "SF 2220",
+   "SF 2254"
+  ],
+  "extra_sources": [
+   "https://ph.trip.com/flights/status-sf2206/"
+  ]
+ },
+ {
+  "from": "ALG",
+  "to": "TIN",
+  "carrier": "SF",
+  "flight": "SF 2340",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "wed",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-sf2340/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2340"
+  ]
+ },
+ {
+  "from": "AZR",
+  "to": "ALG",
+  "carrier": "SF",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-sf2323/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2321",
+   "SF 2323"
+  ]
+ },
+ {
+  "from": "AZR",
+  "to": "ORN",
+  "carrier": "SF",
+  "flight": "SF 2352",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "sat"
+  ],
+  "source": "https://ph.trip.com/flights/status-sf2352/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2352"
+  ]
+ },
+ {
+  "from": "CBH",
+  "to": "ALG",
+  "carrier": "SF",
+  "flight": "SF 2383",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "wed",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-sf2383/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2383"
+  ]
+ },
+ {
+  "from": "ELU",
+  "to": "AAE",
+  "carrier": "SF",
+  "flight": "SF 2104",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "fri"
+  ],
+  "source": "https://ph.trip.com/flights/status-sf2104/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2104"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "ALG",
+  "carrier": "SF",
+  "flight": null,
+  "status": "active",
+  "evidence": "listed",
+  "days": null,
+  "source": "https://ph.trip.com/flights/status-sf2207/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2207",
+   "SF 2221",
+   "SF 2253",
+   "SF 2255"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "AZR",
+  "carrier": "SF",
+  "flight": "SF 2353",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "mon",
+   "sat"
+  ],
+  "source": "https://ph.trip.com/flights/status-sf2353/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2353"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "CBH",
+  "carrier": "SF",
+  "flight": "SF 2385",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "sun"
+  ],
+  "source": "https://us.trip.com/flights/status-sf2385/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2385"
+  ]
+ },
+ {
+  "from": "ORN",
+  "to": "TMR",
+  "carrier": "SF",
+  "flight": "SF 2317",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "fri"
+  ],
+  "source": "https://ph.trip.com/flights/status-sf2317/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2317"
+  ]
+ },
+ {
+  "from": "TIN",
+  "to": "ALG",
+  "carrier": "SF",
+  "flight": "SF 2341",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "wed",
+   "sun"
+  ],
+  "source": "https://ph.trip.com/flights/status-sf2341/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2341"
+  ]
+ },
+ {
+  "from": "TMR",
+  "to": "ORN",
+  "carrier": "SF",
+  "flight": "SF 2316",
+  "status": "active",
+  "evidence": "listed",
+  "days": [
+   "fri"
+  ],
+  "source": "https://ph.trip.com/flights/status-sf2316/",
+  "basis": "trip.com",
+  "lead_numbers": [
+   "SF 2316"
+  ]
+ }
+]

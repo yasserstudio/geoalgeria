@@ -315,6 +315,99 @@ VERIFIED = [
      "source": "https://www.lorraineaeroport.com/vols-destinations/oran/"},
     {"from": "ETZ", "to": "ORN", "flight": "AH 1185", "status": "seasonal",
      "source": "https://www.lorraineaeroport.com/vols-destinations/oran/"},
+    # Lyon, the five cities the 2026-12-18 board pass (#662) walked end to end.
+    # The airport's own flight board (its public flights JSON, read for 10 to 24
+    # Dec 2026) names "Air Algerie" (ICAO DAH) as operator, the AH number as the
+    # main flight number, not a codeshare, and no intermediate stop. Algeria to
+    # Lyon durations are observed takeoff to landing; Lyon to Algeria durations
+    # are the airport's own destination pages. All ratios 0.78 to 1.06. Days stay
+    # null: the board covered a holiday fortnight. Receipts in
+    # verification-2026-12-18-boards.md.
+    {"from": "AAE", "to": "LYS", "flight": "AH 1156", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "LYS", "to": "AAE", "flight": "AH 1157", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "QSF", "to": "LYS", "flight": "AH 1154", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "LYS", "to": "QSF", "flight": "AH 1155", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "BJA", "to": "LYS", "flight": "AH 1138", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "LYS", "to": "BJA", "flight": "AH 1139", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "BLJ", "to": "LYS", "flight": "AH 1038", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "LYS", "to": "BLJ", "flight": "AH 1039", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "BSK", "to": "LYS", "flight": "AH 1258", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "LYS", "to": "BSK", "flight": "AH 1259", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    # The same board shows the three Lyon arrivals whose return was already
+    # verified: AH 1032 and AH 1036 from Algiers (88 to 104 min), AH 1460 from
+    # Constantine (92 to 100 min, one 156 min outlier) and AH 1080 from Oran
+    # (104 to 119 min). The first Algiers number is the row's.
+    {"from": "ALG", "to": "LYS", "flight": "AH 1032", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "CZL", "to": "LYS", "flight": "AH 1460", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    {"from": "ORN", "to": "LYS", "flight": "AH 1080", "status": "active",
+     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
+    # Metz-Nancy-Lorraine (#662). The airport's own Alger page: "Vol régulier Air
+    # Algérie", 2h05, departures Monday, Tuesday, Wednesday and Friday for the
+    # 13 Sep 2026 to 27 Mar 2027 season. Its live board on 18 Dec 2026 showed
+    # AH 1216 in from Alger (landed 15:15) and AH 1217 out to Alger (16:05), both
+    # B738. ALG-ETZ days stay null: the page publishes departure days only.
+    {"from": "ALG", "to": "ETZ", "flight": "AH 1216", "status": "active",
+     "source": "https://www.lorraineaeroport.com/vols-destinations/alger/"},
+    {"from": "ETZ", "to": "ALG", "flight": "AH 1217", "status": "active",
+     "days": ["mon", "tue", "wed", "fri"],
+     "source": "https://www.lorraineaeroport.com/vols-destinations/alger/"},
+    # The Constantine page: Air Algérie, 2h15, departure on Wednesday. Flight
+    # number unpublished, as on ORN-ETZ above. CZL-ETZ stays `listed` below.
+    {"from": "ETZ", "to": "CZL", "status": "active", "days": ["wed"],
+     "source": "https://www.lorraineaeroport.com/vols-destinations/constantine/"},
+    # Constantine and Basel-Mulhouse (#646), under MLH, the code Air Algérie
+    # files (collection rules, section 2). Both airports' own boards, read 19 Dec
+    # 2026 (verification-2026-12-19-czl-mlh.md). Constantine's weekly board:
+    # AH 1170 leaves at 08:00, AH 1171 lands at 13:30, Air Algérie. EuroAirport's
+    # board: AH 1170 lands from Constantine at 10:05 to 10:15 on 19, 22 and 24
+    # Dec (26 Dec "sous réserve") and AH 1171 leaves for Constantine at 11:10 on
+    # 19, 22, 24 and 26 Dec, one city each, no stop.
+    # Blocks 2h05 to 2h15 out (ratio 1.00 to 1.08) and 2h20 back (1.12).
+    {"from": "CZL", "to": "MLH", "flight": "AH 1170", "status": "active",
+     "days": ["tue", "thu", "sat"],
+     "source": "https://www.euroairport.com/vols-a-l-arrivee",
+     "extra_sources": ["https://www.egsa-constantine.dz/programme_vols.php?jour=5&type_vol=Tous&lang=fr"]},
+    {"from": "MLH", "to": "CZL", "flight": "AH 1171", "status": "active",
+     "days": ["tue", "thu", "sat"],
+     "source": "https://www.euroairport.com/vols-au-depart",
+     "extra_sources": ["https://www.egsa-constantine.dz/programme_vols.php?jour=3&type_vol=Tous&lang=fr"]},
+    # Montpellier (#662). The airport's own board, read for 18 to 31 Dec 2026,
+    # shows AH 1070 in from Algiers, AH 1071 out to Algiers, AH 1072 in from Oran
+    # and AH 1073 out to Oran; its Algiers and Oran pages give 1h30 each (ratios
+    # 1.03 and 0.88). The carrier page below names Air Algérie on both cities.
+    {"from": "ALG", "to": "MPL", "flight": "AH 1070", "status": "active",
+     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
+    {"from": "MPL", "to": "ALG", "flight": "AH 1071", "status": "active",
+     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
+    {"from": "ORN", "to": "MPL", "flight": "AH 1072", "status": "active",
+     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
+    {"from": "MPL", "to": "ORN", "flight": "AH 1073", "status": "active",
+     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
+    # Rotterdam (#662). The airport's own flight data names Air Algerie (DAH):
+    # AH 2084 in from Algiers on block 10:07 UTC on 15 Dec 2026, AH 2085 out to
+    # Algiers off block 11:07 UTC the same day, and both scheduled every Tuesday
+    # and Saturday to 16 Jan 2027. The NW25 filing gives a 2h45 block both ways
+    # (ratio 1.05) and day codes 2 and 6, so its Tuesday was right all along.
+    {"from": "ALG", "to": "RTM", "flight": "AH 2084", "status": "active",
+     "days": ["tue", "sat"],
+     "source": "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/",
+     "extra_sources": ["https://www.aeroroutes.com/eng/250901-ahnw25rtm"]},
+    {"from": "RTM", "to": "ALG", "flight": "AH 2085", "status": "active",
+     "days": ["tue", "sat"],
+     "source": "https://www.rotterdamthehagueairport.nl/en/airlines/air-algerie/",
+     "extra_sources": ["https://www.aeroroutes.com/eng/250901-ahnw25rtm"]},
     {"from": "ALG", "to": "CDG", "flight": "AH 1002", "status": "active",
      "source": "https://www.parisaeroport.fr/"},
     {"from": "CDG", "to": "ALG", "flight": "AH 1013", "status": "active",
@@ -354,8 +447,12 @@ VERIFIED = [
      "source": "https://www.aeroroutes.com/eng/260102-ahapr26bud"},
     {"from": "BUD", "to": "ALG", "flight": "AH 2028", "status": "active",
      "source": "https://www.aeroroutes.com/eng/260102-ahapr26bud"},
-    {"from": "ALG", "to": "HRG", "status": "unclear",
-     "source": "https://www.observalgerie.com/"},
+    # Hurghada is a summer charter. The bare observalgerie.com homepage named no
+    # route; the July test (#663) cites the report of the first 2026 charter, with
+    # the 2025 summer charter filing behind it.
+    {"from": "ALG", "to": "HRG", "status": "seasonal",
+     "source": "https://observalgerie.com/2026/07/26/voyage/air-algerie-le-1er-vol-charter-alger-hurghada-effectue/",
+     "extra_sources": ["https://www.aeroroutes.com/eng/250722-ah3q25eg"]},
     {"from": "ORN", "to": "IST", "flight": "AH 3024", "status": "active",
      "source": "https://www.aeroroutes.com/"},
     # The African long-haul block, AH 53xx, on Air Algérie's own metal: neither
@@ -856,12 +953,18 @@ VERIFIED = [
     {"from": "AAE", "to": "JED", "flight": "AH 486", "status": "active",
      "days": ["mon", "wed"],
      "source": AAE_JED_FR24},
-    # Algiers to Jeddah on the same number: one Landed rotation, Sat 21 Nov 2026
-    # (7T-VKJ). Air Algerie metal on the pair retires the OPERATED_BY_OTHERS entry
-    # (section 39, Owner decision 2026-11-28). One rotation is no weekly pattern,
-    # so `unclear` with null days until the history repeats.
-    {"from": "ALG", "to": "JED", "flight": "AH 486", "status": "unclear",
-     "source": AAE_JED_FR24},
+    # Algiers to Jeddah. AH 486 landed here once, Sat 21 Nov 2026 (7T-VKJ), which
+    # retired the OPERATED_BY_OTHERS entry (section 39, Owner decision
+    # 2026-11-28). The July test (#663) found the weekly flight: AH 484, landed
+    # ALG to JED on Tue 24 Nov, 1, 8 and 15 Dec 2026 on its tracker history, while
+    # AH 486's history from 30 Nov is Annaba to Jeddah only. The 21 Nov rotation
+    # was a one-off on Annaba's number. It stays `verified`: the July-test note's
+    # receipts (#672) record AH 484's four landings and its scheduled block,
+    # 17:05 to 23:59 local, 4h 54m, the schedule shown on the tracker page.
+    {"from": "ALG", "to": "JED", "flight": "AH 484", "status": "active",
+     "days": ["tue"],
+     "source": "https://ph.trip.com/flights/status-ah484/",
+     "extra_sources": [AAE_JED_FR24]},
     # Algiers to Bordeaux, the outbound BOD-ALG has long had.
     {"from": "ALG", "to": "BOD", "flight": "AH 1190", "status": "active",
      "days": ["sat", "sun"],
@@ -943,64 +1046,43 @@ VERIFIED = [
 # happened to carry the same row, and where it did, the weaker citation won. Each
 # row here carries its own `evidence`, the same way `PLANNED` does.
 LISTED = [
-    # Lyon. The airport's own Air Algérie carrier page lists Algiers, Annaba,
-    # Batna, Béjaïa, Biskra, Constantine, Oran, Sétif and Tlemcen as the cities it
-    # serves. It names the carrier and the airport, so it is Official tier and the
-    # service is current, which is what `active` records; it gives no per-direction
-    # day, time or flight number, which is what caps the evidence at `listed`. The
-    # Algiers, Constantine, Oran and Tlemcen legs out of Lyon are already verified
-    # above on schedule checks and are not duplicated here.
-    {"from": "AAE", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "ALG", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "BJA", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "BLJ", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "BSK", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "CZL", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "ORN", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "QSF", "to": "LYS", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "LYS", "to": "AAE", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "LYS", "to": "BJA", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "LYS", "to": "BLJ", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "LYS", "to": "BSK", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    {"from": "LYS", "to": "QSF", "status": "active", "evidence": "listed",
-     "source": "https://www.lyonaeroports.com/en/flight-and-destinations/airlines-tour-operators/air-algerie"},
-    # Metz-Nancy-Lorraine. The airport's own destinations page lists Alger (2h05)
-    # and Constantine (2h15) and names Air Algérie as the carrier that has served
-    # the airport "for more than 20 years". Same shape as Lyon: Official tier,
-    # current service, no per-destination day or time, so `listed`. ORN-ETZ and
-    # ETZ-ORN stay verified and seasonal on the operator's own Oran subpage, which
-    # publishes that route's schedule.
-    {"from": "ALG", "to": "ETZ", "status": "active", "evidence": "listed",
-     "source": "https://lorraineaeroport.com/vols-destinations/"},
-    {"from": "ETZ", "to": "ALG", "status": "active", "evidence": "listed",
-     "source": "https://lorraineaeroport.com/vols-destinations/"},
+    # Paris. Paris Aéroport's own departures board, read by hand by the Owner on
+    # 2026-12-18 (boards for 18, 19 and 20 Dec) (#661; the site blocks automated reading, section 15). Each row
+    # names Air Algérie, the Paris airport and the flight number for that
+    # direction, so Official tier; one day's board gives no weekly pattern, so
+    # `listed`. The return legs are not inferred (section 10).
+    {"from": "ORY", "to": "AAE", "flight": "AH 1145", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "CDG", "to": "CFK", "flight": "AH 1149", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "ORY", "to": "CZL", "flight": "AH 1123", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "ORY", "to": "BSK", "flight": "AH 1125", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "ORY", "to": "BJA", "flight": "AH 1113", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "ORY", "to": "TLM", "flight": "AH 1287", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "CDG", "to": "BJA", "flight": "AH 1115", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    {"from": "ORY", "to": "QSF", "flight": "AH 1109", "status": "active", "evidence": "listed",
+     "source": "https://www.parisaeroport.fr/en/passengers/flights/all-flights-departures"},
+    # Bordeaux. The airport's own Air Algérie carrier page lists Alger and Oran as
+    # the destinations served (checked 2026-12-18, #661). Official tier, no day or
+    # flight number, so `listed`. It replaces the Wikipedia article this leg used to
+    # cite; flightconnections (AH 1192) and air-journal (June 2026) agree.
+    {"from": "ORN", "to": "BOD", "status": "active", "evidence": "listed",
+     "source": "https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie"},
+    # The same page lists what flies out of Bordeaux, so it states BOD-ORN as
+    # directly as ORN-BOD (the Lyon pattern below).
+    {"from": "BOD", "to": "ORN", "status": "active", "evidence": "listed",
+     "source": "https://www.bordeaux.aeroport.fr/vols-destinations/compagnies-aeriennes/air-algerie"},
+    # Constantine to Metz-Nancy-Lorraine. The airport's destinations page lists
+    # Constantine (2h15) under Air Algérie, and ETZ-CZL is verified above on its
+    # Wednesday departure. This direction stays `listed`: the live board shows
+    # one day only and no CZL arrival was on it on 18 Dec 2026 (#662).
     {"from": "CZL", "to": "ETZ", "status": "active", "evidence": "listed",
      "source": "https://lorraineaeroport.com/vols-destinations/"},
-    {"from": "ETZ", "to": "CZL", "status": "active", "evidence": "listed",
-     "source": "https://lorraineaeroport.com/vols-destinations/"},
-    # Montpellier. The airport's own Airlines page states that Air Algérie serves
-    # Algiers and Oran year-round, which is where `active` comes from, and gives no
-    # days or flight numbers.
-    {"from": "ALG", "to": "MPL", "status": "active", "evidence": "listed",
-     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
-    {"from": "MPL", "to": "ALG", "status": "active", "evidence": "listed",
-     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
-    {"from": "ORN", "to": "MPL", "status": "active", "evidence": "listed",
-     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
-    {"from": "MPL", "to": "ORN", "status": "active", "evidence": "listed",
-     "source": "https://www.montpellier.aeroport.fr/en/passengers/flight-destinations/airlines"},
     # Nantes. The airport's own Air Algérie page says Algiers is its only Algerian
     # destination. NTE-ALG is already verified above.
     {"from": "ALG", "to": "NTE", "status": "active", "evidence": "listed",
@@ -1013,23 +1095,13 @@ LISTED = [
     # list, so it names the route and nothing per-leg, which is `listed` exactly.
     # A wet-lease is an aircraft arrangement and not an operator change: the AH
     # flight number was never hosted by another carrier, which is the test
-    # collection-rules.md section 16 actually applies.
+    # collection-rules.md section 16 actually applies. Still `listed` after the
+    # 2026-12-18 board pass (#662): Rome airport's own flight board refuses
+    # automated reads (HTTP 403) and no other per-leg Official source was found.
     {"from": "ALG", "to": "FCO", "status": "active", "evidence": "listed",
      "source": "https://www.aeroroutes.com/eng/260706-ahns26320"},
     {"from": "FCO", "to": "ALG", "status": "active", "evidence": "listed",
      "source": "https://www.aeroroutes.com/eng/260706-ahns26320"},
-    # Rotterdam, both directions, on the NW25 launch filing: 28 Oct 2025, a
-    # 737-600, 2x weekly WEDNESDAY and Saturday. The Wednesday matters, because a
-    # flight-data feed had Tuesday for the same pair and the filing is the source
-    # that ships. Corroborated at Official tier, direction only, by the Algerian
-    # embassy in The Hague's own launch release, which carries no flight number and
-    # so is not the row's citation.
-    {"from": "ALG", "to": "RTM", "flight": "AH 2084", "status": "active",
-     "days": ["wed", "sat"], "evidence": "listed",
-     "source": "https://www.aeroroutes.com/eng/250901-ahnw25rtm"},
-    {"from": "RTM", "to": "ALG", "flight": "AH 2085", "status": "active",
-     "days": ["wed", "sat"], "evidence": "listed",
-     "source": "https://www.aeroroutes.com/eng/250901-ahnw25rtm"},
     # Heathrow outbound. LHR-ALG has been verified since the APS report of the UK
     # expansion; this is the other direction, and its own evidence is the 20 Jul
     # 2026 post on the 737 MAX 8's first revenue service, "AH2054 ALG-LHR" with a
@@ -1048,7 +1120,115 @@ LISTED = [
      "source": "https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai"},
     {"from": "DXB", "to": "ALG", "status": "suspended", "evidence": "listed",
      "source": "https://www.aps.dz/fr/economie/commerce-et-service/mmexsi27-maintien-de-la-suspension-des-vols-au-depart-et-a-destination-de-doha-beyrouth-amman-et-dubai"},
+    # The July test (#663, collection-rules.md section 43). Each leg below landed
+    # on dated rows of its flight's tracker history between 23 Nov and 18 Dec
+    # 2026 (section 36), read 2026-12-18. `days` are the weekdays observed, never
+    # mirrored; a leg served by two numbers, or a number that alternates
+    # airports, gets null days. The Paris rows the Owner also saw on Paris
+    # Aéroport's arrivals board that day carry it as a second source. They stay
+    # `listed`: a tracker confirms operator and direction but this pass did not
+    # read block times.
+    {"from": "AAE", "to": "CDG", "flight": "AH 1544", "status": "active", "evidence": "listed",
+     "days": None,
+     "source": "https://ph.trip.com/flights/status-ah1544/"},
+    {"from": "AAE", "to": "ORY", "flight": "AH 1144", "status": "active", "evidence": "listed",
+     "days": None,
+     "source": "https://ph.trip.com/flights/status-ah1144/",
+     "extra_sources": ["https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals"]},
+    {"from": "AAE", "to": "MRS", "flight": "AH 1150", "status": "active", "evidence": "listed",
+     "days": ["mon", "tue", "thu", "fri", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah1150/"},
+    {"from": "AAE", "to": "IST", "flight": "AH 3020", "status": "active", "evidence": "listed",
+     "days": ["wed", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah3020/"},
+    {"from": "BJA", "to": "ORY", "flight": "AH 1112", "status": "active", "evidence": "listed",
+     "days": None,
+     "source": "https://ph.trip.com/flights/status-ah1112/",
+     "extra_sources": ["https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals"]},
+    {"from": "BJA", "to": "CDG", "flight": "AH 1114", "status": "active", "evidence": "listed",
+     "days": None,
+     "source": "https://ph.trip.com/flights/status-ah1114/",
+     "extra_sources": ["https://www.parisaeroport.fr/en/passengers/flights/all-flights-arrivals"]},
+    {"from": "BJA", "to": "MRS", "flight": "AH 1196", "status": "active", "evidence": "listed",
+     "days": ["thu", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah1196/"},
+    {"from": "BLJ", "to": "MRS", "flight": "AH 1106", "status": "active", "evidence": "listed",
+     "days": ["mon"],
+     "source": "https://ph.trip.com/flights/status-ah1106/"},
+    # Biskra's Paris outbound lands at Charles de Gaulle; the table's BSK-ORY row
+    # failed the test (FAILED_JULY_TEST). ORY-BSK AH 1125 comes home to Orly.
+    {"from": "BSK", "to": "CDG", "flight": "AH 1124", "status": "active", "evidence": "listed",
+     "days": ["sat"],
+     "source": "https://ph.trip.com/flights/status-ah1124/"},
+    {"from": "CFK", "to": "CDG", "flight": "AH 1148", "status": "active", "evidence": "listed",
+     "days": ["wed", "sat"],
+     "source": "https://ph.trip.com/flights/status-ah1148/"},
+    {"from": "CZL", "to": "CDG", "flight": "AH 1528", "status": "active", "evidence": "listed",
+     "days": ["mon", "tue", "wed", "thu"],
+     "source": "https://ph.trip.com/flights/status-ah1528/"},
+    {"from": "CZL", "to": "ORY", "flight": "AH 1122", "status": "active", "evidence": "listed",
+     "days": ["fri", "sat", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah1122/"},
+    {"from": "CZL", "to": "MRS", "flight": "AH 1426", "status": "active", "evidence": "listed",
+     "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah1426/"},
+    {"from": "CZL", "to": "JED", "flight": "AH 468", "status": "active", "evidence": "listed",
+     "days": None,
+     "source": "https://ph.trip.com/flights/status-ah468/"},
+    {"from": "CZL", "to": "MED", "flight": "AH 326", "status": "active", "evidence": "listed",
+     "days": ["thu"],
+     "source": "https://ph.trip.com/flights/status-ah326/"},
+    {"from": "ELU", "to": "CDG", "flight": "AH 1162", "status": "active", "evidence": "listed",
+     "days": ["mon"],
+     "source": "https://ph.trip.com/flights/status-ah1162/"},
+    {"from": "ORN", "to": "MRS", "flight": "AH 1068", "status": "active", "evidence": "listed",
+     "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah1068/"},
+    {"from": "ORN", "to": "BCN", "flight": "AH 2018", "status": "active", "evidence": "listed",
+     "days": ["thu", "sun"],
+     "source": "https://ph.trip.com/flights/status-ah2018/"},
+    {"from": "TLM", "to": "CDG", "flight": "AH 1286", "status": "active", "evidence": "listed",
+     "days": None,
+     "source": "https://www.trip.com/flights/status-ah1286/"},
+    {"from": "TLM", "to": "ORY", "flight": "AH 1286", "status": "active", "evidence": "listed",
+     "days": None,
+     "source": "https://www.trip.com/flights/status-ah1286/"},
+    {"from": "ALG", "to": "ABJ", "flight": "AH 5318", "status": "active", "evidence": "listed",
+     "days": ["mon", "wed", "fri"],
+     "source": "https://ph.trip.com/flights/status-ah5318/"},
+    # Constantine and Lille, weekly on Wednesdays, both ways: AH 1180 landed CZL
+    # to LIL and AH 1181 LIL to CZL on 25 Nov, 2, 9 and 16 Dec 2026 (trip.com
+    # histories, #672; AH 1180's history is on us.trip.com, the ph page is a
+    # 404). The Owner's fare search of 18 Dec shows the leg on sale for 6 Jan
+    # 2027 (lille-constantine-2026-12-18.receipt.md). This retires CZL-LIL's
+    # FAILED_JULY_TEST entry, which had no landed outbound.
+    {"from": "CZL", "to": "LIL", "flight": "AH 1180", "status": "active", "evidence": "listed",
+     "days": ["wed"],
+     "source": "https://us.trip.com/flights/status-ah1180/"},
+    {"from": "LIL", "to": "CZL", "flight": "AH 1181", "status": "active", "evidence": "listed",
+     "days": ["wed"],
+     "source": "https://ph.trip.com/flights/status-ah1181/"},
+    # Frankfurt: Reported (section 9). Air-journal on 16 Sep 2026 names "les quatre
+    # fréquences hebdomadaires déjà opérées par Air Algérie vers Francfort", and
+    # Observ Algérie on 2 May 2026 reports the airline's terminal move there.
+    {"from": "ALG", "to": "FRA", "status": "active", "evidence": "listed",
+     "source": "https://www.air-journal.fr/2026-09-16-air-algerie-ouvre-alger-berlin-une-liaison-directe-attendue-depuis-2014-5277525.html",
+     "extra_sources": ["https://observalgerie.com/2026/05/02/voyage/air-algerie-attention-a-ce-changement-a-laeroport-de-francfort/"]},
+    # Monastir: summer 2026, first flight 22 Jun, two a week to 9 Oct (La Presse,
+    # 26 Jun 2026), and the Arab Air Carriers' Organization's launch notice.
+    {"from": "CZL", "to": "MIR", "status": "seasonal", "evidence": "listed",
+     "source": "https://www.lapresse.tn/2026/06/26/ete-2026-air-algerie-lance-des-vols-vers-une-perle-touristique-tunisienne/",
+     "extra_sources": ["https://www.aaco.org/media-center/news/aaco-members/air-algerie-commences-constantine-monastir-and-algiers-luanda-services-in-june-2026"]},
 ]
+
+# Domestic legs, both ends in Algeria, for Air Algérie and Domestic Airlines
+# (#664, ADR 0009, collection-rules.md section 44). About a hundred rows, so
+# they live as data beside this file, in the same shape as LISTED. Each row's
+# `basis` says how it was proved: `czl-board` is Constantine airport's own weekly
+# board (Official tier); `trip.com` is three or more dated `Arrived` rows on the
+# flight's history (section 36), written out in
+# verification-2026-12-19-domestic.md.
+DOMESTIC = json.load(open(os.path.join(HERE, "domestic-legs.json"), encoding="utf-8"))
 
 
 # Explicitly announced, but not operating on AS_OF. These stay separate from
@@ -1391,6 +1571,9 @@ WITHDRAWN = set()
 #            d'ouvrir des vols vers Delhi et Shanghai des l'hiver prochain" on its
 #            Beirut row. It is about Delhi and Shanghai, not Beirut. Removed
 #            2026-11-21; the row's `source` stays the APS suspension notice.
+#   AAE-CDG  The table cited an air-journal piece about ASL Airlines France (#661).
+#            The entry went 2026-12-18 when the July test (#663) put Air Algérie's
+#            own AH 1544 on the leg, which shadows the table row.
 MISCITED = {
     ("ALG", "BEY"): "https://algerie-eco.com/2026/06/20/air-algerie-prevoit-douvrir-des-vols-vers-delhi-et-shanghai-des-lhiver-prochain/",
 }
@@ -1410,6 +1593,21 @@ MISCITED = {
 #            when one appears it cannot land on Tripoli International beside the
 #            Mitiga rows and have the map draw both.
 AIRPORT_CORRECTED = {("BLJ", "CDG"), ("ALG", "TIP")}
+
+# Pairs the July test (#663, collection-rules.md section 43) removed: the table
+# lists them with a citation, but nothing shows the leg flying in about the last
+# 24 months or a published forward schedule (section 2). The reason is the
+# record; the dated note is verification-2026-12-18-july-test.md. A key no table
+# row carries fails the build, so a stale entry cannot sit here.
+FAILED_JULY_TEST = {
+    ("ORN", "SSH"): "one 2025 charter filing on one aggregator (AeroRoutes), the same filing that fails ALG-SSH (Insufficient, section 9)",
+    ("ALG", "ADD"): "filed as Algiers-N'Djamena-Addis Ababa (AeroRoutes 6 Dec 2025), not a nonstop; ALG-NDJ ships",
+    ("ALG", "AYT"): "one promo post, no schedule and no flight seen (Insufficient, section 9)",
+    ("ALG", "NIM"): "no report of the leg flying since the 2023 announcement, and no schedule",
+    ("ALG", "OPO"): "announced as coming soon; no launch, flight or schedule found",
+    ("ALG", "VLC"): "announced 9 Jun 2026 for Thursdays and Sundays from 14 Jun (Algérie Eco, Observ Algérie); no report of it flying and no tracker history, and the 2024 run ended 13 Sep 2024, over 24 months ago (#672)",
+    ("BSK", "ORY"): "cited to a 2011 airline page; Biskra's Paris outbound AH 1124 lands at CDG",
+}
 
 # Legs a citable, dated source says are not operating on AS_OF. The map is
 # structural (section 2), so a suspension DIMS the arc and never deletes it: the
@@ -1476,6 +1674,11 @@ OPERATED_BY_OTHERS = {
     # ALG-AMM stays out. The exclusion was never about the endpoint, it was about a
     # leg, which is why it survives the triangle rather than being repealed by it.
     ("ALG", "AMM"),   # RJ 0518, Royal Jordanian
+    # Lille to Sétif and Tlemcen: the table's Air Algérie rows cite air-journal's
+    # 6 Jan 2025 piece on ASL Airlines France, and ASL's own site sells the
+    # Lille-Sétif nonstop. No Air Algérie flight on either pair (#663).
+    ("QSF", "LIL"),   # ASL Airlines France
+    ("TLM", "LIL"),   # ASL Airlines France
     # ALG-FCO was here, on a 14 Aug country-form probe that returned ONE Algeria to
     # Italy flight, ITA Airways, and no Air Algérie leg from any Algerian airport.
     # Removed 2026-10-09. It was a false negative, and the instructive part is
@@ -1560,24 +1763,32 @@ def main():
     dz = {a["iata"] for a in airports if a.get("iata")}
 
     routes, planned_routes = [], []
-    skipped = {"no_endpoint": [], "codeshare": [], "domestic": [], "withdrawn": []}
+    skipped = {"no_endpoint": [], "codeshare": [], "domestic": [], "withdrawn": [], "lead_only": []}
     seen = set()
 
+    def route_id(frm, to, carrier):
+        # Air Algérie ids keep their published from-to form; any other Airline
+        # flying the same leg gets its IATA code appended (ADR 0009, #660).
+        base = f"{frm.lower()}-{to.lower()}"
+        return base if carrier == "AH" else f"{base}-{carrier.lower()}"
+
     def add_curated_route(record, destination, evidence):
+        carrier = record.get("carrier", "AH")
         key = (record["from"], record["to"])
         if record["from"] not in ep or record["to"] not in ep:
             skipped["no_endpoint"].append(key)
             return
+        key = (*key, carrier)
         # Three curated collections can now name the same leg, and a leg in two of
         # them would emit two rows with one id, which build-routes.mjs rejects far
         # from the cause. Fail here, where the duplicate is.
         if key in seen:
-            raise SystemExit(f"{key[0]}-{key[1]}: named by more than one curated "
+            raise SystemExit(f"{key[0]}-{key[1]}/{carrier}: named by more than one curated "
                              f"collection; keep it in exactly one")
         seen.add(key)
         destination.append({
-            "id": f"{record['from'].lower()}-{record['to'].lower()}",
-            "from": record["from"], "to": record["to"], "carrier": "AH",
+            "id": route_id(record["from"], record["to"], carrier),
+            "from": record["from"], "to": record["to"], "carrier": carrier,
             "flight": record.get("flight"), "status": record["status"], "days": record.get("days"),
             "evidence": evidence, "source": record["source"],
             # Kept for the citation pass at the end of main(), which runs after
@@ -1591,9 +1802,22 @@ def main():
     for record in LISTED:
         add_curated_route(record, routes, record["evidence"])
 
+    for record in DOMESTIC:
+        # Section 44's invariants, checked here so a bad row fails loudly instead of
+        # being skipped as "no endpoint" or shipping a tier the rules do not allow.
+        leg = f'{record["from"]}-{record["to"]}/{record["carrier"]}'
+        for end in (record["from"], record["to"]):
+            if end not in ep or ep[end].get("country") != "DZ":
+                raise SystemExit(f"{leg}: domestic-legs.json names {end}, not an Algerian airport")
+        if record["evidence"] != "listed" or record.get("basis") not in ("czl-board", "trip.com"):
+            raise SystemExit(f"{leg}: a domestic leg ships listed, on czl-board or trip.com (section 44)")
+        add_curated_route(record, routes, record["evidence"])
+
     for record in PLANNED:
         add_curated_route(record, planned_routes, record["evidence"])
 
+    miscited_used = set()
+    failed_used = set()
     for r in wiki:
         if r["carrier"] != "Air Algérie":
             continue
@@ -1604,7 +1828,7 @@ def main():
         if to in dz:
             skipped["domestic"].append((frm, to)); continue
         key = (frm, to)
-        if key in seen:
+        if (frm, to, "AH") in seen:
             continue
         if key in CODESHARE_ONLY or key in OPERATED_BY_OTHERS:
             skipped["codeshare"].append(key); continue
@@ -1612,15 +1836,25 @@ def main():
         # put it back as a `listed` row the way it would any other absent pair.
         if key in WITHDRAWN or key in AIRPORT_CORRECTED:
             skipped["withdrawn"].append(key); continue
+        if key in FAILED_JULY_TEST:
+            failed_used.add(key)
+            skipped["withdrawn"].append(key); continue
         if frm not in ep or to not in ep:
             skipped["no_endpoint"].append(key); continue
-        seen.add(key)
         source_urls = list(r["source_urls"])
-        if key in MISCITED:
-            if MISCITED[key] not in source_urls:
-                raise SystemExit(f"{frm}-{to}: MISCITED names a url the table row "
-                                 f"does not cite; drop the entry")
+        # The table can hold one pair twice, so a MISCITED url is matched per row
+        # and checked once over the whole table, after the loop.
+        if key in MISCITED and MISCITED[key] in source_urls:
             source_urls.remove(MISCITED[key])
+            miscited_used.add(key)
+        # A row the table cites nothing for would ship with the article itself as
+        # its source, and Wikipedia is a lead, never a source (#661). The leg stays
+        # out until a curated collection carries it on a page that can vouch for it;
+        # the July test (#663) is where such legs are settled. A suspended leg is
+        # the exception: it ships on the citable suspension, applied below.
+        if not source_urls and key not in SUSPENDED:
+            skipped["lead_only"].append(key); continue
+        seen.add((frm, to, "AH"))
         # "begins"/"resumes" means announced but not yet flying, which the locked
         # scope says is a SEPARATE collection rather than a status: a planned
         # route must never be drawn like an operating one, and must never count
@@ -1631,21 +1865,43 @@ def main():
         if "seasonal" in r["notes"]:
             status = "seasonal"
         (planned_routes if planned else routes).append({
-            "id": f"{frm.lower()}-{to.lower()}",
+            "id": route_id(frm, to, "AH"),
             "from": frm, "to": to, "carrier": "AH",
             "flight": None, "status": status, "days": None,
             "evidence": "listed",
-            "source": source_urls[0] if source_urls else
-                      "https://en.wikipedia.org/wiki/" + r["from_article"].replace(" ", "_"),
-            "source_is_the_table": not source_urls,
+            "source": source_urls[0] if source_urls else None,
+            "source_is_the_table": False,
             "listed_at": r["from_article"],
         })
 
+    for key in MISCITED.keys() - miscited_used:
+        raise SystemExit(f"{key[0]}-{key[1]}: MISCITED names a url no table row "
+                         f"cites; drop the entry")
+    for key in FAILED_JULY_TEST.keys() - failed_used:
+        raise SystemExit(f"{key[0]}-{key[1]}: FAILED_JULY_TEST names a pair no table "
+                         f"row reaches; drop the entry")
+    # The July test settles every table row: a leg is curated, failed, or
+    # suspended. A table row that reaches `routes` any other way has not been
+    # tested, whatever status the table's notes gave it (ALG-VLC shipped
+    # `seasonal` on a Budapest article, #672), so it must go through the test
+    # before it ships. That holds for `planned_routes` too: a table row noted
+    # "resumes" is no more tested than one noted "seasonal". A suspended table row is settled too: the override below
+    # sets its status. Curated rows are not checked here: sections 9 and 39 let a
+    # curated leg ship `unclear` on its own evidence.
+    untested = [f"{r['from']}-{r['to']}" for r in routes + planned_routes
+                if "listed_at" in r and (r["from"], r["to"]) not in SUSPENDED]
+    if untested:
+        raise SystemExit(f"{' '.join(untested)}: a Wikipedia table row with no July "
+                         f"test; curate it, fail it or suspend it "
+                         f"(collection-rules.md section 43)")
+
     # Suspensions are applied last, over whichever collection carries the pair, so
     # a citable "this is not flying" only has to name the leg. A key that matches
-    # nothing is a stale override, not a silent no-op: fail instead.
+    # nothing is a stale override, not a silent no-op: fail instead. A key names an
+    # Air Algérie leg; another Airline's suspension would need its own keyed entry.
     for key, url in SUSPENDED.items():
-        hits = [r for r in routes + planned_routes if (r["from"], r["to"]) == key]
+        hits = [r for r in routes + planned_routes
+                if (r["from"], r["to"]) == key and r["carrier"] == "AH"]
         if not hits:
             raise SystemExit(f"{key[0]}-{key[1]}: SUSPENDED names a leg the dataset "
                              f"does not carry; drop the override or add the leg")
@@ -1691,7 +1947,9 @@ def main():
     print(f"  listed routes with no citation: {unsourced}")
     print(f"  skipped: {len(skipped['codeshare'])} codeshare-only, "
           f"{len(skipped['domestic'])} domestic, {len(skipped['no_endpoint'])} without an endpoint, "
-          f"{len(skipped['withdrawn'])} withdrawn or corrected")
+          f"{len(skipped['withdrawn'])} withdrawn or corrected, "
+          f"{len(set(skipped['lead_only']) - {(f, t) for f, t, _ in seen})} with only Wikipedia behind them: "
+          f"{' '.join(f'{a}-{b}' for a, b in sorted(set(skipped['lead_only']) - {(f, t) for f, t, _ in seen}))}")
     print(f"  planned (announced, not yet flying): {len(planned_routes)}"
           + (f" -> {', '.join(r['id'] for r in planned_routes)}" if planned_routes else ""))
     print(f"  longest arc: {max(r['great_circle_km'] for r in routes)} km")

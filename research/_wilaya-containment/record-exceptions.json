@@ -3,7 +3,7 @@
   "guard": "test/record-in-declared-wilaya.test.mjs",
   "ref": "origin/main",
   "note": "Published records their own geometry contradicts. `kind: commune_outline` is a coordinate outside the OpenStreetMap outline of the commune the record names; `kind: wilaya_polygon` is a record with no commune outline to check whose coordinate is inside a different wilaya's shipped polygon. Every row is a defect, not a tolerance: `rule` names the clause of scripts/lib/commune-resolver.mjs that decides it today, and the group's reason says which two claims disagree and who can settle it. `pre_existing` is recomputed by running the same rule over the same file at origin/main, so a row this batch created cannot hide among the rows it inherited (those are yasserstudio/geoalgeria.com#209). Records with no commune outline whose coordinate is inside NO wilaya outline are not listed and not failed: they are offshore or just past the OSM coastline the detailed outlines follow. The wilaya outlines are the detailed file, the exact dissolve of the commune coverage. Regenerate with `node scripts/build-wilaya-containment-exceptions.mjs --write`.",
-  "files_checked": 46,
+  "files_checked": 47,
   "count": 288,
   "pre_existing": 288,
   "created_by_this_batch": 0,

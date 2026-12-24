@@ -12,7 +12,7 @@
 
 </div>
 
-36 civil airports and Air Algérie's nonstop route network. Official names, **ICAO (OACI) and IATA codes**,
+36 civil airports and the nonstop routes of the airlines serving Algeria. Official names, **ICAO (OACI) and IATA codes**,
 postal addresses, phone numbers, websites, GPS coordinates, and wilaya linkage. Sourced
 from ANAC (the Autorité Nationale de l'Aviation Civile), with IATA codes and three
 airports ANAC's map omits from OurAirports. Shipped as JSON, CSV, and GeoJSON.
@@ -46,9 +46,10 @@ const inOran = aviation.airportsByWilaya(31);     // airports in wilaya 31
 | Dataset | Count | Notes |
 | --- | --- | --- |
 | Civil airports | **36** | official name, ICAO + IATA codes, address, phone, website, coordinates |
-| Nonstop routes | **178** | directional legs with operator, status, evidence tier and a citation list |
+| Nonstop routes | **284** | directional legs with operator, status, evidence tier and a citation list |
 | Planned routes | **21** | announced, not yet flying; a separate collection, never a status |
-| Route endpoints | **83** | both ends of every route (13 Algerian, 70 foreign airports), named in three languages |
+| Airlines | **2** | the Airlines that fly the routes, with IATA and ICAO codes, named in three languages |
+| Route endpoints | **94** | both ends of every route (28 Algerian, 66 foreign airports), named in three languages |
 
 Spanning **33 wilayas**, every airport geocoded and every one carrying an IATA code.
 `wilaya_code` is linked against the
@@ -61,6 +62,12 @@ airports, the ANAC house style for the Algerian ones), plus `name_en` and
 shipped coordinate. Routes
 churn seasonally, so `metadata.routes_as_of` stamps the date the network was last
 checked against schedules: treat it as a dated snapshot, not an evergreen fact.
+
+Every route's `carrier` is the IATA code of an Airline in `airlines()`. Each Airline has its
+ICAO code, its name in English, French and Arabic, and where each name comes from;
+`airlineByIata("AH")` returns one. Routes are open to every Airline serving Algeria, domestic legs
+included. This release holds Air Algérie's international and domestic routes and Domestic Airlines'
+routes inside Algeria. Other Airlines are added as their routes are checked.
 
 Every route ships its citations as plain urls. `source` is the primary one, and `sources`
 is every link behind the row, because one row can rest on several documents: a launch
@@ -105,6 +112,7 @@ that changed this package:
 ```
 data/
   airports.json            # 36 airports (array)
+  airlines.json            # 2 Airlines (array)
   metadata.json            # sources, counts, license, updated
   csv/airports.csv         # repo + Release bundle (not in npm tarball)
   geojson/airports.geojson # Point features (all 36 are geocoded)

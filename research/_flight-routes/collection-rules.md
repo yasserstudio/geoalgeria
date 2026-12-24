@@ -973,6 +973,17 @@ records the url and not the observations is not reviewable and is not allowed.
 tails are much harder to mistake for a scheduled row the tracker greyed out, and the
 registration is the one field that proves a real airframe was on it.
 
+**Amendment, 2026-12-18 (Owner decision, #672): a tracker that shows no
+registrations.** trip.com's flight-status histories give each row's date, actual
+departure and landing times and an aircraft type code, but no registration. A leg
+read off such a page counts under this section when the dated note records at least
+three `Arrived` rows for it, each with its own departure and landing times. Those
+times differ from day to day and from the schedule, which a greyed scheduled row
+would not do, so they answer the question the registration answers above. One or two
+rows without a registration are not enough. Where a tracker does show registrations,
+the note still records them. First applied in `verification-2026-12-18-july-test.md`
+("Tracker receipts").
+
 **What the other row shapes mean.** A history page carries more than Landed rows, and
 each of the rest is read as nothing: a **scheduled** row is an announcement, a
 **CANCELED** row is not a statement that the leg does not operate, and a row whose
@@ -1141,3 +1152,78 @@ existing route, and section 35's duplicate guard refuses a second row for a pair
 `verified`. The first Landed rotation promotes it under section 36. A withdrawal
 removes it under section 32.
 
+## 42. Wikipedia, Soar and AeroDataBox are never a Route's `source` (2026-12-18)
+
+They are leads (sections 9 and 15). `validate-packages` refuses a Route whose
+`source` is on wikipedia.org, flysoar.ai or aerodatabox (`leadSourceProblems` in
+`scripts/lib/aviation-gate.mjs`); a lead may still sit lower in `sources`. The
+Wikipedia merge ships a row only when its table cites a page of its own; a row
+with no citation is reported as `lead_only` and dropped, and a citation about
+another carrier goes in `MISCITED` (section 8). Suspended legs still ship on
+their suspension page. The legs this first removed are in
+`verification-2026-12-18.md`, handed to the July test (#663).
+
+
+## 43. The July test settles every table row (2026-12-18)
+
+A Wikipedia table row that is not suspended reaches `routes()` or
+`plannedRoutes()` only through a curated record. Every other row ends in one of
+these outcomes:
+
+- suspended (`SUSPENDED`), and ships with that status;
+- carried by another Airline (`OPERATED_BY_OTHERS`) or sold only as a codeshare
+  (`CODESHARE_ONLY`);
+- withdrawn (`WITHDRAWN`) or moved to another airport (`AIRPORT_CORRECTED`);
+- failed (`FAILED_JULY_TEST`, with its reason);
+- left out as a lead only, when the table cites nothing for it (section 42).
+
+The build fails if a table row would ship on its own in either collection,
+whatever status or note the table gives it (`unclear`, `seasonal`, "resumes"),
+so a new table row must go
+through the section 2 test before it ships. A failed entry that no table row
+reaches also fails the build. A flight number that alternates airports (AH 1286
+Tlemcen to CDG or Orly), or a leg served by two numbers, ships with null `days`.
+Planned routes keep `unclear` until they fly (section 10). The first pass is in
+`verification-2026-12-18-july-test.md`.
+
+This section is about table rows only. It does not change section 9 or section
+39: a curated record may still ship `unclear` on its own evidence, and the guard
+does not check curated records. Amended 2026-12-18 (#672): the guard first fired
+only on `unclear` rows in `routes()`, and ALG-VLC shipped `seasonal` on an
+article about Budapest via Vienna. Curated on its own sources, it then failed
+the test: two announcements made before the first flight, and no report that
+it flew (section 40).
+
+## 44. Domestic legs ship on an airport board or three nonstop landings (2026-12-19)
+
+Section 2 kept the dataset international. ADR 0009 opened it to every Airline
+and to legs with both ends in Algeria, and #664 collects them for Air Algérie
+(AH) and Domestic Airlines (SF). Domestic legs live in `domestic-legs.json`
+beside the build script, in the shape of `LISTED`, with a `basis` per record.
+They ship `listed`, never `verified`, until a later pass reads them on boards.
+
+A domestic leg ships on one of two grounds:
+
+- **An Algerian airport's own board** (Official tier, section 35): the leg is on
+  the airport's weekly programme under one city, and the FlightStats lead shows
+  the same number flying that sector nonstop. A board city that names two stops
+  settles nothing on its own.
+- **Three nonstop landings** (section 36): three or more `Arrived` rows on the
+  flight's trip.com history, on different dates, with at least three different
+  time pairs, since templated pages repeat one pair. trip.com prints a
+  multi-stop flight's whole journey as one row, so a row counts only when its
+  block time fits a nonstop flight: 0.6 to 1.45 times (the great-circle time at
+  450 km/h for an ATR, or 700 km/h for any other type, plus 25 minutes).
+
+A leg flown under two or more numbers, on the board or in the lead, ships with
+null `days`, as section 43 has it, and null `flight` too; the note lists its
+numbers. FlightStats is a lead only: it chose which pages to read and settled
+stop order, and nothing ships on it. The build refuses a `DOMESTIC` record with
+an end outside Algeria, an unknown airport, a `basis` other than `czl-board` or
+`trip.com`, or `evidence` other than `listed`.
+
+Left out: Rhourde Nouss and TFT have no IATA code. Domestic Airlines' SF 1xxx
+numbers to the oil sites are on no public schedule and no tracker, so they read
+as charters, not Routes. Legs seen but not proved wait for the next schedule
+check, as silence is not a negative (section 7). The first pass is
+`verification-2026-12-19-domestic.md`.
