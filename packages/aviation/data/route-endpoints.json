@@ -27,15 +27,6 @@
     "country": "NG"
   },
   {
-    "iata": "ADD",
-    "name": "Aéroport international de Bole",
-    "name_en": "Addis Ababa Bole International Airport",
-    "name_ar": "مطار أديس أبابا بولي الدولي",
-    "lat": 8.97789,
-    "lng": 38.799301,
-    "country": "ET"
-  },
-  {
     "iata": "ALC",
     "name": "Aéroport d'Alicante",
     "name_en": "Alicante Airport",
@@ -72,13 +63,13 @@
     "country": "GR"
   },
   {
-    "iata": "AYT",
-    "name": "Aéroport d'Antalya",
-    "name_en": "Antalya Airport",
-    "name_ar": "مطار أنطاليا",
-    "lat": 36.898701,
-    "lng": 30.800501,
-    "country": "TR"
+    "iata": "AZR",
+    "name": "Aéroport d’Adrar - Touat - Cheikh Sidi Mohamed Belkebir",
+    "name_en": "Touat-Cheikh Sidi Mohamed Belkebir Airport",
+    "name_ar": "مطار أدرار - توات الشيخ سيدي محمد بن لكبير",
+    "lat": 27.842093213179865,
+    "lng": -0.1894002032622811,
+    "country": "DZ"
   },
   {
     "iata": "BCN",
@@ -198,6 +189,15 @@
     "country": "CN"
   },
   {
+    "iata": "CBH",
+    "name": "Aéroport de Bechar/Boudghene Ben Ali Lotf",
+    "name_en": "Boudghene Ben Ali Lotfi Airport",
+    "name_ar": "مطار بشار - بودغن بن علي لطفي",
+    "lat": 31.651481919578377,
+    "lng": -2.2525513149111935,
+    "country": "DZ"
+  },
+  {
     "iata": "CDG",
     "name": "Aéroport Paris-Charles-de-Gaulle",
     "name_en": "Paris-Charles de Gaulle Airport",
@@ -297,6 +297,15 @@
     "country": "AE"
   },
   {
+    "iata": "ELG",
+    "name": "Aéroport d’El Golea",
+    "name_en": "El Golea Airport",
+    "name_ar": "مطار المنيعة",
+    "lat": 30.571557198848183,
+    "lng": 2.8688732967150132,
+    "country": "DZ"
+  },
+  {
     "iata": "ELU",
     "name": "Aéroport d’El Oued/Guemar",
     "name_en": "Guemar Airport",
@@ -333,6 +342,15 @@
     "country": "DE"
   },
   {
+    "iata": "GHA",
+    "name": "Aéroport de Ghardaïa - Noumérat Moufdi Zakaria",
+    "name_en": "Noumérat - Moufdi Zakaria Airport",
+    "name_ar": "مطار غرداية - نوميرات مفدي زكريا",
+    "lat": 32.378608164328305,
+    "lng": 3.8015461545489084,
+    "country": "DZ"
+  },
+  {
     "iata": "GJL",
     "name": "Aéroport de Jijel/Ferhat Abbas",
     "name_en": "Jijel Ferhat Abbas Airport",
@@ -351,6 +369,15 @@
     "country": "CH"
   },
   {
+    "iata": "HME",
+    "name": "Aéroport de Hassi Messaoud - Oued Irara - Krim Belkacem",
+    "name_en": "Oued Irara - Krim Belkacem Airport",
+    "name_ar": "مطار حاسي مسعود - كريم بلقاسم",
+    "lat": 31.675453603011896,
+    "lng": 6.144544541032298,
+    "country": "DZ"
+  },
+  {
     "iata": "HRG",
     "name": "Aéroport international de Hurghada",
     "name_en": "Hurghada International Airport",
@@ -360,6 +387,15 @@
     "country": "EG"
   },
   {
+    "iata": "IAM",
+    "name": "Aéroport de Zarzaitine - In Aménas",
+    "name_en": "In Aménas Airport",
+    "name_ar": "مطار إن أميناس - زرزايتين",
+    "lat": 28.051765839675433,
+    "lng": 9.63789046606008,
+    "country": "DZ"
+  },
+  {
     "iata": "ICN",
     "name": "Aéroport international d'Incheon",
     "name_en": "Incheon International Airport",
@@ -367,6 +403,15 @@
     "lat": 37.469101,
     "lng": 126.450996,
     "country": "KR"
+  },
+  {
+    "iata": "INZ",
+    "name": "Aéroport de In Salah BP 23 - In Salah",
+    "name_en": "In Salah Airport",
+    "name_ar": "مطار عين صالح",
+    "lat": 27.252139159419297,
+    "lng": 2.508766383227296,
+    "country": "DZ"
   },
   {
     "iata": "IST",
@@ -441,6 +486,15 @@
     "country": "FR"
   },
   {
+    "iata": "LOO",
+    "name": "Aéroport de Laghouat - Moulay Ahmed Medeghri",
+    "name_en": "L'Mekrareg Airport",
+    "name_ar": "مطار الأغواط - مولاي أحمد مدغري",
+    "lat": 33.7644,
+    "lng": 2.92834,
+    "country": "DZ"
+  },
+  {
     "iata": "LOS",
     "name": "Aéroport international Murtala-Muhammed",
     "name_en": "Murtala Muhammed International Airport",
@@ -504,6 +558,15 @@
     "country": "LY"
   },
   {
+    "iata": "MLH",
+    "name": "Aéroport de Bâle-Mulhouse-Fribourg",
+    "name_en": "EuroAirport Basel-Mulhouse-Freiburg",
+    "name_ar": "مطار بازل ميلوز فريبورغ الأوروبي",
+    "lat": 47.60068,
+    "lng": 7.521117,
+    "country": "FR"
+  },
+  {
     "iata": "MPL",
     "name": "Aéroport de Montpellier-Méditerranée",
     "name_en": "Montpellier - Méditerranée Airport",
@@ -549,15 +612,6 @@
     "country": "TD"
   },
   {
-    "iata": "NIM",
-    "name": "Aéroport international Diori-Hamani",
-    "name_en": "Diori Hamani International Airport",
-    "name_ar": "مطار ديوري حماني",
-    "lat": 13.4815,
-    "lng": 2.18361,
-    "country": "NE"
-  },
-  {
     "iata": "NKC",
     "name": "Aéroport international de Nouakchott-Oumtounsy",
     "name_en": "Nouakchott - Oumtounsy International Airport",
@@ -576,13 +630,13 @@
     "country": "FR"
   },
   {
-    "iata": "OPO",
-    "name": "Aéroport de Porto",
-    "name_en": "Francisco de Sá Carneiro Airport",
-    "name_ar": "مطار بورتو الدولي",
-    "lat": 41.2481002808,
-    "lng": -8.68138980865,
-    "country": "PT"
+    "iata": "OGX",
+    "name": "Aéroport de Ouargla/Ain Beida",
+    "name_en": "Ain Beida Airport",
+    "name_ar": "مطار ورقلة - عين البيضاء",
+    "lat": 31.936205024205428,
+    "lng": 5.408429008410361,
+    "country": "DZ"
   },
   {
     "iata": "ORN",
@@ -684,6 +738,33 @@
     "country": "FR"
   },
   {
+    "iata": "TEE",
+    "name": "Aéroport de Tébessa - Cheikh Larbi Tébessi",
+    "name_en": "Cheikh Larbi Tébessi Airport",
+    "name_ar": "مطار تبسة - الشيخ العربي التبسي",
+    "lat": 35.42775621347607,
+    "lng": 8.118502895134583,
+    "country": "DZ"
+  },
+  {
+    "iata": "TGR",
+    "name": "Aéroport de Touggourt /Sidi Mahdi",
+    "name_en": "Sidi Mahdi Airport",
+    "name_ar": "مطار تقرت - سيدي مهدي",
+    "lat": 33.06679067003136,
+    "lng": 6.091777108546213,
+    "country": "DZ"
+  },
+  {
+    "iata": "TIN",
+    "name": "Aéroport de Tindouf",
+    "name_en": "Tindouf Airport",
+    "name_ar": "مطار تندوف",
+    "lat": 27.705212653326345,
+    "lng": -8.16543384744355,
+    "country": "DZ"
+  },
+  {
     "iata": "TLM",
     "name": "Aéroport de Tlemcen - Zenata - Messali El Hadj",
     "name_en": "Zenata - Messali El Hadj Airport",
@@ -700,6 +781,24 @@
     "lat": 43.629101,
     "lng": 1.36382,
     "country": "FR"
+  },
+  {
+    "iata": "TMR",
+    "name": "Aéroport de Tamanrasset - Aguenar - Hadj Bey Akhamok",
+    "name_en": "Aguenar - Hadj Bey Akhamok Airport",
+    "name_ar": "مطار تمنراست أقنار - حاج باي أخاموك",
+    "lat": 22.81520178682999,
+    "lng": 5.448914008186444,
+    "country": "DZ"
+  },
+  {
+    "iata": "TMX",
+    "name": "Aéroport de Timimoun",
+    "name_en": "Timimoun Airport",
+    "name_ar": "مطار تيميمون",
+    "lat": 29.244465048530696,
+    "lng": 0.2812601237662405,
+    "country": "DZ"
   },
   {
     "iata": "TUN",
@@ -720,13 +819,13 @@
     "country": "AT"
   },
   {
-    "iata": "VLC",
-    "name": "Aéroport de Valence",
-    "name_en": "Valencia Airport",
-    "name_ar": "مطار بلنسية",
-    "lat": 39.489162,
-    "lng": -0.480961,
-    "country": "ES"
+    "iata": "VVZ",
+    "name": "Aéroport de Illizi/Takhamalt",
+    "name_en": "Takhamalt Airport",
+    "name_ar": "مطار تخاملت إيليزي",
+    "lat": 26.71924934185029,
+    "lng": 8.618196725541447,
+    "country": "DZ"
   },
   {
     "iata": "WAW",

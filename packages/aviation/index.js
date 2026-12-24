@@ -45,7 +45,19 @@ export const routesFrom = (code) => {
   return routes().filter((r) => r.from === c);
 };
 
+// --- airlines ---------------------------------------------------------------
+// The company whose crew and aircraft fly a Route (ADR 0009). Every Route's
+// `carrier` is the IATA code of one of these; a codeshare partner that only
+// sells seats is not here unless it flies a Route of its own.
+
+/** Every Airline a Route names, with its codes and its name in three languages. */
+export const airlines = () => load("airlines.json");
+
+/** One Airline by IATA code (case-insensitive), or null. */
+export const airlineByIata = (code) =>
+  airlines().find((a) => a.iata === String(code).toUpperCase()) ?? null;
+
 export default {
   airports, airportByIcao, airportByIata, airportsByWilaya, metadata,
-  routes, plannedRoutes, routeEndpoints, routesFrom,
+  routes, plannedRoutes, routeEndpoints, routesFrom, airlines, airlineByIata,
 };

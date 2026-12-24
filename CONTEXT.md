@@ -211,8 +211,13 @@ One **directional** nonstop leg between two airports, as shipped by `@geoalgeria
 _Avoid_: flight, line, connection, city pair
 _Translations_: FR **liaison** (not "ligne", which is the ground-transport term above); AR **خط جوي** (qualified with جوي, so it cannot be read as a ground خط).
 
+**Airline**:
+The company that operates a Route: its crew and aircraft fly the leg. Recorded by IATA code in the Route's `carrier` field. A codeshare partner that only sells seats is not the Airline of that Route and gets no record of its own.
+_Avoid_: carrier (the livraison term), operator (the ground-transport term), company
+_Translations_: FR **compagnie aérienne**; AR **شركة طيران**.
+
 **Evidence tier**:
-How strongly one Route is established: `verified` (the operator was confirmed as *operating* the leg, with direction and a great-circle duration check) or `listed` (a published source lists the carrier serving the pair, which claims *service* rather than operation). A per-record field, distinct from **Evidence type**, which describes the authority of a Source.
+How strongly one Route is established: `verified` (the operator was confirmed as *operating* the leg, with direction and a great-circle duration check) or `listed` (a published source lists the Airline serving the pair, which claims *service* rather than operation). A per-record field, distinct from **Evidence type**, which describes the authority of a Source.
 _Avoid_: confidence, quality, certainty, evidence level
 
 **Citation**:
