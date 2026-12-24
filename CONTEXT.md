@@ -198,6 +198,18 @@ _Avoid_: stop sequence, call, terminus
 How strongly a Direction's Membership order is established, carried by the Direction and inherited by its Memberships: `osm_member_order_unvalidated` (OSM order kept, not checked), `osm_member_order_consistent` (OSM order agrees with the Direction's drawn path), `osm_member_order_inconsistent` (it does not; still published, flagged), or `operator_sequence` (order taken from the Operator's own published list; reserved, no Direction carries it yet). Consistent is not validated: only `operator_sequence` claims passenger stop order. A Line has no stored status of its own; it is read from its Directions.
 _Avoid_: order status, validated, QA status
 
+**Motorway**:
+One of the 8 autoroutes the Arrêté of 29 March 2022 (JORADP n° 36) numbers, A1 to A102, drawn as one MultiLineString from OSM (`@geoalgeria/roads`). Its `ref` is the official number. The drawn path is the OSM ways tagged with that ref, cut at the end of the section the Arrêté classifies: OSM ways past that end (A20, A60) and any stretch OSM does not yet tag are absent.
+_Translations_: FR **autoroute**; AR **الطريق السيار**.
+_Avoid_: highway, road, route, line
+_Note_: "Line" and "Route" are services; a Motorway is infrastructure and carries no service.
+
+**National road**:
+One route nationale, RN 1 to RN 129, drawn as one MultiLineString from OSM and simplified to 50 m (`@geoalgeria/roads`, `nationalRoads()`). Its `number` ("5A") is the official number without "RN" or leading zeros. It ships only when a décret creates the number or our checked number list confirms it; OSM numbers nothing confirms are reported, never shipped. The drawn path is every OSM way whose `ref` carries the number, so it runs past any stretch a décret has declassified by kilometre point. Only a stray piece is left out: ways under 2 km in all, more than 50 km from the rest of the road, a wrong `ref` in OSM or a road across the border. `OSM-REPORT-NATIONAL.md` lists each one.
+_Translations_: FR **route nationale**; AR **الطريق الوطني**.
+_Avoid_: highway, road, route, RN (alone, in prose)
+_Note_: A Motorway is never also a National road here, even where OSM tags a way with both numbers.
+
 **Listed stop**:
 One name in an Operator's published ordered list of stops for a Line, kept in the Operator's order. It may be resolved to a Station, or remain a name only; it is never placed by guess.
 _Avoid_: stop, station (until resolved), halt
@@ -341,7 +353,9 @@ are **merged** into one record, which keeps every field any of them stated and
 whose own value stands wherever two of them disagree; the merged-away element's id
 is retired and forwarded in `retired-ids.json`, which cites every upstream element
 the merge stood for. Two elements are one double mapping when they stand within 40 m
-and their names share a **Loose name key**.
+and their names share a **Loose name key**, or when a person checked the map and
+found a nameless element metres from a named one of the same kind with nothing the
+named one lacks (`scripts/lib/known-double-mappings.mjs`).
 _Avoid_: duplicate, de-duplication, dupe, clone, collision, twin (that is a Twin post)
 
 **Loose name key**:

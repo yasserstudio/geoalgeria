@@ -23,6 +23,19 @@
       "note": "MADR directory has no coordinates (0/196 points placed); refreshing means a manual geocoding pass. packages/agriculture/scripts/build.mjs re-emits the package offline from its committed records (casing, mirrors, metadata); a refresh through the research/agriculture Python steps has to be followed by that build."
     },
     {
+      "package": "@geoalgeria/roads",
+      "path": "pnpm --filter @geoalgeria/roads run fetch",
+      "source": {
+        "name": "Arrêté du 29 mars 2022 (JORADP n° 36), numérotation des autoroutes",
+        "url": "http://www.joradp.dz/FTP/jo-francais/2022/F2022036.pdf"
+      },
+      "sources_count": 7,
+      "cadence": "quarterly",
+      "last_retrieved": "2026-12-18",
+      "next_due": "2027-03-18",
+      "note": "The numbering is fixed by the Arrêté and changes only with a new one; the refresh re-reads the OSM geometry (fetch without --cache) and keeps the measured lengths in step. National roads refresh in the same pass: run QUERY from scripts/fetch-national.mjs on overpass-turbo, then node scripts/fetch-national.mjs --from-json <export>, and add any new décret to scripts/national-roads-2026.json."
+    },
+    {
       "package": "@geoalgeria/aviation",
       "path": "pnpm --filter @geoalgeria/aviation run fetch",
       "source": {
@@ -373,7 +386,7 @@
       "cadence": "n/a",
       "last_retrieved": null,
       "next_due": null,
-      "note": "Umbrella: re-exports aviation + ferroviaire + gares-routieres + buses, holds no data of its own."
+      "note": "Umbrella: re-exports aviation + ferroviaire + gares-routieres + buses + roads, holds no data of its own."
     }
   ]
 }

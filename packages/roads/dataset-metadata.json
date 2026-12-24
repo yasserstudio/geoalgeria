@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Algeria motorways and National roads",
+  "alternateName": "Autoroutes et routes nationales d'Algérie",
+  "identifier": "@geoalgeria/roads",
+  "description": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m.",
+  "conditionsOfAccess": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Organization",
+    "name": "Yasser's studio",
+    "url": "https://yasser.studio"
+  },
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Algeria",
+    "geo": {
+      "@type": "GeoShape",
+      "box": "19.55288 -8.15376 37.00542 10.53277"
+    }
+  },
+  "variableMeasured": "8 records, 69 wilayas",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "motorways (JSON)",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/motorways.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "motorways (CSV)",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/csv/motorways.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "motorways (GeoJSON)",
+      "encodingFormat": "application/geo+json",
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/geojson/motorways.geojson"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "national-roads (JSON)",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/national-roads.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "national-roads (CSV)",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/csv/national-roads.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "national-roads (GeoJSON)",
+      "encodingFormat": "application/geo+json",
+      "contentUrl": "https://cdn.jsdelivr.net/npm/@geoalgeria/roads/data/geojson/national-roads.geojson"
+    }
+  ],
+  "dateModified": "2026-12-19",
+  "url": "https://geoalgeria.com",
+  "sameAs": "https://github.com/yasserstudio/geoalgeria",
+  "citation": [
+    "Arrêté du 29 mars 2022 (JORADP n° 36), numérotation des autoroutes, Official journal text, factual (credit)",
+    "Algérienne des Autoroutes (ADA), Factual public listing (ADA), credited",
+    "OpenStreetMap, ODbL-1.0",
+    "Décret exécutif n° 02-185 du 26 mai 2002 (JORADP n° 38), classement de certaines voies en routes nationales, Official journal text, factual (credit)",
+    "Décret exécutif n° 11-21 (JORADP 2011 n° 06), classement de certaines voies en routes nationales, Official journal text, factual (credit)",
+    "Décret exécutif n° 24-201 (JORADP 2024 n° 45), classement et déclassement de certains tronçons de voies, Official journal text, factual (credit)",
+    "Décret exécutif n° 26-379 du 16 novembre 2026 (JORADP n° 83), classement et déclassement de certains tronçons de voies, Official journal text, factual (credit)"
+  ]
+}

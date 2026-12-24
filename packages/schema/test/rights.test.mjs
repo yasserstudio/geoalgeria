@@ -223,6 +223,7 @@ test("the SOGRAL observed graph stays web-only", () => {
 // releases all name Sources by it. This list is the pin, so a rename or a
 // removal is a deliberate diff in this file and not a silent one in the data.
 const RECORD_KEYS = [
+  "ada",
   "algerie-telecom",
   "anac",
   "anderson",

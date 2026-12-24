@@ -1,8 +1,40 @@
 {
   "version": 1,
-  "updated": "2026-10-11",
+  "updated": "2026-12-19",
   "rule": "A Source with no record enters no target. A Source that Web and npm both publish today may also enter cdn and mobile-pack. A restricted-research or prohibited Source, including third-party tiles and styles, enters none. A recorded refusal removes every target.",
   "sources": [
+    {
+      "key": "ada",
+      "name": "Algérienne des Autoroutes (ADA): motorway numbering",
+      "publisher": "Algérienne des Autoroutes (ADA)",
+      "metadata_keys": [
+        "ada",
+        "ada-numbering"
+      ],
+      "access_class": "public-access",
+      "rights_class": "rights-unconfirmed",
+      "rights_basis": "none-recorded",
+      "license_expression": null,
+      "license_url": null,
+      "allowed_targets": [
+        "web",
+        "npm"
+      ],
+      "attribution": {
+        "text": "Algérienne des Autoroutes (ADA)",
+        "url": "https://ada.dz"
+      },
+      "notice": "Algérienne des Autoroutes (ADA): the published motorway numbering, a factual public listing redistributed with attribution; no open reuse licence is recorded.",
+      "evidence": {
+        "source_url": "https://ada.dz/wp-content/uploads/2026/01/Numerotation_Autoroute.jpg",
+        "repo_path": null,
+        "retrieved_at": "2026-12-18",
+        "note": "No open reuse licence is recorded. Used for the A-numbers only, which confirm the Arrêté of 29 March 2022; the Owner cleared ADA for use with source credit on 2026-12-18 (#653, #658)."
+      },
+      "review_after": "2027-06-18",
+      "notes": "Facts only: the A-number of each motorway. Names, lengths and ends come from the Arrêté (jora), geometry from OpenStreetMap.",
+      "refusal": null
+    },
     {
       "key": "algerie-telecom",
       "name": "Algérie Télécom: agency finder and numbering notices",
@@ -952,10 +984,15 @@
       "name": "Journal Officiel de la République Algérienne: laws and decrees",
       "publisher": "Secrétariat Général du Gouvernement",
       "metadata_keys": [
+        "decret-02-185",
+        "decret-11-21",
+        "decret-20-390",
         "decret-21-117",
         "decret-21-198",
+        "decret-24-201",
         "decret-26-206",
         "decret-26-253",
+        "decret-26-379",
         "decret-84-79",
         "decret-91-306",
         "decret-92-66",
@@ -963,6 +1000,7 @@
         "jora-25-2026-ar",
         "jora-40-2026",
         "jora-52-2026",
+        "joradp-2022-036",
         "law-19-12",
         "law-26-06",
         "law-84-09",
@@ -983,7 +1021,7 @@
         "text": "Journal Officiel de la République Algérienne (JORA)",
         "url": "https://www.joradp.dz"
       },
-      "notice": "Wilaya and daira names, seats and the territorial reform are taken from the Journal Officiel, cited per instrument with its issue and page.",
+      "notice": "Wilaya and daira names, seats, the territorial reform, the motorway numbering and the National road classifications are taken from the Journal Officiel, cited per instrument with its issue and page.",
       "evidence": {
         "source_url": "https://www.joradp.dz",
         "repo_path": null,
@@ -991,7 +1029,7 @@
         "note": "No open reuse licence is recorded. Cleared for cdn and mobile-pack because Web and npm already publish it. Ordinance 03-05 article 11 excludes laws, regulations and administrative acts from copyright, and no grant covering this dataset is recorded."
       },
       "review_after": "2027-03-02",
-      "notes": "One record for the Journal Officiel, with one metadata key per cited issue: decret 84-79 (1984), decret présidentiel 21-117 (2021), decret présidentiel 26-206 (2026), JO 25 of 2026 in French and Arabic, JO 40 of 2026 and JO 52 of 2026.",
+      "notes": "One record for the Journal Officiel, with one metadata key per cited issue: decret 84-79 (1984), decret présidentiel 21-117 (2021), decret présidentiel 26-206 (2026), JO 25 of 2026 in French and Arabic, JO 40 of 2026 and JO 52 of 2026. The motorway numbering: Arrêté of 29 March 2022, JO 36 of 2022 page 21 (joradp-2022-036), and décret exécutif 20-390 of 19 December 2020 (decret-20-390), cited with it. National roads: décrets exécutifs 02-185 (JO 38 of 2002), 11-21 (JO 6 of 2011), 24-201 (JO 45 of 2024) and 26-379 (JO 83 of 2026), each cited on the roads it creates.",
       "refusal": null
     },
     {

@@ -34,6 +34,7 @@ import http from "node:http";
 import tls from "node:tls";
 import { X509Certificate, createHash } from "node:crypto";
 import { publisherValue } from "../../../scripts/lib/language-pass.mjs";
+import { SECURITY_OSM_IDS } from "../../../scripts/lib/security-osm-ids.mjs";
 import { MIGRATIONS, TWIN_POSTS_NOTE, REPEAT_POSTS_NOTE, writePackageV2, resolveDates, carryOverIds, forwardRetiredId, readCommitted, readRetiredIds, readRetiredMigrations, readCacheFile } from "../../../scripts/lib/v2-transforms.mjs";
 // The FR/AR pairs the gap rule below cannot reach, asserted by hand with a
 // second source each (private tracker #287). Kept in its own module because the
@@ -579,6 +580,36 @@ async function fetchOSM() {
   return [];
 }
 
+// No military or police location anywhere in the project (Owner decisions of
+// 2026-10-29 and 2026-11-17). These objects never become sante records, but
+// they did refine them: 16-ehs-11, EHS Azur Plage in Staoueli, was matched onto
+// "Centre de rééducation militaire" 4 km east of Azur Plage and shipped its point
+// and id (private tracker #626). So a refinement candidate, OSM or Wikidata, is
+// dropped before matching when it is on the shared id list, carries a
+// `military` tag, or its own name or operator names the army or the police.
+// Address tags are not read: a civilian hospital on a "rue de la caserne" is
+// kept, and the Arabic stem is anchored so that معسكر (Mascara) is not read as
+// عسكري. An operator that only mentions the army (a military insurance
+// convention) is a false positive; it costs that record an exact point, never
+// the record itself.
+// Dropping a candidate changes how many facilities a commune holds, so on a
+// live refresh it can also change which facility another establishment in the
+// same commune is paired with (the lone-facility rule in refineCoords).
+const SECURITY_NAME = /milit|(?<!م)عسكري|(?:ال|لل)جيش|\bpolice\b|شرطة|\bDGSN\b|S[ûu]ret[ée] Nn?ationale|الأمن الوطني|\bANP\b|D[ée]fense Nationale|National Army|\d\s*(?:°|e|ème|eme)?\s*RM\b|gendarmerie|الدرك/i;
+const SECURITY_KEYS = ["name", "name:fr", "name:ar", "name:en", "official_name", "operator"];
+// A mixed hospital (hôpital mixte) is run by the Ministry of Health and the
+// Ministry of Defence together and treats the public; the Ministry of Health
+// lists it, so it stays: 50-hopital-01, Bordj Badji Mokhtar, operator
+// "Ministère de la Santé / Ministère de la Défense Nationale". Only the Health
+// ministry itself exempts: the army's own health directorate does not.
+const HEALTH_MINISTRY = /Minist[eè]re de la Sant[ée]|Ministry of Health|وزارة الصحة/i;
+export function isSecurityFacility(tags, id) {
+  if (id && SECURITY_OSM_IDS.has(id)) return true;
+  if (tags.military != null || tags.landuse === "military") return true;
+  if (typeof tags.operator === "string" && HEALTH_MINISTRY.test(tags.operator)) return false;
+  return SECURITY_KEYS.some((k) => typeof tags[k] === "string" && SECURITY_NAME.test(tags[k]));
+}
+
 // Normalize WD + OSM facilities into a common point list, then dedup near-dupes.
 function normFacilities(wdBindings, osmElements) {
   const pts = [];
@@ -589,6 +620,7 @@ function normFacilities(wdBindings, osmElements) {
     if (!inAlgeria(lat, lng)) continue;
     const il = x.itemLabel?.value;
     const label = il && /^Q\d+$/.test(il) ? null : str(il);
+    if (isSecurityFacility({ name: label, "name:fr": str(x.frLabel?.value), "name:ar": str(x.arLabel?.value) })) continue;
     pts.push({
       kind: "wikidata",
       wikidata: x.item.value.split("/").pop(),
@@ -603,6 +635,7 @@ function normFacilities(wdBindings, osmElements) {
     const lng = el.lon ?? el.center?.lon;
     if (!inAlgeria(lat, lng)) continue;
     const t = el.tags || {};
+    if (isSecurityFacility(t, `${el.type}/${el.id}`)) continue;
     pts.push({
       kind: "osm",
       wikidata: str(t.wikidata),

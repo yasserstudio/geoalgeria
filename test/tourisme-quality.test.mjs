@@ -50,11 +50,39 @@ describe("tourisme data quality floor", () => {
     // (#603) took `address` to 207 (lodging-1328, a police rest house with a street) and
     // `phone` to 203 (lodging-1197, a police hotel with a phone).
     // #605 then published lodging's one town-only address as null, so 206.
-    const floors = { address: 206, phone: 203, website: 84, stars: 60, rooms: 24 };
+    // #622 carried the OSM phone and website of non-hotel lodging (48 phones and 6
+    // websites, read again from the OSM API on 2026-12-19), so 251 and 90.
+    const floors = { address: 206, phone: 251, website: 90, stars: 60, rooms: 24 };
     for (const [field, minimum] of Object.entries(floors)) {
       const count = lodging.filter((row) => present(row, field)).length;
       assert.ok(count >= minimum, `${field}: ${count} fell below ${minimum}`);
     }
+  });
+
+  it("carries contact details for every lodging type, not only hotels", () => {
+    // Until #622 only `hotel` records kept `phone` and `website`; hostels, guest houses,
+    // motels and the rest lost theirs although OSM had them.
+    const lodging = rows.filter((row) => row.layer === "lodging" && row.type !== "hotel");
+    const withPhone = new Set(lodging.filter((row) => present(row, "phone")).map((row) => row.type));
+    for (const type of ["hostel", "guest_house", "motel", "chalet", "apartment", "alpine_hut"]) {
+      assert.ok(withPhone.has(type), `no ${type} record carries a phone`);
+    }
+    const hostel = lodging.find((row) => row.id === "lodging-1122");
+    assert.equal(hostel?.phone, "+213 (0) 41 53 31 25");
+    assert.equal(hostel?.website, "http://www.odejoran.com");
+  });
+
+  it("publishes no email address as a website", () => {
+    // Two guest houses tag an email as `website` ("http://name@yahoo.com"); #622 left it out.
+    const emails = rows.filter((row) => /^(https?:\/\/)?[^/]*@/.test(String(row.website ?? "")));
+    assert.deepEqual(emails.map((row) => `${row.id} ${row.website}`), []);
+  });
+
+  it("publishes every website with its scheme", () => {
+    // `lodging-574` shipped "www.abc-hotel.net", which a client reads as a relative link
+    // (private tracker #679).
+    const bare = rows.filter((row) => present(row, "website") && !/^https?:\/\//i.test(row.website));
+    assert.deepEqual(bare.map((row) => `${row.id} ${row.website}`), []);
   });
 
   it("publishes no register code or bare number as a place name", () => {
@@ -105,6 +133,38 @@ describe("tourisme data quality floor", () => {
     assert.deepEqual(
       codes.map((row) => `${row.id} ${row.name}`),
       [],
+    );
+  });
+
+  it("publishes none of the names found not to be place names", () => {
+    // Left on 2026-12-19 (private tracker #608): 17 OpenStreetMap points whose name, checked
+    // on the OSM API, names no place: keyboard noise ("Hffvh", "Ne", "So"), a note to self
+    // ("Rdv p1", "beaux-parents"), an office or a company ("Les impos", "EPW-EREPEV"), or a
+    // former military unit ("ex 410 raa"). The bronze fisherman statue "Le Conjadeur" in Jijel
+    // is a real place and stays.
+    const junk = new Set(
+      [
+        "Hffvh", "Ne", "So", "venec", "Car m", "M RET", "Cette 1850 HMD", "P_Contrôle",
+        "ex 410 raa", "EPW-EREPEV", "Les impos", "beaux-parents", "Dr.", "Battoir",
+      ].map((name) => name.toLowerCase()),
+    );
+    const found = rows.filter((row) => {
+      const name = String(row.name ?? "").trim();
+      return junk.has(name.toLowerCase()) || /^rdv p\d+$/i.test(name);
+    });
+    assert.deepEqual(
+      found.map((row) => `${row.id} ${row.name}`),
+      [],
+    );
+  });
+
+  it("keeps the real place checked alongside them", () => {
+    // Checked with the names above on 2026-12-19 (private tracker #608): "Le Conjadeur" in Jijel
+    // is a bronze statue of a fisherman from 1888, a real place. An exclusion must not take it.
+    const kept = rows.filter((row) => row.layer === "historic" && row.refs?.osm === "2560377515");
+    assert.deepEqual(
+      kept.map((row) => `${row.id} ${row.name}`),
+      ["historic-612 Le Conjadeur"],
     );
   });
 

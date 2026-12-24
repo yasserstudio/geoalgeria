@@ -93,6 +93,8 @@ importers:
         specifier: workspace:^
         version: link:../schema
 
+  packages/roads: {}
+
   packages/sante: {}
 
   packages/schema: {}
@@ -121,6 +123,9 @@ importers:
       '@geoalgeria/gares-routieres':
         specifier: workspace:^
         version: link:../gares-routieres
+      '@geoalgeria/roads':
+        specifier: workspace:^
+        version: link:../roads
 
 packages:
 

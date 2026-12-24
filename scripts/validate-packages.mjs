@@ -3,7 +3,7 @@
 // /telecom, /aviation, /banques, /livraison, /jeunesse, /sports,
 // /enseignement-superieur, /tourisme, /formation-professionnelle, /djezzy,
 // /mosquees, /sante, /cliniques, /culture, /agriculture, /ecoles, /gares-routieres,
-// /ferroviaire, /buses)
+// /ferroviaire, /buses, /roads)
 // for integrity and cross-format consistency. The flagship
 // `geoalgeria` dataset has its own Python validator
 // (packages/dataset/scripts/validate.py); this is the single Node gate for every
@@ -13,7 +13,7 @@
 // livraison keeps a dedicated validator for its mixed entity kinds, sharing the
 // same error accumulator + helpers.
 //
-// Usage: node scripts/validate-packages.mjs [poste|mobilis|emploi|aviation|banques|livraison|jeunesse|sports|enseignement-superieur|tourisme|formation-professionnelle|djezzy|mosquees|sante|cliniques|culture|agriculture|ecoles|gares-routieres|ferroviaire|buses]
+// Usage: node scripts/validate-packages.mjs [poste|mobilis|emploi|aviation|banques|livraison|jeunesse|sports|enseignement-superieur|tourisme|formation-professionnelle|djezzy|mosquees|sante|cliniques|culture|agriculture|ecoles|gares-routieres|ferroviaire|buses|roads]
 //        (no arg = validate all)
 //
 // Checks, per dataset:
@@ -801,6 +801,44 @@ const PACKAGES = {
       csv: "csv/stations.csv",
       geojson: "geojson/stations.geojson",
       required: ["id", "wilaya_code", "lat", "lng"],
+    },
+  ],
+  roads: [
+    {
+      // Lines, not points: each Motorway is a MultiLineString across several
+      // wilayas, so it has no lat/lng and no single wilaya_code. `records: false`
+      // skips the GeoRecord contract as for aviation's routes; counts, CSV,
+      // GeoJSON and unique ids are still enforced, and every wilaya code is
+      // checked below.
+      json: "motorways.json",
+      metaKey: "motorways",
+      csv: "csv/motorways.csv",
+      geojson: "geojson/motorways.geojson",
+      required: ["id", "ref", "name", "wilaya_codes", "geometry"],
+      records: false,
+      rowProblems: (row) => {
+        const codes = row.wilaya_codes;
+        if (!Array.isArray(codes) || codes.length === 0) return ["wilaya_codes is not a non-empty array"];
+        return codes
+          .filter((c) => !/^\d{2}$/.test(c) || Number(c) < 1 || Number(c) > 69)
+          .map((c) => `wilaya code ${JSON.stringify(c)} is not "01" to "69"`);
+      },
+    },
+    {
+      // National roads: lines as above, simplified; the same wilaya check.
+      json: "national-roads.json",
+      metaKey: "national_roads",
+      csv: "csv/national-roads.csv",
+      geojson: "geojson/national-roads.geojson",
+      required: ["id", "ref", "number", "name", "wilaya_codes", "geometry"],
+      records: false,
+      rowProblems: (row) => {
+        const codes = row.wilaya_codes;
+        if (!Array.isArray(codes) || codes.length === 0) return ["wilaya_codes is not a non-empty array"];
+        return codes
+          .filter((c) => !/^\d{2}$/.test(c) || Number(c) < 1 || Number(c) > 69)
+          .map((c) => `wilaya code ${JSON.stringify(c)} is not "01" to "69"`);
+      },
     },
   ],
 };
@@ -1700,6 +1738,7 @@ function validateRetiredIds(pkgs) {
 // GeoRecords; validate.py owns it).
 const TYPED = {
   agriculture: { "agriculture.json": "AgricultureInstitution" },
+  roads: { "motorways.json": "Motorway", "national-roads.json": "NationalRoad" },
   aviation: { "airports.json": "Airport", "routes.json": "Route", "airlines.json": "Airline" },
   banques: { "banks.json": "Institution", "institutions.json": "Institution", "branches.json": "Branch" },
   buses: {

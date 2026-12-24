@@ -12,7 +12,7 @@
 
 </div>
 
-4,258 geocoded tourism sites across Algeria's 69 wilayas, **hotels**, attractions, historic
+4,241 geocoded tourism sites across Algeria's 69 wilayas, **hotels**, attractions, historic
 sites, thermal springs and protected areas, each with coordinates, wilaya linkage and source
 attribution. Sourced from **ASAL Geoportail** (thermal springs), **OpenStreetMap** (hotels,
 attractions, historic sites, parks) and **Wikidata** (heritage sites, museums, parks). Shipped
@@ -25,11 +25,11 @@ npm install @geoalgeria/tourisme
 ```js
 import tourisme from "@geoalgeria/tourisme";
 
-const everything = tourisme.all();               // 4,258
-const hotels = tourisme.lodging();               // 1,571
+const everything = tourisme.all();               // 4,241
+const hotels = tourisme.lodging();               // 1,564
 const springs = tourisme.thermalSprings();        // 282
 const inTipaza = tourisme.byWilaya(42);           // all tourism sites in wilaya 42
-const ruins = tourisme.byLayer("historic");       // 1,178 historic sites
+const ruins = tourisme.byLayer("historic");       // 1,176 historic sites
 
 // Everything has lat/lng, distance-sort, map, or nearest-site in a few lines.
 ```
@@ -46,12 +46,12 @@ const ruins = tourisme.byLayer("historic");       // 1,178 historic sites
 
 | Layer | Function | Count | Notes |
 | --- | --- | --- | --- |
-| Lodging | `lodging()` | **1,571** | hotels, hostels, guest houses, chalets, alpine huts |
-| Attractions | `attractions()` | **1,200** | museums, viewpoints, caves, waterfalls, zoos |
-| Historic | `historic()` | **1,178** | archaeological sites, ruins, monuments, forts, castles |
+| Lodging | `lodging()` | **1,564** | hotels, hostels, guest houses, chalets, alpine huts |
+| Attractions | `attractions()` | **1,192** | museums, viewpoints, caves, waterfalls, zoos |
+| Historic | `historic()` | **1,176** | archaeological sites, ruins, monuments, forts, castles |
 | Thermal springs | `thermalSprings()` | **282** | temperature, flow rate, altitude, minerality |
 | Parks | `parks()` | **27** | national parks, nature reserves, protected areas |
-| **Total** | `all()` | **4,258** | |
+| **Total** | `all()` | **4,241** | |
 
 Spanning **69 wilayas**. `wilaya_code` is linked against the
 [`geoalgeria`](https://www.npmjs.com/package/geoalgeria) wilaya model (69-wilaya scheme).
@@ -107,9 +107,9 @@ that changed this package:
 
 ```
 data/
-  lodging.json            # 1,571 lodging entries
-  attractions.json        # 1,200 attractions
-  historic.json           # 1,178 historic sites
+  lodging.json            # 1,564 lodging entries
+  attractions.json        # 1,192 attractions
+  historic.json           # 1,176 historic sites
   thermal-springs.json    # 282 thermal springs
   parks.json              # 27 parks
   metadata.json           # sources, counts, coverage
@@ -155,8 +155,8 @@ lodging or attraction can have a `commune_ar` while its `commune` is null. Every
 leaves both fields out.
 
 Optional contact and classification fields are present where the source publishes them, and
-absent otherwise, never null. On lodging: `address` (206 records), `phone` (203, several
-numbers `;`-separated as OSM tags them), `website` (84), `stars` (60) and `rooms` (24). On
+absent otherwise, never null. On lodging: `address` (206 records), `phone` (251, several
+numbers `;`-separated as OSM tags them), `website` (90), `stars` (60) and `rooms` (24). On
 attractions: `description` (23). On historic sites: `heritage_status` (17, e.g.
 `"part of UNESCO World Heritage Site"`) and `heritage` (12, the OSM protection level). `address` is left out when it only named a locality
 (one lodging, "Centre ville").

@@ -5203,32 +5203,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.0677842,
-          31.7081634
-        ]
-      },
-      "properties": {
-        "id": "attraction-1174",
-        "name": "Cette 1850 HMD",
-        "wilaya_code": "30",
-        "commune_code": null,
-        "commune": null,
-        "lat": 31.7081634,
-        "lng": 6.0677842,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "6631348486"
-        },
-        "type": "viewpoint"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           8.2915656,
           31.0382265
         ]
@@ -5272,32 +5246,6 @@
         "source": "osm",
         "refs": {
           "osm": "11402813969"
-        },
-        "type": "viewpoint"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.3101208,
-          31.3733741
-        ]
-      },
-      "properties": {
-        "id": "attraction-1177",
-        "name": "M Ret",
-        "wilaya_code": "30",
-        "commune_code": null,
-        "commune": null,
-        "lat": 31.3733741,
-        "lng": 8.3101208,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "9126420428"
         },
         "type": "viewpoint"
       }
@@ -5603,32 +5551,6 @@
         "source": "osm",
         "refs": {
           "osm": "6143498900"
-        },
-        "type": "viewpoint"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.6054793,
-          29.0751603
-        ]
-      },
-      "properties": {
-        "id": "attraction-1188",
-        "name": "P_Contrôle",
-        "wilaya_code": "37",
-        "commune_code": null,
-        "commune": null,
-        "lat": 29.0751603,
-        "lng": -5.6054793,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "4382563398"
         },
         "type": "viewpoint"
       }
@@ -8372,32 +8294,6 @@
         "source": "osm",
         "refs": {
           "osm": "4953816021"
-        },
-        "type": "artwork"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.4647046,
-          36.643403
-        ]
-      },
-      "properties": {
-        "id": "attraction-172",
-        "name": "Hffvh",
-        "wilaya_code": "35",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.643403,
-        "lng": 3.4647046,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "5146032621"
         },
         "type": "artwork"
       }
@@ -14879,33 +14775,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.0209538,
-          36.7708625
-        ]
-      },
-      "properties": {
-        "id": "attraction-386",
-        "name": "Ne",
-        "name_ar": "Ne",
-        "wilaya_code": "16",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.7708625,
-        "lng": 3.0209538,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "4574487091"
-        },
-        "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.9668734,
           36.7677811
         ]
@@ -17370,32 +17239,6 @@
         "source": "osm",
         "refs": {
           "osm": "5128509525"
-        },
-        "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.4297276,
-          36.4635775
-        ]
-      },
-      "properties": {
-        "id": "attraction-478",
-        "name": "Car m",
-        "wilaya_code": "24",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.4635775,
-        "lng": 7.4297276,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "4515093190"
         },
         "type": "attraction"
       }
@@ -27396,32 +27239,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.2683018,
-          34.347457
-        ]
-      },
-      "properties": {
-        "id": "attraction-827",
-        "name": "So",
-        "wilaya_code": "62",
-        "commune_code": null,
-        "commune": null,
-        "lat": 34.347457,
-        "lng": 7.2683018,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "8392890017"
-        },
-        "type": "attraction"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.3325028,
           34.5540596
         ]
@@ -30466,32 +30283,6 @@
         "source": "osm",
         "refs": {
           "osm": "3580451915"
-        },
-        "type": "museum"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.751907,
-          36.8108561
-        ]
-      },
-      "properties": {
-        "id": "attraction-928",
-        "name": "venec",
-        "wilaya_code": "18",
-        "commune_code": null,
-        "commune": null,
-        "lat": 36.8108561,
-        "lng": 5.751907,
-        "geo_precision": "exact",
-        "geo_method": "osm",
-        "source": "osm",
-        "refs": {
-          "osm": "12319417201"
         },
         "type": "museum"
       }

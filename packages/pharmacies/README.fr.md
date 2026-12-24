@@ -13,7 +13,7 @@
 
 # Aperçu
 
-3 808 pharmacies (officines) réparties sur **67 wilayas**, issues d'**OpenStreetMap**, chaque enregistrement géocodé, bilingue (FR/AR) lorsque nommé, avec téléphone, horaires et un indicateur `dispensing` là où OSM les renseigne, plus le rattachement wilaya/commune.
+3 807 pharmacies (officines) réparties sur **67 wilayas**, issues d'**OpenStreetMap**, chaque enregistrement géocodé, bilingue (FR/AR) lorsque nommé, avec téléphone, horaires et un indicateur `dispensing` là où OSM les renseigne, plus le rattachement wilaya/commune.
 
 ## Installation
 
@@ -31,7 +31,7 @@ import {
   metadata,
 } from "@geoalgeria/pharmacies";
 
-pharmacies().length; // 3808
+pharmacies().length; // 3807
 pharmaciesByWilaya(16).length; // Alger
 pharmacyById("16-00001")?.commune;
 metadata().wilayas_covered; // 67
@@ -41,19 +41,19 @@ metadata().wilayas_covered; // 67
 
 | Jeu de données | Nombre | Coordonnées | Notes |
 | --- | --- | --- | --- |
-| `pharmacies` | 3 808 | les 3 808 | OpenStreetMap, géocodé, rattaché wilaya/commune |
+| `pharmacies` | 3 807 | les 3 807 | OpenStreetMap, géocodé, rattaché wilaya/commune |
 
-- **Nommées :** 2 540 · **avec téléphone :** 146 · **avec horaires :** 258 · **avec adresse :** 1 779 · **avec `dispensing` :** 536
+- **Nommées :** 2 540 · **avec téléphone :** 146 · **avec horaires :** 258 · **avec adresse :** 1 778 · **avec `dispensing` :** 536
 
 **Casse.** Les noms et adresses de pharmacies en caractères latins sont écrits
 en casse normale (« pharmacie Kazi ») ; les sigles comme CNAS restent en
 majuscules.
 
-**Adresses de rue.** Un enregistrement sans adresse dont le point exact se trouve à 25 m au plus d'une rue nommée d'OpenStreetMap (de la desserte à la route principale, jamais une voie express ni une autoroute) porte cette rue et sa commune dans `address`, par exemple « Rue Didouche Mourad, Alger Centre », avec `address_source: "derived_osm_road"`. C'est notre déduction à partir de la carte, pas une adresse donnée par l'exploitant ou un contributeur, et 1 160 enregistrements en portent une. Toute autre `address` n'a pas d'`address_source`. La table correspondante est `quality/road-addresses/` dans le dépôt.
+**Adresses de rue.** Un enregistrement sans adresse dont le point exact se trouve à 25 m au plus d'une rue nommée d'OpenStreetMap (de la desserte à la route principale, jamais une voie express ni une autoroute) porte cette rue et sa commune dans `address`, par exemple « Rue Didouche Mourad, Alger Centre », avec `address_source: "derived_osm_road"`. C'est notre déduction à partir de la carte, pas une adresse donnée par l'exploitant ou un contributeur, et 1 159 enregistrements en portent une. Toute autre `address` n'a pas d'`address_source`. La table correspondante est `quality/road-addresses/` dans le dépôt.
 
 **Pas d'adresse réduite à la localité.** Une `address` qui ne nomme que la commune de la pharmacie (« Oran », « Centre Ville ») n'apprend rien que le champ `commune` ne dise déjà : elle vaut `null`. 2 029 enregistrements ont `address: null`. Une rue, un quartier ou le nom d'une autre commune est conservé.
 
-**Trois langues.** `commune_ar` est le nom arabe de la commune, tiré du registre national des communes, marqué `"derived"` dans `commune_ar_source` sur les 3 808 enregistrements.
+**Trois langues.** `commune_ar` est le nom arabe de la commune, tiré du registre national des communes, marqué `"derived"` dans `commune_ar_source` sur les 3 807 enregistrements.
 
 ## Formats
 
@@ -73,9 +73,9 @@ Là où OpenStreetMap tient une même pharmacie pour deux éléments (un nœud e
 
 ## Précision & couverture
 
-> **Couverture partielle.** 3 808 pharmacies sont cartographiées dans OpenStreetMap face à un estimé de **~11 000 officines** à l'échelle nationale (ordre de grandeur, aucun registre officiel ouvert ; le portail de l'Ordre National des Pharmaciens est hors service). La couverture est inégale selon la wilaya et plus dense au nord, c'est un extrait communautaire, **pas un registre officiel**.
+> **Couverture partielle.** 3 807 pharmacies sont cartographiées dans OpenStreetMap face à un estimé de **~11 000 officines** à l'échelle nationale (ordre de grandeur, aucun registre officiel ouvert ; le portail de l'Ordre National des Pharmaciens est hors service). La couverture est inégale selon la wilaya et plus dense au nord, c'est un extrait communautaire, **pas un registre officiel**.
 >
-> Les coordonnées sont des points OSM (relevés) ou des centroïdes de bâtiment (`geo_method` : `osm_node` 3 505, `osm_centroid` 303). Un point au centre du contour OpenStreetMap de la pharmacie compte comme exact (ADR 0008) : les 3 808 sont donc `geo_precision: "exact"`, et `geo_method` distingue toujours un contour d'un nœud relevé. La commune est un rapprochement au centroïde le plus proche (au mieux) ; la wilaya est quasi exacte. Noms, téléphones et horaires ne figurent que là où un contributeur OSM les a renseignés.
+> Les coordonnées sont des points OSM (relevés) ou des centroïdes de bâtiment (`geo_method` : `osm_node` 3 504, `osm_centroid` 303). Un point au centre du contour OpenStreetMap de la pharmacie compte comme exact (ADR 0008) : les 3 807 sont donc `geo_precision: "exact"`, et `geo_method` distingue toujours un contour d'un nœud relevé. La commune est un rapprochement au centroïde le plus proche (au mieux) ; la wilaya est quasi exacte. Noms, téléphones et horaires ne figurent que là où un contributeur OSM les a renseignés.
 
 ## Source & licence
 

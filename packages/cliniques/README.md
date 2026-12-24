@@ -102,12 +102,12 @@ dropped before anything is emitted:
 
 | Excluded | Count | Reason |
 | --- | --- | --- |
-| `hopital` | 361 | hôpital / مستشفى / المؤسسة الاستشفائية / EPH / EHS / EHU / centre anti-cancer, the registry tier (`@geoalgeria/sante`) |
+| `hopital` | 360 | hôpital / مستشفى / المؤسسة الاستشفائية / EPH / EHS / EHU / centre anti-cancer, the registry tier (`@geoalgeria/sante`) |
 | `unnamed_hospital` | 243 | no name at all *and* tagged as a hospital, so it cannot be told apart from the registry tier |
 | `sante_overlap` | 88 | the OSM element is one a `@geoalgeria/sante` **hospital-tier** record (CHU/EPH/EHS) already ships, whatever it is named here. Elements referenced by a sante *EPSP* record are not excluded: there the reference is a geocoding anchor on the entity's seat and the element is usually a facility this package should carry |
 | `sante_part` | 7 | another OSM element of a hospital `@geoalgeria/sante` already ships: tagged as a hospital, within 40 m of sante's own element, and carrying that element's street and city |
 | `sante_double_mapping` | 1 | a second OSM element for a place `@geoalgeria/sante` publishes, within 40 m of sante's element and sharing a Loose name key with it |
-| `military` | 3 | a military facility. No military location appears anywhere in the project (project decision, 2026-10-29), so the element is excluded by its OSM id, whatever a later edit renames it to |
+| `military` | 4 | a military facility. No military location appears anywhere in the project (project decision, 2026-10-29), so the element is excluded by its OSM id, whatever a later edit renames it to |
 | `police` | 10 | a police facility (Gendarmerie or DGSN). No police location appears in the project either (project decision, 2026-11-17); excluded by OSM id the same way |
 | `cabinet` | 96 | single-practitioner practice: the word cabinet, or a name that is just a practitioner (Dr X, الطبيب …) |
 | `epsp_entity` | 106 | the EPSP administrative entity itself (its facilities stay) |

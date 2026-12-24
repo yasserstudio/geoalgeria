@@ -8622,23 +8622,6 @@
     "type": "castle"
   },
   {
-    "id": "historic-391",
-    "name": "EPW-EREPEV",
-    "name_fr": "EPW-EREPEV",
-    "wilaya_code": "42",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.5911702,
-    "lng": 2.4484866,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "5359519922"
-    },
-    "type": "castle"
-  },
-  {
     "id": "historic-392",
     "name": "El basatine البساتين",
     "name_fr": "Bassatine",
@@ -15241,22 +15224,6 @@
     "source": "osm",
     "refs": {
       "osm": "551456969"
-    },
-    "type": "monument"
-  },
-  {
-    "id": "historic-744",
-    "name": "ex 410 raa",
-    "wilaya_code": "10",
-    "commune_code": null,
-    "commune": null,
-    "lat": 36.2960751,
-    "lng": 3.676959,
-    "geo_precision": "exact",
-    "geo_method": "osm",
-    "source": "osm",
-    "refs": {
-      "osm": "3248877431"
     },
     "type": "monument"
   },

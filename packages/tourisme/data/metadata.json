@@ -4,11 +4,11 @@
   "title_fr": "Tourisme en Algérie",
   "title_ar": "السياحة في الجزائر",
   "title_en": "Algeria tourism",
-  "record_count": 4258,
-  "geocoded_count": 4258,
+  "record_count": 4241,
+  "geocoded_count": 4241,
   "geocoded_pct": 100,
   "precision": {
-    "exact": 4223,
+    "exact": 4206,
     "approximate": 35
   },
   "estimated_universe": null,
@@ -24,15 +24,15 @@
   "entities": [
     {
       "file": "attractions.json",
-      "count": 1200
+      "count": 1192
     },
     {
       "file": "historic.json",
-      "count": 1178
+      "count": 1176
     },
     {
       "file": "lodging.json",
-      "count": 1571
+      "count": 1564
     },
     {
       "file": "parks.json",
@@ -72,14 +72,14 @@
   "license": "ODbL-1.0",
   "updated": "2026-06-21",
   "by_type": {
-    "artwork": 204,
-    "museum": 174,
+    "artwork": 203,
+    "museum": 173,
     "theme_park": 77,
     "tourist_attraction": 3,
-    "viewpoint": 113,
+    "viewpoint": 110,
     "waterfall": 3,
     "zoo": 24,
-    "attraction": 586,
+    "attraction": 583,
     "cave": 16,
     "aircraft": 1,
     "archaeological_site": 249,
@@ -100,7 +100,7 @@
     "boundary_stone": 2,
     "bridge": 2,
     "building": 5,
-    "castle": 135,
+    "castle": 134,
     "church": 1,
     "church_building": 5,
     "château": 1,
@@ -118,17 +118,17 @@
     "milestone": 1,
     "military": 1,
     "mine": 1,
-    "monument": 196,
+    "monument": 195,
     "mosque": 6,
     "palace": 10,
     "powder_magazine": 1,
     "alpine_hut": 32,
     "hostel": 214,
     "hotel": 978,
-    "guest_house": 136,
+    "guest_house": 134,
     "motel": 66,
     "apartment": 70,
-    "chalet": 75,
+    "chalet": 70,
     "forage": 6,
     "source": 117,
     "hammam": 111,

@@ -153,11 +153,11 @@
       "package": "@geoalgeria/ecoles",
       "schema_version": "2.0.0",
       "title": "Algeria schools",
-      "record_count": 11847,
-      "geocoded_count": 11847,
+      "record_count": 11844,
+      "geocoded_count": 11844,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 11835,
+        "exact": 11832,
         "approximate": 12
       },
       "coverage": {
@@ -415,17 +415,17 @@
       "package": "@geoalgeria/pharmacies",
       "schema_version": "2.0.0",
       "title": "Algeria pharmacies (officines)",
-      "record_count": 3808,
-      "geocoded_count": 3808,
+      "record_count": 3807,
+      "geocoded_count": 3807,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 3808,
+        "exact": 3807,
         "approximate": 0
       },
       "coverage": {
         "pct": 34.6,
         "of": 11000,
-        "note": "3808 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north."
+        "note": "3807 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north."
       },
       "wilayas_covered": 67,
       "bbox": [
@@ -483,6 +483,32 @@
       ],
       "license": "DGPC records © Direction Générale de la Protection Civile; redistributed for reference with no stated open licence. Reviewed OpenStreetMap coordinate evidence © OpenStreetMap contributors, ODbL 1.0.",
       "updated": "2026-09-08"
+    },
+    {
+      "package": "@geoalgeria/roads",
+      "schema_version": "2.0.0",
+      "title": "Algeria motorways and National roads",
+      "record_count": 8,
+      "geocoded_count": 8,
+      "geocoded_pct": 100,
+      "precision": {
+        "exact": 0,
+        "approximate": 0
+      },
+      "coverage": {
+        "pct": 100,
+        "of": 8,
+        "note": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m."
+      },
+      "wilayas_covered": 69,
+      "bbox": [
+        -8.15376,
+        19.55288,
+        10.53277,
+        37.00542
+      ],
+      "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
+      "updated": "2026-12-19"
     },
     {
       "package": "@geoalgeria/sante",
@@ -551,11 +577,11 @@
       "package": "@geoalgeria/tourisme",
       "schema_version": "2.0.0",
       "title": "Algeria tourism",
-      "record_count": 4258,
-      "geocoded_count": 4258,
+      "record_count": 4241,
+      "geocoded_count": 4241,
       "geocoded_pct": 100,
       "precision": {
-        "exact": 4223,
+        "exact": 4206,
         "approximate": 35
       },
       "wilayas_covered": 69,

@@ -1,0 +1,46 @@
+## Code
+
+MIT License
+
+Copyright (c) 2025-2026 Yasser's studio (https://yasser.studio)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+## Data
+
+ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited
+
+The data is licensed under the Open Data Commons Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Geometry: © OpenStreetMap contributors.
+
+Motorway numbers, names, start and end points and lengths: Arrêté of 29 March 2022
+fixing the numbering of motorways, Journal Officiel de la République Algérienne
+(JORADP) n° 36 of 26 May 2022, p. 21. A-numbers confirmed against Algérienne des
+Autoroutes (ADA), https://ada.dz. Both are factual public sources, credited here;
+no open reuse licence is recorded for either.
+
+National road numbers and names: the décrets exécutifs n° 02-185, 11-21, 24-201 and
+26-379 (JORADP), listed with their links in data/metadata.json `sources`. Factual
+public sources, credited here.
+
+The Arabic and English names, starts and ends are our translations of the French
+text, marked `translation` in the data.

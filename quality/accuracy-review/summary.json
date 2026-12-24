@@ -36,7 +36,7 @@
     },
     {
       "path": "packages/banques/data/branches.json",
-      "sha256": "d8f1c5bf0c99b4906ad7f059658533ad9ea607a64e894ee167d5245d7c25d36c"
+      "sha256": "4c0270d35d4c3d88d116a80bee21d650993f373518dcbb82dde5b1842859948e"
     },
     {
       "path": "packages/banques/data/institutions.json",
@@ -100,15 +100,15 @@
     },
     {
       "path": "packages/ecoles/data/ecoles.json",
-      "sha256": "aedb683193af98dd27ddf5c3eb47e790f6d5beac3030cb5969b43d59a92d2411"
+      "sha256": "8d0538abd009eba2484df2d1531e2e60f531d9d9e7a5fb2f876aa334673b03ca"
     },
     {
       "path": "packages/ecoles/data/metadata.json",
-      "sha256": "b973656c00847851597fb85e52c423431ce90e7ad95913566088b89e3608618e"
+      "sha256": "c97f09d509752007cf1a13bdd0ded637867094ee81cab71b5efc760993afbde3"
     },
     {
       "path": "packages/ecoles/data/retired-ids.json",
-      "sha256": "c3bf908cebdc5be789949d08310e1cdb839f0a7cdcb458e089111e7022358ab0"
+      "sha256": "5637a48d7f65d77a1cc7b193bd47de2c03e743c658d12b00fa382ca3f7b60775"
     },
     {
       "path": "packages/emploi/data/alem.json",
@@ -236,15 +236,15 @@
     },
     {
       "path": "packages/pharmacies/data/metadata.json",
-      "sha256": "cb9af8fcf9f94cf760e0c48b032c47ec067c4ad5c703d9a6bd48bb42e8f54f7e"
+      "sha256": "4184c78d574b3a6dcb0a77fa7c242730682fed61602013283c941c35f95c9de9"
     },
     {
       "path": "packages/pharmacies/data/pharmacies.json",
-      "sha256": "23a75d4a5cfa2beeaccacfc778b614bbb013691c9e92197710f035f0df8dd4ed"
+      "sha256": "c3665562551cda6d4dc1fae00d22a22f2d861fe8f243e1f6d89d494ccd0598bf"
     },
     {
       "path": "packages/pharmacies/data/retired-ids.json",
-      "sha256": "f518faf017c483381682f6f3402a7f4f965612f84e0b44c0e37c505f4e18e63e"
+      "sha256": "1e33de0d229efb29a7c8bd08671c5ae6ead734d8b060fdce16879a50fea415b3"
     },
     {
       "path": "packages/poste/data/atms.json",
@@ -271,6 +271,18 @@
       "sha256": "6c1e8d54fa59b4a2ac9c4087a58dd15c10b96e281b2b629a640e37b53ed2fbb0"
     },
     {
+      "path": "packages/roads/data/metadata.json",
+      "sha256": "b65e206eb8a20a6f1baa8d507f02169731b0bb0d179bbb33d789428774e15b0c"
+    },
+    {
+      "path": "packages/roads/data/motorways.json",
+      "sha256": "083e0bb19c10e643dc83baa32ee55013bb5061839e56d9220da3e527542a7b37"
+    },
+    {
+      "path": "packages/roads/data/national-roads.json",
+      "sha256": "459f074282f15551aeabe94d9d4ac3a8506e984aad2e69b6ee60ba5035347c14"
+    },
+    {
       "path": "packages/sante/data/metadata.json",
       "sha256": "11d14a388f359b23ee3df3a8c39b53c77ae55e20e1b8b65d6d2bd6b38e94dad3"
     },
@@ -280,7 +292,7 @@
     },
     {
       "path": "packages/sante/data/sante.json",
-      "sha256": "c9c13342e551ebeefbce747b36f90fd2e06746bc7b6b1784f414fcc16373ad2e"
+      "sha256": "abb1b00b846fb2f85b2776b5dbd445db88223bba7ed5341284a39bf5e923ead4"
     },
     {
       "path": "packages/sports/data/facilities.json",
@@ -312,19 +324,19 @@
     },
     {
       "path": "packages/tourisme/data/attractions.json",
-      "sha256": "b8f9f90936daf914c60e5a039f8875bffa4add78640100385c5e8ddc6775b9f8"
+      "sha256": "52d19836aa7acad218cb7c93279ab36c3f6b795ba3d5e25444325aff60e8612b"
     },
     {
       "path": "packages/tourisme/data/historic.json",
-      "sha256": "b49221a4379731e4a548723bbf493c2247d00f0a92b123c8341bea0b35e7bebd"
+      "sha256": "37f7aee9042b24799b050dbc584504c6928ec19e895a0e8918ad3051e5cfbf3d"
     },
     {
       "path": "packages/tourisme/data/lodging.json",
-      "sha256": "5b2fff59e59ac943c132829480b6706e41c379ef9261508fd78eb8f431e9f254"
+      "sha256": "b8c11c8de4740d397cceb033f4c22943001126bf424361ea2a3dcb4b64bce075"
     },
     {
       "path": "packages/tourisme/data/metadata.json",
-      "sha256": "b7dfa48555505b149878f71db1e1b21333115509a47932b38401cb4209390e0b"
+      "sha256": "34bd44917120ecbf9a52d0f7df0f0c5501a2b0c20fcf6f379e5b6b0cce3a553d"
     },
     {
       "path": "packages/tourisme/data/parks.json",
@@ -335,9 +347,9 @@
       "sha256": "e9c5cfb8bfd25012f8c0a751c97de8bba2186e0f1ecb7adfe05f50ea638b0e86"
     }
   ],
-  "total_datasets": 26,
+  "total_datasets": 27,
   "total_entities": 34,
-  "total_records": 71228,
+  "total_records": 71207,
   "candidates": 2526,
   "reasons": {
     "approximate_coordinate": 1893,
@@ -968,7 +980,7 @@
     },
     {
       "dataset": "ecoles",
-      "total_records": 11847,
+      "total_records": 11844,
       "candidates": 12,
       "reasons": {
         "approximate_coordinate": 12
@@ -980,11 +992,11 @@
         "title_fr": "Écoles d'Algérie",
         "title_ar": "مدارس الجزائر",
         "title_en": "Algeria schools",
-        "record_count": 11847,
-        "geocoded_count": 11847,
+        "record_count": 11844,
+        "geocoded_count": 11844,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 11835,
+          "exact": 11832,
           "approximate": 12
         },
         "estimated_universe": 29702,
@@ -1014,11 +1026,11 @@
           "primaire": 3782,
           "moyen": 2370,
           "secondaire": 1502,
-          "autre": 3927,
+          "autre": 3924,
           "prescolaire": 266
         },
         "by_kind": {
-          "regular": 11669,
+          "regular": 11666,
           "formation": 88,
           "coranique": 36,
           "special": 30,
@@ -1029,7 +1041,7 @@
           "private": 44,
           "public": 316
         },
-        "with_address": 2185,
+        "with_address": 2184,
         "cycle_note": "Cycle is inferred from isced:level and the French/Arabic name (CEM→moyen, lycée→secondaire, maternelle/روضة→préscolaire); a bare \"école\"/\"مدرسة\" with no cycle word is classified primaire per Algerian convention, and anything unresolved is \"autre\".",
         "kind_note": "Kind is the establishment type, orthogonal to cycle: most are \"regular\"; \"langues\"/\"coranique\"/\"conduite\"/\"formation\" are special-purpose places OSM files under amenity=school but that sit outside the K-12 ladder (they carry cycle \"autre\"); \"special\" are adapted/special-needs schools (which keep a cycle)."
       }
@@ -1791,7 +1803,7 @@
     },
     {
       "dataset": "pharmacies",
-      "total_records": 3808,
+      "total_records": 3807,
       "candidates": 0,
       "reasons": {},
       "metadata_path": "packages/pharmacies/data/metadata.json",
@@ -1801,16 +1813,16 @@
         "title_fr": "Pharmacies d'Algérie",
         "title_ar": "صيدليات الجزائر",
         "title_en": "Algeria pharmacies (officines)",
-        "record_count": 3808,
-        "geocoded_count": 3808,
+        "record_count": 3807,
+        "geocoded_count": 3807,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 3808,
+          "exact": 3807,
           "approximate": 0
         },
         "estimated_universe": 11000,
         "coverage_pct": 34.6,
-        "coverage_note": "3808 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north.",
+        "coverage_note": "3807 pharmacies compiled from OpenStreetMap, against an estimated ~11000 officines nationally (order-of-magnitude, no open official registry). A community-maintained extract, so coverage is partial and uneven by wilaya, denser in the north.",
         "wilayas_covered": 67,
         "bbox": [
           -8.139568,
@@ -1833,7 +1845,7 @@
         "named": 2540,
         "with_phone": 146,
         "with_hours": 258,
-        "with_address": 1779,
+        "with_address": 1778,
         "with_dispensing": 536,
         "linkage_note": "Commune/wilaya linkage is derived by nearest-centroid join against the geoalgeria commune set; wilaya is effectively exact, commune is best-effort."
       }
@@ -1965,6 +1977,102 @@
         "with_address": 854,
         "with_commune": 880,
         "linkage_note": "wilaya_code is derived by point-in-polygon against the 69 post-reform wilaya boundaries and reconciled with the DGPC's own code: reform remaps into the new 59..69 wilayas keep the geometry code, but where geometry and DGPC disagree among pre-reform codes (a border unit misfiled by a simplified outline) the DGPC's official cod_wilaya wins. The DGPC code is kept in refs.dgpc_wilaya; commune is best-effort: an Arabic commune-name match against the geoalgeria commune set, exact or within two edits of exactly one commune of the wilaya, then the commune whose OpenStreetMap outline contains the point, then the nearest commune centre."
+      }
+    },
+    {
+      "dataset": "roads",
+      "total_records": 0,
+      "candidates": 0,
+      "reasons": {},
+      "metadata_path": "packages/roads/data/metadata.json",
+      "metadata": {
+        "package": "@geoalgeria/roads",
+        "schema_version": "2.0.0",
+        "title_fr": "Autoroutes et routes nationales d'Algérie",
+        "title_ar": "الطرق السيارة والطرق الوطنية في الجزائر",
+        "title_en": "Algeria motorways and National roads",
+        "record_count": 8,
+        "geocoded_count": 8,
+        "geocoded_pct": 100,
+        "precision": {
+          "exact": 0,
+          "approximate": 0
+        },
+        "estimated_universe": 8,
+        "coverage_pct": 100,
+        "coverage_note": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m.",
+        "wilayas_covered": 69,
+        "bbox": [
+          -8.15376,
+          19.55288,
+          10.53277,
+          37.00542
+        ],
+        "sources": [
+          {
+            "key": "joradp-2022-036",
+            "name": "Arrêté du 29 mars 2022 (JORADP n° 36), numérotation des autoroutes",
+            "url": "http://www.joradp.dz/FTP/jo-francais/2022/F2022036.pdf",
+            "license": "Official journal text, factual (credit)",
+            "evidence_type": "official",
+            "retrieved": "2026-12-18"
+          },
+          {
+            "key": "ada",
+            "name": "Algérienne des Autoroutes (ADA)",
+            "url": "https://ada.dz",
+            "license": "Factual public listing (ADA), credited",
+            "evidence_type": "official",
+            "retrieved": "2026-12-18"
+          },
+          {
+            "key": "osm",
+            "name": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/copyright",
+            "license": "ODbL-1.0",
+            "evidence_type": "crowdsourced",
+            "retrieved": "2026-12-19"
+          },
+          {
+            "key": "decret-02-185",
+            "name": "Décret exécutif n° 02-185 du 26 mai 2002 (JORADP n° 38), classement de certaines voies en routes nationales",
+            "url": "https://www.joradp.dz/FTP/jo-francais/2002/F2002038.pdf",
+            "license": "Official journal text, factual (credit)",
+            "evidence_type": "official",
+            "retrieved": "2026-12-19"
+          },
+          {
+            "key": "decret-11-21",
+            "name": "Décret exécutif n° 11-21 (JORADP 2011 n° 06), classement de certaines voies en routes nationales",
+            "url": "https://www.joradp.dz/FTP/jo-francais/2011/F2011006.pdf",
+            "license": "Official journal text, factual (credit)",
+            "evidence_type": "official",
+            "retrieved": "2026-12-19"
+          },
+          {
+            "key": "decret-24-201",
+            "name": "Décret exécutif n° 24-201 (JORADP 2024 n° 45), classement et déclassement de certains tronçons de voies",
+            "url": "https://www.joradp.dz/FTP/jo-francais/2024/F2024045.pdf",
+            "license": "Official journal text, factual (credit)",
+            "evidence_type": "official",
+            "retrieved": "2026-12-19"
+          },
+          {
+            "key": "decret-26-379",
+            "name": "Décret exécutif n° 26-379 du 16 novembre 2026 (JORADP n° 83), classement et déclassement de certains tronçons de voies",
+            "url": "https://www.joradp.dz/FTP/jo-francais/2026/F2026083.pdf",
+            "license": "Official journal text, factual (credit)",
+            "evidence_type": "official",
+            "retrieved": "2026-12-19"
+          }
+        ],
+        "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
+        "updated": "2026-12-19",
+        "motorways": 8,
+        "osm_base": "2026-12-19T16:35:02Z",
+        "national_roads": 198,
+        "national_roads_osm_base": "2026-12-19T18:03:35Z",
+        "national_roads_retrieved": "2026-12-19"
       }
     },
     {
@@ -2220,7 +2328,7 @@
     },
     {
       "dataset": "tourisme",
-      "total_records": 4258,
+      "total_records": 4241,
       "candidates": 200,
       "reasons": {
         "approximate_coordinate": 35,
@@ -2236,11 +2344,11 @@
         "title_fr": "Tourisme en Algérie",
         "title_ar": "السياحة في الجزائر",
         "title_en": "Algeria tourism",
-        "record_count": 4258,
-        "geocoded_count": 4258,
+        "record_count": 4241,
+        "geocoded_count": 4241,
         "geocoded_pct": 100,
         "precision": {
-          "exact": 4223,
+          "exact": 4206,
           "approximate": 35
         },
         "estimated_universe": null,
@@ -2256,15 +2364,15 @@
         "entities": [
           {
             "file": "attractions.json",
-            "count": 1200
+            "count": 1192
           },
           {
             "file": "historic.json",
-            "count": 1178
+            "count": 1176
           },
           {
             "file": "lodging.json",
-            "count": 1571
+            "count": 1564
           },
           {
             "file": "parks.json",
@@ -2304,14 +2412,14 @@
         "license": "ODbL-1.0",
         "updated": "2026-06-21",
         "by_type": {
-          "artwork": 204,
-          "museum": 174,
+          "artwork": 203,
+          "museum": 173,
           "theme_park": 77,
           "tourist_attraction": 3,
-          "viewpoint": 113,
+          "viewpoint": 110,
           "waterfall": 3,
           "zoo": 24,
-          "attraction": 586,
+          "attraction": 583,
           "cave": 16,
           "aircraft": 1,
           "archaeological_site": 249,
@@ -2332,7 +2440,7 @@
           "boundary_stone": 2,
           "bridge": 2,
           "building": 5,
-          "castle": 135,
+          "castle": 134,
           "church": 1,
           "church_building": 5,
           "château": 1,
@@ -2350,17 +2458,17 @@
           "milestone": 1,
           "military": 1,
           "mine": 1,
-          "monument": 196,
+          "monument": 195,
           "mosque": 6,
           "palace": 10,
           "powder_magazine": 1,
           "alpine_hut": 32,
           "hostel": 214,
           "hotel": 978,
-          "guest_house": 136,
+          "guest_house": 134,
           "motel": 66,
           "apartment": 70,
-          "chalet": 75,
+          "chalet": 70,
           "forage": 6,
           "source": 117,
           "hammam": 111,
@@ -2451,7 +2559,7 @@
     {
       "dataset": "ecoles",
       "entity": "ecoles.json",
-      "total_records": 11847,
+      "total_records": 11844,
       "candidates": 12,
       "reasons": {
         "approximate_coordinate": 12
@@ -2597,7 +2705,7 @@
     {
       "dataset": "pharmacies",
       "entity": "pharmacies.json",
-      "total_records": 3808,
+      "total_records": 3807,
       "candidates": 0,
       "reasons": {},
       "path": "packages/pharmacies/data/pharmacies.json"
@@ -2699,7 +2807,7 @@
     {
       "dataset": "tourisme",
       "entity": "attractions.json",
-      "total_records": 1200,
+      "total_records": 1192,
       "candidates": 79,
       "reasons": {
         "approximate_coordinate": 4,
@@ -2712,7 +2820,7 @@
     {
       "dataset": "tourisme",
       "entity": "historic.json",
-      "total_records": 1178,
+      "total_records": 1176,
       "candidates": 62,
       "reasons": {
         "approximate_coordinate": 13,
@@ -2725,7 +2833,7 @@
     {
       "dataset": "tourisme",
       "entity": "lodging.json",
-      "total_records": 1571,
+      "total_records": 1564,
       "candidates": 16,
       "reasons": {
         "inside_adjacent_wilaya": 14,
@@ -2847,6 +2955,14 @@
     },
     {
       "path": "packages/protection-civile/data/retired-ids.json",
+      "reason": "Not a geospatial record array"
+    },
+    {
+      "path": "packages/roads/data/motorways.json",
+      "reason": "Not a geospatial record array"
+    },
+    {
+      "path": "packages/roads/data/national-roads.json",
       "reason": "Not a geospatial record array"
     },
     {

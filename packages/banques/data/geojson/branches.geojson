@@ -19108,8 +19108,14 @@
         "geo_method": "bank_locator",
         "source": "bank_locator",
         "bank_id": "bna",
-        "address": "Zone militaire Eca Tafraoui,",
-        "phone": "(041) 36 21 54 ,(041) 36 21 55"
+        "address": "04, Boulevard de la Soummam Hai El Amir",
+        "phone": "(041) 36 21 54 ,(041) 36 21 55",
+        "review_status": "corrected",
+        "reviewed_at": "2026-12-19",
+        "reviewed_by": "geoalgeria-evidence-review",
+        "review_evidence": [
+          "https://www.bna.dz/wp-admin/admin-ajax.php?action=asl_load_stores&load_all=1&layout=1"
+        ]
       }
     },
     {
