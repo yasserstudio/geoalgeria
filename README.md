@@ -32,6 +32,7 @@ GeoAlgeria is an open dataset and interactive map of Algeria. It covers all 69 w
 - **[Cross-sector atlas](https://geoalgeria.com):** every sector on a single map, from post offices to mosques to hospitals, with a per-wilaya density view.
 - **[Live wildfire map](https://geoalgeria.com/fires):** NASA FIRMS satellite hotspots alongside official Civil Protection bulletins, updated through the fire season (launched 23 July 2026).
 - **[Flight routes globe](https://geoalgeria.com/flights):** every nonstop Air Algérie and Domestic Airlines route on a globe, marked verified, listed, or announced.
+- **[Road map](https://geoalgeria.com/roads):** the 8 numbered motorways, 198 National roads and 10 roads under construction. Search by number or name to see the wilayas a road crosses.
 - **[Pages by wilaya and commune](https://geoalgeria.com/wilaya):** one for each of the 69 wilayas and 1,541 communes, and 1,400+ pages that list one sector in one wilaya.
 - **[Layer stacking](https://geoalgeria.com/explore):** switch sectors on and off and read them together on the same map.
 - **Command-K search:** jump to any wilaya or commune straight from the keyboard.

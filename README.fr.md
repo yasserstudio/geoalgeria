@@ -32,6 +32,7 @@ GeoAlgeria est un jeu de données ouvert et une carte interactive de l'Algérie.
 - **[Atlas multisectoriel](https://geoalgeria.com) :** tous les secteurs sur une même carte, des bureaux de poste aux mosquées et aux hôpitaux, avec une vue de densité par wilaya.
 - **[Carte des feux en direct](https://geoalgeria.com/fires) :** les points chauds satellite NASA FIRMS aux côtés des bulletins officiels de la Protection Civile, mis à jour tout au long de la saison des feux (lancée le 23 juillet 2026).
 - **[Globe des lignes aériennes](https://geoalgeria.com/flights) :** toutes les lignes sans escale d'Air Algérie et de Domestic Airlines sur un globe, marquées vérifiées, répertoriées ou annoncées.
+- **[Carte routière](https://geoalgeria.com/roads) :** les 8 autoroutes numérotées, 198 routes nationales et 10 routes en travaux. Cherchez par numéro ou par nom pour voir les wilayas traversées.
 - **[Pages par wilaya et par commune](https://geoalgeria.com/wilaya) :** une pour chacune des 69 wilayas et des 1 541 communes, et plus de 1 400 pages qui présentent un secteur dans une wilaya.
 - **[Superposition de couches](https://geoalgeria.com/explore) :** activez et désactivez les secteurs et lisez-les ensemble sur la même carte.
 - **Recherche Command-K :** accédez à n'importe quelle wilaya ou commune directement au clavier.
