@@ -388,7 +388,7 @@ batch**, for the site and the data together. Why: [ADR 0010](docs/adr/0010-one-p
 - **A batch that changes only the site** is still a release. It has no "In the data"
   section, no package table and no zips.
 - **Zips are attached for changed packages only.** The older per-package Releases
-  stay online with their downloads.
+  are not changed by this process.
 
 ### Write the notes
 

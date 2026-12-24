@@ -29,8 +29,9 @@ force a major, and the batch number would still exist beside it.
 
 ## Consequences
 
-- The Releases page has one entry per batch. The 286 older entries stay, because
-  links and downloads point at them.
+- The Releases page has one entry per batch. This decision does not touch
+  the 286 older entries. Grouping them by batch is a separate change, and every
+  existing git tag stays either way.
 - A release carries zips only for the packages it changed. An unchanged package is
   downloaded from the last release that changed it, from the repository or from npm.
 - The table lists npm packages. The PyPI `geoalgeria` package is not in it: when it is
