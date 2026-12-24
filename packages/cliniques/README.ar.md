@@ -153,8 +153,8 @@ import cliniques, { type Clinique } from "@geoalgeria/cliniques";
 const all: Clinique[] = cliniques.cliniques();
 ```
 
-**CSV وGeoJSON** موجودان في المستودع تحت [`data/`](data) ومُرفقان بكل
-[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases):
+تتضمن حزمة npm ملفات **CSV وGeoJSON** ضمن [`data/`](data). لتنزيلها دون npm، خذ ملف zip من آخر
+[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases) غيّر هذه الحزمة:
 
 ```
 data/

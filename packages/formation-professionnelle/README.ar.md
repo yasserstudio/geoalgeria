@@ -93,8 +93,8 @@ import fp, { type Establishment } from "@geoalgeria/formation-professionnelle";
 const all: Establishment[] = fp.establishments();
 ```
 
-صيغتا **CSV وGeoJSON** موجودتان في المستودع ضمن [`data/`](data) ومضمنتان في كل
-[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases):
+تتضمن حزمة npm ملفات **CSV وGeoJSON** ضمن [`data/`](data). لتنزيلها دون npm، خذ ملف zip من آخر
+[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases) غيّر هذه الحزمة:
 
 ```
 data/

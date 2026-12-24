@@ -82,8 +82,9 @@ import mosquees, { type Mosquee } from "@geoalgeria/mosquees";
 const all: Mosquee[] = mosquees.mosquees();
 ```
 
-**CSV and GeoJSON** are in the repo under [`data/`](data) and bundled in every
-[GitHub Release](https://github.com/yasserstudio/geoalgeria/releases):
+The npm package includes **CSV and GeoJSON** under [`data/`](data). To download them
+without npm, take the zip from the latest [GitHub Release](https://github.com/yasserstudio/geoalgeria/releases)
+that changed this package:
 
 ```
 data/
@@ -157,9 +158,6 @@ Run `npm run fetch` to regenerate every output. It:
    into that record (lending its French name, denomination, and `refs.osm`); OSM
    mosques with no match become their own records;
 4. attaches commune/wilaya by nearest commune centroid.
-
-Raw source pulls are cached under
-[`research/mosquees/`](https://github.com/yasserstudio/geoalgeria/tree/main/research/mosquees).
 
 ## Licence & attribution
 

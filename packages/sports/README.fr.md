@@ -98,8 +98,9 @@ import sports, { type Facility } from "@geoalgeria/sports";
 const toutes: Facility[] = sports.facilities();
 ```
 
-Le **CSV et le GeoJSON** sont dans le dépôt sous [`data/`](data) et joints à chaque
-[version GitHub](https://github.com/yasserstudio/geoalgeria/releases) :
+Le paquet npm contient les fichiers **CSV et GeoJSON** sous [`data/`](data). Pour les
+télécharger sans npm, prenez l'archive zip de la dernière
+[release GitHub](https://github.com/yasserstudio/geoalgeria/releases) qui a modifié ce paquet :
 
 ```
 data/

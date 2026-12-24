@@ -18,7 +18,7 @@
 
 </div>
 
-GeoAlgeria est un projet ouvert, développé en solo, avec un seul objectif : devenir le premier portail, et le plus complet, pour toutes les données de l'Algérie. Vérifiable, à jour et libre d'utilisation. Il se compose de deux parties : un atlas interactif que vous explorez dans le navigateur, et les jeux de données qui l'alimentent, publiés sous forme de packages npm que vous installez au lieu de les scraper.
+GeoAlgeria est un jeu de données ouvert et une carte interactive de l'Algérie. Il couvre les 69 wilayas, les 1 541 communes et plus de 80 000 enregistrements : bureaux de poste, écoles, mosquées, hôpitaux, etc. Vous pouvez explorer les données sur la carte de [geoalgeria.com](https://geoalgeria.com), ou les installer depuis npm sous forme de 27 paquets de données, chacun avec ses sources et ses conditions. Le projet est développé et maintenu par [Yasser's studio](https://yasser.studio).
 
 ## L'atlas
 
@@ -27,12 +27,12 @@ GeoAlgeria est un projet ouvert, développé en solo, avec un seul objectif : d
   <img src="assets/screenshots/atlas-home-light.jpg" alt="L'atlas GeoAlgeria sur geoalgeria.com">
 </picture></a>
 
-**[geoalgeria.com](https://geoalgeria.com)** réunit 28+ jeux de données et 80 000+ enregistrements sur une seule carte interactive, redessinée pour les 69 wilayas.
+**[geoalgeria.com](https://geoalgeria.com)** réunit plus de 70 000 lieux sur une seule carte interactive, redessinée pour les 69 wilayas.
 
 - **[Atlas multisectoriel](https://geoalgeria.com) :** tous les secteurs sur une même carte, des bureaux de poste aux mosquées et aux hôpitaux, avec une vue de densité par wilaya.
 - **[Carte des feux en direct](https://geoalgeria.com/fires) :** les points chauds satellite NASA FIRMS aux côtés des bulletins officiels de la Protection Civile, mis à jour tout au long de la saison des feux (lancée le 23 juillet 2026).
 - **[Globe des lignes aériennes](https://geoalgeria.com/flights) :** toutes les lignes sans escale d'Air Algérie sur un globe, marquées vérifiées, répertoriées ou annoncées.
-- **[3 951 pages par wilaya](https://geoalgeria.com/wilaya) :** une page pour chaque wilaya et chaque secteur, pensée pour la recherche.
+- **[Pages par wilaya et par commune](https://geoalgeria.com/wilaya) :** une pour chacune des 69 wilayas et des 1 541 communes, et plus de 1 400 pages qui présentent un secteur dans une wilaya.
 - **[Superposition de couches](https://geoalgeria.com/explore) :** activez et désactivez les secteurs et lisez-les ensemble sur la même carte.
 - **Recherche Command-K :** accédez à n'importe quelle wilaya ou commune directement au clavier.
 - **Arabe, français et anglais :** toute l'interface, entièrement en écriture de droite à gauche en arabe.
@@ -49,7 +49,9 @@ GeoAlgeria est un projet ouvert, développé en solo, avec un seul objectif : d
 
 ## Les données
 
-La plupart des jeux de données sur l'Algérie disponibles en ligne listent encore **48 wilayas**. L'Algérie en compte **69 depuis avril 2026**. GeoAlgeria fait partie des rares jeux de données déjà mis à jour, avec les vrais codes postaux d'Algérie Poste, les coordonnées géographiques, les noms bilingues, les bureaux de poste et les DAB, livré en JSON, CSV, GeoJSON, SQL et TypeScript. Un seul `npm install`, code sous licence MIT et conditions de données propres à chaque paquet, validation CI automatique à chaque mise à jour.
+L'Algérie compte **69 wilayas depuis avril 2026**, quand la loi n° 26-06 en a ajouté 11 aux 58 précédentes. Les listes établies avant cette date s'arrêtent à 58, ou à 48 si elles sont antérieures à la réforme de 2019.
+
+Le paquet `geoalgeria` couvre les 69 wilayas, avec les codes postaux d'Algérie Poste, les coordonnées, les noms en arabe et en français, les bureaux de poste et les DAB. Il est livré en JSON, CSV, GeoJSON et SQL, avec les types TypeScript. Le code est sous licence MIT, chaque paquet indique ses propres conditions de données et la CI valide chaque commit.
 
 ```bash
 npm install geoalgeria
@@ -65,7 +67,7 @@ dz.findByPostalCode("16000");     // → commune, daïra, wilaya
 dz.getPostOfficesByCommune(1731); // vrais bureaux d'Algérie Poste
 ```
 
-Dans un bundle (Next.js, Vite, webpack), les onze fichiers JSON sont inclus, les miroirs des bureaux de poste et des DAB compris. Si vous n'avez besoin que d'une partie, importez son fichier seul : `import communes from "geoalgeria/data/ecommerce/communes.json"` dans un bundler, ou avec `with { type: "json" }` sous Node sans bundler. En TypeScript, l'import par défaut demande `esModuleInterop` ; `import dz = require("geoalgeria")` non.
+Dans un bundle (Next.js, Vite, webpack), les douze fichiers JSON sont inclus, les miroirs des bureaux de poste et des DAB compris. Si vous n'avez besoin que d'une partie, importez son fichier seul : `import communes from "geoalgeria/data/ecommerce/communes.json"` dans un bundler, ou avec `with { type: "json" }` sous Node sans bundler. En TypeScript, l'import par défaut demande `esModuleInterop` ; `import dz = require("geoalgeria")` non.
 
 ### Recherche, filiation des wilayas et daïras
 
@@ -127,7 +129,7 @@ geoalgeria.commune(101)["postal_code"]    # '01000'
 | **Aéroports civils** | 36 | ANAC + OurAirports : noms, codes OACI + IATA, contacts, coordonnées. [`@geoalgeria/aviation`](packages/aviation) |
 | **Liaisons directes** | 178 | Le réseau international d'Air Algérie en trajets directionnels, chacun avec un exploitant, un niveau de preuve et une liste de citations. [`@geoalgeria/aviation`](packages/aviation) |
 | **Banques et agences** | 1 704 | les 21 banques agréées + 8 institutions ; agences avec codes RIB/SWIFT, propriété, coordonnées. [`@geoalgeria/banques`](packages/banques) |
-| **Transporteurs de livraison** | 650 | 18 transporteurs + 650 bureaux de retrait géocodés dans 64 wilayas (Yalidine, Guepex, Anderson, Noest, Maystro, ZR Express, Swift Express, HHD Express). [`@geoalgeria/livraison`](packages/livraison) |
+| **Transporteurs de livraison** | 650 | 18 transporteurs + 650 bureaux de retrait géocodés dans 64 wilayas (Yalidine, Guepex, Anderson, Noest, Maystro, ZR Express, Swift Express, HHD Express et 4 autres). [`@geoalgeria/livraison`](packages/livraison) |
 | **Établissements de jeunesse** | 2 334 | maisons de jeunes, complexes sportifs de proximité, salles polyvalentes, auberges, centres culturels et plus dans 69 wilayas (Ministère de la Jeunesse et des Sports). [`@geoalgeria/jeunesse`](packages/jeunesse) |
 | **Installations sportives** | 5 229 | stades, piscines, terrains de proximité, pistes d'athlétisme, terrains de sport et plus (28 types) dans 69 wilayas (Ministère de la Jeunesse et des Sports). [`@geoalgeria/sports`](packages/sports) |
 | **Enseignement supérieur** | 171 | universités, grandes écoles, ENS, centres + 19 établissements privés et 34 relevant d'autres ministères dans 51 wilayas, avec sites web officiels (MESRS). [`@geoalgeria/enseignement-superieur`](packages/enseignement-superieur) |
@@ -142,7 +144,7 @@ geoalgeria.commune(101)["postal_code"]    # '01000'
 | **Institutions agricoles** | 196 | Directions des services agricoles (DSA), conservations des forêts, instituts de recherche/formation, chambres d'agriculture, offices et groupes publics du Ministère de l'Agriculture, bilingues, géolocalisées, 58 wilayas. [`@geoalgeria/agriculture`](packages/agriculture) |
 | **Écoles** | 11 847 | Écoles primaires, CEM, lycées et préscolaires classées par cycle depuis OpenStreetMap, bilingues, les 69 wilayas. [`@geoalgeria/ecoles`](packages/ecoles) |
 | **Gares routières** | 74 | Gares routières SOGRAL sur 52 wilayas, noms, adresses, superficies, coordonnées. [`@geoalgeria/gares-routieres`](packages/gares-routieres) |
-| **Rail & transport urbain** | 691 | nœuds train, tram, métro, téléphérique & télécabine (SNTF / SETRAM / SEMA), composite Wikidata + OSM, bilingue, 50 wilayas. [`@geoalgeria/ferroviaire`](packages/ferroviaire) |
+| **Rail & transport urbain** | 691 | nœuds train, tram, métro, téléphérique & télécabine (SNTF / SETRAM / SEMA), composite Wikidata + OSM, bilingue, 52 wilayas. [`@geoalgeria/ferroviaire`](packages/ferroviaire) |
 | **Lignes de bus urbaines/suburbaines** | 184 | 16 exploitants, 76 tracés, 128 directions, 1 599 stations. [`@geoalgeria/buses`](packages/buses) |
 | **Pharmacies** | 3 808 | officines géolocalisées depuis OpenStreetMap, bilingues si nommées, rattachées commune/wilaya. [`@geoalgeria/pharmacies`](packages/pharmacies) |
 | **Fabricants pharmaceutiques** | 171 | fabricants agréés de médicaments & dispositifs médicaux du registre du Ministère de l'Industrie Pharmaceutique, géolocalisés. [`@geoalgeria/industrie-pharmaceutique`](packages/industrie-pharmaceutique) |
@@ -152,20 +154,22 @@ Formats : **JSON · CSV · GeoJSON · SQL · TypeScript**. Le paquet npm contie
 
 > À jour avec la **Loi n° 26-06** (nouvelle organisation territoriale), [*Journal Officiel* n° 25 du 5 avril 2026](https://www.joradp.dz/FTP/jo-francais/2026/F2026025.pdf), ainsi que la réforme de 2019 (Loi 19-12).
 
-## Pourquoi GeoAlgeria ?
+## GeoAlgeria comparé à leblad et algeria-cities
 
-| | geoalgeria | leblad | algeria-cities |
+leblad et algeria-cities sont deux autres jeux de données ouverts sur les wilayas et les communes d'Algérie. Nous avons vérifié les deux dépôts le 24 décembre 2026.
+
+| | geoalgeria | [leblad](https://github.com/dzcode-io/leblad) | [algeria-cities](https://github.com/othmanus/algeria-cities) |
 |---|:---:|:---:|:---:|
-| Les 69 wilayas (réforme 2026) | ✅ | ❌ (58) | ✅ |
-| Daïras comme entités à part entière | ✅ | ❌ | ❌ |
-| Vrais codes postaux Algérie Poste | ✅ | ~ | ❌ |
-| Coordonnées par commune | ✅ | ❌ | ✅ |
+| Wilayas couvertes | **69** (réforme 2026) | 48 | 58 |
+| Daïras avec leurs propres enregistrements | ✅ | ✅ | ❌ (nom seul) |
+| Codes postaux | ✅ | ✅ | ✅ |
+| Coordonnées par commune | ✅ | ❌ | ❌ |
 | Bureaux de poste et DAB | ✅ | ❌ | ❌ |
-| Prêt pour le e-commerce (plat) | ✅ | ❌ | ❌ |
-| npm + types TypeScript | ✅ | ✅ | ❌ |
-| Exports GeoJSON / SQL | ✅ | ❌ | ✅ |
-| Validation CI à chaque mise à jour | ✅ | ❌ | ❌ |
-| Dernière mise à jour | **2026** | 2021 | 2023 |
+| Paquet npm | ✅ | ✅ | ❌ |
+| Types TypeScript | ✅ | ❌ | ❌ |
+| Formats | JSON, CSV, GeoJSON, SQL | JSON | JSON, CSV, SQL, PHP, XLSX, Dart |
+| Contrôles automatiques en CI | ✅ | ✅ | ❌ |
+| Dernier commit | décembre 2026 | mars 2022 | avril 2021 |
 
 [Voir la comparaison complète →](https://geoalgeria.com/compare)
 
@@ -187,7 +191,7 @@ Formats : **JSON · CSV · GeoJSON · SQL · TypeScript**. Le paquet npm contie
 | [`packages/telecom`](packages/telecom) | [`@geoalgeria/telecom`](https://www.npmjs.com/package/@geoalgeria/telecom) | Couverture 5G multi-opérateurs (Djezzy, Mobilis, Ooredoo) |
 | [`packages/aviation`](packages/aviation) | [`@geoalgeria/aviation`](https://www.npmjs.com/package/@geoalgeria/aviation) | Aéroports civils de l'ANAC + OurAirports, noms, codes OACI + IATA, coordonnées, plus le réseau des lignes directes internationales |
 | [`packages/banques`](packages/banques) | [`@geoalgeria/banques`](https://www.npmjs.com/package/@geoalgeria/banques) | Les 21 banques agréées + institutions financières et 1 704 agences (RIB, SWIFT, propriété, coordonnées) |
-| [`packages/livraison`](packages/livraison) | [`@geoalgeria/livraison`](https://www.npmjs.com/package/@geoalgeria/livraison) | Registre des transporteurs + 650 bureaux de retrait géocodés et couverture par transporteur (Yalidine, Guepex, Anderson, Noest, Maystro, ZR Express, Swift Express, HHD Express) |
+| [`packages/livraison`](packages/livraison) | [`@geoalgeria/livraison`](https://www.npmjs.com/package/@geoalgeria/livraison) | Registre des transporteurs + 650 bureaux de retrait géocodés et couverture par transporteur (Yalidine, Guepex, Anderson, Noest, Maystro, ZR Express, Swift Express, HHD Express et 4 autres) |
 | [`packages/jeunesse`](packages/jeunesse) | [`@geoalgeria/jeunesse`](https://www.npmjs.com/package/@geoalgeria/jeunesse) | Établissements de jeunesse du Ministère de la Jeunesse et des Sports (2 334 dans 69 wilayas) |
 | [`packages/sports`](packages/sports) | [`@geoalgeria/sports`](https://www.npmjs.com/package/@geoalgeria/sports) | Installations sportives du Ministère de la Jeunesse et des Sports, 5 229 dans 69 wilayas, 28 types, avec capacité, accessibilité PMR et coordonnées |
 | [`packages/enseignement-superieur`](packages/enseignement-superieur) | [`@geoalgeria/enseignement-superieur`](https://www.npmjs.com/package/@geoalgeria/enseignement-superieur) | Réseau de l'enseignement supérieur du MESRS, universités, grandes écoles, ENS et centres + 19 établissements privés et 34 relevant d'autres ministères (171), avec sites web officiels et coordonnées |
@@ -254,7 +258,7 @@ Vous préférez les fichiers ? Téléchargez les **CSV / GeoJSON / SQL** dans l
 
 ## La suite
 
-GeoAlgeria n'est pas un export ponctuel. L'objectif est de devenir **la** source de référence ouverte et continuellement mise à jour pour les données algériennes, maintenue à jour à travers chaque réforme administrative, et **s'étendant à d'autres types de données au fur et à mesure que les sources deviennent disponibles**. Les divisions administratives et les données postales/bancaires ne sont que le début.
+L'objectif est de devenir la référence ouverte la plus complète pour les données de l'Algérie, tenue à jour à chaque réforme administrative. Les divisions administratives et les données postales sont venues en premier. D'autres types de données s'ajoutent à mesure que des sources deviennent disponibles.
 
 Suivez ou mettez une ⭐ au repo, et [ouvrez une discussion](https://github.com/yasserstudio/geoalgeria/discussions) pour demander un jeu de données.
 

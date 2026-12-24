@@ -77,8 +77,8 @@ import mobilis, { type Agence, type Pdv } from "@geoalgeria/mobilis";
 const agences: Agence[] = mobilis.agences();
 ```
 
-ملفات **CSV وGeoJSON** موجودة في المستودع تحت [`data/`](data) ومضمّنة في كل
-[إصدار GitHub](https://github.com/yasserstudio/geoalgeria/releases):
+تتضمن حزمة npm ملفات **CSV وGeoJSON** ضمن [`data/`](data). لتنزيلها دون npm، خذ ملف zip من آخر
+[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases) غيّر هذه الحزمة:
 
 ```
 data/

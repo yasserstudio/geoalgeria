@@ -90,7 +90,7 @@ dz.getPostOfficesByCommune(1731); // مكاتب البريد في بلدية (ح
 
 أنواع TypeScript مضمّنة مباشرة. الاستيراد الافتراضي يحتاج إلى `esModuleInterop` لأن الحزمة بصيغة CommonJS، أما `import dz = require('geoalgeria')` فلا يحتاجه.
 
-مع أي bundler (Next.js أو Vite أو webpack) تُضمّ ملفات JSON الأحد عشر كلها، بما فيها مرايا مكاتب البريد والصرافات الآلية. إذا كنت تحتاج جزءًا واحدًا، استورد ملفه وحده: `import communes from 'geoalgeria/data/ecommerce/communes.json'` مع bundler، أو مع `with { type: 'json' }` في Node وحده.
+مع أي bundler (Next.js أو Vite أو webpack) تُضمّ ملفات JSON الاثني عشر كلها، بما فيها مرايا مكاتب البريد والصرافات الآلية. إذا كنت تحتاج جزءًا واحدًا، استورد ملفه وحده: `import communes from 'geoalgeria/data/ecommerce/communes.json'` مع bundler، أو مع `with { type: 'json' }` في Node وحده.
 
 **تستخدم هذه البيانات في الإنتاج؟** [أخبرنا](https://github.com/yasserstudio/geoalgeria/discussions): نعرض مشاريع المجتمع في الـ README.
 
@@ -146,7 +146,7 @@ sqlite3 mydb.sqlite < full.sql
 
 حمّل `data/geojson/communes.geojson` من هذا المستودع، GeoJSON قياسي، يعمل مع Leaflet، Mapbox، QGIS، إلخ.
 
-> **ملاحظة:** منذ مراجعة الصحة في الإصدار v2، تحتوي حزمة npm على **JSON وCSV وGeoJSON وSQL**، فملف `data/geojson/communes.geojson` موجود في الحزمة أيضًا. وملف zip المرفق بكل [إصدار GitHub](https://github.com/yasserstudio/geoalgeria/releases) يحمل شجرة `data/` نفسها لمن لا يستخدم npm.
+> **ملاحظة:** منذ مراجعة الصحة في الإصدار v2، تحتوي حزمة npm على **JSON وCSV وGeoJSON وSQL**، فملف `data/geojson/communes.geojson` موجود في الحزمة أيضًا. وملف zip في آخر [إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases) غيّر هذه الحزمة يحمل شجرة `data/` نفسها لمن لا يستخدم npm.
 
 ---
 

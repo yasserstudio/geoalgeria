@@ -78,8 +78,9 @@ import mobilis, { type Agence, type Pdv } from "@geoalgeria/mobilis";
 const agences: Agence[] = mobilis.agences();
 ```
 
-Les fichiers **CSV et GeoJSON** se trouvent dans le dépôt sous [`data/`](data) et sont inclus dans chaque
-[Release GitHub](https://github.com/yasserstudio/geoalgeria/releases) :
+Le paquet npm contient les fichiers **CSV et GeoJSON** sous [`data/`](data). Pour les
+télécharger sans npm, prenez l'archive zip de la dernière
+[release GitHub](https://github.com/yasserstudio/geoalgeria/releases) qui a modifié ce paquet :
 
 ```
 data/
