@@ -1,12 +1,10 @@
 # GeoAlgeria – project changelog
 
-Project-level (umbrella) versions for GeoAlgeria as a whole. Each entry is the
-state of the datasets at that tag (`vX.Y.Z`). Individual npm packages keep their
-own SemVer in `packages/<pkg>/CHANGELOG.md`; this file tracks the project.
-
-Bumps: **major** = breaking change to the project's shape (a package removed/renamed,
-schema break) · **minor** = a new dataset/package or a substantial data expansion ·
-**patch** = corrections and small refreshes.
+Closed. Since batch 2026.21 the project is released by year and batch number, and
+each release's notes are in [`releases/`](releases) and on the
+[Releases page](https://github.com/yasserstudio/geoalgeria/releases). This file keeps
+the earlier versions, `v1.0.0` to `v2.2.0`. Each npm package keeps its own SemVer in
+`packages/<pkg>/CHANGELOG.md`.
 
 ## 2.2.0 – 2026-07-29 – The commune table is complete
 

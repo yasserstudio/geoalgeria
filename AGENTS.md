@@ -107,16 +107,17 @@ We use **Changesets + a "Version Packages" PR + staged Trusted Publishing**:
   through the `pypi` environment's approval. See `RELEASING.md`.
 - The **Release** workflow opens/updates a **`chore: version packages` PR** that
   bumps versions and CHANGELOGs. **Merging that PR** is the release trigger.
-- On merge, packages are **staged** on npm (OIDC, no token) and per-package
-  **GitHub Releases** are cut with CSV/GeoJSON/SQL bundles attached.
+- On merge, packages are **staged** on npm (OIDC, no token).
 - **Every** publishable package goes through that path, the `transport` and
   `pharma` umbrellas included since 2026-09-30: `scripts/stage-publish.js`
   resolves their `workspace:` runtime deps to real semver and stages them last.
   Never publish one by hand.
-- A Release is only cut for a version the released commit itself carries, with a
-  `CHANGELOG.md` section: `scripts/release-guard.mjs` declines otherwise, because
-  the changesets step leaves the runner's working tree bumped while it builds the
-  Version PR. Never release from the working tree.
+- **One GitHub Release per batch**, for the site and the data together, tagged by
+  year and batch (`2026.21`, fix `2026.21.1`; ADR 0010). Never create one per
+  package. Its notes are `releases/<version>.md`, copied from
+  [`releases/TEMPLATE.md`](releases/TEMPLATE.md), on `main` before the version PR
+  is merged. The **Project release** workflow publishes it, last, with the owner's
+  go.
 - **Approve the staged packages** (2FA) to make them live, then `pnpm purge-cdn`.
 
 Full details and one-time setup: [`RELEASING.md`](RELEASING.md).
@@ -125,10 +126,8 @@ Full details and one-time setup: [`RELEASING.md`](RELEASING.md).
 
 - Strategy, positioning, and launch copy live in **`.agents/`** (gitignored:
   local working files, not published): `product-marketing.md`, `launch-plan.md`,
-  `launch-posts.md`, `launch-discussions.md`, `release-notes-templates.md`.
-- The **Announce** workflow turns each release into a Discussion + social drafts.
-  Release-note structure: [`.github/RELEASE_TEMPLATE.md`](.github/RELEASE_TEMPLATE.md)
-  (committed); the marketing copy built from it: `.agents/release-notes-templates.md`.
+  `launch-posts.md`, `launch-discussions.md`.
+- The project release opens its own Discussion. Social posts are written by hand.
 - Publishing public content (social posts, seeded discussions) under the owner's
   identity needs **explicit human go-ahead**; automation drafts, humans post.
 

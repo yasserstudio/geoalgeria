@@ -85,8 +85,8 @@ data/
   metadata.json                      # البيانات الوصفية القياسية v2 (schema_version، sources[]، entities[]، by_operator)
 ```
 
-حزمة npm تحتوي على **JSON وCSV وGeoJSON**؛ الملفات نفسها مضمنة في كل
-[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases).
+تتضمن حزمة npm ملفات **JSON وCSV وGeoJSON**. الملفات نفسها موجودة في ملف zip في آخر
+[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases) غيّر هذه الحزمة.
 الدالة `coverage()` تدمج ملفات المشغلين (المعرفات مسبوقة باسم المشغل، لذا
 الدمج خالٍ من التصادمات).
 

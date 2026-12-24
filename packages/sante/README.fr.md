@@ -118,8 +118,9 @@ import sante, { type HealthEstablishment } from "@geoalgeria/sante";
 const all: HealthEstablishment[] = sante.sante();
 ```
 
-Les **CSV et GeoJSON** sont dans le dépôt sous [`data/`](data) et inclus dans
-chaque [GitHub Release](https://github.com/yasserstudio/geoalgeria/releases) :
+Le paquet npm contient les fichiers **CSV et GeoJSON** sous [`data/`](data). Pour les
+télécharger sans npm, prenez l'archive zip de la dernière
+[release GitHub](https://github.com/yasserstudio/geoalgeria/releases) qui a modifié ce paquet :
 
 ```
 data/
@@ -301,9 +302,6 @@ Lancez `npm run fetch` pour régénérer les sorties. Le script :
    chaque confirmation du propriétaire et refuse celle qui dépasse 500 m.
    `npm run fetch -- --committed` ré-applique le seed aux enregistrements
    commités, hors ligne.
-
-Les extractions brutes sont mises en cache sous
-[`research/sante/`](https://github.com/yasserstudio/geoalgeria/tree/main/research/sante).
 
 ## Licence & attribution
 

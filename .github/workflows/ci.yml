@@ -48,9 +48,13 @@ jobs:
       pull-requests: read
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+        with:
+          fetch-depth: 0 # require-notes reads the release tags
       - run: node scripts/check-contributor-credit.mjs
         env:
           GH_TOKEN: ${{ github.token }}
+      # New versions need releases/<version>.md (ADR 0010).
+      - run: node scripts/project-release.mjs require-notes
 
   check:
     name: check (node ${{ matrix.node-version }})

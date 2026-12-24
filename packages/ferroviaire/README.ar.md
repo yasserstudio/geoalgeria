@@ -80,8 +80,8 @@ const stations: Station[] = ferroviaire.stations();
 
 <div dir="rtl">
 
-ملفات **CSV وGeoJSON** في المستودع ضمن [`data/`](data)، وتُرفق مع كل
-[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases):
+تتضمن حزمة npm ملفات **CSV وGeoJSON** ضمن [`data/`](data). لتنزيلها دون npm، خذ ملف zip من آخر
+[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases) غيّر هذه الحزمة:
 
 </div>
 

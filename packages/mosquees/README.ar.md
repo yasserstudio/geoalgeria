@@ -79,8 +79,8 @@ import mosquees, { type Mosquee } from "@geoalgeria/mosquees";
 const all: Mosquee[] = mosquees.mosquees();
 ```
 
-ملفّا **CSV وGeoJSON** موجودان في المستودع ضمن [`data/`](data) ومُرفقان في كل
-[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases):
+تتضمن حزمة npm ملفات **CSV وGeoJSON** ضمن [`data/`](data). لتنزيلها دون npm، خذ ملف zip من آخر
+[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases) غيّر هذه الحزمة:
 
 ```
 data/
@@ -150,9 +150,6 @@ data/
 3. **دمجهما**: أي مسجد OSM ضمن ~150 م من مسجد Wikidata يُدمَج في ذلك السجل
    (مضيفًا اسمه الفرنسي ومذهبه و`refs.osm`)؛ ومساجد OSM بلا تطابق تصبح سجلاتٍ مستقلة؛
 4. إلحاق البلدية/الولاية بأقرب مركز ثقل بلدية.
-
-تُحفظ عمليات السحب الخام ضمن
-[`research/mosquees/`](https://github.com/yasserstudio/geoalgeria/tree/main/research/mosquees).
 
 ## الترخيص والإسناد
 

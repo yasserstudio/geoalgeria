@@ -115,8 +115,9 @@ import sante, { type HealthEstablishment } from "@geoalgeria/sante";
 const all: HealthEstablishment[] = sante.sante();
 ```
 
-**CSV and GeoJSON** are in the repo under [`data/`](data) and bundled in every
-[GitHub Release](https://github.com/yasserstudio/geoalgeria/releases):
+The npm package includes **CSV and GeoJSON** under [`data/`](data). To download them
+without npm, take the zip from the latest [GitHub Release](https://github.com/yasserstudio/geoalgeria/releases)
+that changed this package:
 
 ```
 data/
@@ -302,9 +303,6 @@ Run `npm run fetch` to regenerate every output. It:
    site becomes a `site_of` record. The build re-measures each Owner
    confirmation and refuses one past 500 m. `npm run fetch -- --committed`
    re-applies the seed to the committed records offline.
-
-Raw source pulls are cached under
-[`research/sante/`](https://github.com/yasserstudio/geoalgeria/tree/main/research/sante).
 
 ## Licence & attribution
 

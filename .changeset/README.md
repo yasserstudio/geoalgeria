@@ -27,5 +27,5 @@ This creates a markdown file in `.changeset/`: commit it with your PR.
 
 On merge to `main`, the Release workflow opens a **"chore: version packages"**
 PR that bumps versions and updates each `CHANGELOG.md`. Merging *that* PR
-stages the packages to npm for your 2FA approval and cuts a GitHub Release
-per package with the data bundle attached. See `RELEASING.md` at the repo root.
+stages the packages to npm for your 2FA approval. The batch then gets one GitHub
+Release, written in `releases/`. See `RELEASING.md` at the repo root.

@@ -357,7 +357,6 @@ test("cliniques is registered everywhere a package must be", () => {
     "RELEASING.md",
     "package.json",
     "index.json",
-    "scripts/announce.js",
     "scripts/validate-packages.mjs",
     "scripts/lib/v2-transforms.mjs",
     ".github/workflows/ci.yml",

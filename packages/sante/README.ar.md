@@ -113,8 +113,8 @@ import sante, { type HealthEstablishment } from "@geoalgeria/sante";
 const all: HealthEstablishment[] = sante.sante();
 ```
 
-ملفّا **CSV وGeoJSON** موجودان في المستودع ضمن [`data/`](data) ومُرفقان في كل
-[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases):
+تتضمن حزمة npm ملفات **CSV وGeoJSON** ضمن [`data/`](data). لتنزيلها دون npm، خذ ملف zip من آخر
+[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases) غيّر هذه الحزمة:
 
 ```
 data/
@@ -274,9 +274,6 @@ OpenStreetMap أكّده مالك المشروع على الخريطة ضمن 50
    عدة مبانٍ توضع على أحد مواقعها، ويصبح كل موقع آخر سجلًّا يحمل `site_of`. يعيد
    البناء قياس كل تأكيد من المالك ويرفض ما يتجاوز 500 م. يعيد
    `npm run fetch -- --committed` تطبيق البذرة على السجلات المحفوظة دون اتصال.
-
-تُحفظ عمليات السحب الخام ضمن
-[`research/sante/`](https://github.com/yasserstudio/geoalgeria/tree/main/research/sante).
 
 ## الترخيص والإسناد
 

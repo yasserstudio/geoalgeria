@@ -90,7 +90,7 @@ dz.getPostOfficesByCommune(1731); // bureaux de poste d'une commune (par code_co
 
 Types TypeScript inclus nativement. L'import par défaut demande `esModuleInterop`, car le paquet est en CommonJS ; `import dz = require('geoalgeria')` s'en passe.
 
-Dans un bundle (Next.js, Vite, webpack), les onze fichiers JSON sont inclus, les miroirs des bureaux de poste et des DAB compris. Si vous n'avez besoin que d'une partie, importez son fichier seul : `import communes from 'geoalgeria/data/ecommerce/communes.json'` dans un bundler, ou avec `with { type: 'json' }` sous Node sans bundler.
+Dans un bundle (Next.js, Vite, webpack), les douze fichiers JSON sont inclus, les miroirs des bureaux de poste et des DAB compris. Si vous n'avez besoin que d'une partie, importez son fichier seul : `import communes from 'geoalgeria/data/ecommerce/communes.json'` dans un bundler, ou avec `with { type: 'json' }` sous Node sans bundler.
 
 **Vous utilisez ces données en production ?** [Dites-le nous](https://github.com/yasserstudio/geoalgeria/discussions): nous mettons en avant les projets de la communauté dans le README.
 
@@ -146,7 +146,7 @@ sqlite3 mydb.sqlite < full.sql
 
 Téléchargez `data/geojson/communes.geojson` depuis ce dépôt, GeoJSON standard, compatible avec Leaflet, Mapbox, QGIS, etc.
 
-> **Note :** depuis la passe de correction v2, le package npm contient le **JSON, le CSV, le GeoJSON et le SQL** : `data/geojson/communes.geojson` est donc aussi dans l'archive npm. L'archive zip de chaque [release GitHub](https://github.com/yasserstudio/geoalgeria/releases) reprend la même arborescence `data/` pour qui n'utilise pas npm.
+> **Note :** depuis la passe de correction v2, le package npm contient le **JSON, le CSV, le GeoJSON et le SQL** : `data/geojson/communes.geojson` est donc aussi dans l'archive npm. L'archive zip de la dernière [release GitHub](https://github.com/yasserstudio/geoalgeria/releases) qui a modifié ce paquet reprend la même arborescence `data/` pour qui n'utilise pas npm.
 
 ---
 

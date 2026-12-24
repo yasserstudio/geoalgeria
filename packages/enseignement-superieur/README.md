@@ -100,8 +100,9 @@ import es, { type Institution } from "@geoalgeria/enseignement-superieur";
 const all: Institution[] = es.institutions();
 ```
 
-**CSV and GeoJSON** are in the repo under [`data/`](data) and bundled in every
-[GitHub Release](https://github.com/yasserstudio/geoalgeria/releases):
+The npm package includes **CSV and GeoJSON** under [`data/`](data). To download them
+without npm, take the zip from the latest [GitHub Release](https://github.com/yasserstudio/geoalgeria/releases)
+that changed this package:
 
 ```
 data/

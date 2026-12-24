@@ -9,8 +9,6 @@
 
 **قاعدة البيانات المفتوحة للجزائر، ثبّتها بدلًا من جمعها يدويًا.**
 
-المرجع المفتوح للتقسيمات الإدارية والبيانات الجغرافية والخدمية في الجزائر.
-
 [![CI](https://github.com/yasserstudio/geoalgeria/actions/workflows/ci.yml/badge.svg)](https://github.com/yasserstudio/geoalgeria/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/geoalgeria)](https://www.npmjs.com/package/geoalgeria)
 [![npm downloads](https://img.shields.io/npm/dm/geoalgeria)](https://www.npmjs.com/package/geoalgeria)
@@ -20,7 +18,7 @@
 
 </div>
 
-جيو الجزائر مشروع مفتوح، بُني بجهد فردي، بهدف واحد: أن يكون البوابة الأولى والأشمل لكل البيانات في البلاد. قابل للتحقق، محدّث، ومتاح للجميع مجانًا. يتكوّن من جزأين: أطلس تفاعلي تستكشفه في المتصفّح، وقواعد البيانات التي تغذّيه، منشورة كحزم npm تثبّتها بدل أن تجمعها يدويًا.
+جيو الجزائر قاعدة بيانات مفتوحة وخريطة تفاعلية للجزائر. تغطي الولايات الـ69 والبلديات الـ1,541 وأكثر من 80,000 سجل، منها مكاتب البريد والمدارس والمساجد والمستشفيات. يمكنك استكشاف البيانات على خريطة [geoalgeria.com](https://geoalgeria.com)، أو تثبيتها من npm في 27 حزمة بيانات، لكل منها مصادرها وشروطها. يطوّر المشروع ويشرف عليه [Yasser's studio](https://yasser.studio).
 
 ## الأطلس
 
@@ -29,12 +27,12 @@
   <img src="assets/screenshots/atlas-home-light.jpg" alt="أطلس جيو الجزائر على geoalgeria.com">
 </picture></a>
 
-**[geoalgeria.com](https://geoalgeria.com)** يضع أكثر من 28 قاعدة بيانات وأكثر من 80,000 سجل على خريطة تفاعلية واحدة، أُعيد رسمها لتشمل الولايات الـ69.
+**[geoalgeria.com](https://geoalgeria.com)** يضع أكثر من 70,000 مكان على خريطة تفاعلية واحدة، أُعيد رسمها لتشمل الولايات الـ69.
 
 - **[أطلس متعدّد القطاعات](https://geoalgeria.com):** كل القطاعات على خريطة واحدة، من مكاتب البريد إلى المساجد والمستشفيات، مع عرض للكثافة حسب الولاية.
 - **[خريطة الحرائق المباشرة](https://geoalgeria.com/fires):** نقاط الحرارة من أقمار NASA FIRMS إلى جانب النشرات الرسمية للحماية المدنية، محدّثة طوال موسم الحرائق (أُطلقت في 23 جويلية 2026).
 - **[خريطة الرحلات الجوية](https://geoalgeria.com/flights):** كل الخطوط المباشرة للجوية الجزائرية على كرة أرضية، مع تمييز المؤكّدة والمدرجة والمعلنة.
-- **[3,951 صفحة لكل ولاية](https://geoalgeria.com/wilaya):** صفحة لكل ولاية وكل قطاع، مصمّمة لتظهر في البحث.
+- **[صفحات حسب الولاية والبلدية](https://geoalgeria.com/wilaya):** صفحة لكل ولاية من الولايات الـ69 ولكل بلدية من البلديات الـ1,541، وأكثر من 1,400 صفحة تعرض قطاعًا واحدًا في ولاية واحدة.
 - **[تركيب الطبقات](https://geoalgeria.com/explore):** فعّل القطاعات وأوقفها واقرأها معًا على الخريطة نفسها.
 - **بحث Command-K:** انتقل إلى أي ولاية أو بلدية مباشرة من لوحة المفاتيح.
 - **العربية والفرنسية والإنجليزية:** الواجهة بالكامل، بدعم كامل للكتابة من اليمين إلى اليسار في العربية.
@@ -51,7 +49,9 @@
 
 ## البيانات
 
-كل قواعد البيانات المتاحة عن الجزائر على الإنترنت لا تزال تذكر **48 ولاية**. الجزائر لديها **69 ولاية منذ أفريل 2026**. جيو الجزائر قاعدة البيانات المفتوحة الأكثر اكتمالًا للتقسيمات الإدارية الجزائرية بعد إصلاح 2026، مع الرموز البريدية الحقيقية لبريد الجزائر، الإحداثيات الجغرافية الدقيقة، الأسماء ثنائية اللغة، مكاتب البريد والصرّافات الآلية، متوفرة بصيغ JSON، CSV، GeoJSON، SQL و TypeScript. أمر `npm install` واحد، كود برخصة MIT وشروط بيانات خاصة بكل حزمة، يتم التحقق منها آليًا عبر CI عند كل تغيير.
+تضم الجزائر **69 ولاية منذ أفريل 2026**، حين أضاف القانون رقم 26-06 إحدى عشرة ولاية إلى الولايات الـ58 السابقة. القوائم التي أُعدّت قبل ذلك تتوقف عند 58 ولاية، أو عند 48 إذا سبقت إصلاح 2019.
+
+تغطي حزمة `geoalgeria` الولايات الـ69 كلها، مع الرموز البريدية لبريد الجزائر والإحداثيات والأسماء بالعربية والفرنسية ومكاتب البريد والصرّافات الآلية. وهي متوفرة بصيغ JSON وCSV وGeoJSON وSQL مع أنواع TypeScript. الكود برخصة MIT، ولكل حزمة شروط بيانات خاصة بها، ويتحقق CI من كل commit.
 
 ```bash
 npm install geoalgeria
@@ -67,7 +67,7 @@ dz.findByPostalCode("16000");     // → بلدية، دائرة، ولاية
 dz.getPostOfficesByCommune(1731); // مكاتب بريد الجزائر الحقيقية
 ```
 
-مع أي bundler (Next.js أو Vite أو webpack) تُضمّ ملفات JSON الأحد عشر كلها، بما فيها مرايا مكاتب البريد والصرافات الآلية. إذا كنت تحتاج جزءًا واحدًا، استورد ملفه وحده: `import communes from "geoalgeria/data/ecommerce/communes.json"` مع bundler، أو مع `with { type: "json" }` في Node وحده. في TypeScript يحتاج الاستيراد الافتراضي إلى `esModuleInterop`، بخلاف `import dz = require("geoalgeria")`.
+مع أي bundler (Next.js أو Vite أو webpack) تُضمّ ملفات JSON الاثنا عشر كلها، بما فيها مرايا مكاتب البريد والصرافات الآلية. إذا كنت تحتاج جزءًا واحدًا، استورد ملفه وحده: `import communes from "geoalgeria/data/ecommerce/communes.json"` مع bundler، أو مع `with { type: "json" }` في Node وحده. في TypeScript يحتاج الاستيراد الافتراضي إلى `esModuleInterop`، بخلاف `import dz = require("geoalgeria")`.
 
 ### البحث، أصل الولايات، والدوائر
 
@@ -129,7 +129,7 @@ geoalgeria.commune(101)["postal_code"]    # '01000'
 | **المطارات المدنية** | 36 | ANAC + OurAirports: أسماء، رموز ICAO + IATA، معلومات اتصال، إحداثيات. [`@geoalgeria/aviation`](packages/aviation) |
 | **الخطوط الجوية المباشرة** | 178 | شبكة الجوية الجزائرية الدولية كخطوط اتجاهية، لكل منها مشغّل ودرجة إثبات وقائمة مراجع. [`@geoalgeria/aviation`](packages/aviation) |
 | **البنوك والفروع** | 1,704 | كل البنوك الـ 21 المعتمدة + 8 مؤسسات مالية؛ فروع مع أكواد RIB/SWIFT، الملكية، الإحداثيات. [`@geoalgeria/banques`](packages/banques) |
-| **شركات التوصيل** | 650 | 18 ناقلًا + 650 نقطة استلام في 64 ولاية (Yalidine، Guepex، Anderson، Noest، Maystro، ZR Express، Swift Express، HHD Express). [`@geoalgeria/livraison`](packages/livraison) |
+| **شركات التوصيل** | 650 | 18 ناقلًا + 650 نقطة استلام في 64 ولاية (Yalidine، Guepex، Anderson، Noest، Maystro، ZR Express، Swift Express، HHD Express و4 شركات أخرى). [`@geoalgeria/livraison`](packages/livraison) |
 | **مؤسسات الشباب** | 2,334 | دور الشباب، مركّبات رياضية من الدرجة الأولى، قاعات متعددة الاستخدامات، دور إيواء، مراكز ثقافية وعلمية وأكثر في 69 ولاية (وزارة الشباب والرياضة). [`@geoalgeria/jeunesse`](packages/jeunesse) |
 | **منشآت رياضية** | 5,229 | ملاعب، حمامات سباحة، مجالات من الدرجة الأولى، مضمارات العاب القوى، ملاعب وأكثر (28 نوع) في 69 ولاية (وزارة الشباب والرياضة). [`@geoalgeria/sports`](packages/sports) |
 | **التعليم العالي** | 171 | جامعات، مدارس عليا، مدارس عليا للأساتذة، مراكز + 19 مؤسسة خاصة و34 تابعة لوزارات أخرى في 51 ولاية، مع المواقع الرسمية (وزارة التعليم العالي). [`@geoalgeria/enseignement-superieur`](packages/enseignement-superieur) |
@@ -144,30 +144,32 @@ geoalgeria.commune(101)["postal_code"]    # '01000'
 | **المؤسسات الفلاحية** | 196 | مديريات المصالح الفلاحية، محافظات الغابات، معاهد البحث/التكوين، الغرف الفلاحية، الدواوين والمجمعات العمومية من وزارة الفلاحة، ثنائية اللغة، بإحداثيات، 58 ولاية. [`@geoalgeria/agriculture`](packages/agriculture) |
 | **المدارس** | 11,847 | مدارس ابتدائية ومتوسطات وثانويات ورياض أطفال مُصنَّفة حسب الطور من OpenStreetMap، ثنائية اللغة، كل الـ69 ولاية. [`@geoalgeria/ecoles`](packages/ecoles) |
 | **المحطات البرية** | 74 | محطات سوقرال البرية عبر 52 ولاية، الأسماء، العناوين، المساحات، الإحداثيات. [`@geoalgeria/gares-routieres`](packages/gares-routieres) |
-| **السكك والنقل الحضري** | 691 | عُقَد القطار والترامواي والمترو والتلفريك (SNTF / SETRAM / SEMA)، تجميعة Wikidata + OSM، ثنائية اللغة، 50 ولاية. [`@geoalgeria/ferroviaire`](packages/ferroviaire) |
+| **السكك والنقل الحضري** | 691 | عُقَد القطار والترامواي والمترو والتلفريك (SNTF / SETRAM / SEMA)، تجميعة Wikidata + OSM، ثنائية اللغة، 52 ولاية. [`@geoalgeria/ferroviaire`](packages/ferroviaire) |
 | **خطوط الحافلات الحضرية وشبه الحضرية** | 184 | 16 مشغلًا، 76 مسارًا، 128 اتجاهًا، و1,599 محطة. [`@geoalgeria/buses`](packages/buses) |
 | **الصيدليات** | 3,808 | صيدليات (officines) مُحدَّدة جغرافيًا من OpenStreetMap، ثنائية اللغة عند التسمية، مربوطة بالبلدية/الولاية. [`@geoalgeria/pharmacies`](packages/pharmacies) |
 | **مصنّعو الأدوية** | 171 | مصنّعون معتمدون للأدوية والأجهزة الطبية من سجل وزارة الصناعة الصيدلانية، مُحدَّدون جغرافيًا. [`@geoalgeria/industrie-pharmaceutique`](packages/industrie-pharmaceutique) |
 | **نقاط بيع أوريدو** | 572 | فضاءات أوريدو ومتاجر المدينة وفضاءات الخدمات بإحداثيات حقيقية، مربوطة بالبلدية/الولاية (ooredoo.dz). [`@geoalgeria/ooredoo`](packages/ooredoo) |
 
-الصيغ: **JSON · CSV · GeoJSON · SQL · TypeScript**. حزمة npm تتضمن كل الصيغ (JSON وCSV وGeoJSON وSQL)، وكل [إصدار GitHub](https://github.com/yasserstudio/geoalgeria/releases) يتضمنها أيضًا.
+الصيغ: **JSON · CSV · GeoJSON · SQL · TypeScript**. حزمة npm تتضمن كل الصيغ (JSON وCSV وGeoJSON وSQL)، وكل [إصدار GitHub](https://github.com/yasserstudio/geoalgeria/releases) يتضمن ملف zip لكل حزمة تغيّرت فيه.
 
 > محدّثة وفق **القانون رقم 26-06** (التنظيم الإقليمي الجديد)، [*الجريدة الرسمية* رقم 25 بتاريخ 5 أفريل 2026](https://www.joradp.dz/FTP/jo-arabe/2026/A2026025.pdf)، بالإضافة إلى إصلاح 2019 (القانون 19-12).
 
-## لماذا جيو الجزائر؟
+## مقارنة جيو الجزائر مع leblad وalgeria-cities
 
-| | geoalgeria | leblad | algeria-cities |
+leblad وalgeria-cities قاعدتا بيانات مفتوحتان أخريان لولايات الجزائر وبلدياتها. راجعنا المستودعين في 24 ديسمبر 2026.
+
+| | geoalgeria | [leblad](https://github.com/dzcode-io/leblad) | [algeria-cities](https://github.com/othmanus/algeria-cities) |
 |---|:---:|:---:|:---:|
-| جميع الولايات الـ69 (إصلاح 2026) | ✅ | ❌ (58) | ✅ |
-| الدوائر ككيانات مستقلة | ✅ | ❌ | ❌ |
-| رموز بريدية حقيقية لبريد الجزائر | ✅ | ~ | ❌ |
-| إحداثيات لكل بلدية | ✅ | ❌ | ✅ |
-| مكاتب البريد والصرّافات | ✅ | ❌ | ❌ |
-| جاهز للتجارة الإلكترونية | ✅ | ❌ | ❌ |
-| npm + أنواع TypeScript | ✅ | ✅ | ❌ |
-| تصدير GeoJSON / SQL | ✅ | ❌ | ✅ |
-| تحقق CI آلي عند كل تغيير | ✅ | ❌ | ❌ |
-| آخر تحديث | **2026** | 2021 | 2023 |
+| الولايات المشمولة | **69** (إصلاح 2026) | 48 | 58 |
+| سجل خاص بكل دائرة | ✅ | ✅ | ❌ (الاسم فقط) |
+| الرموز البريدية | ✅ | ✅ | ✅ |
+| إحداثيات لكل بلدية | ✅ | ❌ | ❌ |
+| مكاتب البريد والصرّافات الآلية | ✅ | ❌ | ❌ |
+| حزمة npm | ✅ | ✅ | ❌ |
+| أنواع TypeScript | ✅ | ❌ | ❌ |
+| الصيغ | JSON, CSV, GeoJSON, SQL | JSON | JSON, CSV, SQL, PHP, XLSX, Dart |
+| فحوص آلية في CI | ✅ | ✅ | ❌ |
+| آخر commit | ديسمبر 2026 | مارس 2022 | أفريل 2021 |
 
 [شاهد المقارنة الكاملة ←](https://geoalgeria.com/compare)
 
@@ -189,7 +191,7 @@ geoalgeria.commune(101)["postal_code"]    # '01000'
 | [`packages/telecom`](packages/telecom) | [`@geoalgeria/telecom`](https://www.npmjs.com/package/@geoalgeria/telecom) | تغطية 5G متعددة المشغلين (جيزي، موبيليس، أوريدو) |
 | [`packages/aviation`](packages/aviation) | [`@geoalgeria/aviation`](https://www.npmjs.com/package/@geoalgeria/aviation) | المطارات المدنية من ANAC + OurAirports، أسماء، رموز ICAO + IATA، إحداثيات، إضافة إلى شبكة الخطوط المباشرة الدولية |
 | [`packages/banques`](packages/banques) | [`@geoalgeria/banques`](https://www.npmjs.com/package/@geoalgeria/banques) | كل البنوك الـ 21 المعتمدة + المؤسسات المالية و1,704 فروع (RIB، SWIFT، الملكية، الإحداثيات) |
-| [`packages/livraison`](packages/livraison) | [`@geoalgeria/livraison`](https://www.npmjs.com/package/@geoalgeria/livraison) | سجل شركات التوصيل + 650 نقطة استلام وتغطية لكل ناقل (Yalidine، Guepex، Anderson، Noest، Maystro، ZR Express، Swift Express، HHD Express) |
+| [`packages/livraison`](packages/livraison) | [`@geoalgeria/livraison`](https://www.npmjs.com/package/@geoalgeria/livraison) | سجل شركات التوصيل + 650 نقطة استلام وتغطية لكل ناقل (Yalidine، Guepex، Anderson، Noest، Maystro، ZR Express، Swift Express، HHD Express و4 شركات أخرى) |
 | [`packages/jeunesse`](packages/jeunesse) | [`@geoalgeria/jeunesse`](https://www.npmjs.com/package/@geoalgeria/jeunesse) | مؤسسات الشباب لوزارة الشباب والرياضة (2,334 في 69 ولاية) |
 | [`packages/sports`](packages/sports) | [`@geoalgeria/sports`](https://www.npmjs.com/package/@geoalgeria/sports) | منشآت رياضية لوزارة الشباب والرياضة، 5,229 في 69 ولاية، 28 نوع، مع السعة والوصول بسهولة والإحداثيات |
 | [`packages/enseignement-superieur`](packages/enseignement-superieur) | [`@geoalgeria/enseignement-superieur`](https://www.npmjs.com/package/@geoalgeria/enseignement-superieur) | شبكة التعليم العالي لوزارة التعليم العالي، جامعات، مدارس عليا، مدارس عليا للأساتذة ومراكز + 19 مؤسسة خاصة و34 تابعة لوزارات أخرى (171)، مع المواقع الرسمية والإحداثيات |
@@ -249,11 +251,11 @@ geoalgeria.commune(101)["postal_code"]    # '01000'
 </script>
 ```
 
-تفضّل الملفات؟ حمّل **CSV / GeoJSON / SQL** من الحزمة المضغوطة في أي [إصدار GitHub](https://github.com/yasserstudio/geoalgeria/releases)، أو تصفح [`packages/dataset/data/`](packages/dataset/data).
+تفضّل الملفات؟ حمّل **CSV / GeoJSON / SQL** من ملف zip الخاص بالحزمة في آخر [إصدار GitHub](https://github.com/yasserstudio/geoalgeria/releases) تغيّرت فيه، أو تصفح [`packages/dataset/data/`](packages/dataset/data).
 
 ## ما القادم
 
-GeoAlgeria ليست تصديرًا لمرة واحدة. الهدف هو أن تصبح **المصدر** المفتوح المرجعي والمحدّث باستمرار لبيانات الجزائر، يُحافَظ على تحديثها مع كل إصلاح إداري، و**تتوسع لتشمل أنواعًا أخرى من بيانات الجزائر كلما توفرت المصادر**. التقسيمات الإدارية والبيانات البريدية/المصرفية هي البداية فقط.
+الهدف أن يصبح المشروع المرجع المفتوح الأكمل لبيانات الجزائر، وأن يبقى محدّثًا مع كل إصلاح إداري. كانت البداية بالتقسيمات الإدارية وبيانات البريد، وتُضاف أنواع أخرى من البيانات كلما توفرت مصادرها.
 
 تابع أو ضع ⭐ للمشروع، و[افتح نقاشًا](https://github.com/yasserstudio/geoalgeria/discussions) لطلب مجموعة بيانات.
 
@@ -263,7 +265,9 @@ GeoAlgeria ليست تصديرًا لمرة واحدة. الهدف هو أن ت�
 
 ## الإصدارات
 
-إصدار دلالي لكل حزمة، مؤتمت مع [Changesets](https://github.com/changesets/changesets). انظر [`RELEASING.md`](RELEASING.md) و `CHANGELOG.md` لكل حزمة.
+يصدر GeoAlgeria على دفعات تشمل الموقع والبيانات معًا. يدل الرقم على السنة ورقم الدفعة: `2026.21`. يوضح كل [إصدار](https://github.com/yasserstudio/geoalgeria/releases) ما تغيّر وما إذا كان عليك فعل شيء.
+
+تحتفظ كل حزمة npm برقم إصدارها الدلالي الخاص، ويُدار آليًا عبر [Changesets](https://github.com/changesets/changesets). انظر [`RELEASING.md`](RELEASING.md) و `CHANGELOG.md` لكل حزمة.
 
 ## الرعاية
 

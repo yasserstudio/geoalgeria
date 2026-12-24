@@ -125,9 +125,9 @@ Vite SPA، صفحات ASP.NET/TYPO3، JSON مضمّن، Google My Maps KML، ل�
 
 ## الصيغ
 
-`banks.json` و`institutions.json` يُستوردان مباشرة؛ نسخ **CSV** متوفرة تحت
-[`data/csv/`](data/csv) ومرفقة في كل
-[إصدار GitHub](https://github.com/yasserstudio/geoalgeria/releases). المُحمِّلات
+`banks.json` و`institutions.json` يُستوردان مباشرة. تتضمن حزمة npm أيضًا نسخ **CSV** ضمن
+[`data/csv/`](data/csv)، وكذلك ملف zip في آخر
+[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases) غيّر هذه الحزمة. المُحمِّلات
 وأشكال السجلات **مُنمَّطة** بالكامل.
 
 ## إخلاء المسؤولية

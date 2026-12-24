@@ -98,8 +98,9 @@ import aviation, { type Airport } from "@geoalgeria/aviation";
 const airports: Airport[] = aviation.airports();
 ```
 
-Les formats **CSV et GeoJSON** sont dans le dépôt sous [`data/`](data) et inclus dans chaque
-[Release GitHub](https://github.com/yasserstudio/geoalgeria/releases) :
+Le paquet npm contient les fichiers **CSV et GeoJSON** sous [`data/`](data). Pour les
+télécharger sans npm, prenez l'archive zip de la dernière
+[release GitHub](https://github.com/yasserstudio/geoalgeria/releases) qui a modifié ce paquet :
 
 ```
 data/

@@ -69,8 +69,8 @@ import emploi, { type Awem, type Alem } from "@geoalgeria/emploi";
 const local: Alem[] = emploi.alem();
 ```
 
-**CSV وGeoJSON** موجودة في المستودع تحت [`data/`](data) ومُضمّنة في كل
-[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases):
+تتضمن حزمة npm ملفات **CSV وGeoJSON** ضمن [`data/`](data). لتنزيلها دون npm، خذ ملف zip من آخر
+[إصدار على GitHub](https://github.com/yasserstudio/geoalgeria/releases) غيّر هذه الحزمة:
 
 ```
 data/

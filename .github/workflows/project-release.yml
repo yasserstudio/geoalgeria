@@ -1,0 +1,47 @@
+name: Project release
+
+# Publishes the batch as ONE GitHub Release (tag 2026.21) with its Discussion.
+# Run by hand, last: after npm serves every version and the site is live, so the
+# page never announces something people cannot use yet. See RELEASING.md,
+# "Project releases", and ADR 0010.
+
+on:
+  workflow_dispatch:
+
+concurrency: ${{ github.workflow }}
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # the tag and the Release
+      discussions: write # the linked Discussion
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+        with:
+          fetch-depth: 0 # the changed packages are read from the tags
+
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6
+        with:
+          node-version: 24
+
+      # Fails, publishing nothing, when there is nothing to release, the notes
+      # do not follow the template, or npm does not serve a version yet.
+      - name: Build the release
+        run: node scripts/project-release.mjs build "$RUNNER_TEMP/release"
+
+      - name: Publish the release and its Discussion
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          cd "$RUNNER_TEMP/release"
+          gh release create "$(cat tag.txt)" assets/*.zip \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" \
+            --title "$(cat title.txt)" \
+            --notes-file body.md \
+            --latest \
+            --discussion-category Announcements

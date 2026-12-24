@@ -91,8 +91,8 @@ data/
   metadata.json                      # métadonnées v2 canoniques (schema_version, sources[], entities[], by_operator)
 ```
 
-Le paquet npm contient le **JSON, le CSV et le GeoJSON** ; les mêmes fichiers
-sont inclus dans chaque [Release GitHub](https://github.com/yasserstudio/geoalgeria/releases).
+Le paquet npm contient le **JSON, le CSV et le GeoJSON**. Les mêmes fichiers sont dans
+l'archive zip de la dernière [release GitHub](https://github.com/yasserstudio/geoalgeria/releases) qui a modifié ce paquet.
 `coverage()` concatène les fichiers par opérateur (les ids sont préfixés par
 l'opérateur, l'union est donc sans collision).
 

@@ -127,10 +127,10 @@ same `@geoalgeria/banques`:
 
 ## Formats
 
-`banks.json` and `institutions.json` import directly; **CSV** mirrors are under
-[`data/csv/`](data/csv) and bundled in every
-[GitHub Release](https://github.com/yasserstudio/geoalgeria/releases). Loaders and
-record shapes are fully **typed**.
+`banks.json` and `institutions.json` import directly. The npm package also includes
+**CSV** copies under [`data/csv/`](data/csv), and so does the zip on the latest
+[GitHub Release](https://github.com/yasserstudio/geoalgeria/releases) that changed this package.
+Loaders and record shapes are fully **typed**.
 
 ## Disclaimer
 
