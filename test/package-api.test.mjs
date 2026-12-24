@@ -154,6 +154,19 @@ test("aviation: airportByIcao and airportByIata reach every record, and null mat
   }
 });
 
+test("roads: motorwayByRef reaches every Motorway, and null matches nothing", async () => {
+  const m = await pkg("roads");
+  const rows = data("roads", "motorways.json");
+  assert.ok(rows.length > 0, "no motorways to test with");
+  for (const r of rows) {
+    assert.equal(m.motorwayByRef(r.ref)?.id, r.id, `ref lookup missed ${r.ref}`);
+    assert.equal(m.motorwayByRef(r.ref.toLowerCase())?.id, r.id, "ref lookup is case-sensitive");
+  }
+  for (const empty of [null, undefined, ""])
+    assert.equal(m.motorwayByRef(empty), null, `ref lookup returned a record for ${JSON.stringify(empty)}`);
+  assert.equal(m.motorwayByRef("A9"), null, "ref lookup returned a record for a ref that does not exist");
+});
+
 // Routes are a RELATION, not a place collection, so they get their own checks:
 // every route must resolve to two real endpoints, be directional, carry a source,
 // and never be a codeshare (those are excluded at build time, not marked).

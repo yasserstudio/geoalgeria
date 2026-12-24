@@ -12,7 +12,7 @@
 
 </div>
 
-**11 847 écoles géolocalisées** dans les **69 wilayas** d'Algérie, chacune avec
+**11 844 écoles géolocalisées** dans les **69 wilayas** d'Algérie, chacune avec
 ses coordonnées, classée par **cycle** (primaire · moyen/CEM · secondaire/lycée ·
 préscolaire), la plupart avec un nom en arabe et/ou en français, et un
 rattachement commune/wilaya. Extraites d'**OpenStreetMap** et présentées
@@ -28,7 +28,7 @@ npm install @geoalgeria/ecoles
 ```js
 import ecoles from "@geoalgeria/ecoles";
 
-const all = ecoles.ecoles();   // 11 847 écoles géolocalisées
+const all = ecoles.ecoles();   // 11 844 écoles géolocalisées
 
 // Lycées d'une wilaya (jointure sur wilaya_code de GeoAlgeria)
 const lyceesSetif = all.filter((e) => e.wilaya_code === "19" && e.cycle === "secondaire");
@@ -39,7 +39,7 @@ const named = all.filter((e) => e.name_fr);
 
 ## Ce que vous pouvez construire
 
-- **Cartes & annuaires d'écoles**, coordonnées sur les 11 847 enregistrements,
+- **Cartes & annuaires d'écoles**, coordonnées sur les 11 844 enregistrements,
   prêtes pour une carte ou un tri par école la plus proche.
 - **Répartitions par cycle**: filtrez primaire / moyen / secondaire /
   préscolaire, ou classez la densité scolaire par commune/wilaya.
@@ -49,7 +49,7 @@ const named = all.filter((e) => e.name_fr);
 
 | Jeu de données | Nombre | Coordonnées | Notes |
 | --- | --- | --- | --- |
-| Écoles | **11 847** | ✅ toutes | 8 256 nommées, 69 wilayas |
+| Écoles | **11 844** | ✅ toutes | 8 256 nommées, 69 wilayas |
 
 **Par cycle**
 
@@ -59,10 +59,10 @@ const named = all.filter((e) => e.name_fr);
 | `moyen` | 2 370 | collège d'enseignement moyen / CEM (CITE 2) |
 | `secondaire` | 1 502 | lycée (CITE 3) |
 | `prescolaire` | 266 | préscolaire / maternelle / روضة (CITE 0) |
-| `autre` | 3 927 | école de cycle indéterminé (non nommée, ou nom sans mot de cycle) |
+| `autre` | 3 924 | école de cycle indéterminé (non nommée, ou nom sans mot de cycle) |
 
 > **Il s'agit d'un extrait OpenStreetMap, pas d'un registre officiel.** La
-> couverture est partielle et inégale selon les wilayas, 11 847 écoles
+> couverture est partielle et inégale selon les wilayas, 11 844 écoles
 > cartographiées face aux 29 702 établissements d'enseignement que le Ministère
 > de l'Éducation Nationale publie sur
 > [education.gov.dz](https://www.education.gov.dz) pour l'année scolaire
@@ -82,7 +82,7 @@ cycle, pour filtrer (ou isoler) les lieux particuliers qu'OSM classe sous
 
 | Type | Nombre | Signification | Cycle |
 | --- | --- | --- | --- |
-| `regular` | 11 669 | école / CEM / lycée / maternelle ordinaire | son cycle réel |
+| `regular` | 11 666 | école / CEM / lycée / maternelle ordinaire | son cycle réel |
 | `formation` | 88 | centre de formation professionnelle | `autre` |
 | `coranique` | 36 | école coranique | `autre` |
 | `langues` | 20 | école / institut de langues | `autre` |
@@ -95,7 +95,7 @@ le cycle `autre`, ce ne sont pas des écoles primaires même si leur nom contien
 
 **Aussi sur chaque enregistrement :** `isced_levels` (les niveaux `isced:level`
 d'OSM, normalisés en liste triée comme `"1;2"`, sur 2 048 enregistrements),
-`address` (depuis les tags OSM `addr:*`, sur 1 629, et une adresse de rue sur 556 autres) et `sector`
+`address` (depuis les tags OSM `addr:*`, sur 1 629, et une adresse de rue sur 555 autres) et `sector`
 (`public`/`private` là où la carte le signale).
 
 ## Formats
@@ -122,7 +122,7 @@ télécharger sans npm, prenez l'archive zip de la dernière
 
 ```
 data/
-  ecoles.json              # 11 847 écoles (tableau)
+  ecoles.json              # 11 844 écoles (tableau)
   metadata.json            # sources, décomptes, couverture, updated
   csv/ecoles.csv           # dépôt + bundle Release (pas dans le tarball npm)
   geojson/ecoles.geojson   # entités Point
@@ -192,7 +192,7 @@ et `"approximate"` pour les rares centres hors de leur contour ou arrondis ;
 casse normale (« CEM Hakkoumi Kaddour ») ; les sigles comme CEM, CFPA ou INSFP
 restent en majuscules. Un ordinal français s'écrit collé à son nombre (« 1er », « 1re », « 4e »).
 
-**Adresses de rue.** Un enregistrement sans adresse dont le point exact se trouve à 25 m au plus d'une rue nommée d'OpenStreetMap (de la desserte à la route principale, jamais une voie express ni une autoroute) porte cette rue et sa commune dans `address`, par exemple « Rue Didouche Mourad, Alger Centre », avec `address_source: "derived_osm_road"`. C'est notre déduction à partir de la carte, pas une adresse donnée par l'exploitant ou un contributeur, et 556 enregistrements en portent une. Toute autre `address` n'a pas d'`address_source`. La table correspondante est `quality/road-addresses/` dans le dépôt.
+**Adresses de rue.** Un enregistrement sans adresse dont le point exact se trouve à 25 m au plus d'une rue nommée d'OpenStreetMap (de la desserte à la route principale, jamais une voie express ni une autoroute) porte cette rue et sa commune dans `address`, par exemple « Rue Didouche Mourad, Alger Centre », avec `address_source: "derived_osm_road"`. C'est notre déduction à partir de la carte, pas une adresse donnée par l'exploitant ou un contributeur, et 555 enregistrements en portent une. Toute autre `address` n'a pas d'`address_source`. La table correspondante est `quality/road-addresses/` dans le dépôt.
 
 **Corrections revues.** Un enregistrement peut recevoir une correction revue du registre de corrections du projet (`quality/overrides/ecoles.json` dans le monorepo), par exemple un nom ajouté dans OpenStreetMap après notre extraction ou, faute de nom dans OpenStreetMap, le nom du lieu correspondant dans Overture Maps (version 2026-11-18.0, CDLA-Permissive-2.0 ; 28 enregistrements en décembre 2026). Un enregistrement corrigé porte aussi `review_status`, `reviewed_at`, `reviewed_by` et `review_evidence` (les liens publics sur lesquels repose la correction), et le CSV contient ces quatre colonnes.
 

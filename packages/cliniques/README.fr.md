@@ -104,12 +104,12 @@ identifier comme structures de soins.
 
 | Exclu | Nombre | Raison |
 | --- | --- | --- |
-| `hopital` | 361 | hôpital / مستشفى / المؤسسة الاستشفائية / EPH / EHS / EHU / centre anti-cancer, le volet registre (`@geoalgeria/sante`) |
+| `hopital` | 360 | hôpital / مستشفى / المؤسسة الاستشفائية / EPH / EHS / EHU / centre anti-cancer, le volet registre (`@geoalgeria/sante`) |
 | `unnamed_hospital` | 243 | aucun nom *et* tagué hôpital, donc indistinguable du volet registre |
 | `sante_overlap` | 88 | l'élément OSM est déjà publié par un enregistrement **hospitalier** (CHU/EPH/EHS) de `@geoalgeria/sante`, quel que soit son nom ici. Les éléments référencés par un enregistrement *EPSP* de sante ne sont pas exclus : la référence y sert d'ancrage de géocodage sur le siège de l'entité, et l'élément visé est en général une structure que ce paquet doit porter |
 | `sante_part` | 7 | un autre élément OSM d'un hôpital déjà publié par `@geoalgeria/sante` : tagué hôpital, à moins de 40 m de l'élément de sante, et portant la rue et la ville de cet élément |
 | `sante_double_mapping` | 1 | un second élément OSM pour un lieu publié par `@geoalgeria/sante`, à moins de 40 m de l'élément de sante et partageant avec lui une clé de nom Loose |
-| `military` | 3 | une structure militaire. Aucun emplacement militaire ne figure dans le projet (décision du projet, 2026-10-29) : l'élément est exclu par son identifiant OSM, quel que soit le nom qu'une modification ultérieure lui donne |
+| `military` | 4 | une structure militaire. Aucun emplacement militaire ne figure dans le projet (décision du projet, 2026-10-29) : l'élément est exclu par son identifiant OSM, quel que soit le nom qu'une modification ultérieure lui donne |
 | `police` | 10 | une structure de police (Gendarmerie ou DGSN). Aucun emplacement de police ne figure non plus dans le projet (décision du projet, 2026-11-17) ; exclue de la même façon par son identifiant OSM |
 | `cabinet` | 96 | cabinet individuel : le mot cabinet, ou un nom qui n'est qu'un praticien (Dr X, الطبيب …) |
 | `epsp_entity` | 106 | l'entité administrative EPSP elle-même (ses structures restent) |

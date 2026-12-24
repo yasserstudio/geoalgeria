@@ -14,7 +14,7 @@
 
 # Overview
 
-3,808 pharmacies (officines) across **67 wilayas**, from **OpenStreetMap**, every record geocoded, bilingual (FR/AR) where named, with phone, opening hours and a `dispensing` flag where OSM has them, plus wilaya/commune linkage.
+3,807 pharmacies (officines) across **67 wilayas**, from **OpenStreetMap**, every record geocoded, bilingual (FR/AR) where named, with phone, opening hours and a `dispensing` flag where OSM has them, plus wilaya/commune linkage.
 
 ## Installation
 
@@ -32,7 +32,7 @@ import {
   metadata,
 } from "@geoalgeria/pharmacies";
 
-pharmacies().length; // 3808
+pharmacies().length; // 3807
 
 // Everything in Alger (code 16)
 pharmaciesByWilaya(16).length;
@@ -52,18 +52,18 @@ metadata().wilayas_covered; // 67
 
 | Dataset | Count | Coordinates | Notes |
 | --- | --- | --- | --- |
-| `pharmacies` | 3,808 | all 3,808 | OpenStreetMap, geocoded, wilaya/commune-linked |
+| `pharmacies` | 3,807 | all 3,807 | OpenStreetMap, geocoded, wilaya/commune-linked |
 
-- **Named:** 2,540 · **with phone:** 146 · **with opening hours:** 258 · **with address:** 1,779 · **with `dispensing`:** 536
+- **Named:** 2,540 · **with phone:** 146 · **with opening hours:** 258 · **with address:** 1,778 · **with `dispensing`:** 536
 
 **Casing.** Latin pharmacy names and addresses are written in normal case
 ("pharmacie Kazi"); acronyms such as CNAS stay in capitals.
 
-**Road addresses.** A record with no address whose exact point lies within 25 m of a named OpenStreetMap street (residential to primary, never a trunk road or motorway) carries that street and its commune as `address`, such as "Rue Didouche Mourad, Alger Centre", marked `address_source: "derived_osm_road"`. It is our inference from the map, not an address the operator or a mapper gave, and 1,160 records carry one. Any other `address` has no `address_source`. The table behind it is `quality/road-addresses/` in the repository.
+**Road addresses.** A record with no address whose exact point lies within 25 m of a named OpenStreetMap street (residential to primary, never a trunk road or motorway) carries that street and its commune as `address`, such as "Rue Didouche Mourad, Alger Centre", marked `address_source: "derived_osm_road"`. It is our inference from the map, not an address the operator or a mapper gave, and 1,159 records carry one. Any other `address` has no `address_source`. The table behind it is `quality/road-addresses/` in the repository.
 
 **No locality-only addresses.** An `address` that only names the pharmacy's own commune ("Oran", "Centre Ville") says nothing the `commune` field does not, so it is `null`. 2,029 records have `address: null`. A street, a quarter or another commune's name stays.
 
-**Three languages.** `commune_ar` is the commune's Arabic name from the national commune registry, marked `"derived"` in `commune_ar_source` on all 3,808 records.
+**Three languages.** `commune_ar` is the commune's Arabic name from the national commune registry, marked `"derived"` in `commune_ar_source` on all 3,807 records.
 
 ## Formats
 
@@ -91,9 +91,9 @@ Where OpenStreetMap holds one pharmacy as two elements (a node and a building ou
 
 ## On accuracy & coverage
 
-> **Coverage is partial.** 3,808 pharmacies are mapped in OpenStreetMap against an estimated **~11,000 officines** nationally (an order-of-magnitude reference, there is no open official registry; the Ordre National des Pharmaciens portal is down). Coverage is uneven by wilaya and denser in the north, this is a community-maintained extract, **not an official registry**.
+> **Coverage is partial.** 3,807 pharmacies are mapped in OpenStreetMap against an estimated **~11,000 officines** nationally (an order-of-magnitude reference, there is no open official registry; the Ordre National des Pharmaciens portal is down). Coverage is uneven by wilaya and denser in the north, this is a community-maintained extract, **not an official registry**.
 >
-> Coordinates are OSM node points (surveyed) or building-outline centroids (`geo_method`: `osm_node` 3,505, `osm_centroid` 303). A point at the centre of the pharmacy's own OpenStreetMap outline counts as exact (ADR 0008), so all 3,808 are `geo_precision: "exact"`; `geo_method` still tells an outline from a surveyed node. Commune is a nearest-centroid best-effort; wilaya is effectively exact. Names, phones and hours are only present where an OSM contributor tagged them.
+> Coordinates are OSM node points (surveyed) or building-outline centroids (`geo_method`: `osm_node` 3,504, `osm_centroid` 303). A point at the centre of the pharmacy's own OpenStreetMap outline counts as exact (ADR 0008), so all 3,807 are `geo_precision: "exact"`; `geo_method` still tells an outline from a surveyed node. Commune is a nearest-centroid best-effort; wilaya is effectively exact. Names, phones and hours are only present where an OSM contributor tagged them.
 
 ## Source & licence
 

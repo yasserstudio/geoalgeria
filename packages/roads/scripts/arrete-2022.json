@@ -1,0 +1,124 @@
+{
+  "title": "Numérotation des autoroutes et pénétrantes autoroutières",
+  "note": "Transcribed by hand from the annex of the Arrêté of 29 March 2022 (JORADP n° 36 of 26 May 2022, p. 21), checked row for row against ADA's numbering table. Committed so a build never fetches the JO live (joradp.dz serves an incomplete TLS chain) and so the package test checks the published facts against this transcription, never against the OSM pull. `wilayas` keeps the Arrêté's names; `code` is that wilaya's code on the map of 2022 (58 wilayas), which wilaya-lineage.json carries forward to the 69 wilayas of 2026.",
+  "citations": [
+    {
+      "key": "joradp-2022-036",
+      "title": "Arrêté du 29 mars 2022 fixant la numérotation des autoroutes, JORADP n° 36 du 26 mai 2022, annexe p. 21",
+      "url": "http://www.joradp.dz/FTP/jo-francais/2022/F2022036.pdf"
+    },
+    {
+      "key": "decret-20-390",
+      "title": "Décret exécutif n° 20-390 du 19 décembre 2020",
+      "url": null
+    },
+    {
+      "key": "ada-numbering",
+      "title": "Algérienne des Autoroutes (ADA): numérotation des autoroutes",
+      "url": "https://ada.dz/wp-content/uploads/2026/01/Numerotation_Autoroute.jpg"
+    },
+    {
+      "key": "ada",
+      "title": "Algérienne des Autoroutes (ADA)",
+      "url": "https://ada.dz"
+    }
+  ],
+  "motorways": [
+    {
+      "ref": "A1",
+      "name": "Autoroute Nord-Sud Alger - Boughezoul",
+      "start": "jonction autoroute de l'Est, Oued-Ouchayah (Alger)",
+      "end": "jonction RN 40, Boughezoul (Médéa)",
+      "length_km": 173,
+      "wilayas": [
+        { "name": "Alger", "code": "16" },
+        { "name": "Blida", "code": "09" },
+        { "name": "Médéa", "code": "26" }
+      ]
+    },
+    {
+      "ref": "A2",
+      "name": "Autoroute Alger - El Tarf",
+      "start": "jonction autoroute Nord-Sud, Birtouta (Alger)",
+      "end": "limite Est wilaya d'El Tarf",
+      "length_km": 614,
+      "wilayas": [
+        { "name": "Alger", "code": "16" },
+        { "name": "Blida", "code": "09" },
+        { "name": "Boumerdès", "code": "35" },
+        { "name": "Bouira", "code": "10" },
+        { "name": "Bordj Bou Arréridj", "code": "34" },
+        { "name": "Sétif", "code": "19" },
+        { "name": "Mila", "code": "43" },
+        { "name": "Constantine", "code": "25" },
+        { "name": "Skikda", "code": "21" },
+        { "name": "Annaba", "code": "23" },
+        { "name": "Guelma", "code": "24" },
+        { "name": "El Tarf", "code": "36" }
+      ]
+    },
+    {
+      "ref": "A3",
+      "name": "Autoroute Blida - Tlemcen",
+      "start": "jonction autoroute Nord-Sud, Chiffa (Blida)",
+      "end": "limite Ouest wilaya de Tlemcen",
+      "length_km": 511,
+      "wilayas": [
+        { "name": "Blida", "code": "09" },
+        { "name": "Aïn Defla", "code": "44" },
+        { "name": "Chlef", "code": "02" },
+        { "name": "Relizane", "code": "48" },
+        { "name": "Mostaganem", "code": "27" },
+        { "name": "Mascara", "code": "29" },
+        { "name": "Sidi Bel Abbès", "code": "22" },
+        { "name": "Tlemcen", "code": "13" }
+      ]
+    },
+    {
+      "ref": "A20",
+      "name": "Pénétrante de Béjaïa",
+      "start": "jonction autoroute Alger - El Tarf, Ahnif (Bouira)",
+      "end": "jonction RN 74, Seddouk (Béjaïa)",
+      "length_km": 52,
+      "wilayas": [
+        { "name": "Bouira", "code": "10" },
+        { "name": "Béjaïa", "code": "06" }
+      ]
+    },
+    {
+      "ref": "A102",
+      "name": "Pénétrante de Boudouaou",
+      "start": "jonction autoroute Alger - El Tarf, Khémis El Khechna (Boumerdès)",
+      "end": "intersection RN 5, Boudouaou (Boumerdès)",
+      "length_km": 13,
+      "wilayas": [{ "name": "Boumerdès", "code": "35" }]
+    },
+    {
+      "ref": "A100",
+      "name": "Pénétrante de Zéralda",
+      "start": "jonction rocade Sud, Staoueli (Alger)",
+      "end": "jonction autoroute Alger - El Tarf, Birtouta (Alger)",
+      "length_km": 20,
+      "wilayas": [{ "name": "Alger", "code": "16" }]
+    },
+    {
+      "ref": "A60",
+      "name": "Pénétrante de Mostaganem",
+      "start": "ville de Mostaganem",
+      "end": "jonction RN 90 A, Oued-El Kheir (Mostaganem)",
+      "length_km": 31,
+      "wilayas": [{ "name": "Mostaganem", "code": "27" }]
+    },
+    {
+      "ref": "A62",
+      "name": "Pénétrante d'Oran",
+      "start": "jonction autoroute Blida - Tlemcen, diffuseur d'Oran (Mascara)",
+      "end": "El-Karma (Oran)",
+      "length_km": 24,
+      "wilayas": [
+        { "name": "Mascara", "code": "29" },
+        { "name": "Oran", "code": "31" }
+      ]
+    }
+  ]
+}

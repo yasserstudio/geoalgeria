@@ -1345,6 +1345,20 @@
       "evidence": [
         { "url": "https://explore.overturemaps.org/#18/36.7594553/2.9630384", "checked_at": "2026-12-12", "note": "Overture place 15493ae6-b62f-4901-a007-56f694b07af7: 'Société Générale', Lotissement Kaouche - Chéraga 16 800, website particuliers.societegenerale.dz/.../office/cheraga/." }
       ]
+    },
+    {
+      "file": "branches.json",
+      "record_id": "bna-254",
+      "status": "corrected",
+      "publish_action": "patch",
+      "reviewer": "geoalgeria-evidence-review",
+      "reviewed_at": "2026-12-19",
+      "notes": "The address this record shipped named a military zone (Zone militaire ECA Tafraoui), and the project publishes no military location. The branch itself is a civilian BNA agency and stays. BNA's own locator now gives this agency (951, AP Oran - Soummam, same id 351 and same coordinates) a street address in Oran, so the record takes that official address. Private tracker #585.",
+      "expect": { "name": "AP Oran  - Soummam", "address": "Zone militaire Eca Tafraoui,", "bank_id": "bna", "wilaya_code": "31", "lat": 35.70257887328417, "lng": -0.647656899873143, "geo_precision": "approximate", "geo_method": "bank_locator" },
+      "patch": { "address": "04, Boulevard de la Soummam Hai El Amir" },
+      "evidence": [
+        { "url": "https://www.bna.dz/wp-admin/admin-ajax.php?action=asl_load_stores&load_all=1&layout=1", "checked_at": "2026-12-19", "note": "BNA agency locator, store 351 \"951 - AP ORAN - SOUMMAM\": street \"04, Boulevard de la Soummam Hai El Amir\", city Oran." }
+      ]
     }
   ]
 }

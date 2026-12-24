@@ -4,7 +4,8 @@ import aviation from "@geoalgeria/aviation";
 import ferroviaire from "@geoalgeria/ferroviaire";
 import garesRoutieres from "@geoalgeria/gares-routieres";
 import buses from "@geoalgeria/buses";
+import roads from "@geoalgeria/roads";
 
-export { aviation, ferroviaire, garesRoutieres, buses };
+export { aviation, ferroviaire, garesRoutieres, buses, roads };
 
-export default { aviation, ferroviaire, garesRoutieres, buses };
+export default { aviation, ferroviaire, garesRoutieres, buses, roads };

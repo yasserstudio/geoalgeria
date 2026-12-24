@@ -26,6 +26,7 @@ transport.aviation.routes();            // Air Algérie's international nonstop 
 transport.ferroviaire.stations();       // rail / tram / metro (SNTF / SETRAM / SEMA)
 transport.garesRoutieres.stations();    // intercity bus stations (SOGRAL)
 transport.buses.lines();                // urban & suburban bus networks (16 Operators)
+transport.roads.motorways();       // the 8 numbered motorways, as lines (A1 to A102)
 
 // or import a member directly:
 import { ferroviaire } from "@geoalgeria/transport";
@@ -39,6 +40,7 @@ import { ferroviaire } from "@geoalgeria/transport";
 | `ferroviaire` | [`@geoalgeria/ferroviaire`](https://www.npmjs.com/package/@geoalgeria/ferroviaire) | Rail, tram & metro (SNTF / SETRAM / SEMA) |
 | `garesRoutieres` | [`@geoalgeria/gares-routieres`](https://www.npmjs.com/package/@geoalgeria/gares-routieres) | Intercity bus stations (SOGRAL) |
 | `buses` | [`@geoalgeria/buses`](https://www.npmjs.com/package/@geoalgeria/buses) | Urban & suburban bus networks (16 Operators) |
+| `roads` | [`@geoalgeria/roads`](https://www.npmjs.com/package/@geoalgeria/roads) | The 8 numbered motorways as lines (Arrêté of 29 March 2022, OpenStreetMap) |
 
 Prefer a single dataset? Install just that member. This umbrella is for when you want the
 whole sector.

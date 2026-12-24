@@ -133,6 +133,15 @@ const EXCLUDED_OSM = {
  * Eight of them were already deleted or stripped of tags upstream. Three artworks in
  * Algiers (16) named only by a housing block followed (private tracker #602): "ilot 661",
  * "Îlot 661" and "Îlot 616".
+ *
+ * Seventeen more left on 2026-12-19 (private tracker #608) after a check of each element
+ * on the OSM API: their name names no place. Keyboard noise or fragments ("Hffvh", "Ne",
+ * "So", "Car m", "M RET", "Cette 1850 HMD", "Dr."), a museum named after its own e-mail
+ * address ("venec"), notes to self ("Rdv p1" to "Rdv p3", "beaux-parents"), and names that
+ * read as something other than the tag: a control post as a viewpoint ("P_Contrôle"), a
+ * tax office and a slaughterhouse as lodging ("Les impos", "Battoir"), a company as a
+ * castle ("EPW-EREPEV") and a former anti-aircraft regiment ("ex 410 raa"). "Le Conjadeur" in Jijel, a bronze statue
+ * of a fisherman from 1888, is a real place and stays.
  */
 const EXCLUDED_UNNAMED_OSM = {
   "lodging.json": new Set([
@@ -144,6 +153,13 @@ const EXCLUDED_UNNAMED_OSM = {
     "6517191885", // lodging-490     F29
     "5993215086", // lodging-492     A13
     "1177511831", // lodging-1107    C5
+    "6084409285", // lodging-1057    Rdv p1
+    "6084409286", // lodging-1058    Rdv p2
+    "6084406386", // lodging-1059    Rdv p3
+    "8732270235", // lodging-1064    beaux-parents
+    "4637156108", // lodging-1368    Dr.
+    "4689298289", // lodging-1598    Battoir
+    "4876205424", // lodging-422     Les impos
   ]),
   "attractions.json": new Set([
     "6722818451", // attraction-39   112PA123456,87,IN,INV
@@ -189,9 +205,19 @@ const EXCLUDED_UNNAMED_OSM = {
     "6127222785", // attraction-99   ilot 661
     "6062724102", // attraction-100  Îlot 661
     "6874188286", // attraction-101  Îlot 616
+    "6631348486", // attraction-1174 Cette 1850 HMD
+    "9126420428", // attraction-1177 M RET
+    "4382563398", // attraction-1188 P_Contrôle
+    "5146032621", // attraction-172  Hffvh
+    "4574487091", // attraction-386  Ne
+    "4515093190", // attraction-478  Car m
+    "8392890017", // attraction-827  So
+    "12319417201", // attraction-928 venec
   ]),
   "historic.json": new Set([
     "1145621674", // historic-715    HR001
+    "5359519922", // historic-391    EPW-EREPEV
+    "3248877431", // historic-744    ex 410 raa
   ]),
 };
 
@@ -214,6 +240,11 @@ const MERGED_WIKIDATA = {
   },
 };
 
+/** A website tagged without a scheme ("www.abc-hotel.net") gets `http://`, or a client
+ *  reads it as a relative link (private tracker #679). */
+const withScheme = (row) =>
+  row.website && !/^https?:\/\//i.test(row.website) ? { ...row, website: `http://${row.website}` } : row;
+
 const cfg = MIGRATIONS.tourisme;
 const oldMeta = read("metadata.json");
 const retiredIds = readRetiredIds(DATA);
@@ -223,7 +254,7 @@ let dropped = 0;
 const files = cfg.files.map(({ file }) => {
   const excluded = new Set([...(EXCLUDED_OSM[file] ?? []), ...(EXCLUDED_UNNAMED_OSM[file] ?? [])]);
   const merged = MERGED_WIKIDATA[file] ?? {};
-  const all = read(file).map((r) => caseRecord(r, "tourisme"));
+  const all = read(file).map((r) => withScheme(caseRecord(r, "tourisme")));
   const byId = new Map(all.map((row) => [row.id, row]));
   const rows = all.filter((row) => {
     const into = merged[row.refs?.wikidata ?? ""];

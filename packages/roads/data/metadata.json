@@ -1,0 +1,89 @@
+{
+  "package": "@geoalgeria/roads",
+  "schema_version": "2.0.0",
+  "title_fr": "Autoroutes et routes nationales d'Algérie",
+  "title_ar": "الطرق السيارة والطرق الوطنية في الجزائر",
+  "title_en": "Algeria motorways and National roads",
+  "record_count": 8,
+  "geocoded_count": 8,
+  "geocoded_pct": 100,
+  "precision": {
+    "exact": 0,
+    "approximate": 0
+  },
+  "estimated_universe": 8,
+  "coverage_pct": 100,
+  "coverage_note": "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m.",
+  "wilayas_covered": 69,
+  "bbox": [
+    -8.15376,
+    19.55288,
+    10.53277,
+    37.00542
+  ],
+  "sources": [
+    {
+      "key": "joradp-2022-036",
+      "name": "Arrêté du 29 mars 2022 (JORADP n° 36), numérotation des autoroutes",
+      "url": "http://www.joradp.dz/FTP/jo-francais/2022/F2022036.pdf",
+      "license": "Official journal text, factual (credit)",
+      "evidence_type": "official",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "key": "ada",
+      "name": "Algérienne des Autoroutes (ADA)",
+      "url": "https://ada.dz",
+      "license": "Factual public listing (ADA), credited",
+      "evidence_type": "official",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "key": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL-1.0",
+      "evidence_type": "crowdsourced",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "key": "decret-02-185",
+      "name": "Décret exécutif n° 02-185 du 26 mai 2002 (JORADP n° 38), classement de certaines voies en routes nationales",
+      "url": "https://www.joradp.dz/FTP/jo-francais/2002/F2002038.pdf",
+      "license": "Official journal text, factual (credit)",
+      "evidence_type": "official",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "key": "decret-11-21",
+      "name": "Décret exécutif n° 11-21 (JORADP 2011 n° 06), classement de certaines voies en routes nationales",
+      "url": "https://www.joradp.dz/FTP/jo-francais/2011/F2011006.pdf",
+      "license": "Official journal text, factual (credit)",
+      "evidence_type": "official",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "key": "decret-24-201",
+      "name": "Décret exécutif n° 24-201 (JORADP 2024 n° 45), classement et déclassement de certains tronçons de voies",
+      "url": "https://www.joradp.dz/FTP/jo-francais/2024/F2024045.pdf",
+      "license": "Official journal text, factual (credit)",
+      "evidence_type": "official",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "key": "decret-26-379",
+      "name": "Décret exécutif n° 26-379 du 16 novembre 2026 (JORADP n° 83), classement et déclassement de certains tronçons de voies",
+      "url": "https://www.joradp.dz/FTP/jo-francais/2026/F2026083.pdf",
+      "license": "Official journal text, factual (credit)",
+      "evidence_type": "official",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "license": "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
+  "updated": "2026-12-19",
+  "motorways": 8,
+  "osm_base": "2026-12-19T16:35:02Z",
+  "national_roads": 198,
+  "national_roads_osm_base": "2026-12-19T18:03:35Z",
+  "national_roads_retrieved": "2026-12-19"
+}
