@@ -13,6 +13,7 @@ const LOADERS = {
   "metadata.json": () => require("./data/metadata.json"),
   "motorways.json": () => require("./data/motorways.json"),
   "national-roads.json": () => require("./data/national-roads.json"),
+  "road-works.json": () => require("./data/road-works.json"),
 };
 
 /**

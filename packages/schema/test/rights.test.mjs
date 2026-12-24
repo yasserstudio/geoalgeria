@@ -271,6 +271,7 @@ const RECORD_KEYS = [
   "ourairports",
   "overture",
   "patrimoine",
+  "road-works-press",
   "sogral",
   "sogral-mahatati-graph",
   "sogral-timetable",

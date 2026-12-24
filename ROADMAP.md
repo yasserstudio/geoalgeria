@@ -442,8 +442,14 @@ reads as further along than it is.
   A1 to A102, as MultiLineString geometry from OpenStreetMap, 1,421 km across 23
   wilayas, names in en/fr/ar with a `*_source` on each. ADA numbering credited.
   Also 198 National roads from OpenStreetMap, 21 with the décret that classified
-  them. Named `roads` by Owner decision on 19 Dec (was `autoroutes`, never published).
-  Built on `feat/2026-21-autoroutes`; ships with the batch release once the
+  them, 32,067 km. An unnumbered main road that directly joins the two ends of a
+  cut is drawn as part of its National road: 631 of 755 cuts closed (#688).
+  And 10 roads under construction, `roadWorks()` (#688), each with an OSM
+  construction line and an official source, every fact dated. Checked again at
+  each data release; a road that has fully opened leaves the list.
+  Named `roads` by Owner decision on 19 Dec (was `autoroutes`, never published).
+  Built on `feat/2026-21-autoroutes` and, for #688,
+  `feat/2026-22-roads-under-construction`; ships with the batch release once the
   name is bootstrapped on npm (RELEASING.md, one-time setup step 2).
 
 - [x] **`@geoalgeria/buses` reviewed OSM route release (completed 2026-09-01).**

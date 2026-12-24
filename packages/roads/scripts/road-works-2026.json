@@ -1,0 +1,405 @@
+{
+  "note": "Roads under construction (#688). A road is listed only with both a line drawn in OpenStreetMap as highway=construction and an official source: the Algérienne des Autoroutes (ADA), or the Ministry of Public Works as reported by the press. Facts only, no text copied. `finished_sections` do not overlap; `as_of` is the opening date, or the date of the report when the opening date is not published. `progress_pct` always carries its date. `works_status` is what the latest dated source says, never a forecast. No expected opening date is kept. `match` picks the OSM ways. Recheck every road at each data release: one that has opened in full leaves the list. Djendel - Hannacha (4th ring road) is 10 km in the opening report of 2 Nov 2025 and 8 km in ADA's 2025 review; the opening report is kept. Read on 21 Dec 2026. Left out: Hauts Plateaux, Tissemsilt and the RN 14 works, Tiaret, for want of one of the two proofs.",
+  "retrieved": "2026-12-21",
+  "roads": [
+    {
+      "id": "djen-djen-el-eulma",
+      "name": "Pénétrante Djen Djen - El Eulma",
+      "name_ar": "منفذ جن جن - العلمة",
+      "name_en": "Djen Djen - El Eulma Link Motorway",
+      "length_km": 110,
+      "finished_sections": [
+        {
+          "km": 14,
+          "as_of": "2025-01-21",
+          "source": "mtp-2025-01-22"
+        },
+        {
+          "km": 13,
+          "as_of": "2025-01-21",
+          "source": "mtp-2025-01-23"
+        }
+      ],
+      "progress_pct": 68,
+      "progress_date": "2026-11-12",
+      "works_status": "in_progress",
+      "works_status_date": "2026-04-18",
+      "sources": [
+        {
+          "key": "ada-project",
+          "title": "Algérienne des Autoroutes (ADA), port de Djen Djen",
+          "url": "https://ada.dz/projets/port-de-djendjen/"
+        },
+        {
+          "key": "aps-2026-11-12",
+          "title": "APS, avancement de la pénétrante de Djen Djen, 12 novembre 2026",
+          "url": "https://fr.allafrica.com/stories/202611130296.html"
+        },
+        {
+          "key": "mtp-2026-04-18",
+          "title": "Réunion de coordination sur la pénétrante Djen Djen - El Eulma, communiqué du ministère des Travaux publics, Radio Algérie, 18 avril 2026",
+          "url": "https://news.radioalgerie.dz/fr/node/84051"
+        },
+        {
+          "key": "mtp-2025-01-22",
+          "title": "Mise en service de 14 km, El Eulma - Beni Fouda, DNA, 22 janvier 2025",
+          "url": "https://dnalgerie.com/mise-en-service-dun-troncon-de-lautoroute-jijel-setif/"
+        },
+        {
+          "key": "mtp-2025-01-23",
+          "title": "Mise en service de 13 km côté Jijel, Le Provincial, 23 janvier 2025",
+          "url": "https://leprovincial.dz/bapteme-de-feu-a-la-penetrante-de-jijel-un-premier-troncon-de-13-km-inaugure/"
+        }
+      ],
+      "match": {
+        "ref": "P18"
+      }
+    },
+    {
+      "id": "batna-chelghoum-laid",
+      "name": "Pénétrante Batna - Chelghoum Laïd",
+      "name_ar": "منفذ باتنة - شلغوم العيد",
+      "name_en": "Batna - Chelghoum Laïd Link Motorway",
+      "length_km": 62,
+      "finished_sections": [
+        {
+          "km": 20.86,
+          "as_of": "2026-01-13",
+          "source": "aps-ada-2026-01-13"
+        }
+      ],
+      "progress_pct": null,
+      "progress_date": null,
+      "works_status": "in_progress",
+      "works_status_date": "2026-09-09",
+      "sources": [
+        {
+          "key": "ada-project",
+          "title": "Algérienne des Autoroutes (ADA), pénétrante de Batna",
+          "url": "https://ada.dz/projets/penetrante-de-batna/"
+        },
+        {
+          "key": "aps-ada-2026-01-13",
+          "title": "APS, bilan 2025 de l'Algérienne des Autoroutes, Algérie Eco, 13 janvier 2026",
+          "url": "https://algerie-eco.com/2026/01/13/algerienne-des-autoroutes-livraison-dun-lineaire-global-de-118-km-en-2025/"
+        },
+        {
+          "key": "lctp-2026-09-09",
+          "title": "Essais de chargement des ouvrages d'art, La Sentinelle, 9 septembre 2026",
+          "url": "https://lasentinelle.dz/index.php/2026/09/09/penetrante-batna-mila-les-essais-techniques-lances/"
+        }
+      ],
+      "match": {
+        "ref": "P20"
+      }
+    },
+    {
+      "id": "tizi-ouzou-djebahia",
+      "name": "Pénétrante Tizi Ouzou - Djebahia",
+      "name_ar": "منفذ تيزي وزو - جباحية",
+      "name_en": "Tizi Ouzou - Djebahia Link Motorway",
+      "length_km": 48,
+      "finished_sections": [
+        {
+          "km": 10,
+          "as_of": "2025-11-04",
+          "source": "mtp-2025-11-04"
+        },
+        {
+          "km": 5,
+          "as_of": "2025-11-04",
+          "source": "mtp-2025-11-04"
+        }
+      ],
+      "progress_pct": null,
+      "progress_date": null,
+      "works_status": "in_progress",
+      "works_status_date": "2025-11-04",
+      "sources": [
+        {
+          "key": "ada-project",
+          "title": "Algérienne des Autoroutes (ADA), pénétrante de Tizi Ouzou",
+          "url": "https://ada.dz/projets/penetrante-de-tizi-ouzou/"
+        },
+        {
+          "key": "mtp-2025-11-04",
+          "title": "Mise en service de 5 km, Algérie Eco, 4 novembre 2025",
+          "url": "https://algerie-eco.com/2025/11/04/penetrante-tizi-ouzou-bouira-mise-en-service-dun-nouveau-troncon-de-5-km/"
+        }
+      ],
+      "match": {
+        "ref": "P15"
+      }
+    },
+    {
+      "id": "skikda-el-harrouch",
+      "name": "Pénétrante Skikda - El Harrouch",
+      "name_ar": "منفذ سكيكدة - الحروش",
+      "name_en": "Skikda - El Harrouch Link Motorway",
+      "length_km": 31,
+      "finished_sections": [],
+      "progress_pct": 39,
+      "progress_date": "2026-01-13",
+      "works_status": "stopped",
+      "works_status_date": "2026-02-09",
+      "sources": [
+        {
+          "key": "ada-project",
+          "title": "Algérienne des Autoroutes (ADA), port de Skikda",
+          "url": "https://ada.dz/projets/port-de-skikda/"
+        },
+        {
+          "key": "ada-05-2026",
+          "title": "ADA, appel d'offres n° 05/ADA/2026, parachèvement des travaux, 9 février 2026",
+          "url": "https://ada.dz/ada-avis/avis-dappel-doffres-national-ouvert-avec-exigence-n05-ada-2026-parachevement-des-travaux-de-la-realisation-de-la-penetrante-autoroutiere-reliant-le-port-de-skikda-a-lautorout/"
+        },
+        {
+          "key": "mtp-2025-12-26",
+          "title": "Ministre des Travaux publics sur les pénétrantes de Ténès et de Skikda, La Patrie News, 26 décembre 2025",
+          "url": "https://lapatrienews.dz/raccordement-des-ports-de-tenes-et-de-skikda-a-lautoroute-est-ouest-relance-des-projets/"
+        },
+        {
+          "key": "aps-ada-2026-01-13",
+          "title": "APS, bilan 2025 de l'Algérienne des Autoroutes, Algérie Eco, 13 janvier 2026",
+          "url": "https://algerie-eco.com/2026/01/13/algerienne-des-autoroutes-livraison-dun-lineaire-global-de-118-km-en-2025/"
+        }
+      ],
+      "match": {
+        "ref": "P21"
+      }
+    },
+    {
+      "id": "guelma",
+      "name": "Pénétrante de Guelma",
+      "name_ar": "منفذ قالمة",
+      "name_en": "Guelma Link Motorway",
+      "length_km": 36,
+      "finished_sections": [],
+      "progress_pct": 22,
+      "progress_date": "2026-01-13",
+      "works_status": "stopped",
+      "works_status_date": "2026-02-14",
+      "sources": [
+        {
+          "key": "ada-project",
+          "title": "Algérienne des Autoroutes (ADA), pénétrante de Guelma",
+          "url": "https://ada.dz/projets/penetrante-de-guelma/"
+        },
+        {
+          "key": "mtp-2026-02-14",
+          "title": "Ministre des Travaux publics sur la pénétrante de Guelma, Algérie Eco, 14 février 2026",
+          "url": "https://algerie-eco.com/2026/02/14/penetrante-guelma-autoroute-est-ouest-les-travaux-de-realisation-bientot-relances/"
+        },
+        {
+          "key": "aps-ada-2026-01-13",
+          "title": "APS, bilan 2025 de l'Algérienne des Autoroutes, Algérie Eco, 13 janvier 2026",
+          "url": "https://algerie-eco.com/2026/01/13/algerienne-des-autoroutes-livraison-dun-lineaire-global-de-118-km-en-2025/"
+        }
+      ],
+      "match": {
+        "name": "Pénétrante de Guelma"
+      }
+    },
+    {
+      "id": "sig-mascara",
+      "name": "Pénétrante Sig - Mascara",
+      "name_ar": "منفذ سيق - معسكر",
+      "name_en": "Sig - Mascara Link Motorway",
+      "length_km": 43,
+      "finished_sections": [
+        {
+          "km": 7.9,
+          "as_of": "2019-04-16",
+          "source": "ada-project"
+        },
+        {
+          "km": 14.8,
+          "as_of": "2025-08-05",
+          "source": "mtp-2025-08-05"
+        }
+      ],
+      "progress_pct": null,
+      "progress_date": null,
+      "works_status": "in_progress",
+      "works_status_date": "2025-08-05",
+      "sources": [
+        {
+          "key": "ada-project",
+          "title": "Algérienne des Autoroutes (ADA), pénétrante de Mascara",
+          "url": "https://ada.dz/projets/penetrante-de-mascara/"
+        },
+        {
+          "key": "mtp-2025-08-05",
+          "title": "Mise en service de 14,8 km, Radio Algérienne, 5 août 2025",
+          "url": "https://news.radioalgerie.dz/fr/node/68902"
+        }
+      ],
+      "match": {
+        "ref": "P6"
+      }
+    },
+    {
+      "id": "algiers-4th-ring-khemis-berrouaghia",
+      "name": "4e rocade d'Alger, Khemis Miliana - Berrouaghia",
+      "name_ar": "الطريق الاجتنابي الرابع للجزائر، خميس مليانة - البرواقية",
+      "name_en": "4th Algiers Ring Road, Khemis Miliana - Berrouaghia",
+      "length_km": 67,
+      "finished_sections": [
+        {
+          "km": 17,
+          "as_of": "2023-02-16",
+          "source": "mtp-2023-02-16"
+        },
+        {
+          "km": 10,
+          "as_of": "2025-11-02",
+          "source": "mtp-2025-11-02"
+        }
+      ],
+      "progress_pct": null,
+      "progress_date": null,
+      "works_status": "in_progress",
+      "works_status_date": "2026-01-13",
+      "sources": [
+        {
+          "key": "ada-rocades",
+          "title": "Algérienne des Autoroutes (ADA), rocades",
+          "url": "https://ada.dz/categories/rocades/"
+        },
+        {
+          "key": "mtp-2023-02-16",
+          "title": "Inauguration de 17 km, Khemis Miliana - Djendel, Algérie Eco, 16 février 2023",
+          "url": "https://algerie-eco.com/2023/02/16/ain-defla-inauguration-dun-troncon-de-17-km-de-la-4e-rocade-autoroutiere-sud/"
+        },
+        {
+          "key": "aps-ada-2026-01-13",
+          "title": "APS, bilan 2025 de l'Algérienne des Autoroutes, Algérie Eco, 13 janvier 2026",
+          "url": "https://algerie-eco.com/2026/01/13/algerienne-des-autoroutes-livraison-dun-lineaire-global-de-118-km-en-2025/"
+        },
+        {
+          "key": "mtp-2025-11-02",
+          "title": "Mise en service du tronçon Djendel - Hannacha, Algérie Eco, 2 novembre 2025",
+          "url": "https://algerie-eco.com/2025/11/02/travaux-publics-mise-en-service-du-troncon-routier-djendel-hannacha/"
+        }
+      ],
+      "match": {
+        "name": "4e Rocade d'Alger"
+      }
+    },
+    {
+      "id": "bejaia",
+      "name": "Pénétrante de Béjaïa",
+      "name_ar": "منفذ بجاية",
+      "name_en": "Béjaïa Link Motorway",
+      "length_km": 100,
+      "finished_sections": [
+        {
+          "km": 84,
+          "as_of": "2024-11-18",
+          "source": "ada-project"
+        },
+        {
+          "km": 5,
+          "as_of": "2026-03-12",
+          "source": "mtp-2026-03-12"
+        }
+      ],
+      "progress_pct": null,
+      "progress_date": null,
+      "works_status": "in_progress",
+      "works_status_date": "2026-03-12",
+      "sources": [
+        {
+          "key": "ada-project",
+          "title": "Algérienne des Autoroutes (ADA), port de Béjaïa",
+          "url": "https://ada.dz/projets/port-de-bejaia/"
+        },
+        {
+          "key": "mtp-2026-03-12",
+          "title": "Mise en service de 5 km, Algérie Eco, 12 mars 2026",
+          "url": "https://algerie-eco.com/2026/03/12/penetrante-bejaia-autoroute-est-ouest-mise-en-service-dun-nouveau-troncon-de-5-km/"
+        }
+      ],
+      "match": {
+        "ref": "A20",
+        "bbox": [
+          4.9,
+          36,
+          5.3,
+          37
+        ]
+      }
+    },
+    {
+      "id": "ghazaouet",
+      "name": "Pénétrante de Ghazaouet",
+      "name_ar": "منفذ الغزوات",
+      "name_en": "Ghazaouet Link Motorway",
+      "length_km": 41,
+      "finished_sections": [
+        {
+          "km": 11.6,
+          "as_of": "2026-08-16",
+          "source": "ada-2026-08-16"
+        }
+      ],
+      "progress_pct": null,
+      "progress_date": null,
+      "works_status": "in_progress",
+      "works_status_date": "2026-08-16",
+      "sources": [
+        {
+          "key": "ada-project",
+          "title": "Algérienne des Autoroutes (ADA), port de Ghazaouet",
+          "url": "https://ada.dz/projets/port-de-ghazaouat/"
+        },
+        {
+          "key": "ada-2026-08-16",
+          "title": "ADA, avancement des travaux de la pénétrante de Ghazaouet, 16 août 2026",
+          "url": "https://ada.dz/avancement-des-travaux-du-projet-de-lautoroute-reliant-le-port-de-ghazaouet-a-lautoroute-est-ouest/"
+        }
+      ],
+      "match": {
+        "ref": "P1"
+      }
+    },
+    {
+      "id": "tenes-bouzghaia-oued-sly",
+      "name": "Pénétrante de Ténès, Bouzghaia - Oued Sly",
+      "name_ar": "منفذ تنس، بوزغاية - وادي سلي",
+      "name_en": "Ténès Link Motorway, Bouzghaia - Oued Sly",
+      "length_km": 25,
+      "finished_sections": [],
+      "progress_pct": 51,
+      "progress_date": "2026-01-13",
+      "works_status": "stopped",
+      "works_status_date": "2026-01-13",
+      "sources": [
+        {
+          "key": "ada-project",
+          "title": "Algérienne des Autoroutes (ADA), port de Ténès",
+          "url": "https://ada.dz/projets/port-de-tenes/"
+        },
+        {
+          "key": "mtp-2025-12-26",
+          "title": "Ministre des Travaux publics sur les pénétrantes de Ténès et de Skikda, La Patrie News, 26 décembre 2025",
+          "url": "https://lapatrienews.dz/raccordement-des-ports-de-tenes-et-de-skikda-a-lautoroute-est-ouest-relance-des-projets/"
+        },
+        {
+          "key": "aps-ada-2026-01-13",
+          "title": "APS, bilan 2025 de l'Algérienne des Autoroutes, Algérie Eco, 13 janvier 2026",
+          "url": "https://algerie-eco.com/2026/01/13/algerienne-des-autoroutes-livraison-dun-lineaire-global-de-118-km-en-2025/"
+        }
+      ],
+      "match": {
+        "unnamed": true,
+        "bbox": [
+          1.2,
+          36.1,
+          1.3,
+          36.36
+        ]
+      }
+    }
+  ]
+}

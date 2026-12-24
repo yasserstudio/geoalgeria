@@ -33,6 +33,7 @@ import { containingWilayaCode } from "../../../scripts/lib/build-utils.mjs";
 import { languageFields, translationTable } from "../../../scripts/lib/language-pass.mjs";
 import { readRetiredIds, writeRetiredIds } from "../../../scripts/lib/v2-transforms.mjs";
 import { militaryRings, vertexInMilitary } from "./military.mjs";
+import { packageDate } from "./package-date.mjs";
 
 const PKG_DIR = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(PKG_DIR, "data");
@@ -290,24 +291,25 @@ function emit({ records, report }, retrieved) {
     precision: { exact: 0, approximate: 0 },
     estimated_universe: ARRETE.motorways.length,
     coverage_pct: Math.round((records.length / ARRETE.motorways.length) * 1000) / 10,
-    coverage_note: "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m.",
+    coverage_note: "Every motorway numbered by the Arrêté of 29 March 2022 (JORADP n° 36). Lines, not points: each record is one Motorway with a MultiLineString geometry from OpenStreetMap, cut to the Arrêté's classified section. Roads without an A-number (Hauts-Plateaux, Chiffa - Berrouaghia, rocades, pénétrantes P 1 to P 23) are not Motorways here. The package also ships the National roads (national-roads.json, counted in national_roads, not in record_count) whose number a décret or our checked list confirms, drawn from OpenStreetMap and simplified to 50 m, and the main Roads under construction (road-works.json, counted in road_works, in neither total).",
     ...packageExtent(records, readData("national-roads.json")),
     sources: [
       { key: "joradp-2022-036", name: "Arrêté du 29 mars 2022 (JORADP n° 36), numérotation des autoroutes", url: "http://www.joradp.dz/FTP/jo-francais/2022/F2022036.pdf", license: "Official journal text, factual (credit)", evidence_type: "official", retrieved: "2026-12-18" },
       { key: "ada", name: "Algérienne des Autoroutes (ADA)", url: "https://ada.dz", license: "Factual public listing (ADA), credited", evidence_type: "official", retrieved: "2026-12-18" },
       { key: "osm", name: "OpenStreetMap", url: "https://www.openstreetmap.org/copyright", license: "ODbL-1.0", evidence_type: "crowdsourced", retrieved },
     ],
-    license: "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), all credited",
+    license: "ODbL-1.0 (geometry, © OpenStreetMap contributors); numbering facts from the Arrêté of 29 March 2022 (JORADP n° 36) and Algérienne des Autoroutes (ADA), National road numbers from the décrets exécutifs in sources (JORADP), facts on roads under construction from ADA and the Ministry of Public Works, some as reported by the press, all credited",
     updated: retrieved,
     motorways: records.length,
     osm_base: report.osm_base,
   };
-  // scripts/fetch-national.mjs owns the National road fields and their décret sources: keep them.
+  // scripts/fetch-national.mjs and scripts/fetch-works.mjs own their fields and sources: keep them.
   const path = join(DATA, "metadata.json");
   const previous = existsSync(path) ? JSON.parse(readFileSync(path, "utf-8")) : {};
-  for (const [k, v] of Object.entries(previous)) if (k.startsWith("national_roads")) metadata[k] = v;
+  for (const [k, v] of Object.entries(previous)) if (k.startsWith("national_roads") || k.startsWith("road_works")) metadata[k] = v;
   const decreeKeys = new Set(JSON.parse(readFileSync(join(PKG_DIR, "scripts", "national-roads-2026.json"), "utf-8")).decrees.map((d) => d.key));
-  for (const s of previous.sources ?? []) if (decreeKeys.has(s.key)) metadata.sources.push(s);
+  for (const s of previous.sources ?? []) if (decreeKeys.has(s.key) || s.key.startsWith("road-works-")) metadata.sources.push(s);
+  metadata.updated = packageDate(metadata);
   writeFileSync(path, JSON.stringify(metadata, null, 2) + "\n");
   // A-numbers are fixed by the Arrêté, so nothing is retired yet; the shared
   // ledger keeps any id a later Arrêté drops, and ships no file while empty.

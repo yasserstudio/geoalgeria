@@ -840,6 +840,22 @@ const PACKAGES = {
           .map((c) => `wilaya code ${JSON.stringify(c)} is not "01" to "69"`);
       },
     },
+    {
+      // Roads under construction: lines as above, with dated facts; the same wilaya check.
+      json: "road-works.json",
+      metaKey: "road_works",
+      csv: "csv/road-works.csv",
+      geojson: "geojson/road-works.geojson",
+      required: ["id", "name", "length_km", "works_status", "works_status_date", "wilaya_codes", "geometry"],
+      records: false,
+      rowProblems: (row) => {
+        const codes = row.wilaya_codes;
+        if (!Array.isArray(codes) || codes.length === 0) return ["wilaya_codes is not a non-empty array"];
+        return codes
+          .filter((c) => !/^\d{2}$/.test(c) || Number(c) < 1 || Number(c) > 69)
+          .map((c) => `wilaya code ${JSON.stringify(c)} is not "01" to "69"`);
+      },
+    },
   ],
 };
 
@@ -1738,7 +1754,7 @@ function validateRetiredIds(pkgs) {
 // GeoRecords; validate.py owns it).
 const TYPED = {
   agriculture: { "agriculture.json": "AgricultureInstitution" },
-  roads: { "motorways.json": "Motorway", "national-roads.json": "NationalRoad" },
+  roads: { "motorways.json": "Motorway", "national-roads.json": "NationalRoad", "road-works.json": "RoadWork" },
   aviation: { "airports.json": "Airport", "routes.json": "Route", "airlines.json": "Airline" },
   banques: { "banks.json": "Institution", "institutions.json": "Institution", "branches.json": "Branch" },
   buses: {

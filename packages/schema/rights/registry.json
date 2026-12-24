@@ -1,15 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "rule": "A Source with no record enters no target. A Source that Web and npm both publish today may also enter cdn and mobile-pack. A restricted-research or prohibited Source, including third-party tiles and styles, enters none. A recorded refusal removes every target.",
   "sources": [
     {
       "key": "ada",
-      "name": "Algérienne des Autoroutes (ADA): motorway numbering",
+      "name": "Algérienne des Autoroutes (ADA): motorway numbering and works",
       "publisher": "Algérienne des Autoroutes (ADA)",
       "metadata_keys": [
         "ada",
-        "ada-numbering"
+        "ada-05-2026",
+        "ada-2026-08-16",
+        "ada-numbering",
+        "ada-project",
+        "ada-rocades"
       ],
       "access_class": "public-access",
       "rights_class": "rights-unconfirmed",
@@ -24,15 +28,15 @@
         "text": "Algérienne des Autoroutes (ADA)",
         "url": "https://ada.dz"
       },
-      "notice": "Algérienne des Autoroutes (ADA): the published motorway numbering, a factual public listing redistributed with attribution; no open reuse licence is recorded.",
+      "notice": "Algérienne des Autoroutes (ADA): the published motorway numbering and works facts (lengths, finished sections, status), a factual public listing redistributed with attribution; no open reuse licence is recorded.",
       "evidence": {
         "source_url": "https://ada.dz/wp-content/uploads/2026/01/Numerotation_Autoroute.jpg",
         "repo_path": null,
         "retrieved_at": "2026-12-18",
-        "note": "No open reuse licence is recorded. Used for the A-numbers only, which confirm the Arrêté of 29 March 2022; the Owner cleared ADA for use with source credit on 2026-12-18 (#653, #658)."
+        "note": "No open reuse licence is recorded. Used for the A-numbers, which confirm the Arrêté of 29 March 2022, and for the facts of the roads under construction (#688, project pages read on 2026-12-21, linked on each record); the Owner cleared ADA for use with source credit on 2026-12-18 (#653, #658)."
       },
       "review_after": "2027-06-18",
-      "notes": "Facts only: the A-number of each motorway. Names, lengths and ends come from the Arrêté (jora), geometry from OpenStreetMap.",
+      "notes": "Facts only: the A-number of each motorway, and the length, finished sections and status of each road under construction. No text or photo is copied. Names, lengths and ends of the motorways come from the Arrêté (jora), geometry from OpenStreetMap.",
       "refusal": null
     },
     {
@@ -1598,6 +1602,50 @@
       },
       "review_after": "2027-03-02",
       "notes": null,
+      "refusal": null
+    },
+    {
+      "key": "road-works-press",
+      "name": "Ministry of Public Works and ADA statements reported by the press: roads under construction",
+      "publisher": "Ministry of Public Works; Algérienne des Autoroutes (ADA); as reported by APS, Radio Algérienne, Algérie Eco, DNA, La Patrie News, La Sentinelle and Le Provincial",
+      "metadata_keys": [
+        "aps-2026-11-12",
+        "aps-ada-2026-01-13",
+        "lctp-2026-09-09",
+        "mtp-2023-02-16",
+        "mtp-2025-01-22",
+        "mtp-2025-01-23",
+        "mtp-2025-08-05",
+        "mtp-2025-11-02",
+        "mtp-2025-11-04",
+        "mtp-2025-12-26",
+        "mtp-2026-02-14",
+        "mtp-2026-03-12",
+        "mtp-2026-04-18",
+        "road-works-press"
+      ],
+      "access_class": "public-access",
+      "rights_class": "rights-unconfirmed",
+      "rights_basis": "none-recorded",
+      "license_expression": null,
+      "license_url": null,
+      "allowed_targets": [
+        "web",
+        "npm"
+      ],
+      "attribution": {
+        "text": "Each report, by outlet and date, on its record",
+        "url": "https://algerie-eco.com/2026/01/13/algerienne-des-autoroutes-livraison-dun-lineaire-global-de-118-km-en-2025/"
+      },
+      "notice": "Official statements on roads under construction, as reported by the press: opening dates, lengths, progress and status, facts redistributed with a link to each report; no open reuse licence is recorded.",
+      "evidence": {
+        "source_url": "https://algerie-eco.com/2026/01/13/algerienne-des-autoroutes-livraison-dun-lineaire-global-de-118-km-en-2025/",
+        "repo_path": "packages/roads/scripts/road-works-2026.json",
+        "retrieved_at": "2026-12-21",
+        "note": "No open reuse licence is recorded. Every report is cited with its outlet, date and link on the record that uses it (#688)."
+      },
+      "review_after": "2027-06-21",
+      "notes": "Facts only: no article text or photo is copied. Used where ADA's own pages do not date an opening, a progress figure or a stop.",
       "refusal": null
     },
     {
