@@ -148,7 +148,7 @@ geoalgeria.commune(101)["postal_code"]    # '01000'
 | **Fabricants pharmaceutiques** | 171 | fabricants agréés de médicaments & dispositifs médicaux du registre du Ministère de l'Industrie Pharmaceutique, géolocalisés. [`@geoalgeria/industrie-pharmaceutique`](packages/industrie-pharmaceutique) |
 | **Points de vente Ooredoo** | 572 | Espaces Ooredoo, City Shops & Espaces Services avec coordonnées réelles, rattachés commune/wilaya (ooredoo.dz). [`@geoalgeria/ooredoo`](packages/ooredoo) |
 
-Formats : **JSON · CSV · GeoJSON · SQL · TypeScript**. Le paquet npm contient tous les formats (JSON, CSV, GeoJSON, SQL), et chaque [release GitHub](https://github.com/yasserstudio/geoalgeria/releases) les contient aussi.
+Formats : **JSON · CSV · GeoJSON · SQL · TypeScript**. Le paquet npm contient tous les formats (JSON, CSV, GeoJSON, SQL), et chaque [release GitHub](https://github.com/yasserstudio/geoalgeria/releases) contient un zip de chaque paquet qu'elle modifie.
 
 > À jour avec la **Loi n° 26-06** (nouvelle organisation territoriale), [*Journal Officiel* n° 25 du 5 avril 2026](https://www.joradp.dz/FTP/jo-francais/2026/F2026025.pdf), ainsi que la réforme de 2019 (Loi 19-12).
 
@@ -250,7 +250,7 @@ Vous migrez un paquet ? Voir [`packages/schema/MIGRATING.md`](packages/schema/M
 </script>
 ```
 
-Vous préférez les fichiers ? Téléchargez les **CSV / GeoJSON / SQL** depuis le bundle zippé de n'importe quelle [release GitHub](https://github.com/yasserstudio/geoalgeria/releases), ou parcourez [`packages/dataset/data/`](packages/dataset/data).
+Vous préférez les fichiers ? Téléchargez les **CSV / GeoJSON / SQL** dans le zip du paquet, sur la dernière [release GitHub](https://github.com/yasserstudio/geoalgeria/releases) qui l'a modifié, ou parcourez [`packages/dataset/data/`](packages/dataset/data).
 
 ## La suite
 
@@ -264,7 +264,9 @@ Les corrections et ajouts sont les bienvenus, voir [CONTRIBUTING.md](CONTRIBUTIN
 
 ## Versionnage et releases
 
-Versionnage sémantique par paquet, automatisé avec [Changesets](https://github.com/changesets/changesets). Voir [`RELEASING.md`](RELEASING.md) et le `CHANGELOG.md` de chaque paquet.
+GeoAlgeria est publié par lots, pour le site et les données ensemble. Le numéro indique l'année et le lot : `2026.21`. Chaque [release](https://github.com/yasserstudio/geoalgeria/releases) explique ce qui a changé et si vous avez quelque chose à faire.
+
+Chaque paquet npm garde sa propre version sémantique, gérée automatiquement avec [Changesets](https://github.com/changesets/changesets). Voir [`RELEASING.md`](RELEASING.md) et le `CHANGELOG.md` de chaque paquet.
 
 ## Sponsoriser
 

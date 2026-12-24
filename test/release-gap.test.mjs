@@ -82,41 +82,11 @@ test("a package dir the workflow's lists never mention is a gap on its own", () 
   assert.match(gaps[0].message, /no publish dry run/);
 });
 
-test("a dir in only one of release.yml's two loops is still a gap", () => {
-  // release.yml lists its packages twice by hand: the dry-run loop and the
-  // GitHub Releases loop. A dir in the first but not the second stages and goes
-  // live on npm with no GitHub Release and no data bundle, which is exactly the
-  // silence this check exists to break. One mention anywhere used to satisfy it.
-  const oneLoopOnly = [
-    "      - name: Dry-run publish",
-    "        run: |",
-    "          for pkg in packages/poste packages/ghost; do",
-    "            echo dry-run",
-    "          done",
-    "      - name: GitHub Releases + data bundles",
-    "        run: |",
-    "          for pkg in packages/poste; do",
-    "            echo release",
-    "          done",
-  ].join("\n");
-
-  assert.equal(mentionsDir(oneLoopOnly, "packages/ghost"), false, "in the dry-run loop only");
-  assert.equal(mentionsDir(oneLoopOnly, "packages/poste"), true, "in both loops");
-
-  const gaps = releaseGaps([pkg({ dir: "packages/ghost", name: "@geoalgeria/ghost" })], oneLoopOnly);
-  assert.deepEqual(
-    gaps.map((g) => g.kind),
-    ["not-in-workflow"],
-  );
-  assert.match(gaps[0].message, /Add it to both loops/);
-  assert.deepEqual(releaseGaps([pkg()], oneLoopOnly), [], "a dir in both loops is not a gap");
-});
-
-test("release.yml really does carry two package loops", () => {
-  // mentionsDir proves a dir is in EVERY loop, so it is only as strong as the
-  // number of loops it finds. If the file is restructured so the lists stop
-  // matching `for pkg in`, this test says so rather than the check going quiet.
-  assert.equal(packageLoops(WORKFLOW).length, 2);
+test("release.yml really does carry a package loop", () => {
+  // mentionsDir proves a dir is in every loop it finds. If the file is
+  // restructured so the list stops matching `for pkg in`, this test says so
+  // rather than the check going quiet.
+  assert.equal(packageLoops(WORKFLOW).length, 1);
 });
 
 test("a dir is matched whole, not as a prefix of a longer one", () => {
@@ -144,9 +114,9 @@ test("a recorded exclusion is a notice, not a warning", () => {
 });
 
 test("the contract package is the only workspace package release.yml's lists leave out", () => {
-  // transport and pharma used to be missing from both loops, which was the live
-  // gap this check exists for. They are in both since 2026-09-30, leaving only
-  // the private @geoalgeria/schema. If a new package lands outside the loops,
+  // transport and pharma used to be missing from it, which was the live
+  // gap this check exists for. They are in it since 2026-09-30, leaving only
+  // the private @geoalgeria/schema. If a new package lands outside the loop,
   // this test names it.
   const missing = readdirSync(join(ROOT, "packages"))
     .map((d) => `packages/${d}`)

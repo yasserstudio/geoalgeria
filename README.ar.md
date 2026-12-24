@@ -150,7 +150,7 @@ geoalgeria.commune(101)["postal_code"]    # '01000'
 | **مصنّعو الأدوية** | 171 | مصنّعون معتمدون للأدوية والأجهزة الطبية من سجل وزارة الصناعة الصيدلانية، مُحدَّدون جغرافيًا. [`@geoalgeria/industrie-pharmaceutique`](packages/industrie-pharmaceutique) |
 | **نقاط بيع أوريدو** | 572 | فضاءات أوريدو ومتاجر المدينة وفضاءات الخدمات بإحداثيات حقيقية، مربوطة بالبلدية/الولاية (ooredoo.dz). [`@geoalgeria/ooredoo`](packages/ooredoo) |
 
-الصيغ: **JSON · CSV · GeoJSON · SQL · TypeScript**. حزمة npm تتضمن كل الصيغ (JSON وCSV وGeoJSON وSQL)، وكل [إصدار GitHub](https://github.com/yasserstudio/geoalgeria/releases) يتضمنها أيضًا.
+الصيغ: **JSON · CSV · GeoJSON · SQL · TypeScript**. حزمة npm تتضمن كل الصيغ (JSON وCSV وGeoJSON وSQL)، وكل [إصدار GitHub](https://github.com/yasserstudio/geoalgeria/releases) يتضمن ملف zip لكل حزمة تغيّرت فيه.
 
 > محدّثة وفق **القانون رقم 26-06** (التنظيم الإقليمي الجديد)، [*الجريدة الرسمية* رقم 25 بتاريخ 5 أفريل 2026](https://www.joradp.dz/FTP/jo-arabe/2026/A2026025.pdf)، بالإضافة إلى إصلاح 2019 (القانون 19-12).
 
@@ -249,7 +249,7 @@ geoalgeria.commune(101)["postal_code"]    # '01000'
 </script>
 ```
 
-تفضّل الملفات؟ حمّل **CSV / GeoJSON / SQL** من الحزمة المضغوطة في أي [إصدار GitHub](https://github.com/yasserstudio/geoalgeria/releases)، أو تصفح [`packages/dataset/data/`](packages/dataset/data).
+تفضّل الملفات؟ حمّل **CSV / GeoJSON / SQL** من ملف zip الخاص بالحزمة في آخر [إصدار GitHub](https://github.com/yasserstudio/geoalgeria/releases) تغيّرت فيه، أو تصفح [`packages/dataset/data/`](packages/dataset/data).
 
 ## ما القادم
 
@@ -263,7 +263,9 @@ GeoAlgeria ليست تصديرًا لمرة واحدة. الهدف هو أن ت�
 
 ## الإصدارات
 
-إصدار دلالي لكل حزمة، مؤتمت مع [Changesets](https://github.com/changesets/changesets). انظر [`RELEASING.md`](RELEASING.md) و `CHANGELOG.md` لكل حزمة.
+يصدر GeoAlgeria على دفعات تشمل الموقع والبيانات معًا. يدل الرقم على السنة ورقم الدفعة: `2026.21`. يوضح كل [إصدار](https://github.com/yasserstudio/geoalgeria/releases) ما تغيّر وما إذا كان عليك فعل شيء.
+
+تحتفظ كل حزمة npm برقم إصدارها الدلالي الخاص، ويُدار آليًا عبر [Changesets](https://github.com/changesets/changesets). انظر [`RELEASING.md`](RELEASING.md) و `CHANGELOG.md` لكل حزمة.
 
 ## الرعاية
 

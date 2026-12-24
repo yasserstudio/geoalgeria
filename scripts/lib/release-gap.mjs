@@ -10,9 +10,9 @@
  *    publish first. `@geoalgeria/normalize` 1.0.0 sat unpublished for weeks
  *    while its README carried npm badges and RELEASING listed it among the
  *    staged 28, until its bootstrap on 2026-09-29.
- *  - **absent from `release.yml`.** The dry-run step and the GitHub Releases step
- *    iterate a hand-written list of package dirs, not the workspace. A package
- *    missing from it gets no dry run and no GitHub Release even when it stages.
+ *  - **absent from `release.yml`.** The dry-run step iterates a hand-written list
+ *    of package dirs, not the workspace. A package missing from it stages with no
+ *    dry run.
  *
  * There was a third: **an umbrella the staged path skipped.**
  * `@geoalgeria/transport` and `@geoalgeria/pharma` carry `workspace:` RUNTIME
@@ -47,9 +47,8 @@ export const DELIBERATELY_UNPUBLISHED = new Map([
 ]);
 
 /**
- * release.yml's hand-written package lists: the `for pkg in ...` line of the
- * dry-run loop and of the GitHub Releases loop. A package has to be in BOTH, and
- * they are two separate lists, so each one is checked on its own.
+ * release.yml's hand-written package lists: every `for pkg in ...` line. Today
+ * that is the dry-run loop alone.
  */
 export function packageLoops(workflow) {
   return workflow.match(/^.*\bfor pkg in\b.*$/gm) ?? [];
@@ -63,8 +62,7 @@ export function packageLoops(workflow) {
  *    `packages/pharmacies`, so the pharma umbrella read as listed because
  *    pharmacies is. Hence the `(?![\w-])` boundary.
  *  - matching the file rather than each loop: one mention anywhere satisfied it,
- *    so a dir added to the dry-run loop but not the Releases loop (it then stages
- *    and goes live on npm with no GitHub Release) read as present. Hence `every`.
+ *    so with two loops a dir missing from one read as present. Hence `every`.
  *
  * No loops at all proves nothing, so it answers false.
  */
@@ -109,8 +107,8 @@ export function releaseGaps(packages, workflow) {
         registryVersion,
         kind: "not-in-workflow",
         message:
-          `${name}@${version}: ${dir} is not in release.yml's package lists, so it gets no publish dry run ` +
-          "and no GitHub Release. Add it to both loops, or record why it is excluded.",
+          `${name}@${version}: ${dir} is not in release.yml's package lists, so it gets no publish dry run. ` +
+          "Add it to the loop, or record why it is excluded.",
       });
     }
 

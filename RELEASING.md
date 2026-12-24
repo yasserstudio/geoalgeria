@@ -38,10 +38,10 @@ Since the v2 correctness pass, every package's npm tarball ships the data as
 **JSON, CSV and GeoJSON** (its `files[]` globs `data/**/*.csv` and
 `data/**/*.geojson`, not only `*.json`). **SQL ships on npm too**, for the one
 package that has any: `geoalgeria`'s `files[]` globs `data/**/*.sql`, so
-`data/sql/full.sql` is in the tarball like every other format. Each minor/major
-release also cuts a **GitHub Release** with a zipped data bundle: it is the
-download channel for people who do not use npm, not a format the tarballs are
-missing.
+`data/sql/full.sql` is in the tarball like every other format. Each batch is
+also one **GitHub Release** with the changed packages' data zipped (see
+[Project releases](#project-releases)): it is the download channel for people who
+do not use npm, not a format the tarballs are missing.
 
 ## The flow
 
@@ -58,14 +58,19 @@ You never bump versions by hand. The bot does it; you merge and approve.
         │
         ▼
 4. Workflow stages the changed packages on npm (OIDC, no token)
-   and cuts a GitHub Release per package with the data bundle
         │
         ▼
 5. You APPROVE the staged packages (2FA) → live on npm
         │
         ▼
 6. pnpm purge-cdn           ← refresh jsDelivr's @latest cache
+        │
+        ▼
+7. The site ships, then you run "Project release"   ← one GitHub Release for the batch
 ```
+
+The batch's notes, `releases/<version>.md`, land on `main` **before** step 3. The
+`credit` job on the version PR fails without them.
 
 ### Rebuild order between coupled packages
 
@@ -151,21 +156,13 @@ On push to `main`, the **Release** workflow runs `changesets/action`. If
 unconsumed changesets exist, it opens (or updates) a **`chore: version
 packages`** PR. Review the version bumps and CHANGELOG entries there.
 
-### 3–4. Merge → stage + GitHub Releases
+### 3–4. Merge → stage
 
 Merging the Version PR lands the bumped versions on `main`. The Release workflow
-then:
-
-- **stages** each package whose version is new (`npm stage publish`), skipping
-  anything already published *or already staged*, re-runs during the approval
-  window are safe; and
-- cuts a **GitHub Release** `name@version` for each **minor/major** version, with
-  the data bundle and notes from that version's `CHANGELOG.md` section. **Patches
-  are skipped**, the npm version and the repo's committed data already cover
-  docs/corrections, so they stay out of the Releases feed (delete any stray ones
-  by hand). The npm publish itself still happens for every version.
-
-The new GitHub Release fires the **Announce** workflow (see below).
+then **stages** each package whose version is new (`npm stage publish`), skipping
+anything already published *or already staged*, so re-runs during the approval
+window are safe. It creates no GitHub Release: that is
+[step 7](#7-publish-the-project-release).
 
 #### The `workspace:` protocol on the staged path
 
@@ -210,54 +207,6 @@ Two details:
 > against a repo carrying 2.0.1. Nothing is owed from it now; both names are on
 > npm and both stage.
 
-### The release-timing guard
-
-A Release is only cut for a version `main` actually carries. Each iteration of
-the releases loop runs `scripts/release-guard.mjs <pkg> <version> <tag>
-$GITHUB_SHA`, which reads `package.json` and `CHANGELOG.md` **as committed at
-the released commit** and declines unless both the version is there and that
-version has a `CHANGELOG.md` section. It fails closed: a missing file,
-unparseable JSON or an empty section all decline.
-
-**Two declines, two exit codes.** They used to share one, which hid the second:
-
-| Exit | Kind | Means | Workflow |
-| --- | --- | --- | --- |
-| 0 | `release` | version committed at `$GITHUB_SHA` with a CHANGELOG section | cuts the Release |
-| 3 | `pending-version-pr` | the version is not on `main` yet, so npm published nothing either. Routine: the Release is cut on the push that merges the Version PR | silent skip |
-| 4 | `missing-changelog` / `unreadable` | the version **is** committed, so it stages and npm serves it, but its CHANGELOG section is missing/empty (or the tree is unreadable). A version live on npm with **no Release, no data bundle and no announcement** behind it | `::warning::`, then skip |
-| 2 | usage | wrong arguments | n/a |
-
-Fix an exit 4 by adding the missing CHANGELOG section and re-running **Release**
-from the Actions tab, or cut that one Release by hand.
-
-There is no auto-generated-notes fallback. The guard has already proved the
-section exists at `$GITHUB_SHA` by the time the loop builds the notes, so an
-empty body there means `release-notes.mjs` disagrees with the guard: the step
-fails loudly instead of publishing GitHub's commit-list notes on a public
-release.
-
-This exists because `changesets/action` builds the Version PR **in the runner's
-own workspace**: it runs `git checkout -b changeset-release/main`, then
-`changeset version`, commits, pushes, and never switches back. Every step after
-it therefore sees a working tree whose versions and CHANGELOGs are already
-bumped, on a push that released nothing. The loop read those files and cut the
-tag at the pre-bump commit with the bot's raw `### Minor Changes` notes, and the
-tag-existence guard then blocked the real Release for good, so the tag had to be
-deleted by hand.
-
-> **Incident, 2026-09-26.** `geoalgeria@2.1.0` was tagged at 13:03 UTC on the
-> push that merged feature PR #222, three minutes before Version PR #223 merged
-> at 13:06 (run 36243800992: `git checkout -b changeset-release/main` 13:02:48,
-> `creating pull request` 13:03:07, `releasing: geoalgeria@2.1.0` 13:03:09). The
-> Owner cleared it with `gh release delete '<tag>' --cleanup-tag`. The same run
-> shape cut seven tags early on 2026-09-13 (run 34766226083), so this fired on
-> every release cycle, not twice. The manual delete is no longer the fix; the
-> guard is.
-
-A changeset's **first line must still be a headline**: `scripts/release-notes.mjs`
-falls back to it (clamped) whenever a CHANGELOG section has no headline line.
-
 ### The release gap check
 
 Two ways a publishable package's version never reaches npm, both silent until
@@ -266,7 +215,7 @@ Two ways a publishable package's version never reaches npm, both silent until
 | Gap | Live case |
 | --- | --- |
 | a name npm has never seen, so it cannot be staged | `@geoalgeria/normalize` **1.0.0**, advertised with npm badges and listed here among the staged set (closed 2026-09-29 by the bootstrap publish) |
-| a package dir absent from `release.yml`'s two loops, so no dry run and no GitHub Release | `packages/transport`, `packages/pharma` (closed 2026-09-30) |
+| a package dir absent from `release.yml`'s dry-run loop, so it stages with no dry run | `packages/transport`, `packages/pharma` (closed 2026-09-30) |
 
 There was a third, **an umbrella the staged path skips**: npm served
 `@geoalgeria/pharma` **2.0.0** while the repo said **2.0.1**. It is gone with the
@@ -404,54 +353,69 @@ pnpm purge-cdn
 (jsDelivr is auto-served from npm but edge-caches `@latest` up to ~24h. Purge
 *after* approval, purging while npm still serves the old version is pointless.)
 
-## Project (umbrella) versions
+### 7. Publish the project release
 
-The per-package versions above cover npm. **GeoAlgeria as a whole** also has its
-own SemVer, `vX.Y.Z`, tracked in the root [`CHANGELOG.md`](CHANGELOG.md) and root
-`package.json`, and marked with a **git tag**. It is intentionally **not** a GitHub
-Release: the Releases feed is per-package, and an umbrella release there collides
-with and clutters the package releases (a project `1.0.0` sitting next to a package
-`1.0.0`). The project version lives in the **tag + root CHANGELOG** instead. It's
-**manual** and **occasional**: bump at milestones (a new package, a major refresh,
-a reform), independent of the npm package versions.
-
-To cut one:
+Last, once npm serves every version and the site is live: Actions tab → **Project
+release** → Run workflow, on `main`. Or:
 
 ```bash
-# 1. bump root package.json "version" + add a CHANGELOG.md section (counts across all packages)
-# 2. tag it
-git tag v1.1.0 && git push origin v1.1.0
+gh workflow run project-release.yml -R yasserstudio/geoalgeria
 ```
 
-Bumps: **major** = breaking project change (package removed/renamed, schema break)
-· **minor** = new package or substantial data expansion · **patch** = corrections.
+It creates the tag, the GitHub Release with its zips, and the Discussion. It stops
+and publishes nothing when the notes break the template, a changed package is not
+live on npm yet, or there is nothing new.
 
-## Release notes
+## Project releases
 
-The GitHub Release notes and the auto-generated announcements both read from each
-package's `CHANGELOG.md`. Write changeset notes so the **first bullet is a
-human-readable headline** (its **first sentence** becomes the Release title, the
-announcement title and the social hook, so make that sentence stand alone). Both
-titles come from the same clamp in
-[`scripts/lib/release-copy.mjs`](scripts/lib/release-copy.mjs): the first
-sentence of the lead entry, cut at a word boundary past 120 characters, well
-under GitHub's hard limit of 256. A changeset brief continued in indented
-paragraphs is fine, each paragraph becomes its own body entry.
-The canonical structure + a worked example is in
-[`.github/RELEASE_TEMPLATE.md`](.github/RELEASE_TEMPLATE.md); the Discussion/social
-copy built from it lives in `.agents/release-notes-templates.md` (local, gitignored).
+GeoAlgeria is released as a whole, one batch at a time: **one GitHub Release per
+batch**, for the site and the data together. Why: [ADR 0010](docs/adr/0010-one-project-release-per-batch.md).
+
+| What | Version | Example | Where it is recorded |
+| --- | --- | --- | --- |
+| A batch | year and batch number | `2026.21` | git tag, GitHub Release, `releases/2026.21.md` |
+| An urgent fix to it | the batch, plus a counter | `2026.21.1` | the same |
+| The first batch of a year | restarts at 1 | `2027.1` | the same |
+| One npm package | its own SemVer | `@geoalgeria/buses` 2.5.0 | npm, the package's `CHANGELOG.md` |
+
+- **One release per batch.** Something small that missed it waits for the next one.
+  The fix number is for something broken or urgent.
+- **Publish a fix before merging the next Version PR.** A release takes every package
+  whose version moved since the last one, so a fix cut after that merge would carry
+  the next batch's packages.
+- **The number does not say whether an update breaks.** The package versions do, and
+  the "Upgrading" section says it in words, every time.
+- **A batch that changes only the site** is still a release. It has no "In the data"
+  section, no package table and no zips.
+- **Zips are attached for changed packages only.** The older per-package Releases
+  stay online with their downloads.
+
+### Write the notes
+
+```bash
+cp releases/TEMPLATE.md releases/2026.21.md
+node scripts/project-release.mjs preview     # the page as it will be published
+```
+
+Write the headline and the sections; the package table, the versions, the changelog
+links and the zips are added for you. `preview` also names anything that breaks the
+template. Before the Version PR is merged it shows no table yet, because no version
+has moved.
+
+Changeset notes are still written for each package: they become its `CHANGELOG.md`,
+which the table links to. Open them with a headline that stands alone.
 
 ### Credit outside contributors
 
 A change from an outside contributor names them in its changeset, as the last
 sentence of the entry: `Contributed by [@handle](https://github.com/handle) in
 [#N](https://github.com/yasserstudio/geoalgeria/pull/N).` The changeset is where
-the credit lives, so it reaches the `CHANGELOG.md`, the GitHub Release and the
-announcement on its own. The `credit` CI job on the version PR
+the credit lives, so it reaches the `CHANGELOG.md` on its own. The project release
+names them too, under "Thanks". The `credit` CI job on the version PR
 (`pnpm check:credit` locally) fails while any merged PR by an author who is not
 the maintainer or a bot has no `#N` in a pending changeset or a package
 `CHANGELOG.md`. What it cannot check: every promise made in a comment on their
-PR is kept, and the GitHub Release carries a thanks line. geoalgeria 2.5.0
+PR is kept, and the project release has its "Thanks" section. geoalgeria 2.5.0
 shipped #349 without it and the credit was added afterwards.
 
 Changesets own a package's `CHANGELOG.md`; never hand-write an "## Unreleased"
@@ -460,41 +424,8 @@ being replaced by it.
 
 ## Announcements
 
-When a release is cut, the **Announce** workflow (`.github/workflows/announce.yml`)
-builds a Discussion + X/LinkedIn drafts from the CHANGELOG:
-
-- **minor/major** releases auto-post a GitHub **Discussion** in *Announcements*;
-- **social drafts** (`x-thread.md`, `linkedin.md`) are attached to the GitHub
-  Release for you to copy-paste, they are **never** auto-posted to X/LinkedIn.
-
-Run it manually for any tag from the Actions tab (workflow_dispatch), or locally:
-
-```bash
-GEOALGERIA_TAG="geoalgeria@1.2.0" pnpm announce   # writes .release-notes/
-```
-
-**Rehearse with a dry run.** The dispatch has a `dry_run` checkbox: it builds the
-kit, prints the exact Discussion title and body into the job summary, and posts
-nothing. Locally the same switch is an env flag:
-
-```bash
-GEOALGERIA_DRY_RUN=1 GEOALGERIA_TAG="geoalgeria@2.1.0" pnpm announce
-```
-
-Use it on an already-released tag before trusting a new changeset shape, and read
-the headline the run prints with its character count.
-
-> ⚠️ **A run-on headline fails the post, it is not trimmed.** `geoalgeria` 2.1.0
-> (run 36244148854, 2026-09-26): the announcer merged every indented paragraph of
-> the changeset brief into the lead bullet, so `createDiscussion` got a
-> 2,705-character title and answered `Title is too long (maximum is 256
-> characters)`; the step exited 1, nothing was posted, and Discussion #225 was
-> written by hand. The headline is clamped since, and
-> `test/announce-copy.test.mjs` pins it on that same changeset.
-
-> Timing: the GitHub Release (and thus the announcement) is cut at **stage**
-> time, before npm goes live. Approve the staged packages promptly so the
-> announcement and the live npm version line up.
+The project release opens its own **Discussion** in *Announcements*, with the same
+text. Posts on X, LinkedIn and elsewhere are written and posted by a person.
 
 ## One-time setup (maintainer)
 

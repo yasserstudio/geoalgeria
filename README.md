@@ -148,7 +148,7 @@ geoalgeria.commune(101)["postal_code"]    # '01000'
 | **Pharma manufacturers** | 171 | approved medicine & medical-device makers from the Ministry of Pharmaceutical Industry register, geocoded. [`@geoalgeria/industrie-pharmaceutique`](packages/industrie-pharmaceutique) |
 | **Ooredoo stores** | 572 | Espaces Ooredoo, City Shops & Espaces Services with real coordinates, wilaya/commune-linked (ooredoo.dz). [`@geoalgeria/ooredoo`](packages/ooredoo) |
 
-Formats: **JSON · CSV · GeoJSON · SQL · TypeScript**. The npm package ships every format (JSON, CSV, GeoJSON, SQL), and each [GitHub Release](https://github.com/yasserstudio/geoalgeria/releases) carries them too.
+Formats: **JSON · CSV · GeoJSON · SQL · TypeScript**. The npm package ships every format (JSON, CSV, GeoJSON, SQL), and each [GitHub Release](https://github.com/yasserstudio/geoalgeria/releases) has a zip of every package it changed.
 
 > Current to **Law n° 26-06** (new territorial organization), [*Journal Officiel* n° 25 of 5 April 2026](https://www.joradp.dz/FTP/jo-francais/2026/F2026025.pdf), plus the 2019 reform (Law 19-12).
 
@@ -255,7 +255,7 @@ Migrating a package? See [`packages/schema/MIGRATING.md`](packages/schema/MIGRAT
 </script>
 ```
 
-Prefer files? Grab **CSV / GeoJSON / SQL** from the zipped bundle on any [GitHub Release](https://github.com/yasserstudio/geoalgeria/releases), or browse [`packages/dataset/data/`](packages/dataset/data).
+Prefer files? Grab **CSV / GeoJSON / SQL** from the package's zip on the last [GitHub Release](https://github.com/yasserstudio/geoalgeria/releases) that changed it, or browse [`packages/dataset/data/`](packages/dataset/data).
 
 ## Where this is going
 
@@ -269,7 +269,9 @@ Corrections and additions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md) an
 
 ## Versioning & releases
 
-Semantic versioning per package, automated with [Changesets](https://github.com/changesets/changesets). See [`RELEASING.md`](RELEASING.md) and each package's `CHANGELOG.md`.
+GeoAlgeria is released in batches, for the site and the data together. The number is the year and the batch: `2026.21`. Each [release](https://github.com/yasserstudio/geoalgeria/releases) says what changed and whether you need to do anything.
+
+Each npm package keeps its own semantic version, automated with [Changesets](https://github.com/changesets/changesets). See [`RELEASING.md`](RELEASING.md) and each package's `CHANGELOG.md`.
 
 ## Sponsor
 

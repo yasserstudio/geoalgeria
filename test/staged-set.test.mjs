@@ -77,9 +77,8 @@ test("a newly added package joins the staged set without being named anywhere", 
   assert.deepEqual(staged, ["packages/ghost"]);
 });
 
-test("release.yml's package loops list both umbrellas", () => {
-  // release.yml names its packages by hand, twice: the dry-run loop and the
-  // GitHub Releases loop. mentionsDir requires EVERY loop.
+test("release.yml's package loop lists both umbrellas", () => {
+  // release.yml names its packages by hand in the dry-run loop.
   assert.equal(mentionsDir(WORKFLOW, "packages/transport"), true);
   assert.equal(mentionsDir(WORKFLOW, "packages/pharma"), true);
 });

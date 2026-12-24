@@ -11,10 +11,9 @@ jobs:
   release:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: write # the Version PR's branch
       pull-requests: write
       id-token: write
-      actions: write # dispatch the Announce workflow after cutting each release
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
 
@@ -71,12 +70,12 @@ jobs:
           pr-title: "chore: version packages"
           commit-message: "chore: version packages"
           # v1 pushed with the git CLI; keep it, so the Version PR is still built
-          # in this runner's checkout the way release-guard and release-gap expect.
+          # in this runner's checkout the way release-gap expects.
           push-with-git-cli: true
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
       # Name every publishable package whose version will NOT reach npm on this
-      # run: a package npm has never seen, or a dir missing from the two loops in
+      # run: a package npm has never seen, or a dir missing from the dry-run loop in
       # this file. Both were silent until the check existed (@geoalgeria/normalize
       # was advertised on npm while never published there). The third case, an
       # umbrella the staged path skipped, is gone: transport and pharma stage with
@@ -86,117 +85,6 @@ jobs:
       - name: Release gap check
         if: always()
         run: node scripts/release-gap.mjs "$GITHUB_SHA"
-
-      # Cut a per-package GitHub Release (geoalgeria@x.y.z) with the raw data
-      # bundle attached: the download channel for people who do not use npm. The
-      # tarballs carry JSON/CSV/GeoJSON/SQL themselves since the v2 correctness
-      # pass, so this is a second channel, not the only one. Guarded by tag
-      # existence: fires once per new version, independent of npm's
-      # staged-approval timing.
-      - name: GitHub Releases + data bundles
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -euo pipefail
-          # The @geoalgeria/transport and @geoalgeria/pharma umbrellas are in the
-          # list too, last. They carry no data/, so they get a Release with no
-          # bundle attached, which the BUNDLE="" branch below already handles.
-          # (djezzy, mosquees and sante originally shipped in the combined
-          # v1.4.0/v1.5.0 project releases; their per-package releases were
-          # backfilled 2026-07-05, so future bumps flow through here normally:
-          # the tag-existence guard below skips the already-released 1.0.0 tags.)
-          for pkg in packages/dataset packages/poste packages/emploi packages/mobilis packages/telecom packages/aviation packages/banques packages/livraison packages/jeunesse packages/sports packages/enseignement-superieur packages/tourisme packages/formation-professionnelle packages/djezzy packages/mosquees packages/sante packages/cliniques packages/culture packages/agriculture packages/ecoles packages/gares-routieres packages/ferroviaire packages/buses packages/industrie-pharmaceutique packages/pharmacies packages/ooredoo packages/protection-civile packages/normalize packages/transport packages/pharma; do
-            NAME=$(node -p "require('./$pkg/package.json').name")
-            VER=$(node -p "require('./$pkg/package.json').version")
-            TAG="$NAME@$VER"
-            if gh release view "$TAG" >/dev/null 2>&1; then
-              echo "skip: $TAG already released"
-              continue
-            fi
-
-            # NAME/VER above come from the working tree, which the changesets
-            # step leaves BUMPED whenever it (re)builds the Version PR: it
-            # checks out changeset-release/main in this same workspace, runs
-            # `changeset version` there and never switches back. Releasing from
-            # that tree cut geoalgeria@2.1.0 on 2026-09-26 and seven tags on
-            # 2026-09-13 on pushes that released nothing, each pointing at the
-            # pre-bump commit with the bot's raw notes, and the tag-existence
-            # guard above then blocked the real release for good. So gate every
-            # release on what $GITHUB_SHA actually carries: the version must be
-            # committed there AND have a CHANGELOG section. Fail closed.
-            #
-            # Exit 3 is the routine skip: the version is not on main yet, so npm
-            # published nothing either. Exit 4 is not routine: the version IS
-            # committed, so it stages and goes live on npm, but no Release can be
-            # cut for it. That used to share code 3 and pass unnoticed.
-            set +e
-            GUARD_OUT=$(node scripts/release-guard.mjs "$pkg" "$VER" "$TAG" "$GITHUB_SHA" 2>&1)
-            GUARD=$?
-            set -e
-            echo "$GUARD_OUT"
-            if [ "$GUARD" -eq 3 ]; then
-              continue
-            elif [ "$GUARD" -eq 4 ]; then
-              echo "::warning title=Release missing for a published version::$GUARD_OUT"
-              continue
-            elif [ "$GUARD" -ne 0 ]; then
-              echo "::error::release guard errored (exit $GUARD) for $TAG"
-              exit 1
-            fi
-
-            echo "releasing: $TAG"
-
-            # A code-only package (no data/) still gets a Release, just no
-            # bundle: BUNDLE stays empty and drops out of the gh calls below.
-            BUNDLE="$RUNNER_TEMP/geoalgeria-$(basename "$pkg")-$VER.zip"
-            if [ "$pkg" = "packages/dataset" ]; then
-              (cd "$pkg" && zip -qr "$BUNDLE" data algeria.geojson dataset-metadata.json)
-            elif [ -d "$pkg/data" ]; then
-              (cd "$pkg" && zip -qr "$BUNDLE" data)
-            else
-              echo "no data/ in $pkg, releasing without a data bundle"
-              BUNDLE=""
-            fi
-
-            # Title + body + patch-flag come from scripts/release-notes.mjs (see
-            # RELEASE_TEMPLATE.md). Title = the descriptive headline line of the
-            # CHANGELOG section (falls back to the first bullet); body = the
-            # ### Added/Improved/Dropped sections. The version + package scope are
-            # never in the title; both are already in the release tag chip + URL.
-            RN="node scripts/release-notes.mjs $pkg/CHANGELOG.md $VER $TAG"
-
-            # Patches get a GitHub Release too (decision 2026-08-03): the app's
-            # /changelog ledger is synced from these releases, and a patch that
-            # moves the data date (a correction pass is a live rebuild) left the
-            # ledger provably behind the installed data. The Announce workflow
-            # still only opens Discussions for minor/major, so the feed cost is
-            # one quiet release entry.
-
-            NOTES="$RUNNER_TEMP/$(basename "$NAME")-notes.md"  # basename: scoped names contain '/'
-            $RN body > "$NOTES" || true
-
-            # No auto-generated-notes fallback any more. The guard above already
-            # proved this version has a non-empty CHANGELOG section at
-            # $GITHUB_SHA, and declines with exit 4 when it does not, so an empty
-            # body here means release-notes.mjs disagrees with the guard. That is a
-            # bug, not a case to paper over with GitHub's commit-list notes on a
-            # public release.
-            if [ ! -s "$NOTES" ]; then
-              echo "::error::release-notes.mjs produced an empty body for $TAG although the guard found a CHANGELOG section at $GITHUB_SHA. Refusing to cut a Release with auto-generated notes."
-              exit 1
-            fi
-            TITLE=$($RN title)
-            # shellcheck disable=SC2086 -- ${BUNDLE:+"$BUNDLE"} is one quoted
-            # argument when set, and no argument at all when empty.
-            gh release create "$TAG" --title "$TITLE" --target "$GITHUB_SHA" --notes-file "$NOTES" ${BUNDLE:+"$BUNDLE"}
-
-            # Announce this release. The release: published event won't fire (this
-            # release was created with GITHUB_TOKEN, which GitHub suppresses to avoid
-            # recursion), so dispatch Announce explicitly; workflow_dispatch is the
-            # documented exception GITHUB_TOKEN is allowed to trigger.
-            gh workflow run announce.yml -f tag="$TAG" \
-              || echo "::warning::Could not dispatch Announce for $TAG: run it by hand (Actions tab → Announce)."
-          done
 
   # Python package `geoalgeria` (python/), published through PyPI Trusted
   # Publishing (#356): no token in the repository. It ships whenever the version

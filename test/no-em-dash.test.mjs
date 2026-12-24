@@ -367,7 +367,7 @@ function walkRecordFiles(dir, base, out) {
 // The sweep above only ever looked at published metadata, so the code that
 // writes it was never covered: #260 found 95 em dashes still sitting in
 // validate-packages.mjs and lib/v2-transforms.mjs, then 342 more across 60
-// files (the fetchers, announce.js, build-catalog.mjs, the CI workflows, the
+// files (the fetchers, build-catalog.mjs, the CI workflows, the
 // Python research scripts, a few tests). The prose ones are all swept now.
 //
 // So this walks every hand-written source file and pins each one at the debt it
